@@ -25,7 +25,7 @@ function main(args)
         "role" => "County to forecast-zone relation for reference link proposals; never extraction input",
         "files" => [Dict("path" => relpath(path, root), "url" => URL, "bytes" => filesize(path), "sha256" => bytes2hex(open(sha256, path)))],
         "julia_version" => string(VERSION), "fetch_script_sha256" => bytes2hex(open(sha256, @__FILE__)))
-    manifest_path = joinpath(repo, "sources", "nws-zone-county-$snapshot.toml")
+    manifest_path = joinpath(repo, "data", "manifests", "nws-zone-county-$snapshot.toml")
     open(io -> TOML.print(io, manifest; sorted=true), manifest_path, "w")
     println("Manifest: $manifest_path")
 end

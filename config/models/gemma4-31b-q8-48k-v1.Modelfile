@@ -1,7 +1,0 @@
-# Initial staged runtime configuration; deployment results are recorded separately.
-# Record the installed base-model digest and this file's hash before inference.
-# Disable thinking in each request, as declared in extraction-v1.toml.
-FROM gemma4:31b-it-q8_0
-PARAMETER num_ctx 49152
-PARAMETER num_predict 8192
-PARAMETER temperature 0

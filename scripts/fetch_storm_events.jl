@@ -27,7 +27,7 @@ function main(args)
     repo = normpath(joinpath(@__DIR__, ".."))
     (root == repo || startswith(root, repo * "/")) && error("Data must live outside the repository")
     snapshot = string(Date(args[2]))
-    manifest_path = joinpath(repo, "sources", "noaa-storm-events-$snapshot.toml")
+    manifest_path = joinpath(repo, "data", "manifests", "noaa-storm-events-$snapshot.toml")
     ispath(manifest_path) && error("Acquisition manifest already exists; use retrieve_data.jl or choose a new snapshot date")
     first_year = length(args) >= 3 ? parse(Int, args[3]) : CONFIG["noaa"]["first_year"]
     last_year = length(args) >= 4 ? parse(Int, args[4]) : CONFIG["noaa"]["last_year"]

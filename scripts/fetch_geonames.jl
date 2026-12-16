@@ -40,7 +40,7 @@ function main(args)
         "country_code" => country, "snapshot_date" => snapshot, "verified_at_utc" => string(now(UTC)) * "Z", "data_root_env" => "WEATHER_EXTREMES_DATA",
         "role" => "Deterministic place-name to second-order administrative unit resolution for link proposals; never extraction input",
         "rows" => rows, "files" => files, "julia_version" => string(VERSION), "fetch_script_sha256" => digest(@__FILE__))
-    manifest_path = joinpath(repo, "sources", "geonames-$(lowercase(country))-$snapshot.toml")
+    manifest_path = joinpath(repo, "data", "manifests", "geonames-$(lowercase(country))-$snapshot.toml")
     open(io -> TOML.print(io, manifest; sorted=true), manifest_path, "w")
     println("Manifest: $manifest_path; rows $rows")
 end

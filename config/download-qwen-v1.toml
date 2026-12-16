@@ -5,7 +5,5 @@ source_url = "https://ollama.com/library/qwen3.8:27b-q8_0"
 registry_manifest_url = "https://registry.ollama.ai/v2/library/qwen3.8/manifests/27b-q8_0"
 expected_quantization = "Q8_0"
 output_directory = "models/qwen3.8-27b-q8/downloads"
-manifest_path = "sources/qwen3.8-27b-q8-2026-11-02.toml"
 timeout_seconds = 21600
 scope = "Download and record model provenance only. Do not load a model, run inference or read corpus documents."
-comparison_role = "Second model family for sensitivity to model choice; compare the same Extraction protocol and Source text on common cases before considering ensemble use."

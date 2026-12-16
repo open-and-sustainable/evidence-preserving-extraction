@@ -1,487 +1,125 @@
-version = "corpus-catalogue-v1"
+version = "news-corpus-catalogue-v2"
 review_date = "2026-12-16"
-scope = "English full-document news for US regional damage extraction; related historical, discovery and restricted sources are recorded separately."
-status = "Candidate survey, not a selected evaluation corpus or an exhaustive inventory of every publisher."
-payloads_downloaded_during_survey = false
-selection_rule = "Measure outlet-by-time coverage and document integrity before choosing a region/period. Preserve small impacts, negative documents, publication cutoffs and shared-source dependence."
-
-[[corpora]]
-id = "latimes"
-name = "LA Times / Astris"
-group = "existing"
-period = "Downloaded shards: 1994–2024; audited study window: 1996–2018"
-geography = "Los Angeles-based newspaper; California coverage is spatially uneven"
-structure = "Whole-article Parquet rows with dates and outlet metadata"
-access = "Pinned Hugging Face files; local copy exists"
-rights = "No article redistribution licence verified"
-retrieve = "Use the latimes entry in data/sources.toml and scripts/retrieve_data.jl"
-next_check = "Retain the existing local copy and distinguish outlet coverage from impact-location coverage"
-evidence = ["https://huggingface.co/datasets/Astris/LA-Times/blob/main/README.md", "../sources/latimes-shard-coverage.toml"]
-
-[[corpora]]
-id = "commonswire"
-name = "CommonsWire"
-group = "inspect_first"
-period = "Current card describes v0.3.2 spanning 2001–2026; per-source intervals differ"
-geography = "Mixed international publishers; usable English/US local coverage has not been measured"
-structure = "Article text, source, timestamps, per-row licence, credit and maintenance history"
-access = "Hugging Face and Kaggle; the paper describes v0.3.0, while the current card describes v0.3.2; release endpoints not downloaded"
-rights = "Per-article licences; retain attribution and source-specific conditions rather than assigning one blanket licence"
-retrieve = "Inspect the release file listing, pin its commit and select English sources before choosing files"
-next_check = "Count English documents by outlet/year and US locality; inspect source completeness and source corrections"
-evidence = ["https://huggingface.co/datasets/obadakr/commonswire", "https://github.com/obadaKraishan/commonswire", "https://arxiv.org/abs/2612.05772"]
+scope = "English full-document news that can broaden US geographic coverage alongside NOAA Storm Events."
+status = "Candidates, not acquired or selected corpora. No additional article datasets downloaded."
 
 [[corpora]]
 id = "3dlnews2"
 name = "3DLNews2"
-group = "inspect_first"
-period = "Google query windows 1996–2024; Twitter query windows 2006–2024"
-geography = "Local US newspapers, radio and television, organized by state and year"
-structure = "Preprocessed JSONL includes content/date metadata; separate original HTML collection"
-access = "Globus account required; documentation reports about 7 GB without HTML and 247 GB HTML"
-rights = "Repository MIT licence does not establish publisher article-text rights"
-retrieve = "Use the two Globus collections linked in the official README; retain original state/year files and checksums"
-next_check = "Measure search/social sampling bias, missing dates, body completeness and dense coverage for a bounded region"
-evidence = ["https://github.com/wm-newslab/3DLNews2"]
-
-[[corpora]]
-id = "nela_local"
-name = "NELA-Local"
-group = "inspect_first"
-period = "2020-04-04 to 2021-12-31"
-geography = "313 US local-news outlets with county-context metadata"
-structure = "Paper describes full article bodies in SQLite3/CSV"
-access = "Harvard Dataverse DOI 10.7910/DVN/GFE66K; repository download was not exercised in this survey"
-rights = "Confirm deposited version terms and underlying publisher rights"
-retrieve = "Resolve the DOI, record the dataset version and file IDs, then acquire a bounded release with checksums"
-next_check = "Useful shorter-period regional transfer candidate; inspect actual release integrity rather than assuming all NELA releases are equivalent"
-evidence = ["https://arxiv.org/html/2203.08600", "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/GFE66K"]
+period = "Advertised 1995–2024; documented Google query windows start in 1996"
+geography = "Local media across all 50 US states"
+text = "Current release documents full article content in processed JSONL; original HTML is separate"
+access = "Globus account; processed collection about 7 GB, separate HTML about 247 GB"
+limit = "Google/Twitter sampling is not complete daily coverage; inspect body availability and actual dates by outlet"
+next_check = "Inventory processed state/year files before selecting a multi-region sample"
+urls = ["https://github.com/wm-newslab/3DLNews2", "https://github.com/wm-newslab/3DLNews2/releases"]
 
 [[corpora]]
 id = "infini_news"
 name = "Infini-News v2"
-group = "inspect_first"
-period = "2016-08 to 2026-04 crawl months; publication timestamps require separate checks"
-geography = "International web news; select English US outlets and retain outlet provenance"
-structure = "Article-body Parquet, publication and crawl metadata, original WARC references"
-access = "Public monthly/yearly Hugging Face partitions; entire article release is about 1.67 TB"
-rights = "Derived metadata CC BY 4.0; publisher rights remain in article text"
-retrieve = "Pin the Hugging Face revision; inventory monthly partitions and estimate bytes before bounded acquisition"
-next_check = "Assess outlet/year coverage, extraction omissions, repeated captures and true publication dates"
-evidence = ["https://huggingface.co/datasets/ruggsea/infini-news-corpus/blob/main/README.md"]
+period = "2016-08 to 2026-04 crawl months; publication dates require separate checks"
+geography = "International news including potential US local publishers"
+text = "Article-body Parquet with source and WARC provenance"
+access = "Hugging Face monthly/yearly files; entire release about 1.67 TB"
+limit = "Publisher-country tags are not impact locations; repeated captures and syndication remain"
+next_check = "Inspect English US outlet/date coverage and estimate bounded file acquisition; preserve negative documents"
+urls = ["https://huggingface.co/datasets/ruggsea/infini-news-corpus", "https://infini-news.uni-graz.at/api"]
 
 [[corpora]]
 id = "cc_news"
 name = "Common Crawl CC-News"
-group = "secondary"
-period = "2016 onward; ongoing crawl"
-geography = "International news domains; US local coverage must be inventoried"
-structure = "Raw WARC HTTP records; article-body extraction and date validation are required"
-access = "Public monthly WARC-path lists and individual WARC downloads"
-rights = "Common Crawl access terms do not clear publisher copyright"
-retrieve = "Use monthly warc.paths.gz lists under crawl-data/CC-NEWS; pin WARC names and checksums before processing"
-next_check = "Estimate scan volume; avoid treating crawl dates as publication dates or URL discovery as full coverage"
-evidence = ["https://commoncrawl.org/blog/news-dataset-available", "https://commoncrawl.org/terms-of-use"]
+period = "2016 onward"
+geography = "International; US local coverage requires an outlet inventory"
+text = "Original WARC records; complete article-body extraction and dating are required"
+access = "Public monthly WARC path lists and archives"
+limit = "Upstream source of Infini-News, not independent coverage; processing is more demanding"
+next_check = "Use when original captures or independent text extraction are needed"
+urls = ["https://commoncrawl.org/blog/news-dataset-available"]
 
 [[corpora]]
-id = "common_crawl_main"
-name = "Common Crawl main archive"
-group = "secondary"
-period = "Crawl-dependent; historic web captures rather than a continuous newspaper archive"
-geography = "Global web; host-based regional publisher selection is possible"
-structure = "Indexed captures and raw WARC records; article extraction is needed"
-access = "Public crawl indexes and WARC byte-range access"
-rights = "Publisher rights and archive terms apply"
-retrieve = "Choose an outlet/date inventory from the crawl index, then pin and retrieve the corresponding WARC records"
-next_check = "Check capture gaps, body integrity, publication metadata and duplicates; do not assume a regular daily sampling frame"
-evidence = ["https://commoncrawl.org/overview", "https://index.commoncrawl.org/", "https://commoncrawl.org/terms-of-use"]
+id = "uslnda"
+name = "US Local News Data Archive / USLNDA"
+period = "Ongoing archive; actual publication/capture interval has not been established"
+geography = "Documentation describes over 5,000 local outlets across all 50 states"
+text = "WARC preservation and a processed six-month snapshot"
+access = "Internet Archive crawl-index URL returned HTTP 200 to a header request; processed snapshot uses Globus"
+limit = "Collection metadata also has restricted/hidden flags; WARC access and actual dates need verification; indexes alone are tens of GB"
+next_check = "Resolve permitted payload/index access and dates before treating this as an available corpus"
+urls = ["https://github.com/wm-newslab/USLNDA", "https://archive.org/details/us-local-news-data", "https://archive.org/metadata/us-local-news-data"]
+
+[[corpora]]
+id = "nela_local"
+name = "NELA-Local"
+period = "2020-04-04 to 2021-12-31"
+geography = "313 US local-news outlets"
+text = "Paper describes full articles in SQLite3/CSV"
+access = "Harvard Dataverse DOI resolves; the public versions API returned an empty list during this check"
+limit = "Short interval and no working public release download confirmed; distinct from masked NELA-GT releases"
+next_check = "Establish an accessible original release and its terms before collection"
+urls = ["https://arxiv.org/abs/2203.08600", "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/GFE66K", "https://dataverse.harvard.edu/api/datasets/5741650/versions"]
 
 [[corpora]]
 id = "gothamist"
 name = "Gothamist"
-group = "publisher_lead"
-period = "Prior local API probe found records from 2002; continuous usable years remain unmeasured"
-geography = "New York City and surrounding reporting area"
-structure = "Prior probe found per-article body blocks, URLs, publication and update dates"
-access = "Publisher CMS API verified by the 2026-11-02 local assessment; not a bulk corpus release"
-rights = "Bulk use and article redistribution terms unverified"
-retrieve = "Use the API and pagination observations in sources/regional-source-assessment-2026-11-02.toml only after checking current access terms"
-next_check = "Recheck endpoint, permissions, yearly counts and body integrity; early short link posts need separate treatment"
-evidence = ["https://gothamist.com/", "../sources/regional-source-assessment-2026-11-02.toml"]
+period = "Archive lead from 2002; usable continuous interval unmeasured"
+geography = "New York City area"
+text = "Publisher article bodies and publication metadata; not a bulk corpus release"
+access = "Publisher website/CMS; current bulk-use conditions need verification"
+limit = "Regional source; early link posts and archive gaps need inspection"
+next_check = "Verify permitted API access, complete bodies and yearly coverage"
+urls = ["https://gothamist.com/"]
 
 [[corpora]]
 id = "minnpost"
 name = "MinnPost"
-group = "publisher_lead"
-period = "Publisher founded in 2007; actual retrievable intervals remain unmeasured"
+period = "Publisher dates from 2007; retrievable interval unmeasured"
 geography = "Minnesota"
-structure = "Prior WordPress API probe returned article content and dates"
-access = "Public website; prior API observations, no acquired bulk corpus"
-rights = "Do not infer an archive licence from nonprofit status or a public API"
-retrieve = "Recheck the API documented in the regional assessment; inventory permitted article IDs/dates before collecting bodies"
-next_check = "Verify use terms, archive continuity and geographic representation"
-evidence = ["https://www.minnpost.com/about/", "../sources/regional-source-assessment-2026-11-02.toml"]
+text = "Publisher articles; no ready bulk release established"
+access = "Publisher archive; permitted automated access and rights require verification"
+limit = "Regional and editorially selected; not a complete impact record"
+next_check = "Inventory article/date coverage under permitted access"
+urls = ["https://www.minnpost.com/about/"]
 
 [[corpora]]
 id = "vtdigger"
 name = "VTDigger"
-group = "publisher_lead"
-period = "Publisher archive lead from 2009; retrievable coverage remains unmeasured"
+period = "Publisher archive lead from 2009; retrievable interval unmeasured"
 geography = "Vermont"
-structure = "Prior WordPress API probe returned article content and dates"
-access = "Public website and prior API observations; no corpus downloaded"
-rights = "Publisher policies and any bulk-use permission need review"
-retrieve = "Recheck the API in the regional assessment, then inventory IDs/date coverage under permitted access"
-next_check = "Check archive completeness and reporting updates across separate flood episodes"
-evidence = ["https://vtdigger.org/about/", "https://vtdigger.org/policies/", "../sources/regional-source-assessment-2026-11-02.toml"]
+text = "Publisher articles; no ready bulk release established"
+access = "Publisher archive; current use conditions require verification"
+limit = "Regional source; updates, completeness and shared reporting need inspection"
+next_check = "Check permitted acquisition and coverage across separate flood episodes"
+urls = ["https://vtdigger.org/about/", "https://vtdigger.org/policies/"]
 
 [[corpora]]
 id = "texas_tribune"
 name = "The Texas Tribune"
-group = "publisher_lead"
-period = "Live publisher archive; usable historical interval not yet inventoried"
+period = "Publisher-specific; usable archive interval unmeasured"
 geography = "Texas"
-structure = "Individual articles and publisher republication HTML; no bulk corpus established"
-access = "Public article pages and republication guidelines"
-rights = "Article republication conditions need a separate assessment for bulk research use"
-retrieve = "Check current guidelines, then inspect permitted archive/sitemap routes without assuming a supported full-text API"
-next_check = "Measure local-impact coverage and article/date continuity before selecting a region/period"
-evidence = ["https://www.texastribune.org/republishing-guidelines/"]
+text = "Full publisher articles and per-story republication HTML"
+access = "Public pages; republication policy is not a verified bulk research licence"
+limit = "State-policy emphasis may underrepresent smaller local impacts"
+next_check = "Establish permitted retrieval and geographic/time coverage"
+urls = ["https://www.texastribune.org/republishing-guidelines/"]
 
 [[corpora]]
-id = "calmatters"
-name = "CalMatters"
-group = "publisher_lead"
-period = "Live publisher archive; usable historical interval not yet inventoried"
-geography = "California"
-structure = "Individual articles, dates and per-story republication HTML"
-access = "Publisher pages; a bulk research release is not established"
-rights = "Republishing guidelines have attribution, editing, image and sale conditions; not a blanket corpus licence"
-retrieve = "Review current policy and article-level notices, then establish a permitted archive acquisition route"
-next_check = "State-policy emphasis and overlap with LA Times do not imply comprehensive small-event reporting"
-evidence = ["https://calmatters.org/about/republish/", "https://calmatters.org/about/"]
-
-[[corpora]]
-id = "grist"
-name = "Grist"
-group = "publisher_lead"
-period = "Live environmental-news archive; usable historical interval not yet inventoried"
-geography = "US environmental reporting with broader coverage"
-structure = "Full articles with per-story republication routes"
-access = "Publisher pages; no general bulk dump verified"
-rights = "Republishing policy includes credit, whole-story, image and distribution conditions"
-retrieve = "Review publisher conditions and permitted archive access before considering a bounded collection"
-next_check = "Topical editorial selection limits suitability for a population of all regional impacts"
-evidence = ["https://grist.org/about/promote/"]
-
-[[corpora]]
-id = "states_newsroom"
-name = "States Newsroom affiliates"
-group = "publisher_lead"
-period = "Affiliate-specific; do not assign one start year to the network"
-geography = "US state-level newsrooms"
-structure = "Publisher article pages and affiliate republication notices"
-access = "Per-affiliate websites; no network-wide corpus acquired"
-rights = "Check each affiliate's current licence and exceptions"
-retrieve = "Inventory affiliate outlets, dates, permissions and supported access routes separately"
-next_check = "State-policy focus, staggered launches and syndicated duplicates need explicit coverage checks"
-evidence = ["https://statesnewsroom.com/", "https://washingtonstatestandard.com/about/"]
-
-[[corpora]]
-id = "propublica"
-name = "ProPublica"
-group = "publisher_lead"
-period = "Not inventoried"
-geography = "US"
-structure = "Articles"
-access = "Publisher website"
-rights = "Review individual reuse conditions"
-retrieve = "Establish permitted access"
-next_check = "Measure coverage"
-evidence = ["https://www.propublica.org/steal-our-stories"]
+id = "commonswire"
+name = "CommonsWire"
+period = "2001–2026, publisher-specific"
+geography = "Mostly international sources; US local density unmeasured"
+text = "Full articles with individual licences, credits and timestamps"
+access = "Hugging Face releases"
+limit = "Useful source-rights provenance; not a nationwide US local-news collection"
+next_check = "Count relevant English US source documents before considering inclusion"
+urls = ["https://huggingface.co/datasets/obadakr/commonswire"]
 
 [[corpora]]
 id = "american_stories"
 name = "American Stories"
-group = "historical"
-period = "Dataset loader documents available years within 1774–1963; coverage is concentrated in earlier years"
-geography = "Historical US newspapers with outlet/page/date metadata"
-structure = "Reconstructed article text and scan/layout records, partitioned by year"
-access = "Public Hugging Face files; use direct year files from Julia rather than its optional Python loader"
-rights = "Dataset card declares CC BY 4.0 and public-domain source scans; preserve provenance and notices"
-retrieve = "Pin the dataset revision and inspect year-file listings; acquire only the chosen years after measuring coverage"
-next_check = "1950–1963 overlap has restricted NOAA hazard coverage; OCR, article segmentation and outlet gaps are separate errors"
-evidence = ["https://huggingface.co/datasets/dell-research-harvard/AmericanStories", "https://www.ncei.noaa.gov/access/storm-events-database/database-details"]
-
-[[corpora]]
-id = "newswire"
-name = "Newswire / Dell Research"
-group = "historical"
-period = "1878–1977, subject to the selected release's year files"
-geography = "Historical US newswire reproduced in newspapers; not a comprehensive local-report archive"
-structure = "Year-partitioned structured newswire articles with reproduction metadata"
-access = "Public Hugging Face release"
-rights = "Dataset declares CC BY 4.0; retain source provenance"
-retrieve = "Pin the release revision and year files; do not substitute topic-model labels for source evidence"
-next_check = "Wire selection omits local-only items and favours repeated stories; early NOAA comparison has changing hazard coverage"
-evidence = ["https://huggingface.co/datasets/dell-research-harvard/newswire", "https://arxiv.org/abs/2406.09490"]
-
-[[corpora]]
-id = "chronicling_america"
-name = "Chronicling America"
-group = "historical"
-period = "Historical newspaper issues through 1963; availability varies by title"
-geography = "Nearly every US state and territory"
-structure = "Page OCR and images, not ready-made whole articles"
-access = "Library of Congress API and batch OCR downloads; use the migrated loc.gov documentation"
-rights = "LOC believes included papers are public domain or have no known restrictions; younger issues can contain third-party material"
-retrieve = "Select newspaper titles and issues, retain batch/page identifiers, and download original OCR/image files through documented routes"
-next_check = "Page segmentation is prerequisite; do not treat a page or scrambled OCR as one article; early NOAA is hazard-limited"
-evidence = ["https://www.loc.gov/collections/chronicling-america/datasets/", "https://libraryofcongress.github.io/data-exploration/loc.gov%20JSON%20API/Chronicling_America/README.html", "https://www.loc.gov/collections/chronicling-america/about-this-collection/rights-and-access/"]
-
-[[corpora]]
-id = "us_pd_newspapers"
-name = "US-PD-Newspapers / PleIAs"
-group = "historical"
-period = "Historical LOC-derived newspaper material through 1963; verify each file's interval"
-geography = "US historical newspapers"
-structure = "Large OCR text collection; article boundaries need inspection"
-access = "Public Hugging Face release"
-rights = "Source-specific public-domain claims and third-party notices need preservation"
-retrieve = "Pin the repository revision and inspect original files and metadata before a year/title subset"
-next_check = "Derived from Chronicling America, so not independent coverage; article segmentation and OCR remain material"
-evidence = ["https://huggingface.co/datasets/PleIAs/US-PD-Newspapers"]
-
-[[corpora]]
-id = "cdnc"
-name = "California Digital Newspaper Collection"
-group = "historical"
-period = "Title-specific historical and some later holdings; current issue coverage not verified"
-geography = "California, including local titles beyond Los Angeles"
-structure = "Digitized newspaper pages with OCR; per-title article structure needs inspection"
-access = "Library collection lead; automated/bulk acquisition route not verified in this survey"
-rights = "Inspect title/item rights; public reading does not establish permission for bulk redistribution"
-retrieve = "Choose title/issue inventories and establish the library's permitted OCR export route"
-next_check = "Potential Inland Empire coverage must be demonstrated by available titles and dates"
-evidence = ["https://cdnc.ucr.edu/", "https://guides.library.ucdavis.edu/newspapers/current-newspapers"]
-
-[[corpora]]
-id = "texas_history"
-name = "The Portal to Texas History"
-group = "historical"
-period = "Title-specific; a continuous NOAA-overlap interval has not been selected"
-geography = "Texas"
-structure = "Issue/page images, OCR and descriptive metadata; article segmentation may be required"
-access = "Public API, OAI-PMH, IIIF and per-item downloads; no API key required for documented public APIs"
-rights = "Item and contributing-partner conditions vary"
-retrieve = "Inventory a newspaper collection through its API, then retain ARK/page IDs and retrieve permitted OCR files"
-next_check = "Verify modern holdings, OCR article boundaries and comparable NOAA coverage before choosing a study interval"
-evidence = ["https://texashistory.unt.edu/api/", "https://texashistory.unt.edu/help/guide/downloading/", "https://texashistory.unt.edu/help/faq/searching/"]
-
-[[corpora]]
-id = "common_pile_news"
-name = "Common Pile news subset"
-group = "secondary"
-period = "Per-publisher dates not established by the dataset card"
-geography = "Mixed international outlets, including Milwaukee Neighborhood News Service"
-structure = "Extracted news text; document completeness and publication metadata require a file audit"
-access = "Public Hugging Face files"
-rights = "Card reports CC BY/BY-SA sources; inspect per-source and per-record rights rather than propagating a site label"
-retrieve = "Pin the revision, inspect source IDs and metadata, then select relevant English publisher files"
-next_check = "Check dated full bodies, outbound-link snippets, text transformations and the complete publication interval"
-evidence = ["https://huggingface.co/datasets/common-pile/news"]
-
-[[corpora]]
-id = "wikinews"
-name = "English Wikinews"
-group = "secondary"
-period = "Archive begins in 2004; determine the exact final interval from a pinned dump"
-geography = "Global volunteer reporting; US regional density unmeasured"
-structure = "Article wiki text and revision history; separate news pages from discussion and templates"
-access = "Wikimedia XML dumps"
-rights = "Date-dependent licences: current English policy distinguishes pre- and post-2024-12-16 publication; images and quotations need their own notices"
-retrieve = "Pin a dated enwikinews dump and published checksum file, preserving page/revision IDs and article-specific notices"
-next_check = "Sparse local coverage and summaries of other reports limit population coverage and independence"
-evidence = ["https://en.wikinews.org/wiki/Wikinews:Copyright", "https://dumps.wikimedia.org/enwikinews/"]
-
-[[corpora]]
-id = "newsroom"
-name = "NEWSROOM"
-group = "secondary"
-period = "1998–2017 as reported by the paper"
-geography = "38 major publications; local US density and geographic balance unmeasured"
-structure = "Article/summary pairs; use original article text rather than summary targets"
-access = "Cornell project download route; current access form/archive availability not exercised"
-rights = "Check project conditions and underlying publisher rights"
-retrieve = "Follow Cornell's current download procedure; preserve the delivered release and metadata"
-next_check = "Article completeness, available date fields and year/outlet sampling need inspection; summaries are not source documents"
-evidence = ["https://lil.nlp.cornell.edu/newsroom/", "https://github.com/lil-lab/newsroom", "https://arxiv.org/abs/1804.11283"]
-
-[[corpora]]
-id = "realnews"
-name = "RealNews"
-group = "secondary"
-period = "Release/crawl-specific; publication interval not freshly verified"
-geography = "English web news; no regional coverage assessment"
-structure = "Common Crawl-derived articles and metadata; exact release integrity must be inspected"
-access = "Original Grover repository documents corpus construction; current downloadable release not verified"
-rights = "Code licence does not clear publisher news text"
-retrieve = "Establish a current original release endpoint and pin it before downloading; do not adopt an unverified mirror"
-next_check = "Distinguish corpus construction recipe, obtainable text and complete article/date coverage"
-evidence = ["https://github.com/rowanz/grover/tree/master/realnews"]
-
-[[corpora]]
-id = "all_the_news_2"
-name = "All the News 2.0"
-group = "unresolved"
-period = "Reported 2016–2020"
-geography = "Mixed major publications; not a dense regional newspaper archive"
-structure = "Documented CSV article bodies, dates, outlet and URLs"
-access = "Original components.one dataset URL now redirects to components.news homepage; verified original download not recovered"
-rights = "Publisher text rights unverified; mirror labels are insufficient"
-retrieve = "Recover a legitimate original release and its terms before adopting mirror files"
-next_check = "Record access failure and avoid presenting historical documentation as a working download"
-evidence = ["https://components.one/datasets/all-the-news-2-news-articles-dataset/", "https://culturalcartography.gitlab.io/text2map.corpora/reference/corpus_atn2.html"]
-
-[[corpora]]
-id = "alnc"
-name = "American Local News Corpus"
-group = "unresolved"
-period = "Published v1 about six months from 2013-08; v1.1 archive interval unverified"
-geography = "Many US local newspapers"
-structure = "Historical cleaned/preprocessed releases; actual files not recovered for inspection"
-access = "2026-11-02 probes found broken JHU links and no usable OSF/Internet Archive copy"
-rights = "No verified distribution grant for underlying articles"
-retrieve = "Retain the exact original URLs and failed-access evidence; seek a legitimate mirror or depositor-supplied copy"
-next_check = "Do not describe ALNC as a downloaded or decades-long corpus"
-evidence = ["https://osf.io/f6bd8/", "https://aclanthology.org/L14-1698/", "../sources/regional-source-assessment-2026-11-02.toml"]
-
-[[corpora]]
-id = "nela_gt"
-name = "NELA-GT release family"
-group = "exclude_primary"
-period = "Annual releases including 2018–2022; check each version separately"
-geography = "Mixed news sources with source-level credibility labels"
-structure = "Some releases intentionally replace runs of article tokens with @ characters"
-access = "Public repository and linked archives"
-rights = "Publisher rights remain; text transformations do not establish unrestricted redistribution"
-retrieve = "Inspect release documentation before acquisition; do not assume NELA-Local and NELA-GT have identical text policies"
-next_check = "Masked source evidence invalidates faithful whole-article extraction as the primary task; possible explicit corruption experiment only"
-evidence = ["https://github.com/MELALab/nela-gt"]
-
-[[corpora]]
-id = "media_cloud"
-name = "Media Cloud"
-group = "discovery_only"
-period = "Source-dependent online archive; inspect source/date inventories"
-geography = "Global outlet directory and collections"
-structure = "Searchable article archive but public exports provide URLs/metadata rather than bodies"
-access = "Search API and CSV export under platform limits"
-rights = "Official documentation says stored extracted text is not available for download because of copyright restrictions"
-retrieve = "Export an outlet/date URL inventory, then separately obtain permitted complete articles"
-next_check = "A discovery service is not an acquired full-text corpus; preserve URL retrieval failures"
-evidence = ["https://www.mediacloud.org/documentation/story-guide", "https://www.mediacloud.org/documentation/search-api-guide"]
-
-[[corpora]]
-id = "gdelt"
-name = "GDELT news indexes"
-group = "discovery_only"
-period = "Product-specific; historical event tables do not imply equally long available article text"
-geography = "Global news"
-structure = "URLs, event/knowledge annotations and other indexes, not a publisher-cleared whole-news archive"
-access = "Public index downloads and APIs"
-rights = "Index availability does not grant article rights"
-retrieve = "Only consider outlet/date URL inventories; acquire permitted original article bodies separately"
-next_check = "Do not use GDELT hazard/event labels as extraction evidence or condition primary damage sampling on them"
-evidence = ["https://gdeltproject.org/data.html"]
-
-[[corpora]]
-id = "nyt_ldc"
-name = "New York Times Annotated Corpus / LDC2008T19"
-group = "restricted"
-period = "1987–2007"
-geography = "New York-based publication with national/international coverage"
-structure = "Whole articles with publication and editorial metadata"
-access = "LDC institutional/purchased access and signed agreement; not an unrestricted public download"
-rights = "LDC/NYT user licence governs access and redistribution"
-retrieve = "Obtain the original LDC archive only with applicable access; no purchase or agreement submission authorized here"
-next_check = "Strong long interval, but user preference is public downloads; local coverage still requires measurement"
-evidence = ["https://catalog.ldc.upenn.edu/docs/LDC2008T19/README", "https://catalog.ldc.upenn.edu/license/the-new-york-times-annotated-corpus-ldc2008t19.pdf"]
-
-[[corpora]]
-id = "washington_post_trec"
-name = "TREC Washington Post Corpus"
-group = "restricted"
-period = "2012–2020"
-geography = "Washington DC-based publication with wider reporting"
-structure = "Dated JSON article paragraphs and metadata"
-access = "NIST requires organizational/individual agreements and an approved download request"
-rights = "Collection agreements; no general redistribution permission"
-retrieve = "Follow NIST's application procedure if later chosen; no agreement or request has been submitted"
-next_check = "Potential regional transfer test with permission; not an immediately public download"
-evidence = ["https://trec.nist.gov/data/wapost/"]
-
-[[corpora]]
-id = "guardian"
-name = "The Guardian Open Platform"
-group = "restricted"
-period = "Large historical archive; an applicable use agreement is prerequisite"
-geography = "International, including US reporting"
-structure = "Content API can provide article text"
-access = "API key and applicable agreement"
-rights = "Current terms restrict AI and text/data-mining uses without appropriate authorization"
-retrieve = "Do not use a free developer key for this LLM project without resolving the specific use rights"
-next_check = "Record the use restriction rather than presenting the free API as an unrestricted research source"
-evidence = ["https://www.theguardian.com/open-platform/terms-and-conditions", "https://open-platform.theguardian.com/access/"]
-
-[[corpora]]
-id = "now"
-name = "News on the Web / NOW"
-group = "unresolved"
-period = "2010 onward, release-dependent"
-geography = "Multiple English-speaking countries, including the US"
-structure = "Search corpus; full-document preservation and missing-token policies need release-specific verification"
-access = "Accounts, institutional access and download conditions differ"
-rights = "Do not assume public concordance access permits corpus redistribution or unrestricted LLM processing"
-retrieve = "Establish an authorized downloadable full-document release and inspect text transformations before considering it"
-next_check = "Concordance output, shuffled sentences or damaged documents do not meet the source-text requirement"
-evidence = ["https://guides.library.ubc.ca/az/news-on-the-web-now", "https://www.kielipankki.fi/arkisto/resource-info/newspaper-corpora/"]
-
-[[corpora]]
-id = "noaa_narratives"
-name = "NOAA Storm Events narratives"
-group = "official_reports"
-period = "Present in the local annual exports; narrative availability varies by event/year"
-geography = "Nationwide US event and episode records"
-structure = "EVENT_NARRATIVE and EPISODE_NARRATIVE prose embedded in reference CSV rows"
-access = "Already local through the noaa collection; do not download a second copy"
-rights = "NOAA source notices; no data payload redistributed here"
-retrieve = "Use the noaa entry in data/sources.toml; retain raw annual files before extracting individual prose fields"
-next_check = "Same compilation process as the benchmark: diagnostic paired text, not independent validation; quantitative labels require textual support"
-evidence = ["https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/", "../sources/national-report-assessment-2026-11-02.toml"]
-
-[[corpora]]
-id = "iem_lsr"
-name = "NWS Local Storm Reports via Iowa Environmental Mesonet"
-group = "official_reports"
-period = "Prior assessment documents archive from 2003; completeness must be measured"
-geography = "US NWS offices"
-structure = "Whole preliminary bulletin text in ZIPs; parsed CSV remarks are a different representation"
-access = "Public bounded time-range requests; small local probes already exist"
-rights = "Preserve NWS/IEM provenance and source notices"
-retrieve = "Follow the official-report assessment's raw bulletin endpoint; subdivide ranges that reach its product cap and preserve duplicate ZIP member names"
-next_check = "Not independent of NWS compilation; exclude hazard-only observations from impact labels without using hazard magnitude as a selection filter"
-evidence = ["https://mesonet.agron.iastate.edu/wx/afos/", "https://mesonet.agron.iastate.edu/request/gis/lsrs.phtml", "../sources/national-report-assessment-2026-11-02.toml"]
-
-[[corpora]]
-id = "internet_archive"
-name = "Internet Archive / Wayback Machine"
-group = "discovery_only"
-period = "Publisher- and capture-specific"
-geography = "Potentially broad publisher coverage"
-structure = "Archived web pages, not a balanced or complete newspaper corpus"
-access = "Capture indexes and replay endpoints; collection-specific limits and availability"
-rights = "Archiving does not transfer publisher copyright"
-retrieve = "Use documented capture records to locate missing permitted articles; record capture timestamps and retrieval failures"
-next_check = "Do not infer missing-article absence from absent captures; past ALNC archive replay did not recover the corpus"
-evidence = ["https://archive.org/developers/", "../sources/regional-source-assessment-2026-11-02.toml"]
+period = "Available historical years through 1963"
+geography = "US newspapers"
+text = "Reconstructed articles from scanned newspaper pages"
+access = "Public year-partitioned dataset"
+limit = "Historical OCR/segmentation errors and restricted early NOAA event-type coverage"
+next_check = "Consider only for a separately justified historical comparison"
+urls = ["https://huggingface.co/datasets/dell-research-harvard/AmericanStories", "https://www.ncei.noaa.gov/access/storm-events-database/database-details"]

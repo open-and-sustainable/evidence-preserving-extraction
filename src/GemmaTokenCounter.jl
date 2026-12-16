@@ -2,9 +2,8 @@
 Gemma token counter in Julia, without a tokenizer library: the BPE of the pinned Gemma
 tokenizer.json (added tokens, spaces replaced by U+2581, no split, merges by rank with the
 leftmost pair first, byte fallback for characters outside the vocabulary) and the chat framing
-of a system plus user request with thinking disabled. It counts tokens only. Its agreement
-with Ollama's native prompt-token counts is checked by scripts/check_gemma_token_counter.jl
-before any use.
+of an Extraction protocol and Source text request with thinking disabled. It counts
+tokens only; compatibility with the deployed tokenizer and chat template must be checked.
 """
 module GemmaTokenCounter
 using JSON3, SHA, TOML
@@ -18,7 +17,7 @@ struct Counter
     cache::Dict{String,Int}
 end
 
-"""A binary min-heap of (rank, position, merged id), so no package beyond the frozen environment is needed."""
+"""A binary min-heap of (rank, position, merged id)."""
 function heap_push!(h::Vector{NTuple{3,Int}}, x)
     push!(h, x); i = length(h)
     while i > 1 && h[i] < h[i ÷ 2]

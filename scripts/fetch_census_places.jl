@@ -29,7 +29,7 @@ function main(args)
         "rows" => rows, "california_rows" => california,
         "files" => [Dict("path" => relpath(path, root), "url" => URL, "bytes" => filesize(path), "sha256" => bytes2hex(open(sha256, path)))],
         "julia_version" => string(VERSION), "fetch_script_sha256" => bytes2hex(open(sha256, @__FILE__)))
-    manifest_path = joinpath(repo, "sources", "census-place-county-2020-$snapshot.toml")
+    manifest_path = joinpath(repo, "data", "manifests", "census-place-county-2020-$snapshot.toml")
     open(io -> TOML.print(io, manifest; sorted=true), manifest_path, "w")
     println("Manifest: $manifest_path; rows $rows; California rows $california")
 end

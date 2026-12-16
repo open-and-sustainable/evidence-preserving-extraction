@@ -1,0 +1,7 @@
+# Explicit local deployment context and processing batch.
+FROM qwen3.8:27b-q8_0
+PARAMETER num_ctx 49152
+PARAMETER num_predict 8192
+PARAMETER temperature 0
+PARAMETER num_gpu 999
+PARAMETER num_batch 128

@@ -1,12 +1,11 @@
-version = "v1"
+version = "source-acquisition-v2"
 
-[study]
-region = "California"
-state_name = "CALIFORNIA"
-language = "en"
-first_year = 1996
-last_year = 2018
-selection_reason = "NOAA's modern reporting period overlaps 23 complete years of observed daily LA Times coverage. Coverage declines after 2018."
+[news]
+dataset = "Astris/LA-Times"
+reuse_licence = "Not declared in the dataset card; article-text redistribution rights unverified."
+revision = "67b0901083f16a8b74d5f9640b32cb8742febe2c"
+selection_reason = "Original Parquet dateTime statistics confirm these shards contain all dated articles in the study window; boundary years remain in the raw download."
+shards = [0, 1, 2, 3, 4, 5, 6, 7]
 
 [noaa]
 base_url = "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/"
@@ -14,27 +13,9 @@ first_year = 1950
 last_year = 2026
 tables = ["details", "fatalities", "locations"]
 
-[news]
-dataset = "Astris/LA-Times"
-revision = "67b0901083f16a8b74d5f9640b32cb8742febe2c"
-shards = [0, 1, 2, 3, 4, 5, 6, 7]
-selection_reason = "Original Parquet dateTime statistics confirm these shards contain all dated articles in the study window; boundary years remain in the raw download."
-reuse_licence = "Not declared in the dataset card; article-text redistribution rights unverified."
-
-[[assessed_alternatives]]
-name = "Infini-News v2 / Common Crawl News"
-url = "https://huggingface.co/datasets/ruggsea/infini-news-corpus"
-period = "2016-08/2026-04"
-decision = "Promising shorter-period option with full bodies and crawl provenance; raw release is 1.67 TB, and regional extraction needs outlet-level coverage checks."
-
-[[assessed_alternatives]]
-name = "3DLNews2"
-url = "https://github.com/wm-newslab/3DLNews2"
-period = "1995/2024"
-decision = "Long nominal span, but Google/Twitter search sampling does not establish dense coverage; downloading requires a Globus account."
-
-[[assessed_alternatives]]
-name = "NELA-Local"
-url = "https://arxiv.org/abs/2203.08600"
-period = "2020-04-04/2021-12-31"
-decision = "Whole articles and local metadata, but too short for the requested long-period study."
+[study]
+first_year = 1996
+language = "en"
+last_year = 2018
+region = "California"
+state_name = "CALIFORNIA"

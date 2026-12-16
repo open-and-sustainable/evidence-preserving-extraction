@@ -1,9 +1,8 @@
 """
 Qwen token counter in Julia, without a tokenizer library: the byte-level BPE of the pinned
 Qwen tokenizer.json (added tokens, NFC, the Split regex, byte-to-unicode mapping, merges by
-rank) and the chat framing of a system plus user request with thinking disabled. It counts
-tokens only. Its agreement with Ollama's native prompt-token counts is checked by
-scripts/check_qwen_token_counter.jl before any use.
+rank) and the chat framing of an Extraction protocol and Source text request with
+thinking disabled. It counts tokens only; deployed-template compatibility must be checked.
 """
 module QwenTokenCounter
 using JSON3, SHA, TOML, Unicode
