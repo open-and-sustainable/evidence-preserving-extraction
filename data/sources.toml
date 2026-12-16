@@ -16,6 +16,14 @@ rights = "NOAA public-domain information with applicable source and third-party 
 role = "external_benchmark"
 snapshot = "2026-11-01"
 source_url = "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/"
+
+    [collections.local_verification]
+    bytes = 360753215
+    checked_at_utc = "2026-12-16T17:09:47.028Z"
+    files = 235
+    passed = true
+    sha256_verified = true
+
 [[collections]]
 bytes = 4898665526
 directory = "news/latimes/2026-11-01"

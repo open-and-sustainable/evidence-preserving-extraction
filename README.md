@@ -16,7 +16,7 @@ The repository contains metadata and retrieval code, not source datasets.
 - [Source holdings and rights](DATA.md)
 - [NOAA and news retrieval instructions](data/README.md)
 - [Acquisition manifests](data/manifests) and [source registry](data/sources.toml)
-- [Broader US news-corpus assessment](docs/news-corpora.md) and [candidate catalogue](data/corpora.toml)
+- [Historical US news-corpus map](docs/news-corpora.md) and [source/access catalogue](data/corpora.toml)
 
 LA Times is one geographically uneven outlet. Its holdings cannot stand in for
 national newspaper coverage or justify comparison with all nationwide NOAA records.

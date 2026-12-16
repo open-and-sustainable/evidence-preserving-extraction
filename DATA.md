@@ -18,6 +18,10 @@ The LA Times shards include dates outside the illustrative 1996–2018 source wi
 outlet holdings, not confirmed weather claims or comprehensive California coverage.
 The latest NOAA year is partial and historical event-type coverage changes.
 
+The local NOAA snapshot has been reverified: all 235 files match their recorded
+SHA-256 checksums (360,753,215 bytes). The verification is recorded in
+[`data/sources.toml`](data/sources.toml).
+
 ## Rights
 
 NOAA identifies its data as public-domain information in the US. Retain attribution,
@@ -38,7 +42,8 @@ use [CC BY 4.0](LICENSE-RESULTS.md), subject to its third-party exclusions.
 
 ## Additional news corpora
 
-The [focused assessment](docs/news-corpora.md) examines broader US coverage to
-complement LA Times. The [catalogue](data/corpora.toml) records candidate access,
-document structure, dates and unresolved conditions. Listing a source does not
-mean it has been downloaded, licensed for this use or selected for an experiment.
+The [historical corpus map](docs/news-corpora.md) examines long US reporting periods
+to complement LA Times. The [catalogue](data/corpora.toml) records 33 sources/access
+routes with document structure, dates, sizes, rights and download conditions.
+Listing a source does not mean it has been downloaded, licensed for this use or
+selected for an experiment.
