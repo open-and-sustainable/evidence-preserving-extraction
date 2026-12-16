@@ -1,0 +1,59 @@
+all_layers_on_gpus_verified = true
+article_workflow_review_status = "Pending: review prompt, schema, trace and validation procedure with user before article extraction."
+at_utc = "2026-11-02T11:57:13.579"
+capacity_prompt_unchanged = true
+cause = "Not established. The runtime failed in a fused CUDA kernel and the driver reported loss of access to the GPU. These observations do not establish whether the cause is runtime, driver, PCIe, power, firmware or hardware."
+context_allocation_verified_tokens = 49152
+corpus_documents_read = 0
+corpus_model_calls = 0
+deployment_ready = false
+driver_recovery_action = "OS Reboot"
+driver_version = "615.71.10"
+driver_xid = 79
+failed_gpu = "NVIDIA RTX PRO 4000 Blackwell SFF Edition"
+failed_pci_device = "0000:3f:00.0"
+incident_at_utc = "2026-11-02T11:52:42Z"
+long_check_passed = false
+long_input_tokens = 36090
+model = "gemma4:31b-it-q8_0"
+model_digest = "ac97b596ee1f1eca8cc5e35b7aab3226051c0204cd8324f3de4e0bb46b00c533"
+models_loaded_after_failure = 0
+next_step = "User/admin recovery of the GPUs, following the kernel's reboot request, before further GPU workloads. Reassess the deployment configuration before repeating the long-input test."
+nvidia_reference = "https://docs.nvidia.com/deploy/xid-errors/analyzing-xid-catalog.html"
+ollama_version = "0.40.11"
+reboot_or_driver_reset_performed = false
+recovery_xid = 154
+research_prompt_sent_to_model = false
+short_checks_passed = 3
+status = "short_synthetic_checks_passed_long_input_gpu_fault_recovery_required"
+visible_gpus_after_failure = 1
+
+[[attempt_manifests]]
+passed = false
+path = "sources/deployment-smoke-v1.toml"
+sha256 = "0c3aa8c94ce45262799e3934d8e5281c89bfcf4a85ac5cbd6b2ecba8880f12aa"
+[[attempt_manifests]]
+passed = false
+path = "sources/deployment-smoke-v2.toml"
+sha256 = "7d94db33cb83571f88547ffc9dd3efd2c68e7ae2f965803d8523c6a2018d962f"
+[[attempt_manifests]]
+passed = false
+path = "sources/deployment-smoke-v3.toml"
+sha256 = "b9c3c14c38cc76f67cc3a7f427e09901d45a32e80ba5642548945258ef93d20b"
+
+[capacity_config_snapshot]
+path = "experiments/deployment-smoke-v3/20261102T115209/configuration/extraction-v1.toml"
+sha256 = "eca7f1be99305d8f7b02256769a9e8e1c690d04c7e54606019d029553d9483c7"
+
+[[logs]]
+bytes = 113559
+path = "experiments/deployment-smoke-v3/20261102T115209/ollama-failure.log"
+sha256 = "5ddc8cdbff35ec26ad86d09404fe0252359e434417807de87ca1fc6d29a64ba7"
+[[logs]]
+bytes = 114486
+path = "experiments/deployment-smoke-v3/20261102T115209/kernel-gpu-failure.log"
+sha256 = "cc769b5a84dafdc73167da61a89b7a3cb0155f011c274b0eff61d59e169e8ac6"
+[[logs]]
+bytes = 88
+path = "experiments/deployment-smoke-v3/20261102T115209/gpu-list-after-failure.txt"
+sha256 = "4212e8284fef8b3dad2c4fb82d083764c8cf0c0900395c9a04ae20020160c31a"

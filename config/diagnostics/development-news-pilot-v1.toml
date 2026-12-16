@@ -1,0 +1,27 @@
+version = "development-news-pilot-v1"
+baseline_manifest = "sources/extraction-baseline-v1.toml"
+preparation_manifest = "sources/preparation-v1.1.toml"
+comparison_rules = "config/baselines/extraction-baseline-v1/comparison-rules.toml"
+parent_selection_manifest = "sources/development-pilot-v1-cohort.toml"
+parent_manifest_path = "sources/gemma-development-pilot-v1.toml"
+prepared_directory = "experiments/preparation-v1.1"
+cohort_directory = "experiments/development-news-pilot-v1/cohort"
+selection_manifest = "sources/development-news-pilot-v1-cohort.toml"
+output_directory = "experiments/development-news-pilot-v1/runs"
+manifest_path = "sources/gemma-development-news-pilot-v1.toml"
+review_manifest_path = "sources/gemma-development-news-pilot-v1-review.toml"
+native_base_url = "http://127.0.0.1:11434"
+partition = "development"
+required_gpu_count = 2
+telemetry_interval_seconds = 5
+automatic_retries = 0
+maximum_input_tokens = 6144
+maximum_token_count_delta = 32
+documents = 6
+selection_salt = "development-news-pilot-v1-headline-cues-before-supplement-outputs"
+title_cue_regex = '\b(?:flood(?:s|ing|ed)?|storms?|wildfires?|hurricanes?|tornado(?:es|s)?|freeze|freezing|rain(?:s|fall)?|winds?|mudslides?|landslides?|blizzards?|heat(?:wave)?)\b'
+scope = "Separate development-only supplement after the initial date/place news sample proved dominated by unrelated topics. Diagnose extraction on weather-cued journalism; keep the initial cohort and report each cohort separately. Not a representative estimate or a final relevance filter."
+selection_policy = "From existing development news only, retain titles matching the declared case-insensitive weather-word regex and whole inputs <=6144 pinned-tokenizer tokens, exclude original pilot IDs, and select six by salted SHA-256. No impact words, numeric thresholds, model outputs or reference-number equality select these cases. Metaphorical cues remain possible."
+length_policy = "Reuse and verify the parent's frozen-protocol whole-document token audit. No truncation. Report length and headline exclusions by each reference magnitude bucket, with empty cells. Long-document runtime remains unresolved."
+comparison_policy = "Candidate links remain proposals. Compare only after place, date, administrative extent, impact scope and evidence support are independently checked; record provisional assistant observations separately from human adjudication. No pooled accuracy or recall claim."
+stop_policy = "Stop after transport/API failure, GPU loss or runtime-policy mismatch. Preserve unattempted documents; no silent retries or protocol changes."

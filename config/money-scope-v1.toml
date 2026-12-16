@@ -1,0 +1,23 @@
+version = "money-scope-v1"
+language = "en"
+purpose = "Say what a dollar claim covers, from the claim's own scope_as_written and place only, so that it is compared with the matching part of the NOAA reference: all damage, property only or crops only, whole or part, over the same, a narrower or a wider area. No NOAA value is used to classify a claim. English word lists, like the date table is for one language; another language needs its own table."
+matching = "scope_as_written is normalised like gazetteer names (lower case, every run of characters other than a-z and 0-9 becomes one space) and terms match as whole words or whole phrases. Text after an example marker is ignored, so 'crop damage, mostly to lettuce' is crop damage as a whole."
+target_rule = "Crop terms or commodity terms only: crops. Property terms or property-part terms only: property. Both or neither (for example 'damage', 'losses', or no scope written): property plus crops."
+part_rule = "A claim covers part of its target when it names a commodity before any crop word ('citrus crop'; 'crops and nursery stock' stays whole), or names a property part, unless a whole-property term or phrase is present ('other property', 'public and private property'). An amount that is one of several smaller amounts of the same document and the same reference rows whose sum is at most breakdown_tolerance times the document's largest amount is a component of that total, and also a part."
+breakdown_tolerance = 1.05
+breakdown_minimum_components = 2
+
+example_markers = ["mostly", "largely", "mainly", "including", "especially", "primarily", "chiefly", "particularly", "notably"]
+
+crop_terms = ["crop", "crops", "agriculture", "agricultural", "farm", "farms", "farming", "farmers", "growers", "ranchers", "harvest"]
+
+commodity_terms = ["citrus", "orange", "oranges", "lemon", "lemons", "avocado", "avocados", "strawberry", "strawberries", "berries", "grape", "grapes", "vineyards", "vegetable", "vegetables", "lettuce", "broccoli", "cauliflower", "carrots", "celery", "tomato", "tomatoes", "almond", "almonds", "walnut", "walnuts", "pistachios", "apples", "peaches", "plums", "cotton", "wheat", "rice", "hay", "alfalfa", "nursery", "nurseries", "flowers", "cattle", "livestock", "dairy", "hives", "bees", "timber"]
+
+property_terms = ["property", "properties"]
+
+whole_property_phrases = ["public and private property", "private and public property", "other property", "all property"]
+
+property_part_terms = ["public property", "private property", "public facilities", "public infrastructure", "infrastructure", "road", "roads", "roadway", "roadways", "road repairs", "highway", "highways", "highway system", "freeway", "freeways", "street", "streets", "bridge", "bridges", "levee", "levees", "sewer", "sewers", "sewer main", "pipeline", "pipelines", "water main", "water mains", "storm drain", "storm drains", "watershed", "watersheds", "trail", "trails", "parking lot", "parking lots", "park", "parks", "beach", "beaches", "pier", "harbor", "school", "schools", "home", "homes", "house", "houses", "residence", "residences", "roof", "church", "gym", "restaurant", "business", "businesses", "store", "stores", "building", "buildings", "mobile home park", "apartment", "apartments", "utility", "utilities", "power lines", "rail", "railroad", "tracks", "airport", "city facilities", "county facilities", "military facilities"]
+
+place_rule = "The claim's place resolves to counties with the linking gazetteer and region table (link_config). Places that are not regions take precedence over regions, as in linking. A claim whose counties equal those of its reference rows has the same extent; a strict subset is narrower; a strict superset (a region, the state, several counties) is wider; any other overlap is reported apart. A forecast-zone row counts through its narrative counties, else its zone counties; a row with neither makes the extent unknown."
+comparison_rule = "whole (all of its target, same area): ratio classes against the target part of the linked rows. whole_extent_unknown: the same, reported apart. part (part of its target, or a narrower area, or a breakdown component): the linked rows' target value is an upper bound, outcome within_reference or exceeds_reference. wider (all of its target over a wider area): ratio classes against the target part of every NOAA row the claim's place and date proposed (hazard-compatible rows only, as for sums), not only the linked episodes. wider_part: that wider total as an upper bound. overlapping: not compared."

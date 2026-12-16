@@ -1,0 +1,55 @@
+checker_sha256 = "db1ce698c825ecc5808fa2cf6a3f0c25a24bd2e66f4e681b3fbf64f2b05c3c6e"
+config_sha256 = "af602a86b3062511141fed19fb5863d75d432d36dabb7b75cb2cb5ea2a704b84"
+counter_module_sha256 = "b776744af0c1cd2ec71c5ee1d43683f9fa149f5d1c8624d82cfda850e289be64"
+created_at_utc = "2026-11-26T13:23:35.340"
+exact_agreements = 3203
+mismatches = []
+model_calls = 0
+requests_checked = 3203
+status = "exact_on_every_request"
+tokenizer_library_used = false
+tokenizer_manifest_sha256 = "5d831df9a828e93d21f3f77f5696fe44bceaaa368acfaf317de16c0f43959aee"
+version = "qwen-token-counter-check-v1"
+
+[[runs]]
+exact_agreements = 568
+largest_native_prompt_tokens = 6055
+model_digest = "5d8657a1f48fa1104d23aa586f4f760cd57cd1cbbc809b99153ef7f9c2821073"
+requests_checked = 568
+run_manifest = "sources/qwen-development-full-v1.toml"
+run_manifest_sha256 = "7720498dc2ae54aad161c1c881003c4244974fb3845caf28198a8a205f735452"
+[[runs]]
+exact_agreements = 568
+largest_native_prompt_tokens = 7221
+model_digest = "5d8657a1f48fa1104d23aa586f4f760cd57cd1cbbc809b99153ef7f9c2821073"
+requests_checked = 568
+run_manifest = "sources/qwen-development-full-v2.toml"
+run_manifest_sha256 = "1d652d70951230f0471e4840a7d9b2eea5713e9c936c721220add35215bd4662"
+[[runs]]
+exact_agreements = 568
+largest_native_prompt_tokens = 7746
+model_digest = "5d8657a1f48fa1104d23aa586f4f760cd57cd1cbbc809b99153ef7f9c2821073"
+requests_checked = 568
+run_manifest = "sources/qwen-development-full-v3.toml"
+run_manifest_sha256 = "ab9a1e36eea3bd06f5d964293c80e991235048ccf05a5e4ad7a673ebe86b95d4"
+[[runs]]
+exact_agreements = 568
+largest_native_prompt_tokens = 7922
+model_digest = "5d8657a1f48fa1104d23aa586f4f760cd57cd1cbbc809b99153ef7f9c2821073"
+requests_checked = 568
+run_manifest = "sources/qwen-development-full-v4.toml"
+run_manifest_sha256 = "7215ef86be915a7b4c9a00d09d1b4659efc7d4bf84af81ea734e54ca12f52d40"
+[[runs]]
+exact_agreements = 568
+largest_native_prompt_tokens = 8193
+model_digest = "5d8657a1f48fa1104d23aa586f4f760cd57cd1cbbc809b99153ef7f9c2821073"
+requests_checked = 568
+run_manifest = "sources/qwen-development-full-v5.toml"
+run_manifest_sha256 = "20418bf186ae8edb7909a07457b13db986e1e84ebe6d5eeb8a8a8748081c5f0d"
+[[runs]]
+exact_agreements = 363
+largest_native_prompt_tokens = 10975
+model_digest = "5d8657a1f48fa1104d23aa586f4f760cd57cd1cbbc809b99153ef7f9c2821073"
+requests_checked = 363
+run_manifest = "sources/qwen-development-money-v1.toml"
+run_manifest_sha256 = "7c0ef537a8c6de19e68df12ea46b2c5b907d540f97505e79d52f7de478320fba"

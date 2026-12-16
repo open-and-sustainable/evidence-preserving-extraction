@@ -1,0 +1,24 @@
+version = "units-clarification-v3"
+status = "prepared_not_run"
+prompt_version = "prompt-v3-units-v3"
+baseline_manifest = "sources/extraction-baseline-v1.toml"
+previous_variant = "config/prompt-variants/units-clarification-v2.toml"
+previous_observations = "config/units-prompt-observations-v2.toml"
+output_directory = "config/prompt-variants/units-clarification-v3"
+manifest_path = "sources/units-clarification-v3.toml"
+change = "Append one damage-field clarification to the unchanged base protocol, replacing units-clarification-v2. Keep its schema, three full examples, Source text, generation parameters and response-format name. Relative to v2: (1) state that damage fields have no count member, so count qualifiers never enter qualification, with synthetic qualified-count examples; (2) forbid combining amounts and state that the amount must occur verbatim in its quote; (3) keep an explicit zero only when it refers to the weather episode."
+evidence_for_change = "units-prompt-experiment-v2 (Gemma, one GPU, 60 documents; config/units-prompt-observations-v2.toml): v2 removed every nonmonetary amount (32 to 0) and kept the financial amounts, but 11 retained claims still had a null amount with a count qualification (10 in one wildfire article); one variant record summed an insurance payout and savings into an amount absent from the text; an explicit zero about earthquake aftershocks, already present in the two-GPU prompt-v2 run, recurred."
+hypothesis = "Saying that the damage fields have no count member, with qualified-count examples not drawn from the corpus, removes count qualifications from null amounts; requiring the verbatim amount and tying zeros to the weather episode removes the summed amount and the non-weather zero, without losing the claims v2 recovered."
+placement = "after_base_protocol"
+instruction = '''
+Damage-field clarification:
+This clarification only governs how damage_direct and loss_indirect are written. It does not change which claims qualify: the weather-connection, actual-damage, evidence and failsafe rules above still decide that, and every claim those rules support is still retained.
+- amount_as_written holds only a financial amount, such as "$2 million" or "about 50,000 dollars", or the explicit zero expression allowed above. Counts of damaged or destroyed assets (seven houses, 272 structures, nine cars), burned or flooded area (400 acres), fractions of a crop, distances, percentages and numbers of people are never monetary amounts.
+- amount_as_written must occur verbatim in its evidence quote. Never add, subtract or otherwise combine amounts. Insurance payouts, savings spent, relief or rebuilding money are not a valuation of physical damage unless the document presents them as one.
+- When the document asserts physical damage without a financial valuation, keep the claim with amount_as_written null, currency_as_written null and qualification unquantified. The asset count stays in the evidence quote and the asset in scope_as_written: "the storm destroyed seven houses" gives amount_as_written null, scope_as_written "houses" and qualification unquantified.
+- Unlike deaths and injuries, damage_direct and loss_indirect have no count member, so a word that qualifies a count of assets is never recorded. exact, approximate, at_least, more_than, at_most, less_than and range qualify only a financial amount. Whenever a retained claim has amount_as_written null, its qualification is unquantified: "flooded more than 200 cabins", "about 40 barns burned", "at least 12 trailers were destroyed" and "between 30 and 50 sheds lost" all give amount_as_written null and qualification unquantified. A missing money claim still has every member null.
+- Burned or flooded area alone, a fire still burning, rainfall or wind speed describe the hazard, not damaged assets; they supply a damage claim only where the document says assets were damaged or destroyed.
+- Keep qualitative damage, such as roads closed because of damage, as before. Keep an explicit zero, such as "no property damage" or "no one was hurt", only when it refers to the weather episode; a statement that an earthquake or another event the document does not connect to weather caused no damage supplies no record. Do not invent a valuation, infer a currency or convert a physical quantity into money.
+'''
+preview_source_text = "In Elmford on Friday, the storm destroyed seven houses."
+comparison_policy = "Same-document comparison with the prompt-v2 and units-clarification-v2 outputs of units-prompt-experiment-v2, under the same model digest and runtime placement, with a repeated prompt-v2 arm measuring run-to-run variation. Inspect financial amounts, unit errors, qualification consistency, retained qualitative damage and zeros, other target fields, new unsupported claims and omissions. Model agreement and fewer checker flags are not accuracy. No inference is performed by preparation."

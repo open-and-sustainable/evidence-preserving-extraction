@@ -1,0 +1,39 @@
+added_protocol_bytes = 3302
+config_sha256 = "353500b2d18d8de299b074cc7fe6d373267b2ee4594802f1cbb145697cda7f33"
+created_at_utc = "2026-11-19T14:53:28.483"
+documents = 568
+model_calls = 0
+preparer_sha256 = "e170c163670c09dfc9b1c37113556615f80ec489ef4d71c486a65e51aedb4bc0"
+reserved_input_files_opened = 0
+status = "fixed_before_inference"
+tokenizer_library_used = false
+variant_manifest_sha256 = "eea12c9204ad2fd92509dadb1406196e855275ccf8b829d2a7953be550f79c23"
+variant_prompt_sha256 = "d2e74ceaf383cf970590aaa174ee918b6aeabbd8fd2edd34532c89eef59dfa26"
+version = "development-full-v4"
+
+[[artifacts]]
+bytes = 131135
+path = "experiments/development-full-v4/tokens/tokens.jsonl"
+sha256 = "f6506c51e5fb6810dea402d76a9330bc7c2a964eb9c364c5727b3ec562f58f4d"
+
+[compared_manifest_sha256]
+gemma = "79fc74198aafc4f8a2f33ad3ec14e269e9d89004e5534ec017b4cab9805accf0"
+qwen = "1d652d70951230f0471e4840a7d9b2eea5713e9c936c721220add35215bd4662"
+
+[contract]
+config_sha256 = "a152d5174ddcb1409c5468789d2a0950f12956da653ccbc4153e08f77cc67e39"
+config_version = "extraction-v2-frozen"
+examples_sha256 = "8002ae0e87a6e9f6e962bb937c9f5da8ef5266bc3813b09b6e78f882ab1942af"
+julia_manifest_sha256 = "7749eb9f175d0b66515403070bdc49baa1fa1431eedba7037901eb9a9dc19ea7"
+julia_version = "1.13.3"
+language = "en"
+project_sha256 = "044cfb93df0439d641873ddebc522c89ed3b9127b18f1fd1245336e0de5bd32c"
+prompt_version = "prompt-v3-event-hazard"
+rendered_prompt_sha256 = "ab726abc406949c0388ebecaffff9b3b5633be03c84283ab6b138eeac3e7a77c"
+schema_sha256 = "1ea9eccc7d352c3a16ed368176c53a29312fbc7d6e7218e32eb68a90654bdde6"
+schema_version = "extraction-v2"
+validator_sha256 = "9d8a73515df52f04297c14e1b2d1f76693838a0ece0a0ac53875d412d54fa13c"
+
+[maximum_input_token_bounds]
+gemma = 10604
+qwen = 10523

@@ -1,0 +1,80 @@
+config_sha256 = "36ad85ff76907398ff35e2e57497cd391e122009ad635eacf42c373b18c9e392"
+document_results = []
+documents = 0
+errors = []
+finished_at_utc = "2026-11-25T14:15:16.198"
+last_session_started_at_utc = "2026-11-25T14:15:16.079"
+output_policy_module_sha256 = "62b57b3df02269d015a0651125534eeae9d82322850a2aec821cadde7569c99a"
+output_policy_sha256 = "8806a9f224e55a4d8007f98c3d7f7490ed61375bde3cb86c3400f39c0199d89f"
+request_timeout_seconds = 3600
+reserved_input_files_opened = 0
+resource_requests = []
+resource_requests_by_magnitude = []
+resumed = false
+run_directory = "experiments/output-escalation-v1/runs/gemma/20261125T141516"
+runner_sha256 = "e6f5e3d933aa7f3c3e2203130910a3031f64b323377a627212e19a3958eb7cfa"
+seconds_per_output_token = "no_source_answer_ran_to_its_cap"
+served_context_tokens = 49152
+status = "completed"
+version = "gemma-output-escalation-v1"
+
+[[artifacts]]
+bytes = 3
+path = "experiments/output-escalation-v1/runs/gemma/20261125T141516/resource-requests.json"
+sha256 = "94aeb2d1f95b0496a43379e486d9aaa8fb6e26b3780f69fda4cfe4d0c3c34747"
+[[artifacts]]
+bytes = 2877
+path = "experiments/output-escalation-v1/runs/gemma/20261125T141516/configuration/20261125T141516/config/output-policy-v2.toml"
+sha256 = "8806a9f224e55a4d8007f98c3d7f7490ed61375bde3cb86c3400f39c0199d89f"
+[[artifacts]]
+bytes = 2720
+path = "experiments/output-escalation-v1/runs/gemma/20261125T141516/configuration/20261125T141516/config/diagnostics/output-escalation-v1.toml"
+sha256 = "36ad85ff76907398ff35e2e57497cd391e122009ad635eacf42c373b18c9e392"
+[[artifacts]]
+bytes = 14351
+path = "experiments/output-escalation-v1/runs/gemma/20261125T141516/configuration/20261125T141516/scripts/run_output_escalation_v1.jl"
+sha256 = "e6f5e3d933aa7f3c3e2203130910a3031f64b323377a627212e19a3958eb7cfa"
+[[artifacts]]
+bytes = 3761
+path = "experiments/output-escalation-v1/runs/gemma/20261125T141516/configuration/20261125T141516/sources/extraction-v2-frozen.toml"
+sha256 = "dd4819f0cb4a8d0718283ddbaa513e569cb45b035f4e64f595840634e00ed79d"
+[[artifacts]]
+bytes = 26541
+path = "experiments/output-escalation-v1/runs/gemma/20261125T141516/configuration/20261125T141516/sources/gemma-output-cap-check-v1.toml"
+sha256 = "0eebefe01601d65759c2b7210a115467d803a94eb056de2f25e0df491f75038c"
+[[artifacts]]
+bytes = 2571
+path = "experiments/output-escalation-v1/runs/gemma/20261125T141516/configuration/20261125T141516/src/ExtractionContractV2.jl"
+sha256 = "9c7b126701435938ee4c6f0841a99d44742be05e276db0f04aa38469b0dba0d9"
+[[artifacts]]
+bytes = 2965
+path = "experiments/output-escalation-v1/runs/gemma/20261125T141516/configuration/20261125T141516/src/LocalModelDiagnostics.jl"
+sha256 = "6cc56eab8f4b37eafd864a3ca50b24cadd4ddaf05b6d3c2b3d19a5b65e66ee0e"
+[[artifacts]]
+bytes = 4538
+path = "experiments/output-escalation-v1/runs/gemma/20261125T141516/configuration/20261125T141516/src/OutputPolicyV2.jl"
+sha256 = "62b57b3df02269d015a0651125534eeae9d82322850a2aec821cadde7569c99a"
+
+[contract]
+config_sha256 = "a152d5174ddcb1409c5468789d2a0950f12956da653ccbc4153e08f77cc67e39"
+config_version = "extraction-v2-frozen"
+examples_sha256 = "8002ae0e87a6e9f6e962bb937c9f5da8ef5266bc3813b09b6e78f882ab1942af"
+julia_manifest_sha256 = "7749eb9f175d0b66515403070bdc49baa1fa1431eedba7037901eb9a9dc19ea7"
+julia_version = "1.13.3"
+language = "en"
+project_sha256 = "044cfb93df0439d641873ddebc522c89ed3b9127b18f1fd1245336e0de5bd32c"
+prompt_version = "prompt-v3-event-hazard"
+rendered_prompt_sha256 = "ab726abc406949c0388ebecaffff9b3b5633be03c84283ab6b138eeac3e7a77c"
+schema_sha256 = "1ea9eccc7d352c3a16ed368176c53a29312fbc7d6e7218e32eb68a90654bdde6"
+schema_version = "extraction-v2"
+validator_sha256 = "9d8a73515df52f04297c14e1b2d1f76693838a0ece0a0ac53875d412d54fa13c"
+
+[model]
+alias = "weather-extraction-gemma4-31b-q8-48k-gpu-v2:latest"
+digest = "35103440600c25e4c5c878d412ce41080a6b770d0e467c9d41cc23efe5216720"
+loaded = false
+
+[source_manifest_sha256]
+"sources/gemma-output-cap-check-v1.toml" = "0eebefe01601d65759c2b7210a115467d803a94eb056de2f25e0df491f75038c"
+
+[status_counts]

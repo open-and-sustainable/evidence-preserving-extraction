@@ -1,0 +1,773 @@
+config_sha256 = "a70754a4d5265bf98613db5d911d19d53ed1509147131318ce124d993a83d52d"
+config_version = "v1"
+first_year = 1996
+julia_version = "1.13.3"
+last_year = 2018
+limitations = ["Outlet location is not article-event location; the article pool includes national and foreign coverage.", "Year/month/day counts measure observed coverage, not archive completeness or weather recall.", "Article body extraction can retain related-story text; freeze a cleaning policy before extraction.", "Raw publication timestamps have no explicit timezone; do not silently label them UTC.", "URL dates and publication metadata can disagree; their offsets are recorded, without treating either as corrected ground truth.", "164116 records in the full source have no date and cannot be assigned to the study period; they are outside the downloaded shards.", "No study topic, confidence, hazard or damage-magnitude filters applied.", "NOAA county and NWS-zone rows remain separate; no episode totals assembled.", "Source-coded damages are preserved in the audit CSV; this is not yet the canonical ingest."]
+news_manifest_sha256 = "4d12bd8ff97317f82956e60421d2551496450a3d187d1a7dfba9dcc0dba43f53"
+noaa_csv_parser = "DuckDB all_varchar=true, union_by_name=true, strict_mode=false, ignore_errors=false; permits unescaped interior quotes in original NOAA strings without skipping rows"
+noaa_manifest_sha256 = "5706f9d2ba889012507f136791776f7fa5219cc0be1d630019e149588b9c9c91"
+profile_script_sha256 = "ed12697b39b1ded513f30aa6c3217b2b019af58c7677b6b6752cf63a3d7d2f9e"
+region = "California"
+snapshot_date = "2026-11-01"
+
+[[derived_files]]
+bytes = 2682161
+path = "noaa-storm-events/2026-11-01/california-1996-2018.csv"
+sha256 = "d3138d69fc4b5c92739ab7f69b067b86e9fab0abb1338436d4bec563257f4b5d"
+[[derived_files]]
+bytes = 246005
+path = "news/latimes/2026-11-01/structure-sample.jsonl"
+sha256 = "90a7d951060497a2de0db4c26d3e48fda07553dbd65d0db89a692be5cd7ec0e4"
+
+[[downloaded_news_by_year]]
+articles = 114529
+publication_days = 350
+year = 1994
+[[downloaded_news_by_year]]
+articles = 111193
+publication_days = 365
+year = 1995
+[[downloaded_news_by_year]]
+articles = 107765
+publication_days = 366
+year = 1996
+[[downloaded_news_by_year]]
+articles = 111354
+publication_days = 365
+year = 1997
+[[downloaded_news_by_year]]
+articles = 112446
+publication_days = 365
+year = 1998
+[[downloaded_news_by_year]]
+articles = 111133
+publication_days = 365
+year = 1999
+[[downloaded_news_by_year]]
+articles = 115740
+publication_days = 366
+year = 2000
+[[downloaded_news_by_year]]
+articles = 95614
+publication_days = 365
+year = 2001
+[[downloaded_news_by_year]]
+articles = 82340
+publication_days = 365
+year = 2002
+[[downloaded_news_by_year]]
+articles = 77456
+publication_days = 365
+year = 2003
+[[downloaded_news_by_year]]
+articles = 72329
+publication_days = 366
+year = 2004
+[[downloaded_news_by_year]]
+articles = 65650
+publication_days = 365
+year = 2005
+[[downloaded_news_by_year]]
+articles = 64764
+publication_days = 365
+year = 2006
+[[downloaded_news_by_year]]
+articles = 77795
+publication_days = 365
+year = 2007
+[[downloaded_news_by_year]]
+articles = 93741
+publication_days = 366
+year = 2008
+[[downloaded_news_by_year]]
+articles = 90342
+publication_days = 365
+year = 2009
+[[downloaded_news_by_year]]
+articles = 86205
+publication_days = 365
+year = 2010
+[[downloaded_news_by_year]]
+articles = 84346
+publication_days = 365
+year = 2011
+[[downloaded_news_by_year]]
+articles = 84111
+publication_days = 366
+year = 2012
+[[downloaded_news_by_year]]
+articles = 122626
+publication_days = 365
+year = 2013
+[[downloaded_news_by_year]]
+articles = 103421
+publication_days = 365
+year = 2014
+[[downloaded_news_by_year]]
+articles = 71436
+publication_days = 365
+year = 2015
+[[downloaded_news_by_year]]
+articles = 54247
+publication_days = 366
+year = 2016
+[[downloaded_news_by_year]]
+articles = 47323
+publication_days = 365
+year = 2017
+[[downloaded_news_by_year]]
+articles = 43352
+publication_days = 365
+year = 2018
+[[downloaded_news_by_year]]
+articles = 26144
+publication_days = 293
+year = 2019
+[[downloaded_news_by_year]]
+articles = 1791
+publication_days = 352
+year = 2020
+[[downloaded_news_by_year]]
+articles = 499
+publication_days = 153
+year = 2021
+[[downloaded_news_by_year]]
+articles = 74
+publication_days = 68
+year = 2022
+[[downloaded_news_by_year]]
+articles = 72
+publication_days = 61
+year = 2023
+[[downloaded_news_by_year]]
+articles = 64
+publication_days = 37
+year = 2024
+
+[downloaded_news_summary]
+null_dates = 0
+rows = 2229902
+
+[[news_by_year]]
+articles = 107765
+articles_below_200_characters = 823
+distinct_urls = 107765
+median_text_characters = 2323
+minimum_text_characters = 13
+publication_days = 366
+publication_months = 12
+year = 1996
+[[news_by_year]]
+articles = 111354
+articles_below_200_characters = 704
+distinct_urls = 111353
+median_text_characters = 2282
+minimum_text_characters = 24
+publication_days = 365
+publication_months = 12
+year = 1997
+[[news_by_year]]
+articles = 112446
+articles_below_200_characters = 881
+distinct_urls = 112446
+median_text_characters = 2294
+minimum_text_characters = 21
+publication_days = 365
+publication_months = 12
+year = 1998
+[[news_by_year]]
+articles = 111133
+articles_below_200_characters = 1296
+distinct_urls = 111133
+median_text_characters = 2212
+minimum_text_characters = 2
+publication_days = 365
+publication_months = 12
+year = 1999
+[[news_by_year]]
+articles = 115740
+articles_below_200_characters = 1502
+distinct_urls = 115740
+median_text_characters = 2368
+minimum_text_characters = 8
+publication_days = 366
+publication_months = 12
+year = 2000
+[[news_by_year]]
+articles = 95614
+articles_below_200_characters = 936
+distinct_urls = 95611
+median_text_characters = 2740
+minimum_text_characters = 5
+publication_days = 365
+publication_months = 12
+year = 2001
+[[news_by_year]]
+articles = 82340
+articles_below_200_characters = 541
+distinct_urls = 82336
+median_text_characters = 2819
+minimum_text_characters = 2
+publication_days = 365
+publication_months = 12
+year = 2002
+[[news_by_year]]
+articles = 77456
+articles_below_200_characters = 380
+distinct_urls = 77443
+median_text_characters = 2872
+minimum_text_characters = 2
+publication_days = 365
+publication_months = 12
+year = 2003
+[[news_by_year]]
+articles = 72329
+articles_below_200_characters = 419
+distinct_urls = 72314
+median_text_characters = 2924
+minimum_text_characters = 2
+publication_days = 366
+publication_months = 12
+year = 2004
+[[news_by_year]]
+articles = 65650
+articles_below_200_characters = 360
+distinct_urls = 65648
+median_text_characters = 2911
+minimum_text_characters = 3
+publication_days = 365
+publication_months = 12
+year = 2005
+[[news_by_year]]
+articles = 64764
+articles_below_200_characters = 367
+distinct_urls = 64760
+median_text_characters = 2918
+minimum_text_characters = 3
+publication_days = 365
+publication_months = 12
+year = 2006
+[[news_by_year]]
+articles = 77795
+articles_below_200_characters = 647
+distinct_urls = 77779
+median_text_characters = 2647
+minimum_text_characters = 2
+publication_days = 365
+publication_months = 12
+year = 2007
+[[news_by_year]]
+articles = 93741
+articles_below_200_characters = 771
+distinct_urls = 93702
+median_text_characters = 2281
+minimum_text_characters = 2
+publication_days = 366
+publication_months = 12
+year = 2008
+[[news_by_year]]
+articles = 90342
+articles_below_200_characters = 819
+distinct_urls = 90323
+median_text_characters = 2346
+minimum_text_characters = 2
+publication_days = 365
+publication_months = 12
+year = 2009
+[[news_by_year]]
+articles = 86205
+articles_below_200_characters = 870
+distinct_urls = 86204
+median_text_characters = 2566
+minimum_text_characters = 2
+publication_days = 365
+publication_months = 12
+year = 2010
+[[news_by_year]]
+articles = 84346
+articles_below_200_characters = 761
+distinct_urls = 84342
+median_text_characters = 2525
+minimum_text_characters = 2
+publication_days = 365
+publication_months = 12
+year = 2011
+[[news_by_year]]
+articles = 84111
+articles_below_200_characters = 875
+distinct_urls = 84051
+median_text_characters = 2534
+minimum_text_characters = 2
+publication_days = 366
+publication_months = 12
+year = 2012
+[[news_by_year]]
+articles = 122626
+articles_below_200_characters = 873
+distinct_urls = 122488
+median_text_characters = 2469
+minimum_text_characters = 2
+publication_days = 365
+publication_months = 12
+year = 2013
+[[news_by_year]]
+articles = 103421
+articles_below_200_characters = 1585
+distinct_urls = 102671
+median_text_characters = 2569
+minimum_text_characters = 2
+publication_days = 365
+publication_months = 12
+year = 2014
+[[news_by_year]]
+articles = 71436
+articles_below_200_characters = 268
+distinct_urls = 70703
+median_text_characters = 2937
+minimum_text_characters = 2
+publication_days = 365
+publication_months = 12
+year = 2015
+[[news_by_year]]
+articles = 54247
+articles_below_200_characters = 201
+distinct_urls = 54005
+median_text_characters = 3536
+minimum_text_characters = 2
+publication_days = 366
+publication_months = 12
+year = 2016
+[[news_by_year]]
+articles = 47323
+articles_below_200_characters = 88
+distinct_urls = 47308
+median_text_characters = 3851
+minimum_text_characters = 3
+publication_days = 365
+publication_months = 12
+year = 2017
+[[news_by_year]]
+articles = 43352
+articles_below_200_characters = 75
+distinct_urls = 43351
+median_text_characters = 3985
+minimum_text_characters = 13
+publication_days = 365
+publication_months = 12
+year = 2018
+
+[news_summary]
+articles = 1975536
+distinct_urls = 1973476
+empty_bodies = 0
+empty_titles = 1064
+first_publication = "1996-01-01T08:00:00"
+last_publication = "2018-12-31T23:45:00"
+url_metadata_date_disagreements = 46195
+urls_outside_expected_host = 0
+urls_with_iso_date = 335600
+
+[[noaa_by_year]]
+county_records = 142
+episodes = 279
+raw_record_headers = 396
+records = 396
+records_with_deaths = 18
+year = 1996
+zone_records = 254
+[[noaa_by_year]]
+county_records = 283
+episodes = 290
+raw_record_headers = 664
+records = 664
+records_with_deaths = 20
+year = 1997
+zone_records = 381
+[[noaa_by_year]]
+county_records = 474
+episodes = 461
+raw_record_headers = 1057
+records = 1057
+records_with_deaths = 30
+year = 1998
+zone_records = 583
+[[noaa_by_year]]
+county_records = 271
+episodes = 522
+raw_record_headers = 836
+records = 836
+records_with_deaths = 23
+year = 1999
+zone_records = 565
+[[noaa_by_year]]
+county_records = 296
+episodes = 494
+raw_record_headers = 873
+records = 873
+records_with_deaths = 27
+year = 2000
+zone_records = 577
+[[noaa_by_year]]
+county_records = 328
+episodes = 627
+raw_record_headers = 1163
+records = 1163
+records_with_deaths = 17
+year = 2001
+zone_records = 835
+[[noaa_by_year]]
+county_records = 280
+episodes = 443
+raw_record_headers = 916
+records = 916
+records_with_deaths = 19
+year = 2002
+zone_records = 636
+[[noaa_by_year]]
+county_records = 367
+episodes = 481
+raw_record_headers = 823
+records = 823
+records_with_deaths = 21
+year = 2003
+zone_records = 456
+[[noaa_by_year]]
+county_records = 240
+episodes = 416
+raw_record_headers = 766
+records = 766
+records_with_deaths = 12
+year = 2004
+zone_records = 526
+[[noaa_by_year]]
+county_records = 547
+episodes = 628
+raw_record_headers = 1061
+records = 1061
+records_with_deaths = 14
+year = 2005
+zone_records = 514
+[[noaa_by_year]]
+county_records = 219
+episodes = 444
+raw_record_headers = 862
+records = 862
+records_with_deaths = 26
+year = 2006
+zone_records = 643
+[[noaa_by_year]]
+county_records = 135
+episodes = 267
+raw_record_headers = 862
+records = 862
+records_with_deaths = 24
+year = 2007
+zone_records = 727
+[[noaa_by_year]]
+county_records = 155
+episodes = 310
+raw_record_headers = 1138
+records = 1138
+records_with_deaths = 21
+year = 2008
+zone_records = 983
+[[noaa_by_year]]
+county_records = 161
+episodes = 230
+raw_record_headers = 875
+records = 875
+records_with_deaths = 25
+year = 2009
+zone_records = 714
+[[noaa_by_year]]
+county_records = 251
+episodes = 244
+raw_record_headers = 871
+records = 871
+records_with_deaths = 16
+year = 2010
+zone_records = 620
+[[noaa_by_year]]
+county_records = 227
+episodes = 221
+raw_record_headers = 811
+records = 811
+records_with_deaths = 11
+year = 2011
+zone_records = 584
+[[noaa_by_year]]
+county_records = 319
+episodes = 253
+raw_record_headers = 889
+records = 889
+records_with_deaths = 24
+year = 2012
+zone_records = 570
+[[noaa_by_year]]
+county_records = 207
+episodes = 217
+raw_record_headers = 739
+records = 739
+records_with_deaths = 15
+year = 2013
+zone_records = 532
+[[noaa_by_year]]
+county_records = 430
+episodes = 269
+raw_record_headers = 1141
+records = 1141
+records_with_deaths = 27
+year = 2014
+zone_records = 711
+[[noaa_by_year]]
+county_records = 402
+episodes = 279
+raw_record_headers = 1143
+records = 1143
+records_with_deaths = 15
+year = 2015
+zone_records = 741
+[[noaa_by_year]]
+county_records = 373
+episodes = 278
+raw_record_headers = 1330
+records = 1330
+records_with_deaths = 21
+year = 2016
+zone_records = 957
+[[noaa_by_year]]
+county_records = 966
+episodes = 331
+raw_record_headers = 1889
+records = 1889
+records_with_deaths = 34
+year = 2017
+zone_records = 923
+[[noaa_by_year]]
+county_records = 659
+episodes = 337
+raw_record_headers = 1674
+records = 1674
+records_with_deaths = 30
+year = 2018
+zone_records = 1015
+
+[noaa_integrity]
+distinct_episode_ids = 8321
+distinct_event_ids = 22779
+invalid_geographic_types = 0
+missing_or_invalid_event_ids = 0
+records = 22779
+
+[[noaa_reporting_sources]]
+records = 2784
+source = "Mesonet"
+[[noaa_reporting_sources]]
+records = 1964
+source = "Law Enforcement"
+[[noaa_reporting_sources]]
+records = 1727
+source = "AWOS,ASOS,MESONET,ETC"
+[[noaa_reporting_sources]]
+records = 1719
+source = ""
+[[noaa_reporting_sources]]
+records = 1698
+source = "TRAINED SPOTTER"
+[[noaa_reporting_sources]]
+records = 1598
+source = "Trained Spotter"
+[[noaa_reporting_sources]]
+records = 1138
+source = "NEWSPAPER"
+[[noaa_reporting_sources]]
+records = 881
+source = "ASOS"
+[[noaa_reporting_sources]]
+records = 811
+source = "RAWS"
+[[noaa_reporting_sources]]
+records = 745
+source = "OFFICIAL NWS OBS."
+[[noaa_reporting_sources]]
+records = 742
+source = "Public"
+[[noaa_reporting_sources]]
+records = 672
+source = "Newspaper"
+[[noaa_reporting_sources]]
+records = 526
+source = "LAW ENFORCEMENT"
+[[noaa_reporting_sources]]
+records = 502
+source = "Emergency Manager"
+[[noaa_reporting_sources]]
+records = 430
+source = "Broadcast Media"
+[[noaa_reporting_sources]]
+records = 417
+source = "Park/Forest Service"
+[[noaa_reporting_sources]]
+records = 374
+source = "Fire Department/Rescue"
+[[noaa_reporting_sources]]
+records = 353
+source = "Other Federal Agency"
+[[noaa_reporting_sources]]
+records = 353
+source = "Official NWS Observations"
+[[noaa_reporting_sources]]
+records = 334
+source = "Department of Highways"
+[[noaa_reporting_sources]]
+records = 320
+source = "PARK/FOREST SERVICE"
+[[noaa_reporting_sources]]
+records = 302
+source = "COOP Observer"
+[[noaa_reporting_sources]]
+records = 290
+source = "GENERAL PUBLIC"
+[[noaa_reporting_sources]]
+records = 214
+source = "FIRE DEPT/RESCUE SQUAD"
+[[noaa_reporting_sources]]
+records = 204
+source = "DEPT OF HIGHWAYS"
+[[noaa_reporting_sources]]
+records = 168
+source = "SNOTEL"
+[[noaa_reporting_sources]]
+records = 159
+source = "County Official"
+[[noaa_reporting_sources]]
+records = 155
+source = "BROADCAST MEDIA"
+[[noaa_reporting_sources]]
+records = 136
+source = "AWOS"
+[[noaa_reporting_sources]]
+records = 103
+source = "EMERGENCY MANAGER"
+[[noaa_reporting_sources]]
+records = 96
+source = "Lifeguard"
+[[noaa_reporting_sources]]
+records = 93
+source = "GOVT OFFICIAL"
+[[noaa_reporting_sources]]
+records = 92
+source = "NWS Employee"
+[[noaa_reporting_sources]]
+records = 90
+source = "State Official"
+[[noaa_reporting_sources]]
+records = 82
+source = "OTHER FEDERAL AGENCY"
+[[noaa_reporting_sources]]
+records = 53
+source = "River/Stream Gage"
+[[noaa_reporting_sources]]
+records = 48
+source = "CoCoRaHS"
+[[noaa_reporting_sources]]
+records = 42
+source = "Drought Monitor"
+[[noaa_reporting_sources]]
+records = 40
+source = "Social Media"
+[[noaa_reporting_sources]]
+records = 38
+source = "NWS Storm Survey"
+[[noaa_reporting_sources]]
+records = 37
+source = "AIRPLANE PILOT"
+[[noaa_reporting_sources]]
+records = 34
+source = "NWS STORM SURVEY"
+[[noaa_reporting_sources]]
+records = 33
+source = "NWS EMPLOYEE(OFF DUTY)"
+[[noaa_reporting_sources]]
+records = 28
+source = "Utility Company"
+[[noaa_reporting_sources]]
+records = 18
+source = "COASTAL OBSERVING STATION"
+[[noaa_reporting_sources]]
+records = 15
+source = "Buoy"
+[[noaa_reporting_sources]]
+records = 14
+source = "STORM CHASER"
+[[noaa_reporting_sources]]
+records = 13
+source = "AMATEUR RADIO"
+[[noaa_reporting_sources]]
+records = 12
+source = "Coast Guard"
+[[noaa_reporting_sources]]
+records = 11
+source = "Amateur Radio"
+[[noaa_reporting_sources]]
+records = 11
+source = "Storm Chaser"
+[[noaa_reporting_sources]]
+records = 10
+source = "METEOROLOGIST(NON NWS)"
+[[noaa_reporting_sources]]
+records = 8
+source = "Unknown"
+[[noaa_reporting_sources]]
+records = 8
+source = "UNKNOWN"
+[[noaa_reporting_sources]]
+records = 8
+source = "911 Call Center"
+[[noaa_reporting_sources]]
+records = 6
+source = "Insurance Company"
+[[noaa_reporting_sources]]
+records = 4
+source = "UTILITY COMPANY"
+[[noaa_reporting_sources]]
+records = 4
+source = "POST OFFICE"
+[[noaa_reporting_sources]]
+records = 3
+source = "COOP STATION"
+[[noaa_reporting_sources]]
+records = 2
+source = "Tribal Official"
+[[noaa_reporting_sources]]
+records = 2
+source = "Local Official"
+[[noaa_reporting_sources]]
+records = 2
+source = "Airplane Pilot"
+[[noaa_reporting_sources]]
+records = 1
+source = "BUOY"
+[[noaa_reporting_sources]]
+records = 1
+source = "Mariner"
+[[noaa_reporting_sources]]
+records = 1
+source = "MARINER"
+
+[[url_date_offsets]]
+articles = 1
+metadata_minus_url_days = "-1"
+[[url_date_offsets]]
+articles = 289405
+metadata_minus_url_days = "0"
+[[url_date_offsets]]
+articles = 46174
+metadata_minus_url_days = "1"
+[[url_date_offsets]]
+articles = 16
+metadata_minus_url_days = "outside_one_day"
+[[url_date_offsets]]
+articles = 4
+metadata_minus_url_days = "unparseable_url_date"

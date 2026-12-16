@@ -1,0 +1,8 @@
+# Explicit GPU placement and a smaller processing batch for this machine.
+# The system service's default f16 context cache is retained.
+FROM gemma4:31b-it-q8_0
+PARAMETER num_ctx 49152
+PARAMETER num_predict 8192
+PARAMETER temperature 0
+PARAMETER num_gpu 999
+PARAMETER num_batch 128

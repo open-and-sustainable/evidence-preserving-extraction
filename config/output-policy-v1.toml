@@ -1,0 +1,8 @@
+version = "output-policy-v1"
+purpose = "Let long multi-claim answers finish. Development runs cut 16 answers off at the frozen output reserve of 8192 tokens (5 Gemma and 10 Qwen in development-money-v1, 1 Qwen in development-full-v5). All were long roundups with 16 to 27 distinct records, not loops, and a cut-off answer loses every record, so the cap acts on exactly the articles that cover the most damage: a size threshold under another name."
+maximum_output_tokens = 16384
+admission_output_reserve_tokens = 8192
+rule = "max_tokens = min(maximum_output_tokens, planned_context_tokens - input_token_bound - safety_margin_tokens). Admission is unchanged: a document runs when its input bound plus the frozen output reserve (admission_output_reserve_tokens) and the safety margin fit the planned context, so no document that ran before is excluded, and the cap never falls below that reserve. Prompt and output always fit the planned context, so the server never shifts or truncates it. max_tokens only stops decoding: an answer that ends before 8192 tokens is the same request outcome as before."
+timeout_seconds = 2700
+timeout_rule = "The slowest observed decoding rate is 0.123 s per output token (Gemma, development-money-v1), so 16384 tokens take about 2000 s; 2700 s leaves room for prompt processing. The timeout is the total time of one request."
+cut_off_rule = "An answer that still reaches max_tokens is recorded as runtime_protocol_issue with finish_reason length, and the run continues."

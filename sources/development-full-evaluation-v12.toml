@@ -1,0 +1,92 @@
+config_sha256 = "46fcc62c625e4a80299e7d1a18d00d350d1b615f6c608bcc91f20b12654d5d2b"
+confirmed_by_human = 0
+created_at_utc = "2026-11-19T19:19:55.981"
+date_parser = "DateReader, date-rules-english-v1, sha256 94e9963562851ccc80f4ea8f4caf15d9b44ace21c57073d1a8d03634114a5e1f"
+interpretation = "Development material only. Links are deterministic proposals, not human-confirmed; agreement is conditional on linking and is not article-level recall. Against development-full-evaluation-v11 (same documents, models, linking, ranking and summing) only the extraction protocol differs: damage-field clarification v4 replaces v3 (development-full-v4), moving closures, outages and evacuations out of damage_direct. Damage_direct claims are expected to fall back towards the development-full-v2 level; every other field change is a side effect to report."
+model_calls = 0
+version = "development-full-evaluation-v12"
+
+[[artifacts]]
+bytes = 117942
+path = "experiments/development-full-v4/evaluation/20261119T191949/claims.csv"
+sha256 = "2e7c27745048be5340f370971d2a3b1d247166fb36dce2f10c8ba41d48a1b9b9"
+[[artifacts]]
+bytes = 12021
+path = "experiments/development-full-v4/evaluation/20261119T191949/field-outcomes.csv"
+sha256 = "ee29946798e899b17eedbc1bd1ff9ec4f4cedc20e3cfa497fb0f0216777cd39f"
+[[artifacts]]
+bytes = 8829
+path = "experiments/development-full-v4/evaluation/20261119T191949/link-resolution-by-magnitude.csv"
+sha256 = "2d5428a556f28a0dd359d184b3b99254e127a5efdcc7a1dbbcc6cab7c0990e35"
+[[artifacts]]
+bytes = 35
+path = "experiments/development-full-v4/evaluation/20261119T191949/repeatability.csv"
+sha256 = "f6a7d1bd60a7160426031fc954207de46e314a9145e92c4717e38ce054b95ec0"
+[[artifacts]]
+bytes = 10378
+path = "experiments/development-full-v4/evaluation/20261119T191949/configuration/DateReader.jl"
+sha256 = "7e7cf57913272ee046d7f223891e2cc6d081feb35ffbf9763416770f9ae4dcd0"
+[[artifacts]]
+bytes = 8453
+path = "experiments/development-full-v4/evaluation/20261119T191949/configuration/LinkRanking.jl"
+sha256 = "4961ee8983c4076ceabc645e5e6865362ff81cac4a018f64164b6bbf471a7b1d"
+[[artifacts]]
+bytes = 1229
+path = "experiments/development-full-v4/evaluation/20261119T191949/configuration/NoaaText.jl"
+sha256 = "ea2e14babd6ae4b233d4fbad6032f415705b1c74880d921f178a5cac5a2313fb"
+[[artifacts]]
+bytes = 3087
+path = "experiments/development-full-v4/evaluation/20261119T191949/configuration/ReferenceComparison.jl"
+sha256 = "80e6f315b391986148540d4868aba454321b11afe3a926afa6fab519977f1446"
+[[artifacts]]
+bytes = 20219
+path = "experiments/development-full-v4/evaluation/20261119T191949/configuration/ReferenceMatchingV3.jl"
+sha256 = "ce3bcb5c902aee6950220026cf9de2d4d4f18d6b7ca1cfb8862e387c4b3db605"
+[[artifacts]]
+bytes = 2512
+path = "experiments/development-full-v4/evaluation/20261119T191949/configuration/california-v1.toml"
+sha256 = "05c3a58e5f95ca2b0fb4576086440dc6e1c43c5634af3c13bbb01b51a07b0443"
+[[artifacts]]
+bytes = 2644
+path = "experiments/development-full-v4/evaluation/20261119T191949/configuration/development-full-evaluation-v12.toml"
+sha256 = "46fcc62c625e4a80299e7d1a18d00d350d1b615f6c608bcc91f20b12654d5d2b"
+[[artifacts]]
+bytes = 2421
+path = "experiments/development-full-v4/evaluation/20261119T191949/configuration/english-v1.toml"
+sha256 = "94e9963562851ccc80f4ea8f4caf15d9b44ace21c57073d1a8d03634114a5e1f"
+[[artifacts]]
+bytes = 7873
+path = "experiments/development-full-v4/evaluation/20261119T191949/configuration/link-proposals-v10.toml"
+sha256 = "2364feddf852c7f2779aa03daaa7b81b266622527c67ae527bb7fabfbc3a22ad"
+[[artifacts]]
+bytes = 7786
+path = "experiments/development-full-v4/evaluation/20261119T191949/configuration/link-ranking-v6.toml"
+sha256 = "5f5f534ea9ea592c9c6507d5745700d76d2e836a5b2df43625c1889b28913c0c"
+[[artifacts]]
+bytes = 18941
+path = "experiments/development-full-v4/evaluation/20261119T191949/configuration/report_development_full.jl"
+sha256 = "d5e9d26fc514d982a8c75569105e7ab74a347cb8640d2dccc86d39c758fdd15a"
+
+[overview.gemma]
+claims = 155
+claims_aggregate_comparable = 56
+claims_single_row_comparable = 34
+claims_uniquely_linked = 46
+claims_uniquely_linked_within_grace = 1
+documents = 568
+documents_with_claims = 45
+repeat_documents = 0
+repeat_identical = 0
+run_status = "completed"
+
+[overview.qwen]
+claims = 124
+claims_aggregate_comparable = 41
+claims_single_row_comparable = 36
+claims_uniquely_linked = 40
+claims_uniquely_linked_within_grace = 1
+documents = 568
+documents_with_claims = 37
+repeat_documents = 0
+repeat_identical = 0
+run_status = "completed"

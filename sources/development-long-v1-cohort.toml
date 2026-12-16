@@ -1,0 +1,877 @@
+config_sha256 = "a60befc1031e5cb231bcc3ecfbe6cb8690b474b576b87352d0a3aa742d4266d2"
+created_at_utc = "2026-11-26T13:24:38.102"
+documents = 19
+excluded_selection_manifest_sha256 = "200c9de4c6935999f3663c885a090e4cdb1a003423a9c09fd2d51b09f69fea16"
+model_calls = 0
+preparer_sha256 = "2d1e2be55278e27fedaa51c8af010c794b702a7718a3b3ddd45177c3403cb369"
+reserved_input_files_opened = 0
+status = "fixed_before_inference"
+version = "development-long-v1"
+
+[[admission_funnel]]
+admitted = 1
+bucket = "no_reference_candidate"
+documents = 1
+field = "damage_crops_usd_cents"
+model = "gemma"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 10
+bucket = "missing"
+documents = 10
+field = "damage_crops_usd_cents"
+model = "gemma"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 1
+bucket = "unparsed"
+documents = 1
+field = "damage_crops_usd_cents"
+model = "gemma"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 4
+bucket = "zero"
+documents = 4
+field = "damage_crops_usd_cents"
+model = "gemma"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 0
+bucket = "positive_decile_01"
+documents = 0
+field = "damage_crops_usd_cents"
+model = "gemma"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 0
+bucket = "positive_decile_02"
+documents = 0
+field = "damage_crops_usd_cents"
+model = "gemma"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 0
+bucket = "positive_decile_03"
+documents = 0
+field = "damage_crops_usd_cents"
+model = "gemma"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 1
+bucket = "positive_decile_04"
+documents = 1
+field = "damage_crops_usd_cents"
+model = "gemma"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 1
+bucket = "positive_decile_05"
+documents = 1
+field = "damage_crops_usd_cents"
+model = "gemma"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 0
+bucket = "positive_decile_06"
+documents = 0
+field = "damage_crops_usd_cents"
+model = "gemma"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 0
+bucket = "positive_decile_07"
+documents = 0
+field = "damage_crops_usd_cents"
+model = "gemma"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 0
+bucket = "positive_decile_08"
+documents = 0
+field = "damage_crops_usd_cents"
+model = "gemma"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 0
+bucket = "positive_decile_09"
+documents = 0
+field = "damage_crops_usd_cents"
+model = "gemma"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 1
+bucket = "positive_decile_10"
+documents = 1
+field = "damage_crops_usd_cents"
+model = "gemma"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 1
+bucket = "no_reference_candidate"
+documents = 1
+field = "damage_property_usd_cents"
+model = "gemma"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 7
+bucket = "missing"
+documents = 7
+field = "damage_property_usd_cents"
+model = "gemma"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 0
+bucket = "unparsed"
+documents = 0
+field = "damage_property_usd_cents"
+model = "gemma"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 4
+bucket = "zero"
+documents = 4
+field = "damage_property_usd_cents"
+model = "gemma"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 0
+bucket = "positive_decile_01"
+documents = 0
+field = "damage_property_usd_cents"
+model = "gemma"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 0
+bucket = "positive_decile_02"
+documents = 0
+field = "damage_property_usd_cents"
+model = "gemma"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 1
+bucket = "positive_decile_03"
+documents = 1
+field = "damage_property_usd_cents"
+model = "gemma"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 1
+bucket = "positive_decile_04"
+documents = 1
+field = "damage_property_usd_cents"
+model = "gemma"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 0
+bucket = "positive_decile_05"
+documents = 0
+field = "damage_property_usd_cents"
+model = "gemma"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 3
+bucket = "positive_decile_06"
+documents = 3
+field = "damage_property_usd_cents"
+model = "gemma"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 1
+bucket = "positive_decile_07"
+documents = 1
+field = "damage_property_usd_cents"
+model = "gemma"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 0
+bucket = "positive_decile_08"
+documents = 0
+field = "damage_property_usd_cents"
+model = "gemma"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 0
+bucket = "positive_decile_09"
+documents = 0
+field = "damage_property_usd_cents"
+model = "gemma"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 1
+bucket = "positive_decile_10"
+documents = 1
+field = "damage_property_usd_cents"
+model = "gemma"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 1
+bucket = "no_reference_candidate"
+documents = 1
+field = "deaths_total"
+model = "gemma"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 0
+bucket = "missing"
+documents = 0
+field = "deaths_total"
+model = "gemma"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 0
+bucket = "unparsed"
+documents = 0
+field = "deaths_total"
+model = "gemma"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 14
+bucket = "zero"
+documents = 14
+field = "deaths_total"
+model = "gemma"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 1
+bucket = "positive_decile_01"
+documents = 1
+field = "deaths_total"
+model = "gemma"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 0
+bucket = "positive_decile_02"
+documents = 0
+field = "deaths_total"
+model = "gemma"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 0
+bucket = "positive_decile_03"
+documents = 0
+field = "deaths_total"
+model = "gemma"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 0
+bucket = "positive_decile_04"
+documents = 0
+field = "deaths_total"
+model = "gemma"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 0
+bucket = "positive_decile_05"
+documents = 0
+field = "deaths_total"
+model = "gemma"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 0
+bucket = "positive_decile_06"
+documents = 0
+field = "deaths_total"
+model = "gemma"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 0
+bucket = "positive_decile_07"
+documents = 0
+field = "deaths_total"
+model = "gemma"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 1
+bucket = "positive_decile_08"
+documents = 1
+field = "deaths_total"
+model = "gemma"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 0
+bucket = "positive_decile_09"
+documents = 0
+field = "deaths_total"
+model = "gemma"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 3
+bucket = "positive_decile_10"
+documents = 3
+field = "deaths_total"
+model = "gemma"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 1
+bucket = "no_reference_candidate"
+documents = 1
+field = "injuries_total"
+model = "gemma"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 0
+bucket = "missing"
+documents = 0
+field = "injuries_total"
+model = "gemma"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 0
+bucket = "unparsed"
+documents = 0
+field = "injuries_total"
+model = "gemma"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 15
+bucket = "zero"
+documents = 15
+field = "injuries_total"
+model = "gemma"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 0
+bucket = "positive_decile_01"
+documents = 0
+field = "injuries_total"
+model = "gemma"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 0
+bucket = "positive_decile_02"
+documents = 0
+field = "injuries_total"
+model = "gemma"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 0
+bucket = "positive_decile_03"
+documents = 0
+field = "injuries_total"
+model = "gemma"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 1
+bucket = "positive_decile_04"
+documents = 1
+field = "injuries_total"
+model = "gemma"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 0
+bucket = "positive_decile_05"
+documents = 0
+field = "injuries_total"
+model = "gemma"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 0
+bucket = "positive_decile_06"
+documents = 0
+field = "injuries_total"
+model = "gemma"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 1
+bucket = "positive_decile_07"
+documents = 1
+field = "injuries_total"
+model = "gemma"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 1
+bucket = "positive_decile_08"
+documents = 1
+field = "injuries_total"
+model = "gemma"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 0
+bucket = "positive_decile_09"
+documents = 0
+field = "injuries_total"
+model = "gemma"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 0
+bucket = "positive_decile_10"
+documents = 0
+field = "injuries_total"
+model = "gemma"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 1
+bucket = "no_reference_candidate"
+documents = 1
+field = "damage_crops_usd_cents"
+model = "qwen"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 10
+bucket = "missing"
+documents = 10
+field = "damage_crops_usd_cents"
+model = "qwen"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 1
+bucket = "unparsed"
+documents = 1
+field = "damage_crops_usd_cents"
+model = "qwen"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 4
+bucket = "zero"
+documents = 4
+field = "damage_crops_usd_cents"
+model = "qwen"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 0
+bucket = "positive_decile_01"
+documents = 0
+field = "damage_crops_usd_cents"
+model = "qwen"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 0
+bucket = "positive_decile_02"
+documents = 0
+field = "damage_crops_usd_cents"
+model = "qwen"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 0
+bucket = "positive_decile_03"
+documents = 0
+field = "damage_crops_usd_cents"
+model = "qwen"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 1
+bucket = "positive_decile_04"
+documents = 1
+field = "damage_crops_usd_cents"
+model = "qwen"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 1
+bucket = "positive_decile_05"
+documents = 1
+field = "damage_crops_usd_cents"
+model = "qwen"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 0
+bucket = "positive_decile_06"
+documents = 0
+field = "damage_crops_usd_cents"
+model = "qwen"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 0
+bucket = "positive_decile_07"
+documents = 0
+field = "damage_crops_usd_cents"
+model = "qwen"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 0
+bucket = "positive_decile_08"
+documents = 0
+field = "damage_crops_usd_cents"
+model = "qwen"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 0
+bucket = "positive_decile_09"
+documents = 0
+field = "damage_crops_usd_cents"
+model = "qwen"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 1
+bucket = "positive_decile_10"
+documents = 1
+field = "damage_crops_usd_cents"
+model = "qwen"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 1
+bucket = "no_reference_candidate"
+documents = 1
+field = "damage_property_usd_cents"
+model = "qwen"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 7
+bucket = "missing"
+documents = 7
+field = "damage_property_usd_cents"
+model = "qwen"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 0
+bucket = "unparsed"
+documents = 0
+field = "damage_property_usd_cents"
+model = "qwen"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 4
+bucket = "zero"
+documents = 4
+field = "damage_property_usd_cents"
+model = "qwen"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 0
+bucket = "positive_decile_01"
+documents = 0
+field = "damage_property_usd_cents"
+model = "qwen"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 0
+bucket = "positive_decile_02"
+documents = 0
+field = "damage_property_usd_cents"
+model = "qwen"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 1
+bucket = "positive_decile_03"
+documents = 1
+field = "damage_property_usd_cents"
+model = "qwen"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 1
+bucket = "positive_decile_04"
+documents = 1
+field = "damage_property_usd_cents"
+model = "qwen"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 0
+bucket = "positive_decile_05"
+documents = 0
+field = "damage_property_usd_cents"
+model = "qwen"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 3
+bucket = "positive_decile_06"
+documents = 3
+field = "damage_property_usd_cents"
+model = "qwen"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 1
+bucket = "positive_decile_07"
+documents = 1
+field = "damage_property_usd_cents"
+model = "qwen"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 0
+bucket = "positive_decile_08"
+documents = 0
+field = "damage_property_usd_cents"
+model = "qwen"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 0
+bucket = "positive_decile_09"
+documents = 0
+field = "damage_property_usd_cents"
+model = "qwen"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 1
+bucket = "positive_decile_10"
+documents = 1
+field = "damage_property_usd_cents"
+model = "qwen"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 1
+bucket = "no_reference_candidate"
+documents = 1
+field = "deaths_total"
+model = "qwen"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 0
+bucket = "missing"
+documents = 0
+field = "deaths_total"
+model = "qwen"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 0
+bucket = "unparsed"
+documents = 0
+field = "deaths_total"
+model = "qwen"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 14
+bucket = "zero"
+documents = 14
+field = "deaths_total"
+model = "qwen"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 1
+bucket = "positive_decile_01"
+documents = 1
+field = "deaths_total"
+model = "qwen"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 0
+bucket = "positive_decile_02"
+documents = 0
+field = "deaths_total"
+model = "qwen"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 0
+bucket = "positive_decile_03"
+documents = 0
+field = "deaths_total"
+model = "qwen"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 0
+bucket = "positive_decile_04"
+documents = 0
+field = "deaths_total"
+model = "qwen"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 0
+bucket = "positive_decile_05"
+documents = 0
+field = "deaths_total"
+model = "qwen"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 0
+bucket = "positive_decile_06"
+documents = 0
+field = "deaths_total"
+model = "qwen"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 0
+bucket = "positive_decile_07"
+documents = 0
+field = "deaths_total"
+model = "qwen"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 1
+bucket = "positive_decile_08"
+documents = 1
+field = "deaths_total"
+model = "qwen"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 0
+bucket = "positive_decile_09"
+documents = 0
+field = "deaths_total"
+model = "qwen"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 3
+bucket = "positive_decile_10"
+documents = 3
+field = "deaths_total"
+model = "qwen"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 1
+bucket = "no_reference_candidate"
+documents = 1
+field = "injuries_total"
+model = "qwen"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 0
+bucket = "missing"
+documents = 0
+field = "injuries_total"
+model = "qwen"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 0
+bucket = "unparsed"
+documents = 0
+field = "injuries_total"
+model = "qwen"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 15
+bucket = "zero"
+documents = 15
+field = "injuries_total"
+model = "qwen"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 0
+bucket = "positive_decile_01"
+documents = 0
+field = "injuries_total"
+model = "qwen"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 0
+bucket = "positive_decile_02"
+documents = 0
+field = "injuries_total"
+model = "qwen"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 0
+bucket = "positive_decile_03"
+documents = 0
+field = "injuries_total"
+model = "qwen"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 1
+bucket = "positive_decile_04"
+documents = 1
+field = "injuries_total"
+model = "qwen"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 0
+bucket = "positive_decile_05"
+documents = 0
+field = "injuries_total"
+model = "qwen"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 0
+bucket = "positive_decile_06"
+documents = 0
+field = "injuries_total"
+model = "qwen"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 1
+bucket = "positive_decile_07"
+documents = 1
+field = "injuries_total"
+model = "qwen"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 1
+bucket = "positive_decile_08"
+documents = 1
+field = "injuries_total"
+model = "qwen"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 0
+bucket = "positive_decile_09"
+documents = 0
+field = "injuries_total"
+model = "qwen"
+not_admitted = 0
+[[admission_funnel]]
+admitted = 0
+bucket = "positive_decile_10"
+documents = 0
+field = "injuries_total"
+model = "qwen"
+not_admitted = 0
+
+[admitted_documents]
+gemma = 19
+qwen = 19
+
+[[artifacts]]
+bytes = 21130
+path = "experiments/development-long-v1/cohort/admission-funnel.json"
+sha256 = "48c9885a9353d7ede1df6f472a2ad0b244b97702d64cf7c103f2be9752c867e6"
+[[artifacts]]
+bytes = 581480
+path = "experiments/development-long-v1/cohort/inputs.jsonl"
+sha256 = "8dc96ff5044033c52e71bda7ff69aaa0b60ced99e58aa4c7f5703a6dfcf95721"
+[[artifacts]]
+bytes = 12630
+path = "experiments/development-long-v1/cohort/prepare_development_long_v1.jl"
+sha256 = "2d1e2be55278e27fedaa51c8af010c794b702a7718a3b3ddd45177c3403cb369"
+[[artifacts]]
+bytes = 4885
+path = "experiments/development-long-v1/cohort/selection-config.toml"
+sha256 = "a60befc1031e5cb231bcc3ecfbe6cb8690b474b576b87352d0a3aa742d4266d2"
+[[artifacts]]
+bytes = 33240
+path = "experiments/development-long-v1/cohort/sidecars.jsonl"
+sha256 = "6519fcfd20018cf963ff0625013bff8851b192438f63c5a6480f3cc67ccf06c8"
+
+[[selected_documents]]
+document_id = "c611d1ddb9b5416523c7164b66891ed8d39c5a982a7cf840288a78186b051086"
+order = 1
+[[selected_documents]]
+document_id = "47661b8261a6d2e5283cffb3a084039af80ffa94cd37c7a05e3f07fb4c119c5f"
+order = 2
+[[selected_documents]]
+document_id = "560fd0060ca2fa9d97a160b9405edcb6bc0e18c79ae3bb51f53e83a7e958c3e5"
+order = 3
+[[selected_documents]]
+document_id = "0f4b0eb8375f5d2c5f91fbda145cec7645d8cfd58674f44860da3672f1d5f5aa"
+order = 4
+[[selected_documents]]
+document_id = "f0cc479529dbd4601aa03a2e19d10ea1067622db90db0d82f463f5cef1bc6785"
+order = 5
+[[selected_documents]]
+document_id = "2e9e974164f26d84111cac39134c136b0ffb9442a7a82c3f5148b706426bfd00"
+order = 6
+[[selected_documents]]
+document_id = "b8925ced2f5eaa04d85ed965c3c6920619e1b96bc0e60760efab5c0a8360e743"
+order = 7
+[[selected_documents]]
+document_id = "a343592ab92f09be01907bc8dab4680b606a76db9a50dd6ad84599c8b8bf95af"
+order = 8
+[[selected_documents]]
+document_id = "3aa39ccd56fb03c24549da4fdefe229fc36f5b6a889847be1a10b109d9e340a5"
+order = 9
+[[selected_documents]]
+document_id = "94bcba2fb595d02127859fe0e2e5e49942d2baf3c3f06495baf10ee97031339c"
+order = 10
+[[selected_documents]]
+document_id = "213b799b8d4270565e7a118709163bf97695ab760b90ffc53a86a28a65e826ec"
+order = 11
+[[selected_documents]]
+document_id = "a81c5266abab14bb3a2f9c23f0220ee88054ef3fb939633e7b143554a34b0f16"
+order = 12
+[[selected_documents]]
+document_id = "ec51133f9f8a82526063bffcf55773307777616d1aae27d0769b1b1cbc41729e"
+order = 13
+[[selected_documents]]
+document_id = "5019057ee7d17137aecf3a45c8ddbaa38ad7b351ec23748fe76ae9aea52323de"
+order = 14
+[[selected_documents]]
+document_id = "393bc9f0cb51afcb3ac10b9153172204dc25511e87e4486dab35827f40214ae5"
+order = 15
+[[selected_documents]]
+document_id = "62428789367f6ee07daec67a2225d50abbe48eebf2a90625c33675f4a37dde8a"
+order = 16
+[[selected_documents]]
+document_id = "6e59d6f98657be6c15e2e0df6c1fffb4fad8ef8a2c817b680691248173f5e3d7"
+order = 17
+[[selected_documents]]
+document_id = "90a97712a838d1418efdc05880485a5127137d9c90479e257be1b63a61cbff91"
+order = 18
+[[selected_documents]]
+document_id = "d810583a5551b403283896e7d8faed432c2c551ea25a2e7238abdfd74ac55e29"
+order = 19

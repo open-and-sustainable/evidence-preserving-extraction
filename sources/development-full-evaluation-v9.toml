@@ -1,0 +1,90 @@
+config_sha256 = "700712add365f49eff4c1b07918fcecb686372398ffd55fcd5ff4604bc33e6ae"
+confirmed_by_human = 0
+created_at_utc = "2026-11-19T08:26:37.355"
+date_parser = "DateReader, date-rules-english-v1, sha256 94e9963562851ccc80f4ea8f4caf15d9b44ace21c57073d1a8d03634114a5e1f"
+interpretation = "Development material only. Links are deterministic proposals, not human-confirmed; agreement is conditional on linking and is not article-level recall. Against development-full-evaluation-v8 only the region table differs (link-proposals-v10); claims without a regional name must link and compare identically."
+model_calls = 0
+version = "development-full-evaluation-v9"
+
+[[artifacts]]
+bytes = 96007
+path = "experiments/development-full-v2/evaluation/20261119T082631/claims.csv"
+sha256 = "803c0250d539799665f9d41fbb0f3af247d43fa51317245e8216c621800cf5a2"
+[[artifacts]]
+bytes = 13048
+path = "experiments/development-full-v2/evaluation/20261119T082631/field-outcomes.csv"
+sha256 = "e547fca5742cc4afa5de3feb339c9c4cc9b5bcc61555162a6548835882ada739"
+[[artifacts]]
+bytes = 8807
+path = "experiments/development-full-v2/evaluation/20261119T082631/link-resolution-by-magnitude.csv"
+sha256 = "aeccfc46a80465fb8c6c93a8ea14e38f6bd632c187c7d25f991909fdbfb32966"
+[[artifacts]]
+bytes = 35
+path = "experiments/development-full-v2/evaluation/20261119T082631/repeatability.csv"
+sha256 = "f6a7d1bd60a7160426031fc954207de46e314a9145e92c4717e38ce054b95ec0"
+[[artifacts]]
+bytes = 10378
+path = "experiments/development-full-v2/evaluation/20261119T082631/configuration/DateReader.jl"
+sha256 = "7e7cf57913272ee046d7f223891e2cc6d081feb35ffbf9763416770f9ae4dcd0"
+[[artifacts]]
+bytes = 7815
+path = "experiments/development-full-v2/evaluation/20261119T082631/configuration/LinkRanking.jl"
+sha256 = "ba78bc6732414eccedc764294e83661e6bbf2037600ff5a58000924e053fa83f"
+[[artifacts]]
+bytes = 1229
+path = "experiments/development-full-v2/evaluation/20261119T082631/configuration/NoaaText.jl"
+sha256 = "ea2e14babd6ae4b233d4fbad6032f415705b1c74880d921f178a5cac5a2313fb"
+[[artifacts]]
+bytes = 3087
+path = "experiments/development-full-v2/evaluation/20261119T082631/configuration/ReferenceComparison.jl"
+sha256 = "80e6f315b391986148540d4868aba454321b11afe3a926afa6fab519977f1446"
+[[artifacts]]
+bytes = 20219
+path = "experiments/development-full-v2/evaluation/20261119T082631/configuration/ReferenceMatchingV3.jl"
+sha256 = "ce3bcb5c902aee6950220026cf9de2d4d4f18d6b7ca1cfb8862e387c4b3db605"
+[[artifacts]]
+bytes = 2512
+path = "experiments/development-full-v2/evaluation/20261119T082631/configuration/california-v1.toml"
+sha256 = "05c3a58e5f95ca2b0fb4576086440dc6e1c43c5634af3c13bbb01b51a07b0443"
+[[artifacts]]
+bytes = 2339
+path = "experiments/development-full-v2/evaluation/20261119T082631/configuration/development-full-evaluation-v9.toml"
+sha256 = "700712add365f49eff4c1b07918fcecb686372398ffd55fcd5ff4604bc33e6ae"
+[[artifacts]]
+bytes = 2421
+path = "experiments/development-full-v2/evaluation/20261119T082631/configuration/english-v1.toml"
+sha256 = "94e9963562851ccc80f4ea8f4caf15d9b44ace21c57073d1a8d03634114a5e1f"
+[[artifacts]]
+bytes = 7873
+path = "experiments/development-full-v2/evaluation/20261119T082631/configuration/link-proposals-v10.toml"
+sha256 = "2364feddf852c7f2779aa03daaa7b81b266622527c67ae527bb7fabfbc3a22ad"
+[[artifacts]]
+bytes = 7198
+path = "experiments/development-full-v2/evaluation/20261119T082631/configuration/link-ranking-v5.toml"
+sha256 = "c2e40518745959587f250f0a0d4ce0c1a143f2da9923532dc57130522c02f39f"
+[[artifacts]]
+bytes = 18284
+path = "experiments/development-full-v2/evaluation/20261119T082631/configuration/report_development_full.jl"
+sha256 = "77c22c00fe00227e548e488c51dca1b3d5b45c4892ee0b383d3665f41e8d5db9"
+
+[overview.gemma]
+claims = 129
+claims_aggregate_comparable = 46
+claims_single_row_comparable = 26
+claims_uniquely_linked = 37
+documents = 568
+documents_with_claims = 44
+repeat_documents = 0
+repeat_identical = 0
+run_status = "completed"
+
+[overview.qwen]
+claims = 105
+claims_aggregate_comparable = 38
+claims_single_row_comparable = 24
+claims_uniquely_linked = 32
+documents = 568
+documents_with_claims = 37
+repeat_documents = 0
+repeat_identical = 0
+run_status = "completed"

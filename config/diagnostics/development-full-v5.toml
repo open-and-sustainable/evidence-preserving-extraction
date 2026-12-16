@@ -1,0 +1,37 @@
+version = "development-full-v5"
+status = "prepared_not_run"
+baseline_manifest = "sources/extraction-v2-frozen.toml"
+variant_manifest = "sources/units-clarification-v5-extraction-v2.toml"
+variant_configuration = "config/prompt-variants/units-clarification-v5-extraction-v2.toml"
+compared_run_configuration = "config/diagnostics/development-full-v2.toml"
+selection_configuration = "config/diagnostics/development-full-v1.toml"
+selection_manifest = "sources/development-full-v1-cohort.toml"
+cohort_directory = "experiments/development-full-v1/cohort"
+token_manifest = "sources/development-full-v5-tokens.toml"
+token_directory = "experiments/development-full-v5/tokens"
+output_directory = "experiments/development-full-v5/runs"
+native_base_url = "http://127.0.0.1:11434"
+required_gpu_count = 2
+telemetry_interval_seconds = 5
+token_count_tolerance = 0
+automatic_retries = 0
+
+scope = "The same 568 development news documents, in the same order, as development-full-v1 to v4, run with the frozen extraction-v2 protocol plus the damage-field clarification v4 and the evidence clarification (units-clarification-v5-extraction-v2) on the same Gemma and Qwen aliases. Only the Extraction protocol message differs from development-full-v2; token bounds are still fixed from development-full-v2 counts."
+length_policy = "The cohort is not re-filtered. Token counts are fixed before inference without a tokenizer library: each request's input is bounded by the native prompt-token count that development-full-v2 recorded for the same document and model plus the UTF-8 byte length of the added clarification (a token covers at least one byte), and every bound must fit the planned context with the output reserve. The added protocol text is the same for every document, so the runner requires one constant difference between this run's and development-full-v2's native prompt-token counts per model (token_count_tolerance 0)."
+order_policy = "Documents run in the development-full-v1 salted-hash order, so a run stopped part-way still leaves an unbiased subset."
+stop_policy = "Stop on transport/API failure, GPU loss, incomplete response, unexpected thinking, context or placement mismatch, or token-count inconsistency. No silent retry. --resume continues the same run directory explicitly, skipping documents with a saved non-failure diagnostic."
+comparison_policy = "Compare with development-full-v4 per model on the same documents: evidence failures by field (quotes that are not exact substrings, places absent from their quote), aid, loans and similar amounts in damage_direct, computed counts, records and claims per document, then the v4 and v3 checks (closures, amount units, combined amounts, relief money, zeros). Then compare with NOAA through development-full-evaluation-v13 (same linking as v12), with claims whose numeric quote fails the evidence checks (evidence-checks-v1) reported apart. No reference value enters extraction input."
+
+[models.gemma]
+alias = "weather-extraction-gemma4-31b-q8-48k-gpu-v2:latest"
+digest = "35103440600c25e4c5c878d412ce41080a6b770d0e467c9d41cc23efe5216720"
+compared_manifest = "sources/gemma-development-full-v2.toml"
+token_field = "gemma_input_tokens_bound"
+manifest_path = "sources/gemma-development-full-v5.toml"
+
+[models.qwen]
+alias = "weather-extraction-qwen3.8-27b-q8-48k-gpu-v1:latest"
+digest = "5d8657a1f48fa1104d23aa586f4f760cd57cd1cbbc809b99153ef7f9c2821073"
+compared_manifest = "sources/qwen-development-full-v2.toml"
+token_field = "qwen_input_tokens_bound"
+manifest_path = "sources/qwen-development-full-v5.toml"

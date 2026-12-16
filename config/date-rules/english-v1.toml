@@ -1,0 +1,93 @@
+version = "date-rules-english-v1"
+language = "en"
+purpose = "Word lists for src/DateReader.jl (date_rules v5). The reader's rules are language-neutral; the words and the word order assumed by the patterns (month day year, number unit ago) are English. Another language needs its own table and a check of those patterns."
+
+# Month names and the abbreviations used in news text (AP style: Jan., Feb., Aug., Sept., Oct., Nov., Dec.).
+[months]
+january = 1
+jan = 1
+february = 2
+feb = 2
+march = 3
+mar = 3
+april = 4
+apr = 4
+may = 5
+june = 6
+jun = 6
+july = 7
+jul = 7
+august = 8
+aug = 8
+september = 9
+sep = 9
+sept = 9
+october = 10
+oct = 10
+november = 11
+nov = 11
+december = 12
+dec = 12
+
+# ISO day numbers: Monday 1 ... Sunday 7.
+[weekdays]
+monday = 1
+tuesday = 2
+tues = 2
+wednesday = 3
+thursday = 4
+thurs = 4
+friday = 5
+saturday = 6
+sunday = 7
+
+[numbers]
+a = 1
+an = 1
+one = 1
+two = 2
+three = 3
+four = 4
+five = 5
+six = 6
+seven = 7
+eight = 8
+nine = 9
+ten = 10
+eleven = 11
+twelve = 12
+
+[units]
+day = "day"
+days = "day"
+week = "week"
+weeks = "week"
+month = "month"
+months = "month"
+year = "year"
+years = "year"
+
+# Days relative to publication.
+[day_offsets]
+today = 0
+tonight = 0
+yesterday = -1
+
+[markers]
+current = ["this"]
+previous = ["last"]
+span = ["past"]
+ago = ["ago"]
+# Words that place the date relative to another date or event ("a week later", "the next day",
+# "three weeks after"): such a date is not anchored on publication and stays unresolved.
+relative_always = ["next", "following"]
+relative_with_unit = ["later", "after", "before", "prior", "earlier"]
+# "earlier this year", "later this month": the relative word only qualifies a current or previous period.
+period_qualifiers = ["earlier", "later", "early", "late"]
+# "last night" means the day before publication; "this morning" means the publication day.
+night = ["night"]
+day_parts = ["morning", "afternoon", "evening", "night"]
+
+# A phrase made only of these words and clock times states no date (rule: same window as an unstated date).
+time_of_day = ["morning", "afternoon", "midafternoon", "evening", "night", "overnight", "tonight", "noon", "midday", "midnight", "dawn", "daybreak", "dusk", "nightfall", "sunrise", "sunset", "am", "pm", "oclock"]
+fillers = ["early", "late", "mid", "about", "around", "approximately", "nearly", "almost", "just", "shortly", "after", "before", "by", "at", "on", "in", "of", "the", "until", "till", "and", "to", "from", "since"]

@@ -1,0 +1,677 @@
+config_sha256 = "9eb4afd8cc9239ebee4f497af2dd2e4e81101d1d95c27edb161e5a084e5c1ab6"
+cut_off_again = 2
+documents = 11
+errors = []
+finished_at_utc = "2026-11-24T17:17:42.966"
+last_session_started_at_utc = "2026-11-24T14:06:38.939"
+output_policy_sha256 = "2eb3cb88b21dff2d8759ce4139db2f3339a90f6c3c0eb868248461e911c667e0"
+request_timeout_seconds = 2700
+reserved_input_files_opened = 0
+resumed = false
+run_directory = "experiments/output-cap-check-v1/runs/qwen/20261124T140638"
+runner_sha256 = "4e9257ac67d32e3c8b2a404f64e3cb3b52972a72f7c5bb3973d28bcaffce5373"
+status = "completed"
+token_manifest_sha256 = "62d263355b4869d64398e05288e007a3ffdf2889fd11831b0b50ccd4450b5f88"
+variant_manifest_sha256 = "16c84f2a0ee9ea05605f80496ef6055882e60fc9d89819ce57ec5f262e144f7d"
+version = "qwen-output-cap-check-v1"
+
+[[artifacts]]
+bytes = 422380
+path = "experiments/output-cap-check-v1/runs/qwen/20261124T140638/gpu-telemetry.jsonl"
+sha256 = "c984ea1017a81b29fd253cdf3273c7a104995e030e0a5c98e4fdce5ca58e49ae"
+[[artifacts]]
+bytes = 3194
+path = "experiments/output-cap-check-v1/runs/qwen/20261124T140638/installed-models-20261124T140638-response.json"
+sha256 = "7c9e36120cc3be5756b047fb7fa1a318edf12bae0807cdd8e9315855fae7c43c"
+[[artifacts]]
+bytes = 435
+path = "experiments/output-cap-check-v1/runs/qwen/20261124T140638/kernel-gpu.log"
+sha256 = "2fccb00c4730c9257ec769021d1176166f75a3f26f1f2219fc9d2d562f97b709"
+[[artifacts]]
+bytes = 726437
+path = "experiments/output-cap-check-v1/runs/qwen/20261124T140638/ollama-runtime.log"
+sha256 = "1216cb89cb945a99a2af58c0921d4fbc07d08ff2f29e9da2f722e732c6d61fe3"
+[[artifacts]]
+bytes = 21
+path = "experiments/output-cap-check-v1/runs/qwen/20261124T140638/server-version-20261124T140638-response.json"
+sha256 = "63f2fd8d6986831e7655600d9ba0dcba9b39582159cac5a84c6f5ba71c706fea"
+[[artifacts]]
+bytes = 91
+path = "experiments/output-cap-check-v1/runs/qwen/20261124T140638/unload-20261124T140638-request.json"
+sha256 = "576195e1dc5c633c2e06a0b3957e18840fad73658acc82344a3e7d91e6bd9d7c"
+[[artifacts]]
+bytes = 157
+path = "experiments/output-cap-check-v1/runs/qwen/20261124T140638/unload-20261124T140638-response.json"
+sha256 = "c8707b9cefdd968bf93c864b304ecba56641fff5ca6dd05f7b6fbddb5a6f81f2"
+[[artifacts]]
+bytes = 1501
+path = "experiments/output-cap-check-v1/runs/qwen/20261124T140638/configuration/20261124T140638/config/output-policy-v1.toml"
+sha256 = "2eb3cb88b21dff2d8759ce4139db2f3339a90f6c3c0eb868248461e911c667e0"
+[[artifacts]]
+bytes = 4310
+path = "experiments/output-cap-check-v1/runs/qwen/20261124T140638/configuration/20261124T140638/config/diagnostics/output-cap-check-v1.toml"
+sha256 = "9eb4afd8cc9239ebee4f497af2dd2e4e81101d1d95c27edb161e5a084e5c1ab6"
+[[artifacts]]
+bytes = 7363
+path = "experiments/output-cap-check-v1/runs/qwen/20261124T140638/configuration/20261124T140638/config/prompt-variants/units-clarification-v5-extraction-v2.toml"
+sha256 = "899ddcaa4fbb564824ca94964c8c08e7d9af483200d7373edfc45d8fcdaf448e"
+[[artifacts]]
+bytes = 11910
+path = "experiments/output-cap-check-v1/runs/qwen/20261124T140638/configuration/20261124T140638/scripts/run_output_cap_check_v1.jl"
+sha256 = "4e9257ac67d32e3c8b2a404f64e3cb3b52972a72f7c5bb3973d28bcaffce5373"
+[[artifacts]]
+bytes = 3761
+path = "experiments/output-cap-check-v1/runs/qwen/20261124T140638/configuration/20261124T140638/sources/extraction-v2-frozen.toml"
+sha256 = "dd4819f0cb4a8d0718283ddbaa513e569cb45b035f4e64f595840634e00ed79d"
+[[artifacts]]
+bytes = 2170
+path = "experiments/output-cap-check-v1/runs/qwen/20261124T140638/configuration/20261124T140638/sources/output-cap-check-v1-tokens.toml"
+sha256 = "62d263355b4869d64398e05288e007a3ffdf2889fd11831b0b50ccd4450b5f88"
+[[artifacts]]
+bytes = 1117
+path = "experiments/output-cap-check-v1/runs/qwen/20261124T140638/configuration/20261124T140638/sources/units-clarification-v5-extraction-v2.toml"
+sha256 = "16c84f2a0ee9ea05605f80496ef6055882e60fc9d89819ce57ec5f262e144f7d"
+[[artifacts]]
+bytes = 2571
+path = "experiments/output-cap-check-v1/runs/qwen/20261124T140638/configuration/20261124T140638/src/ExtractionContractV2.jl"
+sha256 = "9c7b126701435938ee4c6f0841a99d44742be05e276db0f04aa38469b0dba0d9"
+[[artifacts]]
+bytes = 2965
+path = "experiments/output-cap-check-v1/runs/qwen/20261124T140638/configuration/20261124T140638/src/LocalModelDiagnostics.jl"
+sha256 = "6cc56eab8f4b37eafd864a3ca50b24cadd4ddaf05b6d3c2b3d19a5b65e66ee0e"
+[[artifacts]]
+bytes = 1824
+path = "experiments/output-cap-check-v1/runs/qwen/20261124T140638/configuration/20261124T140638/src/OutputPolicy.jl"
+sha256 = "cda73070d0ca93b8fc048e6445b0f1b555fffc34d8f8c025591a76b487fdcb41"
+[[artifacts]]
+bytes = 2051
+path = "experiments/output-cap-check-v1/runs/qwen/20261124T140638/configuration/20261124T140638/src/PromptExperiment.jl"
+sha256 = "ffc39da3867a7b98611aaf34780e34494caa459ddf37afd4160363da2f9e02f0"
+[[artifacts]]
+bytes = 1847
+path = "experiments/output-cap-check-v1/runs/qwen/20261124T140638/documents/03863d87ff598ebaa8714f344042c4eb66999aaa57d9627968495de5abc1881d/diagnostic.json"
+sha256 = "cffb7dc72d51071b1f651e4307aae9354513b3ea45a93b7f8e480ccb4d4d89ab"
+[[artifacts]]
+bytes = 44378
+path = "experiments/output-cap-check-v1/runs/qwen/20261124T140638/documents/03863d87ff598ebaa8714f344042c4eb66999aaa57d9627968495de5abc1881d/provider-request.json"
+sha256 = "6945c772d15a1a82ae3d9e3502c8a35bb3a2183787cd1eb5d79e8a77ba439416"
+[[artifacts]]
+bytes = 32131
+path = "experiments/output-cap-check-v1/runs/qwen/20261124T140638/documents/03863d87ff598ebaa8714f344042c4eb66999aaa57d9627968495de5abc1881d/provider-response.json"
+sha256 = "cfcdc9642f0e60a38c5159461b95088221cce9e666e5628f250e068d78f26928"
+[[artifacts]]
+bytes = 44378
+path = "experiments/output-cap-check-v1/runs/qwen/20261124T140638/documents/03863d87ff598ebaa8714f344042c4eb66999aaa57d9627968495de5abc1881d/request.json"
+sha256 = "69851c4f846fa3be3133c0f3bbac9d860c1aaccbebaf826ec23a3865c3c3b0bc"
+[[artifacts]]
+bytes = 489
+path = "experiments/output-cap-check-v1/runs/qwen/20261124T140638/documents/03863d87ff598ebaa8714f344042c4eb66999aaa57d9627968495de5abc1881d/running-response.json"
+sha256 = "65fe887c5645935257bd7f7415b6b45c5ddfbda7c10fcde63126ab49ed5a0198"
+[[artifacts]]
+bytes = 1488
+path = "experiments/output-cap-check-v1/runs/qwen/20261124T140638/documents/12fc822dcfda0398766f9de6a1dbc132f8f2dad2491a043b91fcf83e268429d3/diagnostic.json"
+sha256 = "3e8b0498fd083b1e9ad1016ffce25641b380ae5c3f5b0cea6ddfd619ef112777"
+[[artifacts]]
+bytes = 42707
+path = "experiments/output-cap-check-v1/runs/qwen/20261124T140638/documents/12fc822dcfda0398766f9de6a1dbc132f8f2dad2491a043b91fcf83e268429d3/provider-request.json"
+sha256 = "0e9bf9cc838eda4e2d35513415e6a4b1d6759beef96c41db4af9bab89e039892"
+[[artifacts]]
+bytes = 31237
+path = "experiments/output-cap-check-v1/runs/qwen/20261124T140638/documents/12fc822dcfda0398766f9de6a1dbc132f8f2dad2491a043b91fcf83e268429d3/provider-response.json"
+sha256 = "f8e0f8c922ca6ba6950de72c3bbc2961a77225ac44989f065079947ce56e2eb0"
+[[artifacts]]
+bytes = 42707
+path = "experiments/output-cap-check-v1/runs/qwen/20261124T140638/documents/12fc822dcfda0398766f9de6a1dbc132f8f2dad2491a043b91fcf83e268429d3/request.json"
+sha256 = "4d26e23fc45540c59266c76232c68adfb4ea2c33cac8a3d347ec761529b7060f"
+[[artifacts]]
+bytes = 489
+path = "experiments/output-cap-check-v1/runs/qwen/20261124T140638/documents/12fc822dcfda0398766f9de6a1dbc132f8f2dad2491a043b91fcf83e268429d3/running-response.json"
+sha256 = "855794f05946a629b30a4cb32fe6ae4c25641dc71ffaa307443ad6da02b56e68"
+[[artifacts]]
+bytes = 1734
+path = "experiments/output-cap-check-v1/runs/qwen/20261124T140638/documents/28ed4c5d6c1d641b61cfcf1b0b4792982895fe8450138363b95895fe1ae6b2f2/diagnostic.json"
+sha256 = "eb4e043d1a3ada36ee2f79f6fbfa0b2ddc35fdf9ecfd6d8f96e2e3a9ae2e3fe3"
+[[artifacts]]
+bytes = 49085
+path = "experiments/output-cap-check-v1/runs/qwen/20261124T140638/documents/28ed4c5d6c1d641b61cfcf1b0b4792982895fe8450138363b95895fe1ae6b2f2/provider-request.json"
+sha256 = "d284b8d564696eeda262d47044a15499ddd83bcd1260e03e45008764cab45262"
+[[artifacts]]
+bytes = 39819
+path = "experiments/output-cap-check-v1/runs/qwen/20261124T140638/documents/28ed4c5d6c1d641b61cfcf1b0b4792982895fe8450138363b95895fe1ae6b2f2/provider-response.json"
+sha256 = "12c4396eb833f803b54dcfd6130f98da452dcd524e85aa3a04e706028cae5d54"
+[[artifacts]]
+bytes = 49085
+path = "experiments/output-cap-check-v1/runs/qwen/20261124T140638/documents/28ed4c5d6c1d641b61cfcf1b0b4792982895fe8450138363b95895fe1ae6b2f2/request.json"
+sha256 = "0cdf19eb1dac199934e9299a7e2e1aa25dc24117f52d4d3c264b558295c480e9"
+[[artifacts]]
+bytes = 489
+path = "experiments/output-cap-check-v1/runs/qwen/20261124T140638/documents/28ed4c5d6c1d641b61cfcf1b0b4792982895fe8450138363b95895fe1ae6b2f2/running-response.json"
+sha256 = "3428a7ab70fc83913e709b39e5a1a2fd69f5b49510ebae1e796f4b66f5b9fc66"
+[[artifacts]]
+bytes = 1425
+path = "experiments/output-cap-check-v1/runs/qwen/20261124T140638/documents/31c15b807f55c1ae33eeffeb8a5126083552cb0bd8dc049859172974510797cb/diagnostic.json"
+sha256 = "a8a7e6789b0191acc78d049897a0cf1a12679d7f8609be361967a41084fec431"
+[[artifacts]]
+bytes = 41793
+path = "experiments/output-cap-check-v1/runs/qwen/20261124T140638/documents/31c15b807f55c1ae33eeffeb8a5126083552cb0bd8dc049859172974510797cb/provider-request.json"
+sha256 = "7d3d3eda3f24bf667737bb084da250ab19d19692639e54e650a664110db5cd79"
+[[artifacts]]
+bytes = 38783
+path = "experiments/output-cap-check-v1/runs/qwen/20261124T140638/documents/31c15b807f55c1ae33eeffeb8a5126083552cb0bd8dc049859172974510797cb/provider-response.json"
+sha256 = "80d713eac68fc9858e8a8c996f810cada3efb132ec0272dafeb911edef205238"
+[[artifacts]]
+bytes = 41793
+path = "experiments/output-cap-check-v1/runs/qwen/20261124T140638/documents/31c15b807f55c1ae33eeffeb8a5126083552cb0bd8dc049859172974510797cb/request.json"
+sha256 = "163553f7a58d9c6bd6afa470fc7d50cf297a64110bcaf8e4f59006dc9c333a79"
+[[artifacts]]
+bytes = 489
+path = "experiments/output-cap-check-v1/runs/qwen/20261124T140638/documents/31c15b807f55c1ae33eeffeb8a5126083552cb0bd8dc049859172974510797cb/running-response.json"
+sha256 = "d7d16825ea6941956bd87c478720316d74adc87613705d53c71628101dd8e2ca"
+[[artifacts]]
+bytes = 1581
+path = "experiments/output-cap-check-v1/runs/qwen/20261124T140638/documents/500ff773fb5380ddb60427240dc7a84243575c39040f89e839ebe503dfccdd0e/diagnostic.json"
+sha256 = "3a5a461e3594d8043e355c7fba278cbaff82e1b1f50907953ae74bb94c99b866"
+[[artifacts]]
+bytes = 44790
+path = "experiments/output-cap-check-v1/runs/qwen/20261124T140638/documents/500ff773fb5380ddb60427240dc7a84243575c39040f89e839ebe503dfccdd0e/provider-request.json"
+sha256 = "87603a862e405c9f14ca2b7679bc72e5f182e7b43d00b495620db0bb0948ea66"
+[[artifacts]]
+bytes = 58016
+path = "experiments/output-cap-check-v1/runs/qwen/20261124T140638/documents/500ff773fb5380ddb60427240dc7a84243575c39040f89e839ebe503dfccdd0e/provider-response.json"
+sha256 = "310925fcadcd09742dff0b152c0db06f0b5fbe5482834cf58534d8b67f781bd1"
+[[artifacts]]
+bytes = 44790
+path = "experiments/output-cap-check-v1/runs/qwen/20261124T140638/documents/500ff773fb5380ddb60427240dc7a84243575c39040f89e839ebe503dfccdd0e/request.json"
+sha256 = "089ad0545ca17f5318ce2bff6865a98f7d035d49f06a7f0445c9e4dbf95b1842"
+[[artifacts]]
+bytes = 489
+path = "experiments/output-cap-check-v1/runs/qwen/20261124T140638/documents/500ff773fb5380ddb60427240dc7a84243575c39040f89e839ebe503dfccdd0e/running-response.json"
+sha256 = "0022f883f27b48fb9033b0f62928493880721e59d854a6827b20b52e0d760635"
+[[artifacts]]
+bytes = 964
+path = "experiments/output-cap-check-v1/runs/qwen/20261124T140638/documents/663190f66d05cb924a27bfb3273e542c7fc4a3c90f46f40fd048cd4c3296e79c/diagnostic.json"
+sha256 = "329ef88545be534182fe0b07c3777cd52eb406c57c1c66f71f69dc37601b749d"
+[[artifacts]]
+bytes = 46351
+path = "experiments/output-cap-check-v1/runs/qwen/20261124T140638/documents/663190f66d05cb924a27bfb3273e542c7fc4a3c90f46f40fd048cd4c3296e79c/provider-request.json"
+sha256 = "f49416c286cfed1b0afaff9a5d9a07f09d817cf2fce80fd15cde26c734daaf96"
+[[artifacts]]
+bytes = 58820
+path = "experiments/output-cap-check-v1/runs/qwen/20261124T140638/documents/663190f66d05cb924a27bfb3273e542c7fc4a3c90f46f40fd048cd4c3296e79c/provider-response.json"
+sha256 = "4fcfa99eab0668194f494bab2fdec4981fd73b4afeeaa8cd9430408fd7471498"
+[[artifacts]]
+bytes = 46351
+path = "experiments/output-cap-check-v1/runs/qwen/20261124T140638/documents/663190f66d05cb924a27bfb3273e542c7fc4a3c90f46f40fd048cd4c3296e79c/request.json"
+sha256 = "f0b8405d6697ec0ee55ed7afd4c8417666ea82068ebf47140fa828e3490a5b34"
+[[artifacts]]
+bytes = 489
+path = "experiments/output-cap-check-v1/runs/qwen/20261124T140638/documents/663190f66d05cb924a27bfb3273e542c7fc4a3c90f46f40fd048cd4c3296e79c/running-response.json"
+sha256 = "79a88079756c9128a11a8ef8d01f5a8c345809005792ba049ef484db2a4adb65"
+[[artifacts]]
+bytes = 1206
+path = "experiments/output-cap-check-v1/runs/qwen/20261124T140638/documents/6c0213dba36d645afbb325751850c927a124e58b91e4fc18eb782dbc27b7a15c/diagnostic.json"
+sha256 = "3e3479d5a8197cbc94a36c25cdff87e8d9b11a05d085012f8458cf85a4e31d4e"
+[[artifacts]]
+bytes = 44667
+path = "experiments/output-cap-check-v1/runs/qwen/20261124T140638/documents/6c0213dba36d645afbb325751850c927a124e58b91e4fc18eb782dbc27b7a15c/provider-request.json"
+sha256 = "a816e448e8a80f46713373217bfae16ceb471cc8bb6fed29b4a93209a820c070"
+[[artifacts]]
+bytes = 14617
+path = "experiments/output-cap-check-v1/runs/qwen/20261124T140638/documents/6c0213dba36d645afbb325751850c927a124e58b91e4fc18eb782dbc27b7a15c/provider-response.json"
+sha256 = "a82d249d8dc293598b46ecbe715089ddb114ed4489618febd97cf29f6daeb76a"
+[[artifacts]]
+bytes = 44667
+path = "experiments/output-cap-check-v1/runs/qwen/20261124T140638/documents/6c0213dba36d645afbb325751850c927a124e58b91e4fc18eb782dbc27b7a15c/request.json"
+sha256 = "3852d20017257c6afc9af56a355cfd00a6f204c94ff529129b3777bef64fb943"
+[[artifacts]]
+bytes = 489
+path = "experiments/output-cap-check-v1/runs/qwen/20261124T140638/documents/6c0213dba36d645afbb325751850c927a124e58b91e4fc18eb782dbc27b7a15c/running-response.json"
+sha256 = "da0f9eaa1353eded16afa3e62cccb10b4170750dc6afe83c53fb24a0f64bbbe0"
+[[artifacts]]
+bytes = 1561
+path = "experiments/output-cap-check-v1/runs/qwen/20261124T140638/documents/7d3efb8885ed24fd7fd5bf52f5840978584510e50fb25c939d5155afb2a1e1e2/diagnostic.json"
+sha256 = "500760a75e55a0295b023cc4db0cf025b6de18cce5915551786adc308c4abe2c"
+[[artifacts]]
+bytes = 40420
+path = "experiments/output-cap-check-v1/runs/qwen/20261124T140638/documents/7d3efb8885ed24fd7fd5bf52f5840978584510e50fb25c939d5155afb2a1e1e2/provider-request.json"
+sha256 = "c6e4715dc3644a66c398261ed15375d3b59c2b51d9972572eec9fb0de6fa2898"
+[[artifacts]]
+bytes = 38792
+path = "experiments/output-cap-check-v1/runs/qwen/20261124T140638/documents/7d3efb8885ed24fd7fd5bf52f5840978584510e50fb25c939d5155afb2a1e1e2/provider-response.json"
+sha256 = "3a386159bcbc984acdf7263e8869febe8214645792b40887e2ff47c69fa7d627"
+[[artifacts]]
+bytes = 40420
+path = "experiments/output-cap-check-v1/runs/qwen/20261124T140638/documents/7d3efb8885ed24fd7fd5bf52f5840978584510e50fb25c939d5155afb2a1e1e2/request.json"
+sha256 = "d3ac116c272a3ccc50e3c354c704ac1d10227abf41f9378a427a8d4cf210ac19"
+[[artifacts]]
+bytes = 489
+path = "experiments/output-cap-check-v1/runs/qwen/20261124T140638/documents/7d3efb8885ed24fd7fd5bf52f5840978584510e50fb25c939d5155afb2a1e1e2/running-response.json"
+sha256 = "884197a44ad50e8add0717bc7fbe81fc4e986090298f39f1094db984afa7e9c1"
+[[artifacts]]
+bytes = 2578
+path = "experiments/output-cap-check-v1/runs/qwen/20261124T140638/documents/bc67f05ff356bc1740044de8a306313f0d6cf0f89c17e7a6a3a069a93cbc36a5/diagnostic.json"
+sha256 = "966c8ff2ed376443c66eaaee3fa3cd782cf05d9fbbd0a0aaf0906ecff6a22b2e"
+[[artifacts]]
+bytes = 45735
+path = "experiments/output-cap-check-v1/runs/qwen/20261124T140638/documents/bc67f05ff356bc1740044de8a306313f0d6cf0f89c17e7a6a3a069a93cbc36a5/provider-request.json"
+sha256 = "d68c9ad48136f89050d479daafc78d6e8eece6f8f6d38f4766a2720ac1a1547c"
+[[artifacts]]
+bytes = 29249
+path = "experiments/output-cap-check-v1/runs/qwen/20261124T140638/documents/bc67f05ff356bc1740044de8a306313f0d6cf0f89c17e7a6a3a069a93cbc36a5/provider-response.json"
+sha256 = "04f7d28c41823defef5a9d4340479d469ed0885ea33a7b9e5a227a1fc77586ec"
+[[artifacts]]
+bytes = 45735
+path = "experiments/output-cap-check-v1/runs/qwen/20261124T140638/documents/bc67f05ff356bc1740044de8a306313f0d6cf0f89c17e7a6a3a069a93cbc36a5/request.json"
+sha256 = "97a9ff4d1ef5493bd1cdcf87486cb42b472a60fd48ef0394879cbf5af95646da"
+[[artifacts]]
+bytes = 489
+path = "experiments/output-cap-check-v1/runs/qwen/20261124T140638/documents/bc67f05ff356bc1740044de8a306313f0d6cf0f89c17e7a6a3a069a93cbc36a5/running-response.json"
+sha256 = "9846f049570a00ca8d4538519315aee145b33aa7fcdbd2fd4dd95938ed54a275"
+[[artifacts]]
+bytes = 2062
+path = "experiments/output-cap-check-v1/runs/qwen/20261124T140638/documents/bcd46f344614832e0fea28aff5656e23adfef3ef2e11100f4ccf2b08d545b96d/diagnostic.json"
+sha256 = "60253a4fcadbac0839fa5822f9f0877c6758da2225fb48f071d0ad5981555d46"
+[[artifacts]]
+bytes = 43929
+path = "experiments/output-cap-check-v1/runs/qwen/20261124T140638/documents/bcd46f344614832e0fea28aff5656e23adfef3ef2e11100f4ccf2b08d545b96d/provider-request.json"
+sha256 = "05c51ae747a2ceae9a0fa179c70f4555b253482928df20b8edc58dc6e73a46c8"
+[[artifacts]]
+bytes = 36814
+path = "experiments/output-cap-check-v1/runs/qwen/20261124T140638/documents/bcd46f344614832e0fea28aff5656e23adfef3ef2e11100f4ccf2b08d545b96d/provider-response.json"
+sha256 = "249993ad23e483d3bc07d18cdc76ad8732dd4c78cf6dee745a59652ace09f9ab"
+[[artifacts]]
+bytes = 43929
+path = "experiments/output-cap-check-v1/runs/qwen/20261124T140638/documents/bcd46f344614832e0fea28aff5656e23adfef3ef2e11100f4ccf2b08d545b96d/request.json"
+sha256 = "e2a25c8859ad4f62d3ba926d477a4f97c177d15e9eccf5c2b79a6415e79b32a3"
+[[artifacts]]
+bytes = 488
+path = "experiments/output-cap-check-v1/runs/qwen/20261124T140638/documents/bcd46f344614832e0fea28aff5656e23adfef3ef2e11100f4ccf2b08d545b96d/running-response.json"
+sha256 = "9ba885440835ca831d0a8cfb0dd2e010c2b8ff8887c547648920579cfeda0573"
+[[artifacts]]
+bytes = 964
+path = "experiments/output-cap-check-v1/runs/qwen/20261124T140638/documents/ff9ea4e884ab96214a7df48264cd1d573c96c01ee16f6df416dc8de202543fc1/diagnostic.json"
+sha256 = "9864fff338ee547e9e5b62f5e821183e7c348f7fc7c2f1acf338322e652c168e"
+[[artifacts]]
+bytes = 43462
+path = "experiments/output-cap-check-v1/runs/qwen/20261124T140638/documents/ff9ea4e884ab96214a7df48264cd1d573c96c01ee16f6df416dc8de202543fc1/provider-request.json"
+sha256 = "d7bc2016649399654b7df8fb2b31b419f8d7ac678079aeb7f88dfd3c573dbd6d"
+[[artifacts]]
+bytes = 67501
+path = "experiments/output-cap-check-v1/runs/qwen/20261124T140638/documents/ff9ea4e884ab96214a7df48264cd1d573c96c01ee16f6df416dc8de202543fc1/provider-response.json"
+sha256 = "de974b5717dccbf06fe4f26dfa4685c0adeb16aa758ffb04b52a550f9c0e232e"
+[[artifacts]]
+bytes = 43462
+path = "experiments/output-cap-check-v1/runs/qwen/20261124T140638/documents/ff9ea4e884ab96214a7df48264cd1d573c96c01ee16f6df416dc8de202543fc1/request.json"
+sha256 = "b0190b76967ca348b3c617a2ff11ce66aae6554116004e09974d7ecfffcc0747"
+[[artifacts]]
+bytes = 489
+path = "experiments/output-cap-check-v1/runs/qwen/20261124T140638/documents/ff9ea4e884ab96214a7df48264cd1d573c96c01ee16f6df416dc8de202543fc1/running-response.json"
+sha256 = "6b1fc76711288bd9ad660326fc0eed92797331accde6f6f9f81e4dac17208817"
+
+[contract]
+config_sha256 = "a152d5174ddcb1409c5468789d2a0950f12956da653ccbc4153e08f77cc67e39"
+config_version = "extraction-v2-frozen"
+examples_sha256 = "8002ae0e87a6e9f6e962bb937c9f5da8ef5266bc3813b09b6e78f882ab1942af"
+julia_manifest_sha256 = "7749eb9f175d0b66515403070bdc49baa1fa1431eedba7037901eb9a9dc19ea7"
+julia_version = "1.13.3"
+language = "en"
+project_sha256 = "044cfb93df0439d641873ddebc522c89ed3b9127b18f1fd1245336e0de5bd32c"
+prompt_version = "prompt-v3-event-hazard"
+rendered_prompt_sha256 = "ab726abc406949c0388ebecaffff9b3b5633be03c84283ab6b138eeac3e7a77c"
+schema_sha256 = "1ea9eccc7d352c3a16ed368176c53a29312fbc7d6e7218e32eb68a90654bdde6"
+schema_version = "extraction-v2"
+validator_sha256 = "9d8a73515df52f04297c14e1b2d1f76693838a0ece0a0ac53875d412d54fa13c"
+
+[[document_results]]
+attempted = true
+cut_off_completion_tokens = 8192
+document_id = "bcd46f344614832e0fea28aff5656e23adfef3ef2e11100f4ccf2b08d545b96d"
+expected_native_prompt_tokens = 7403
+finish_reason = "stop"
+input_token_bound = 11016
+max_tokens = 16384
+record_count = 20
+source = "development-full-v5"
+source_order = 438
+status = "structural_or_evidence_issue"
+validation_issues = ["#/records/9/place: as_written text does not occur in its supporting quote", "#/records/10/place: as_written text does not occur in its supporting quote", "#/records/11/place: as_written text does not occur in its supporting quote", "#/records/13/place: as_written text does not occur in its supporting quote", "#/records/13/injuries/value: numeric value is not supported by a recognised literal in its quote", "#/records/16: a record needs a target claim or a relevant ambiguity", "#/records/17/place: as_written text does not occur in its supporting quote", "#/records/19: a record needs a target claim or a relevant ambiguity", "#/records/1/hazard: hazard as_written does not occur in its supporting quote", "#/records/6/hazard: hazard as_written does not occur in its supporting quote", "#/records/7/hazard: hazard as_written does not occur in its supporting quote", "#/records/13/hazard: hazard as_written does not occur in its supporting quote", "#/records/17/hazard: hazard as_written does not occur in its supporting quote"]
+wall_seconds = 918.5529909133911
+
+    [document_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    fully_gpu_loaded = true
+    model_digest_matches = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [document_results.usage]
+    completion_tokens = 8938
+    prompt_tokens = 7403
+    total_tokens = 16341
+
+        [document_results.usage.prompt_tokens_details]
+        cached_tokens = 0
+[[document_results]]
+attempted = true
+cut_off_completion_tokens = 8192
+document_id = "12fc822dcfda0398766f9de6a1dbc132f8f2dad2491a043b91fcf83e268429d3"
+expected_native_prompt_tokens = 7277
+finish_reason = "stop"
+input_token_bound = 16208
+max_tokens = 16384
+record_count = 16
+source = "development-money-v1"
+source_order = 38
+status = "structural_or_evidence_issue"
+validation_issues = ["#/records/1: a record needs a target claim or a relevant ambiguity", "#/records/2/place: as_written text does not occur in its supporting quote", "#/records/2/injuries/value: numeric value is not supported by a recognised literal in its quote", "#/records/4: a record needs a target claim or a relevant ambiguity", "#/records/7/loss_indirect/scope_as_written: as_written span is absent from its supporting quote", "#/records/11/injuries/value: numeric value is not supported by a recognised literal in its quote"]
+wall_seconds = 749.7213728427887
+
+    [document_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    fully_gpu_loaded = true
+    model_digest_matches = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [document_results.usage]
+    completion_tokens = 7432
+    prompt_tokens = 7277
+    total_tokens = 14709
+
+        [document_results.usage.prompt_tokens_details]
+        cached_tokens = 0
+[[document_results]]
+attempted = true
+cut_off_completion_tokens = 8192
+document_id = "31c15b807f55c1ae33eeffeb8a5126083552cb0bd8dc049859172974510797cb"
+expected_native_prompt_tokens = 7073
+finish_reason = "stop"
+input_token_bound = 15338
+max_tokens = 16384
+record_count = 19
+source = "development-money-v1"
+source_order = 71
+status = "structural_or_evidence_issue"
+validation_issues = ["#/records/1: a record needs a target claim or a relevant ambiguity", "#/records/4/loss_indirect/scope_as_written: as_written span is absent from its supporting quote", "#/records/8: a record needs a target claim or a relevant ambiguity", "#/records/13: a record needs a target claim or a relevant ambiguity", "#/records/14: a record needs a target claim or a relevant ambiguity", "#/records/15: a record needs a target claim or a relevant ambiguity"]
+wall_seconds = 930.0718231201172
+
+    [document_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    fully_gpu_loaded = true
+    model_digest_matches = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [document_results.usage]
+    completion_tokens = 9226
+    prompt_tokens = 7073
+    total_tokens = 16299
+
+        [document_results.usage.prompt_tokens_details]
+        cached_tokens = 0
+[[document_results]]
+attempted = true
+cut_off_completion_tokens = 8192
+document_id = "bc67f05ff356bc1740044de8a306313f0d6cf0f89c17e7a6a3a069a93cbc36a5"
+expected_native_prompt_tokens = 7921
+finish_reason = "stop"
+input_token_bound = 19220
+max_tokens = 16384
+record_count = 19
+source = "development-money-v1"
+source_order = 177
+status = "structural_or_evidence_issue"
+validation_issues = ["#/records/0/deaths: stated claim needs causal_scope, possibly unspecified", "#/records/1/deaths: stated claim needs causal_scope, possibly unspecified", "#/records/2/deaths: stated claim needs causal_scope, possibly unspecified", "#/records/2/injuries: stated claim needs causal_scope, possibly unspecified", "#/records/3/injuries: stated claim needs causal_scope, possibly unspecified", "#/records/4/damage_direct/scope_as_written: as_written span is absent from its supporting quote", "#/records/5/deaths: stated claim needs causal_scope, possibly unspecified", "#/records/6/deaths: stated claim needs causal_scope, possibly unspecified", "#/records/7/deaths: stated claim needs causal_scope, possibly unspecified", "#/records/7/deaths/value: numeric value is not supported by a recognised literal in its quote", "#/records/7/loss_indirect/scope_as_written: as_written span is absent from its supporting quote", "#/records/8/deaths: stated claim needs causal_scope, possibly unspecified", "#/records/8/deaths/value: numeric value is not supported by a recognised literal in its quote", "#/records/13: a record needs a target claim or a relevant ambiguity", "#/records/14: a record needs a target claim or a relevant ambiguity", "#/records/16/damage_direct: quote is not an exact substring of input text", "#/records/16/damage_direct/scope_as_written: as_written span is absent from its supporting quote", "#/records/17/loss_indirect/scope_as_written: as_written span is absent from its supporting quote"]
+wall_seconds = 745.9510419368744
+
+    [document_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    fully_gpu_loaded = true
+    model_digest_matches = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [document_results.usage]
+    completion_tokens = 7364
+    prompt_tokens = 7921
+    total_tokens = 15285
+
+        [document_results.usage.prompt_tokens_details]
+        cached_tokens = 0
+[[document_results]]
+attempted = true
+cut_off_completion_tokens = 8192
+document_id = "ff9ea4e884ab96214a7df48264cd1d573c96c01ee16f6df416dc8de202543fc1"
+expected_native_prompt_tokens = 7343
+finish_reason = "length"
+input_token_bound = 16997
+max_tokens = 16384
+record_count = 0
+source = "development-money-v1"
+source_order = 239
+status = "runtime_protocol_issue"
+validation_issues = ["Response content is not JSON"]
+wall_seconds = 1656.6029980182648
+
+    [document_results.runtime_checks]
+    context_matches = true
+    finished_normally = false
+    fully_gpu_loaded = true
+    model_digest_matches = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [document_results.usage]
+    completion_tokens = 16384
+    prompt_tokens = 7343
+    total_tokens = 23727
+
+        [document_results.usage.prompt_tokens_details]
+        cached_tokens = 0
+[[document_results]]
+attempted = true
+cut_off_completion_tokens = 8192
+document_id = "28ed4c5d6c1d641b61cfcf1b0b4792982895fe8450138363b95895fe1ae6b2f2"
+expected_native_prompt_tokens = 8585
+finish_reason = "stop"
+input_token_bound = 22546
+max_tokens = 16384
+record_count = 22
+source = "development-money-v1"
+source_order = 246
+status = "structural_or_evidence_issue"
+validation_issues = ["#/records/9: a record needs a target claim or a relevant ambiguity", "#/records/10: a record needs a target claim or a relevant ambiguity", "#/records/14/place: missing text value must have null evidence", "#/records/15/deaths/value: numeric value is not supported by a recognised literal in its quote", "#/records/16/deaths/value: numeric value is not supported by a recognised literal in its quote", "#/records/17/deaths/value: numeric value is not supported by a recognised literal in its quote", "#/records/18/deaths/value: numeric value is not supported by a recognised literal in its quote", "#/records/19/place: missing text value must have null evidence", "#/records/19: a record needs a target claim or a relevant ambiguity"]
+wall_seconds = 995.5813791751862
+
+    [document_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    fully_gpu_loaded = true
+    model_digest_matches = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [document_results.usage]
+    completion_tokens = 9812
+    prompt_tokens = 8585
+    total_tokens = 18397
+
+        [document_results.usage.prompt_tokens_details]
+        cached_tokens = 0
+[[document_results]]
+attempted = true
+cut_off_completion_tokens = 8192
+document_id = "03863d87ff598ebaa8714f344042c4eb66999aaa57d9627968495de5abc1881d"
+expected_native_prompt_tokens = 7603
+finish_reason = "stop"
+input_token_bound = 17899
+max_tokens = 16384
+record_count = 20
+source = "development-money-v1"
+source_order = 253
+status = "structural_or_evidence_issue"
+validation_issues = ["#/records/2/place: as_written text does not occur in its supporting quote", "#/records/2: a record needs a target claim or a relevant ambiguity", "#/records/6/deaths/value: numeric value is not supported by a recognised literal in its quote", "#/records/7/deaths/value: numeric value is not supported by a recognised literal in its quote", "#/records/7/damage_direct/scope_as_written: as_written span is absent from its supporting quote", "#/records/8/place: as_written text does not occur in its supporting quote", "#/records/9/damage_direct: quote is not an exact substring of input text", "#/records/9/damage_direct/scope_as_written: as_written span is absent from its supporting quote", "#/records/14: a record needs a target claim or a relevant ambiguity", "#/records/18/place: as_written text does not occur in its supporting quote"]
+wall_seconds = 822.9369640350342
+
+    [document_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    fully_gpu_loaded = true
+    model_digest_matches = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [document_results.usage]
+    completion_tokens = 8139
+    prompt_tokens = 7603
+    total_tokens = 15742
+
+        [document_results.usage.prompt_tokens_details]
+        cached_tokens = 0
+[[document_results]]
+attempted = true
+cut_off_completion_tokens = 8192
+document_id = "663190f66d05cb924a27bfb3273e542c7fc4a3c90f46f40fd048cd4c3296e79c"
+expected_native_prompt_tokens = 8524
+finish_reason = "length"
+input_token_bound = 19814
+max_tokens = 16384
+record_count = 0
+source = "development-money-v1"
+source_order = 283
+status = "runtime_protocol_issue"
+validation_issues = ["Response content is not JSON"]
+wall_seconds = 1662.5815348625183
+
+    [document_results.runtime_checks]
+    context_matches = true
+    finished_normally = false
+    fully_gpu_loaded = true
+    model_digest_matches = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [document_results.usage]
+    completion_tokens = 16384
+    prompt_tokens = 8524
+    total_tokens = 24908
+
+        [document_results.usage.prompt_tokens_details]
+        cached_tokens = 0
+[[document_results]]
+attempted = true
+cut_off_completion_tokens = 8192
+document_id = "500ff773fb5380ddb60427240dc7a84243575c39040f89e839ebe503dfccdd0e"
+expected_native_prompt_tokens = 8054
+finish_reason = "stop"
+input_token_bound = 18257
+max_tokens = 16384
+record_count = 30
+source = "development-money-v1"
+source_order = 286
+status = "structural_or_evidence_issue"
+validation_issues = ["#/records/0/place: as_written text does not occur in its supporting quote", "#/records/0/damage_direct/scope_as_written: as_written span is absent from its supporting quote", "#/records/10/place: missing text value must have null evidence", "#/records/15/place: quote is not an exact substring of input text", "#/records/15/date: quote is not an exact substring of input text", "#/records/15: a record needs a target claim or a relevant ambiguity", "#/records/15/event: quote is not an exact substring of input text", "#/records/15/hazard: quote is not an exact substring of input text"]
+wall_seconds = 1641.6657631397247
+
+    [document_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    fully_gpu_loaded = true
+    model_digest_matches = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [document_results.usage]
+    completion_tokens = 16186
+    prompt_tokens = 8054
+    total_tokens = 24240
+
+        [document_results.usage.prompt_tokens_details]
+        cached_tokens = 0
+[[document_results]]
+attempted = true
+cut_off_completion_tokens = 8192
+document_id = "7d3efb8885ed24fd7fd5bf52f5840978584510e50fb25c939d5155afb2a1e1e2"
+expected_native_prompt_tokens = 6768
+finish_reason = "stop"
+input_token_bound = 13977
+max_tokens = 16384
+record_count = 21
+source = "development-money-v1"
+source_order = 301
+status = "structural_or_evidence_issue"
+validation_issues = ["#/records/0/deaths/value: numeric value is not supported by a recognised literal in its quote", "#/records/20/place: as_written text does not occur in its supporting quote", "#/records/2/hazard: hazard as_written does not occur in its supporting quote", "#/records/13/hazard: hazard as_written does not occur in its supporting quote", "#/records/14/hazard: hazard as_written does not occur in its supporting quote", "#/records/15/hazard: hazard as_written does not occur in its supporting quote", "#/records/17/hazard: hazard as_written does not occur in its supporting quote"]
+wall_seconds = 987.0003960132599
+
+    [document_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    fully_gpu_loaded = true
+    model_digest_matches = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [document_results.usage]
+    completion_tokens = 9804
+    prompt_tokens = 6768
+    total_tokens = 16572
+
+        [document_results.usage.prompt_tokens_details]
+        cached_tokens = 0
+[[document_results]]
+attempted = true
+cut_off_completion_tokens = 8192
+document_id = "6c0213dba36d645afbb325751850c927a124e58b91e4fc18eb782dbc27b7a15c"
+expected_native_prompt_tokens = 7580
+finish_reason = "stop"
+input_token_bound = 18212
+max_tokens = 16384
+record_count = 7
+source = "development-money-v1"
+source_order = 314
+status = "structural_or_evidence_issue"
+validation_issues = ["#/records/6/place: as_written text does not occur in its supporting quote", "#/records/6/damage_direct/scope_as_written: as_written span is absent from its supporting quote", "#/records/1/hazard: hazard as_written does not occur in its supporting quote"]
+wall_seconds = 351.33958888053894
+
+    [document_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    fully_gpu_loaded = true
+    model_digest_matches = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [document_results.usage]
+    completion_tokens = 3434
+    prompt_tokens = 7580
+    total_tokens = 11014
+
+        [document_results.usage.prompt_tokens_details]
+        cached_tokens = 0
+
+[model]
+capabilities = ["completion", "vision", "tools", "thinking"]
+digest = "5d8657a1f48fa1104d23aa586f4f760cd57cd1cbbc809b99153ef7f9c2821073"
+model = "weather-extraction-qwen3.8-27b-q8-48k-gpu-v1:latest"
+modified_at = "2026-11-02T16:03:45.973501683+01:00"
+name = "weather-extraction-qwen3.8-27b-q8-48k-gpu-v1:latest"
+size = 29978242079
+
+    [model.details]
+    context_length = 262144
+    embedding_length = 5120
+    families = ["qwen35"]
+    family = "qwen35"
+    format = "gguf"
+    parameter_size = "27.3B"
+    parent_model = "qwen3.8:27b-q8_0"
+    quantization_level = "Q8_0"
+    runner = "llamacpp"
+
+[status_counts]
+runtime_protocol_issue = 2
+structural_or_evidence_issue = 9

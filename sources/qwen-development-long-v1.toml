@@ -1,0 +1,1275 @@
+admitted_documents = 19
+cohort_manifest_sha256 = "f6498b515bfa1ef07f527a6d6d8c6789c566a3d01c9a32f1351fe3a4db4890d8"
+config_sha256 = "a60befc1031e5cb231bcc3ecfbe6cb8690b474b576b87352d0a3aa742d4266d2"
+documents = 19
+errors = []
+escalated_documents = 0
+finished_at_utc = "2026-11-26T13:45:02.065"
+last_session_started_at_utc = "2026-11-26T13:36:57.404"
+output_policy_module_sha256 = "62b57b3df02269d015a0651125534eeae9d82322850a2aec821cadde7569c99a"
+output_policy_sha256 = "8806a9f224e55a4d8007f98c3d7f7490ed61375bde3cb86c3400f39c0199d89f"
+request_timeout_seconds = 3600
+reserved_input_files_opened = 0
+resource_requests = []
+resource_requests_by_magnitude = []
+resumed = false
+run_directory = "experiments/development-long-v1/runs/qwen/20261126T133657"
+runner_sha256 = "c9bd6e7053ce3e847eda7a8556f774e9d88685c9f7b2fe209d9cee0bdc5ad3b6"
+seconds_per_output_token = "no_first_pass_answer_ran_to_its_cap"
+served_context_tokens = 49152
+status = "completed"
+token_manifest_sha256 = "6c88df9b847cda4b833bbd5dd35834b810ea8175c783665e10f80eabfae37145"
+variant_manifest_sha256 = "16c84f2a0ee9ea05605f80496ef6055882e60fc9d89819ce57ec5f262e144f7d"
+version = "qwen-development-long-v1"
+
+[[artifacts]]
+bytes = 18212
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/gpu-telemetry.jsonl"
+sha256 = "349cd68c13ced754949920468931b53f5d3501081197e39758446fc29ff3d0bc"
+[[artifacts]]
+bytes = 3194
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/installed-models-20261126T133657-response.json"
+sha256 = "7c9e36120cc3be5756b047fb7fa1a318edf12bae0807cdd8e9315855fae7c43c"
+[[artifacts]]
+bytes = 17
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/kernel-gpu.log"
+sha256 = "19c4e28b2f54ea8f217db4e622b0a5c758efa7b77ce2dc0394b6d159568c0b2e"
+[[artifacts]]
+bytes = 690357
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/ollama-runtime.log"
+sha256 = "6a9c51088c0db7f966d77798cbd52ea42f218a96c91caaa8700f78976dcec5b3"
+[[artifacts]]
+bytes = 3
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/resource-requests.json"
+sha256 = "94aeb2d1f95b0496a43379e486d9aaa8fb6e26b3780f69fda4cfe4d0c3c34747"
+[[artifacts]]
+bytes = 21
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/server-version-20261126T133657-response.json"
+sha256 = "63f2fd8d6986831e7655600d9ba0dcba9b39582159cac5a84c6f5ba71c706fea"
+[[artifacts]]
+bytes = 91
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/unload-20261126T133657-request.json"
+sha256 = "576195e1dc5c633c2e06a0b3957e18840fad73658acc82344a3e7d91e6bd9d7c"
+[[artifacts]]
+bytes = 158
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/unload-20261126T133657-response.json"
+sha256 = "0ed944504cd7986653b9428f0ffe934e83fc5c6113e45e49decc2eb1b7d0cf50"
+[[artifacts]]
+bytes = 2877
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/configuration/20261126T133657/config/output-policy-v2.toml"
+sha256 = "8806a9f224e55a4d8007f98c3d7f7490ed61375bde3cb86c3400f39c0199d89f"
+[[artifacts]]
+bytes = 4885
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/configuration/20261126T133657/config/diagnostics/development-long-v1.toml"
+sha256 = "a60befc1031e5cb231bcc3ecfbe6cb8690b474b576b87352d0a3aa742d4266d2"
+[[artifacts]]
+bytes = 7363
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/configuration/20261126T133657/config/prompt-variants/units-clarification-v5-extraction-v2.toml"
+sha256 = "899ddcaa4fbb564824ca94964c8c08e7d9af483200d7373edfc45d8fcdaf448e"
+[[artifacts]]
+bytes = 17807
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/configuration/20261126T133657/scripts/run_development_long_v1.jl"
+sha256 = "c9bd6e7053ce3e847eda7a8556f774e9d88685c9f7b2fe209d9cee0bdc5ad3b6"
+[[artifacts]]
+bytes = 18945
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/configuration/20261126T133657/sources/development-long-v1-cohort.toml"
+sha256 = "f6498b515bfa1ef07f527a6d6d8c6789c566a3d01c9a32f1351fe3a4db4890d8"
+[[artifacts]]
+bytes = 2405
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/configuration/20261126T133657/sources/development-long-v1-tokens.toml"
+sha256 = "6c88df9b847cda4b833bbd5dd35834b810ea8175c783665e10f80eabfae37145"
+[[artifacts]]
+bytes = 3761
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/configuration/20261126T133657/sources/extraction-v2-frozen.toml"
+sha256 = "dd4819f0cb4a8d0718283ddbaa513e569cb45b035f4e64f595840634e00ed79d"
+[[artifacts]]
+bytes = 1188324
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/configuration/20261126T133657/sources/qwen-development-full-v5.toml"
+sha256 = "20418bf186ae8edb7909a07457b13db986e1e84ebe6d5eeb8a8a8748081c5f0d"
+[[artifacts]]
+bytes = 2486
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/configuration/20261126T133657/sources/qwen-token-counter-check-v1.toml"
+sha256 = "e72dc46d80016b440d8d5f3bc3688b637dd2c5d51a07be80a9dc19b219450304"
+[[artifacts]]
+bytes = 1117
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/configuration/20261126T133657/sources/units-clarification-v5-extraction-v2.toml"
+sha256 = "16c84f2a0ee9ea05605f80496ef6055882e60fc9d89819ce57ec5f262e144f7d"
+[[artifacts]]
+bytes = 2571
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/configuration/20261126T133657/src/ExtractionContractV2.jl"
+sha256 = "9c7b126701435938ee4c6f0841a99d44742be05e276db0f04aa38469b0dba0d9"
+[[artifacts]]
+bytes = 2965
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/configuration/20261126T133657/src/LocalModelDiagnostics.jl"
+sha256 = "6cc56eab8f4b37eafd864a3ca50b24cadd4ddaf05b6d3c2b3d19a5b65e66ee0e"
+[[artifacts]]
+bytes = 4538
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/configuration/20261126T133657/src/OutputPolicyV2.jl"
+sha256 = "62b57b3df02269d015a0651125534eeae9d82322850a2aec821cadde7569c99a"
+[[artifacts]]
+bytes = 2051
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/configuration/20261126T133657/src/PromptExperiment.jl"
+sha256 = "ffc39da3867a7b98611aaf34780e34494caa459ddf37afd4160363da2f9e02f0"
+[[artifacts]]
+bytes = 5973
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/configuration/20261126T133657/src/QwenTokenCounter.jl"
+sha256 = "b776744af0c1cd2ec71c5ee1d43683f9fa149f5d1c8624d82cfda850e289be64"
+[[artifacts]]
+bytes = 891
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/0f4b0eb8375f5d2c5f91fbda145cec7645d8cfd58674f44860da3672f1d5f5aa/first-pass/diagnostic.json"
+sha256 = "3630ac60903c39e7494b247669aeb8081007c8ae38a51b35d251790f2926da1d"
+[[artifacts]]
+bytes = 57035
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/0f4b0eb8375f5d2c5f91fbda145cec7645d8cfd58674f44860da3672f1d5f5aa/first-pass/provider-request.json"
+sha256 = "e4928280fce822e3d7fa01014fb91f6727291cb8a8b70150653169553861f4a5"
+[[artifacts]]
+bytes = 398
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/0f4b0eb8375f5d2c5f91fbda145cec7645d8cfd58674f44860da3672f1d5f5aa/first-pass/provider-response.json"
+sha256 = "7f3ef7f5420a9880720ab5ded3641d4b59d17cc5506592df1809a92eb024aaa2"
+[[artifacts]]
+bytes = 57035
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/0f4b0eb8375f5d2c5f91fbda145cec7645d8cfd58674f44860da3672f1d5f5aa/first-pass/request.json"
+sha256 = "530d4fadaa7a47c7435675c1a6a2c9ac2177ae8f2c1284d576f934d778f579cf"
+[[artifacts]]
+bytes = 489
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/0f4b0eb8375f5d2c5f91fbda145cec7645d8cfd58674f44860da3672f1d5f5aa/first-pass/running-response.json"
+sha256 = "d55b120fdb39462795e92af02f9eb748c99b759d1e502eaa55eb329ccd5cfb2f"
+[[artifacts]]
+bytes = 888
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/213b799b8d4270565e7a118709163bf97695ab760b90ffc53a86a28a65e826ec/first-pass/diagnostic.json"
+sha256 = "094ba094f50e27c26c18bbf2813d011aa7c2c8a260c42f512469d2bc9cbf82e1"
+[[artifacts]]
+bytes = 43450
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/213b799b8d4270565e7a118709163bf97695ab760b90ffc53a86a28a65e826ec/first-pass/provider-request.json"
+sha256 = "0250e1fe7f25377ad26ce0acce2f19e49949887da48accdbd6c42749e5fb63d3"
+[[artifacts]]
+bytes = 390
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/213b799b8d4270565e7a118709163bf97695ab760b90ffc53a86a28a65e826ec/first-pass/provider-response.json"
+sha256 = "4e897a8523614ea68f9b62b4285383f5110cfe3f1fd5ec35aff63fa446a7f47f"
+[[artifacts]]
+bytes = 43450
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/213b799b8d4270565e7a118709163bf97695ab760b90ffc53a86a28a65e826ec/first-pass/request.json"
+sha256 = "a9e3419a13244b55a1374eb3a5b3a6f81af177ffbabbc6cb4c3a85da53d2f297"
+[[artifacts]]
+bytes = 489
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/213b799b8d4270565e7a118709163bf97695ab760b90ffc53a86a28a65e826ec/first-pass/running-response.json"
+sha256 = "05aab2eea6825f67459ec540d6c7e5edc8aa0f3802f75e4174ee86ce4faa0ff7"
+[[artifacts]]
+bytes = 890
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/2e9e974164f26d84111cac39134c136b0ffb9442a7a82c3f5148b706426bfd00/first-pass/diagnostic.json"
+sha256 = "5ff88f1a49243e75545dc3575437bc2a30ab9d4c8e8fc3e2a290fa14ac66e823"
+[[artifacts]]
+bytes = 66438
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/2e9e974164f26d84111cac39134c136b0ffb9442a7a82c3f5148b706426bfd00/first-pass/provider-request.json"
+sha256 = "aef5cd933df5b88710092efa36e1efcb6d259d7cef8f5a6c0b3226b9d0cd7b08"
+[[artifacts]]
+bytes = 392
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/2e9e974164f26d84111cac39134c136b0ffb9442a7a82c3f5148b706426bfd00/first-pass/provider-response.json"
+sha256 = "3e48a16389967d1cfd22474cac12fe8776f0dad0831c77e39b56a41ca6131422"
+[[artifacts]]
+bytes = 66438
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/2e9e974164f26d84111cac39134c136b0ffb9442a7a82c3f5148b706426bfd00/first-pass/request.json"
+sha256 = "3f504ee78e58eedf89d92256a5bc5bb50624f681a32f8b679d6c251f72c5e388"
+[[artifacts]]
+bytes = 489
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/2e9e974164f26d84111cac39134c136b0ffb9442a7a82c3f5148b706426bfd00/first-pass/running-response.json"
+sha256 = "2326e7feb2c005dbf18ba6e9341893494c7b7d906409b9f60a04e816197acdd2"
+[[artifacts]]
+bytes = 890
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/393bc9f0cb51afcb3ac10b9153172204dc25511e87e4486dab35827f40214ae5/first-pass/diagnostic.json"
+sha256 = "df4475dcb7eeb6324df50136161d255320eebcfa54ca05ac7a0ef7717340364b"
+[[artifacts]]
+bytes = 96424
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/393bc9f0cb51afcb3ac10b9153172204dc25511e87e4486dab35827f40214ae5/first-pass/provider-request.json"
+sha256 = "add83ba9523772a9f1a1abd996e3837b6d8c74b058c8b4039b2c7d4ffdb7e16b"
+[[artifacts]]
+bytes = 392
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/393bc9f0cb51afcb3ac10b9153172204dc25511e87e4486dab35827f40214ae5/first-pass/provider-response.json"
+sha256 = "f0ce194dca34078383dfde654d639326d6cc2198d9ef7a4826cfebdb310cf23a"
+[[artifacts]]
+bytes = 96424
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/393bc9f0cb51afcb3ac10b9153172204dc25511e87e4486dab35827f40214ae5/first-pass/request.json"
+sha256 = "8f735b37e313679cba6f53fc91c05af992dafac970dba6d6a9577b82aba04eb4"
+[[artifacts]]
+bytes = 489
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/393bc9f0cb51afcb3ac10b9153172204dc25511e87e4486dab35827f40214ae5/first-pass/running-response.json"
+sha256 = "bb10cc4ad0e1859548eca288126c5213797a74f0213e61d3477ee3dade0c078c"
+[[artifacts]]
+bytes = 887
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/3aa39ccd56fb03c24549da4fdefe229fc36f5b6a889847be1a10b109d9e340a5/first-pass/diagnostic.json"
+sha256 = "585798ee5638465461d1e2fb1f4df6e09d0af1872394a28a9e4ea17761437e52"
+[[artifacts]]
+bytes = 50678
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/3aa39ccd56fb03c24549da4fdefe229fc36f5b6a889847be1a10b109d9e340a5/first-pass/provider-request.json"
+sha256 = "5b6b2caaf492700f04f1958a20f810a74aae8314dd0cc0d9abf5792b5d5a91d3"
+[[artifacts]]
+bytes = 390
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/3aa39ccd56fb03c24549da4fdefe229fc36f5b6a889847be1a10b109d9e340a5/first-pass/provider-response.json"
+sha256 = "b56e80b606b417df68d3739be1feef13f78b5df1e3445d50cf83fbab67e4ec23"
+[[artifacts]]
+bytes = 50678
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/3aa39ccd56fb03c24549da4fdefe229fc36f5b6a889847be1a10b109d9e340a5/first-pass/request.json"
+sha256 = "a7c4166617dcdc6ee3c6e07532d94fed1bd20f7a5ec97cfa6437135c05427bb4"
+[[artifacts]]
+bytes = 489
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/3aa39ccd56fb03c24549da4fdefe229fc36f5b6a889847be1a10b109d9e340a5/first-pass/running-response.json"
+sha256 = "2f24743249844b4d69cf4b06f9b22d316d9a8aaee272dfdd88c5fa232c3bf772"
+[[artifacts]]
+bytes = 890
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/47661b8261a6d2e5283cffb3a084039af80ffa94cd37c7a05e3f07fb4c119c5f/first-pass/diagnostic.json"
+sha256 = "150f6f16ede0b3f98972806f5bbaee83effaf2db23b69315c924d92091cfeaa1"
+[[artifacts]]
+bytes = 63563
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/47661b8261a6d2e5283cffb3a084039af80ffa94cd37c7a05e3f07fb4c119c5f/first-pass/provider-request.json"
+sha256 = "610beab104f039404e6000fecc463fb28535cda2137ad9e7636625814a200248"
+[[artifacts]]
+bytes = 399
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/47661b8261a6d2e5283cffb3a084039af80ffa94cd37c7a05e3f07fb4c119c5f/first-pass/provider-response.json"
+sha256 = "cf7144528a1081618f207c38c089782384c30bbc2d0dc33f3a98f7e8c42563ed"
+[[artifacts]]
+bytes = 63563
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/47661b8261a6d2e5283cffb3a084039af80ffa94cd37c7a05e3f07fb4c119c5f/first-pass/request.json"
+sha256 = "e2c89836731d706ea450759b1c6853430e1dfe523b5e5b8ea30b548440bb671b"
+[[artifacts]]
+bytes = 489
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/47661b8261a6d2e5283cffb3a084039af80ffa94cd37c7a05e3f07fb4c119c5f/first-pass/running-response.json"
+sha256 = "8cf18424b9e9d61c8bcadc507348fb47e90701c232d6bfb0062156710d2ea4fd"
+[[artifacts]]
+bytes = 890
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/5019057ee7d17137aecf3a45c8ddbaa38ad7b351ec23748fe76ae9aea52323de/first-pass/diagnostic.json"
+sha256 = "292fdccac9d7b5f3a1e7f7953a3cc91e309819233ae98c2e1a6e57ea2dc54c74"
+[[artifacts]]
+bytes = 118739
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/5019057ee7d17137aecf3a45c8ddbaa38ad7b351ec23748fe76ae9aea52323de/first-pass/provider-request.json"
+sha256 = "c612de75c3ed41fe041098555ede355a74524bfb9aaa77794750b4ad7f388232"
+[[artifacts]]
+bytes = 399
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/5019057ee7d17137aecf3a45c8ddbaa38ad7b351ec23748fe76ae9aea52323de/first-pass/provider-response.json"
+sha256 = "31d244ca49e367ef16923ba814fff48bb1b5c724cd9a8ee07d59ff98c464bf0b"
+[[artifacts]]
+bytes = 118739
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/5019057ee7d17137aecf3a45c8ddbaa38ad7b351ec23748fe76ae9aea52323de/first-pass/request.json"
+sha256 = "4f2df7ebc7bdecc0b51f13e7a195721aa7b4c7c72505b7f7425bd323fb9ecdb0"
+[[artifacts]]
+bytes = 489
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/5019057ee7d17137aecf3a45c8ddbaa38ad7b351ec23748fe76ae9aea52323de/first-pass/running-response.json"
+sha256 = "ac2cfb29f8783ea6033ba4c852ffdf28d1528951bd6516400acf9fb278187594"
+[[artifacts]]
+bytes = 887
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/560fd0060ca2fa9d97a160b9405edcb6bc0e18c79ae3bb51f53e83a7e958c3e5/first-pass/diagnostic.json"
+sha256 = "eec7b6831635963361da28c9aa5b77e7353ffd12a5737b0f2a81b89877ffe764"
+[[artifacts]]
+bytes = 46972
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/560fd0060ca2fa9d97a160b9405edcb6bc0e18c79ae3bb51f53e83a7e958c3e5/first-pass/provider-request.json"
+sha256 = "180096a79e482261dae9b258e85b66338fb7edf41aa43e7bee7746cad96b5045"
+[[artifacts]]
+bytes = 390
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/560fd0060ca2fa9d97a160b9405edcb6bc0e18c79ae3bb51f53e83a7e958c3e5/first-pass/provider-response.json"
+sha256 = "ec4ed918bd46509c8a15d7668839416ad3d0c79334f90ba6c76e4bc1ec3471ce"
+[[artifacts]]
+bytes = 46972
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/560fd0060ca2fa9d97a160b9405edcb6bc0e18c79ae3bb51f53e83a7e958c3e5/first-pass/request.json"
+sha256 = "578512ed7b5f6edadbfbd4e0d82fa60aaa97a2e1cfd4af6f952fb4c327a57a66"
+[[artifacts]]
+bytes = 489
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/560fd0060ca2fa9d97a160b9405edcb6bc0e18c79ae3bb51f53e83a7e958c3e5/first-pass/running-response.json"
+sha256 = "84ec88b8c9ba2fdb3b07686ba0f9482191dbd26e2850ad9e6fbeb859d5f28bd9"
+[[artifacts]]
+bytes = 892
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/62428789367f6ee07daec67a2225d50abbe48eebf2a90625c33675f4a37dde8a/first-pass/diagnostic.json"
+sha256 = "21335c8dc84f9679d77271f6fe24ae273fd17a561df7aadb08fee350990fb39b"
+[[artifacts]]
+bytes = 58339
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/62428789367f6ee07daec67a2225d50abbe48eebf2a90625c33675f4a37dde8a/first-pass/provider-request.json"
+sha256 = "0471b5572c152a1883a7d1fb95487631cf1b454f546535b04835600594e82908"
+[[artifacts]]
+bytes = 399
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/62428789367f6ee07daec67a2225d50abbe48eebf2a90625c33675f4a37dde8a/first-pass/provider-response.json"
+sha256 = "bccffe759d34f43f7aa6c5f883579e657c35cceccc00ce9552c0b928e472df15"
+[[artifacts]]
+bytes = 58339
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/62428789367f6ee07daec67a2225d50abbe48eebf2a90625c33675f4a37dde8a/first-pass/request.json"
+sha256 = "a1388f3b5e0c2e22f2c8b74e36a0244738dba084935680e44d3b52c50af718f4"
+[[artifacts]]
+bytes = 489
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/62428789367f6ee07daec67a2225d50abbe48eebf2a90625c33675f4a37dde8a/first-pass/running-response.json"
+sha256 = "394c1b677ce0af7e1ea51f60f159d1f9b8f027f2ee1ccc43ce88ec518bfdfcde"
+[[artifacts]]
+bytes = 888
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/6e59d6f98657be6c15e2e0df6c1fffb4fad8ef8a2c817b680691248173f5e3d7/first-pass/diagnostic.json"
+sha256 = "1473ab2f40e6c8b394f293197ac5bdec49074a6beea8323dd13ac498f42681a2"
+[[artifacts]]
+bytes = 49386
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/6e59d6f98657be6c15e2e0df6c1fffb4fad8ef8a2c817b680691248173f5e3d7/first-pass/provider-request.json"
+sha256 = "8d80d586634675dc64521686b5a5ed4f15c3da3a77b2a3cf8f7c13311b97b01a"
+[[artifacts]]
+bytes = 396
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/6e59d6f98657be6c15e2e0df6c1fffb4fad8ef8a2c817b680691248173f5e3d7/first-pass/provider-response.json"
+sha256 = "3b748055237521c0c71f7fa0ab6e9d88fbf368597de68ab3f2adbaed9dd7f2bb"
+[[artifacts]]
+bytes = 49386
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/6e59d6f98657be6c15e2e0df6c1fffb4fad8ef8a2c817b680691248173f5e3d7/first-pass/request.json"
+sha256 = "ea56a45ef3043194a888b79d535840da98eb485070f71b8f3a1d4368078994fc"
+[[artifacts]]
+bytes = 489
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/6e59d6f98657be6c15e2e0df6c1fffb4fad8ef8a2c817b680691248173f5e3d7/first-pass/running-response.json"
+sha256 = "866a5fb69a48954914cefa92e6de2389a753e77defec748f4ac4866cca89d27b"
+[[artifacts]]
+bytes = 979
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/90a97712a838d1418efdc05880485a5127137d9c90479e257be1b63a61cbff91/first-pass/diagnostic.json"
+sha256 = "91f83a019b09436feeeeff1475643408f90865c5ca7528843f528fd627bd5070"
+[[artifacts]]
+bytes = 48562
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/90a97712a838d1418efdc05880485a5127137d9c90479e257be1b63a61cbff91/first-pass/provider-request.json"
+sha256 = "31498e85cd68381df89444769b28f46d6ff85204c4d456fdba0a5c40690a4926"
+[[artifacts]]
+bytes = 2304
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/90a97712a838d1418efdc05880485a5127137d9c90479e257be1b63a61cbff91/first-pass/provider-response.json"
+sha256 = "123ab64291dd3d4febe71efaafd8160ef592e2c5784004298e2d6c55bec45198"
+[[artifacts]]
+bytes = 48562
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/90a97712a838d1418efdc05880485a5127137d9c90479e257be1b63a61cbff91/first-pass/request.json"
+sha256 = "22f9410ca36fd47677c7df8f38550c760bb69e1d0632111659ffad4ecafe282a"
+[[artifacts]]
+bytes = 489
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/90a97712a838d1418efdc05880485a5127137d9c90479e257be1b63a61cbff91/first-pass/running-response.json"
+sha256 = "3bc256e7bd6acf1bd1b7324dd1f87b8a1119da297bc870735f36ae18f249130b"
+[[artifacts]]
+bytes = 891
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/94bcba2fb595d02127859fe0e2e5e49942d2baf3c3f06495baf10ee97031339c/first-pass/diagnostic.json"
+sha256 = "950382cc391e135d0f7ef3e39cd7b5c18c1abc7f71091a5cc1a5d3e5ca7e7adc"
+[[artifacts]]
+bytes = 50585
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/94bcba2fb595d02127859fe0e2e5e49942d2baf3c3f06495baf10ee97031339c/first-pass/provider-request.json"
+sha256 = "b1148010ef78843eb6621bc2c92ef6acf92d995d64450ff69de2d6c3b16a6163"
+[[artifacts]]
+bytes = 392
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/94bcba2fb595d02127859fe0e2e5e49942d2baf3c3f06495baf10ee97031339c/first-pass/provider-response.json"
+sha256 = "7a9218444d78e282a899e817e7ca23245a74c7712412c7f9c0118eb315be9670"
+[[artifacts]]
+bytes = 50585
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/94bcba2fb595d02127859fe0e2e5e49942d2baf3c3f06495baf10ee97031339c/first-pass/request.json"
+sha256 = "d9783552b9c488e680c7d4b8bf54461675aea25edda672d1bb9da7593ebcd175"
+[[artifacts]]
+bytes = 489
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/94bcba2fb595d02127859fe0e2e5e49942d2baf3c3f06495baf10ee97031339c/first-pass/running-response.json"
+sha256 = "c12563d09d40ad4475678100169256adeb73aebcf0b869cce5f1446cd45d774a"
+[[artifacts]]
+bytes = 891
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/a343592ab92f09be01907bc8dab4680b606a76db9a50dd6ad84599c8b8bf95af/first-pass/diagnostic.json"
+sha256 = "5d2f5d1e19c8fc66b5ab8e8018c2b82fb693e027d530ba32a9c8a24329b2cb2a"
+[[artifacts]]
+bytes = 68271
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/a343592ab92f09be01907bc8dab4680b606a76db9a50dd6ad84599c8b8bf95af/first-pass/provider-request.json"
+sha256 = "24fc01af8c049ab426599a759d21425daaa4657e61a5d90b7715f9d9f4aa6325"
+[[artifacts]]
+bytes = 399
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/a343592ab92f09be01907bc8dab4680b606a76db9a50dd6ad84599c8b8bf95af/first-pass/provider-response.json"
+sha256 = "c224ead3cc3fb156e8b59b78d48dcf7d1dbdd751d6f93fef43c39e5e54722926"
+[[artifacts]]
+bytes = 68271
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/a343592ab92f09be01907bc8dab4680b606a76db9a50dd6ad84599c8b8bf95af/first-pass/request.json"
+sha256 = "e9fb37bf32ca9706f57ffee4c7b5fae8442cb4be79309f7e3e279119b05495c8"
+[[artifacts]]
+bytes = 489
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/a343592ab92f09be01907bc8dab4680b606a76db9a50dd6ad84599c8b8bf95af/first-pass/running-response.json"
+sha256 = "b4b1b3961de27e0b477d25983168841bad8e99828a8f5635b02db285bf2d36b0"
+[[artifacts]]
+bytes = 889
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/a81c5266abab14bb3a2f9c23f0220ee88054ef3fb939633e7b143554a34b0f16/first-pass/diagnostic.json"
+sha256 = "72e421145be67c6c6c8bd51ae893a9b26fd551f754b9c4b57b4dc93d047f29ed"
+[[artifacts]]
+bytes = 48083
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/a81c5266abab14bb3a2f9c23f0220ee88054ef3fb939633e7b143554a34b0f16/first-pass/provider-request.json"
+sha256 = "9f348f9cc6c6b48cc150bd1d2c07297815c0689accbed06d0f32720d9477fe23"
+[[artifacts]]
+bytes = 397
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/a81c5266abab14bb3a2f9c23f0220ee88054ef3fb939633e7b143554a34b0f16/first-pass/provider-response.json"
+sha256 = "a0fca5dce9a41aca493892c9e276d8dea3adb5820fc92b0e6fdc3afae46094cc"
+[[artifacts]]
+bytes = 48083
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/a81c5266abab14bb3a2f9c23f0220ee88054ef3fb939633e7b143554a34b0f16/first-pass/request.json"
+sha256 = "ee7d32155b378b5ce2a8af67fde307fa0684826a2e9635ba4164954d1cc56cd2"
+[[artifacts]]
+bytes = 489
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/a81c5266abab14bb3a2f9c23f0220ee88054ef3fb939633e7b143554a34b0f16/first-pass/running-response.json"
+sha256 = "98b5311c5da160bebb5b6357d722e26d108c0b8c48486a069d5bcbb5066b6b5f"
+[[artifacts]]
+bytes = 890
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/b8925ced2f5eaa04d85ed965c3c6920619e1b96bc0e60760efab5c0a8360e743/first-pass/diagnostic.json"
+sha256 = "c6ac172c70cd96476f9452ed21420418ad27bbc15ede9b01b193b937c54f4060"
+[[artifacts]]
+bytes = 98550
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/b8925ced2f5eaa04d85ed965c3c6920619e1b96bc0e60760efab5c0a8360e743/first-pass/provider-request.json"
+sha256 = "c41a7b5fa76b2ef66c7b3974c6ffc89c407281f1aa744407b6d22f55016230f6"
+[[artifacts]]
+bytes = 399
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/b8925ced2f5eaa04d85ed965c3c6920619e1b96bc0e60760efab5c0a8360e743/first-pass/provider-response.json"
+sha256 = "08d20c2d09cd6e22ffbf96b26c1314d3ab8bea1aa440c40c32ffe45c5b181dac"
+[[artifacts]]
+bytes = 98550
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/b8925ced2f5eaa04d85ed965c3c6920619e1b96bc0e60760efab5c0a8360e743/first-pass/request.json"
+sha256 = "dbe4804b9a0f6c84544d5a883baf5ddaeb32d4d410cfe8566502f80f7e1ad938"
+[[artifacts]]
+bytes = 489
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/b8925ced2f5eaa04d85ed965c3c6920619e1b96bc0e60760efab5c0a8360e743/first-pass/running-response.json"
+sha256 = "c7e281d491155accd7dff56df6abec77ed2162ad03fe9b1b9c34ed5881f2dae6"
+[[artifacts]]
+bytes = 888
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/c611d1ddb9b5416523c7164b66891ed8d39c5a982a7cf840288a78186b051086/first-pass/diagnostic.json"
+sha256 = "a0825b2686b4e802f66a5b045d2bf21bba59fccfc79e12cdc668623a55a7a082"
+[[artifacts]]
+bytes = 44546
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/c611d1ddb9b5416523c7164b66891ed8d39c5a982a7cf840288a78186b051086/first-pass/provider-request.json"
+sha256 = "76470c197c8696095021211c2b923056af5b22c6142593b0b242ff035e6cbf9c"
+[[artifacts]]
+bytes = 397
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/c611d1ddb9b5416523c7164b66891ed8d39c5a982a7cf840288a78186b051086/first-pass/provider-response.json"
+sha256 = "08db8bf8a72f99eaf90220cb3d1a45937cec0b96394e50d40cce9a2b88d0469f"
+[[artifacts]]
+bytes = 44546
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/c611d1ddb9b5416523c7164b66891ed8d39c5a982a7cf840288a78186b051086/first-pass/request.json"
+sha256 = "b74e9d8f2ddb56e25cea0f73ae40e3c3e1f4c3b85850bf5c3fdb9cc8849efc3c"
+[[artifacts]]
+bytes = 489
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/c611d1ddb9b5416523c7164b66891ed8d39c5a982a7cf840288a78186b051086/first-pass/running-response.json"
+sha256 = "3fb1901a616c897aa2d8c0d8ebd926f6fc50ce331e76aa8c6aae83fb7147d3d2"
+[[artifacts]]
+bytes = 891
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/d810583a5551b403283896e7d8faed432c2c551ea25a2e7238abdfd74ac55e29/first-pass/diagnostic.json"
+sha256 = "8be0d92c30edfa0fed2436c0c494da30b3749b5e98d749f482c701a336c24ca2"
+[[artifacts]]
+bytes = 71549
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/d810583a5551b403283896e7d8faed432c2c551ea25a2e7238abdfd74ac55e29/first-pass/provider-request.json"
+sha256 = "0a83b2ec5fa30a5383babc118de497d452356912692ad335f43b390819a9b869"
+[[artifacts]]
+bytes = 399
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/d810583a5551b403283896e7d8faed432c2c551ea25a2e7238abdfd74ac55e29/first-pass/provider-response.json"
+sha256 = "d244feeba5d66d3a755c472f4c0602c320c6b9265741b6783edeae9a5789086a"
+[[artifacts]]
+bytes = 71549
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/d810583a5551b403283896e7d8faed432c2c551ea25a2e7238abdfd74ac55e29/first-pass/request.json"
+sha256 = "dbec4ff31cedc62f72610f9d78a795d298eaed744e461be5ead2d8f404260364"
+[[artifacts]]
+bytes = 489
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/d810583a5551b403283896e7d8faed432c2c551ea25a2e7238abdfd74ac55e29/first-pass/running-response.json"
+sha256 = "4e0ab465b54f278141b93efede9c9ca39b3020252d132ad3ca027df0b9f05cb3"
+[[artifacts]]
+bytes = 888
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/ec51133f9f8a82526063bffcf55773307777616d1aae27d0769b1b1cbc41729e/first-pass/diagnostic.json"
+sha256 = "e6aca9d0151234b6d910d84ad9f5f3084821d0268e36a4aaa95f85f5d84f20cb"
+[[artifacts]]
+bytes = 52395
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/ec51133f9f8a82526063bffcf55773307777616d1aae27d0769b1b1cbc41729e/first-pass/provider-request.json"
+sha256 = "a67312c71e52d6aa4f5ac14b0cd2104d34e666c9ef8240d72f8af64e0be09827"
+[[artifacts]]
+bytes = 390
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/ec51133f9f8a82526063bffcf55773307777616d1aae27d0769b1b1cbc41729e/first-pass/provider-response.json"
+sha256 = "c0233f9ff4a58329e647b52c86e20dc77918cfbea8296bbecf63f0036b917166"
+[[artifacts]]
+bytes = 52395
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/ec51133f9f8a82526063bffcf55773307777616d1aae27d0769b1b1cbc41729e/first-pass/request.json"
+sha256 = "62581a5fedce9759a14234718dcfe5821210c81e95a2ccf47934a51eb186088b"
+[[artifacts]]
+bytes = 488
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/ec51133f9f8a82526063bffcf55773307777616d1aae27d0769b1b1cbc41729e/first-pass/running-response.json"
+sha256 = "ece279bb3ab04f17b745da663ca92b8833234aa7988984eea4629409b684e44b"
+[[artifacts]]
+bytes = 891
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/f0cc479529dbd4601aa03a2e19d10ea1067622db90db0d82f463f5cef1bc6785/first-pass/diagnostic.json"
+sha256 = "b858388ee10d8c4e8b37d7d1e769a3c55e5a79f11f4712ee523e8e2690e5d8f7"
+[[artifacts]]
+bytes = 60304
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/f0cc479529dbd4601aa03a2e19d10ea1067622db90db0d82f463f5cef1bc6785/first-pass/provider-request.json"
+sha256 = "cea7b483e5fd1d1751dfddb30679be94845dfca520df5e13c660fbbfaa74ba72"
+[[artifacts]]
+bytes = 399
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/f0cc479529dbd4601aa03a2e19d10ea1067622db90db0d82f463f5cef1bc6785/first-pass/provider-response.json"
+sha256 = "01aa678412aeae43b6475129508b0b573fe08a09c6b2c369b45fab46d227ea32"
+[[artifacts]]
+bytes = 60304
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/f0cc479529dbd4601aa03a2e19d10ea1067622db90db0d82f463f5cef1bc6785/first-pass/request.json"
+sha256 = "e6be426439c26bc1c86e4bdcb52fe17ab1f04ffe709a94173c5c06703142c525"
+[[artifacts]]
+bytes = 489
+path = "experiments/development-long-v1/runs/qwen/20261126T133657/documents/f0cc479529dbd4601aa03a2e19d10ea1067622db90db0d82f463f5cef1bc6785/first-pass/running-response.json"
+sha256 = "e5c3ce86fbe14354ec5011e63f4eca70d11142cdd2d762f96f10bbfbc3b8f827"
+
+[contract]
+config_sha256 = "a152d5174ddcb1409c5468789d2a0950f12956da653ccbc4153e08f77cc67e39"
+config_version = "extraction-v2-frozen"
+examples_sha256 = "8002ae0e87a6e9f6e962bb937c9f5da8ef5266bc3813b09b6e78f882ab1942af"
+julia_manifest_sha256 = "7749eb9f175d0b66515403070bdc49baa1fa1431eedba7037901eb9a9dc19ea7"
+julia_version = "1.13.3"
+language = "en"
+project_sha256 = "044cfb93df0439d641873ddebc522c89ed3b9127b18f1fd1245336e0de5bd32c"
+prompt_version = "prompt-v3-event-hazard"
+rendered_prompt_sha256 = "ab726abc406949c0388ebecaffff9b3b5633be03c84283ab6b138eeac3e7a77c"
+schema_sha256 = "1ea9eccc7d352c3a16ed368176c53a29312fbc7d6e7218e32eb68a90654bdde6"
+schema_version = "extraction-v2"
+validator_sha256 = "9d8a73515df52f04297c14e1b2d1f76693838a0ece0a0ac53875d412d54fa13c"
+
+[[document_results]]
+admitted = true
+answer_used = "first_pass"
+count_method = "exact_from_julia_counter"
+document_id = "c611d1ddb9b5416523c7164b66891ed8d39c5a982a7cf840288a78186b051086"
+input_token_bound = 8260
+order = 1
+status = "structurally_admissible"
+
+    [document_results.first_pass]
+    attempted = true
+    count_method = "exact_from_julia_counter"
+    document_id = "c611d1ddb9b5416523c7164b66891ed8d39c5a982a7cf840288a78186b051086"
+    finish_reason = "stop"
+    input_token_bound = 8260
+    max_tokens = 8192
+    order = 1
+    pass = "first-pass"
+    record_count = 0
+    records_reached = 0
+    status = "structurally_admissible"
+    validation_issues = []
+    wall_seconds = 23.264338970184326
+
+        [document_results.first_pass.runtime_checks]
+        context_matches = true
+        finished_normally = true
+        fully_gpu_loaded = true
+        model_digest_matches = true
+        thinking_disabled = true
+        token_counts_consistent = true
+
+        [document_results.first_pass.usage]
+        completion_tokens = 10
+        prompt_tokens = 8260
+        total_tokens = 8270
+
+            [document_results.first_pass.usage.prompt_tokens_details]
+            cached_tokens = 0
+[[document_results]]
+admitted = true
+answer_used = "first_pass"
+count_method = "exact_from_julia_counter"
+document_id = "47661b8261a6d2e5283cffb3a084039af80ffa94cd37c7a05e3f07fb4c119c5f"
+input_token_bound = 14273
+order = 2
+status = "structurally_admissible"
+
+    [document_results.first_pass]
+    attempted = true
+    count_method = "exact_from_julia_counter"
+    document_id = "47661b8261a6d2e5283cffb3a084039af80ffa94cd37c7a05e3f07fb4c119c5f"
+    finish_reason = "stop"
+    input_token_bound = 14273
+    max_tokens = 8192
+    order = 2
+    pass = "first-pass"
+    record_count = 0
+    records_reached = 0
+    status = "structurally_admissible"
+    validation_issues = []
+    wall_seconds = 21.71373200416565
+
+        [document_results.first_pass.runtime_checks]
+        context_matches = true
+        finished_normally = true
+        fully_gpu_loaded = true
+        model_digest_matches = true
+        thinking_disabled = true
+        token_counts_consistent = true
+
+        [document_results.first_pass.usage]
+        completion_tokens = 10
+        prompt_tokens = 14273
+        total_tokens = 14283
+
+            [document_results.first_pass.usage.prompt_tokens_details]
+            cached_tokens = 0
+[[document_results]]
+admitted = true
+answer_used = "first_pass"
+count_method = "exact_from_julia_counter"
+document_id = "560fd0060ca2fa9d97a160b9405edcb6bc0e18c79ae3bb51f53e83a7e958c3e5"
+input_token_bound = 8327
+order = 3
+status = "structurally_admissible"
+
+    [document_results.first_pass]
+    attempted = true
+    count_method = "exact_from_julia_counter"
+    document_id = "560fd0060ca2fa9d97a160b9405edcb6bc0e18c79ae3bb51f53e83a7e958c3e5"
+    finish_reason = "stop"
+    input_token_bound = 8327
+    max_tokens = 8192
+    order = 3
+    pass = "first-pass"
+    record_count = 0
+    records_reached = 0
+    status = "structurally_admissible"
+    validation_issues = []
+    wall_seconds = 12.681101083755493
+
+        [document_results.first_pass.runtime_checks]
+        context_matches = true
+        finished_normally = true
+        fully_gpu_loaded = true
+        model_digest_matches = true
+        thinking_disabled = true
+        token_counts_consistent = true
+
+        [document_results.first_pass.usage]
+        completion_tokens = 6
+        prompt_tokens = 8327
+        total_tokens = 8333
+
+            [document_results.first_pass.usage.prompt_tokens_details]
+            cached_tokens = 0
+[[document_results]]
+admitted = true
+answer_used = "first_pass"
+count_method = "exact_from_julia_counter"
+document_id = "0f4b0eb8375f5d2c5f91fbda145cec7645d8cfd58674f44860da3672f1d5f5aa"
+input_token_bound = 10307
+order = 4
+status = "structurally_admissible"
+
+    [document_results.first_pass]
+    attempted = true
+    count_method = "exact_from_julia_counter"
+    document_id = "0f4b0eb8375f5d2c5f91fbda145cec7645d8cfd58674f44860da3672f1d5f5aa"
+    finish_reason = "stop"
+    input_token_bound = 10307
+    max_tokens = 8192
+    order = 4
+    pass = "first-pass"
+    record_count = 0
+    records_reached = 0
+    status = "structurally_admissible"
+    validation_issues = []
+    wall_seconds = 15.568532943725586
+
+        [document_results.first_pass.runtime_checks]
+        context_matches = true
+        finished_normally = true
+        fully_gpu_loaded = true
+        model_digest_matches = true
+        thinking_disabled = true
+        token_counts_consistent = true
+
+        [document_results.first_pass.usage]
+        completion_tokens = 10
+        prompt_tokens = 10307
+        total_tokens = 10317
+
+            [document_results.first_pass.usage.prompt_tokens_details]
+            cached_tokens = 0
+[[document_results]]
+admitted = true
+answer_used = "first_pass"
+count_method = "exact_from_julia_counter"
+document_id = "f0cc479529dbd4601aa03a2e19d10ea1067622db90db0d82f463f5cef1bc6785"
+input_token_bound = 11024
+order = 5
+status = "structurally_admissible"
+
+    [document_results.first_pass]
+    attempted = true
+    count_method = "exact_from_julia_counter"
+    document_id = "f0cc479529dbd4601aa03a2e19d10ea1067622db90db0d82f463f5cef1bc6785"
+    finish_reason = "stop"
+    input_token_bound = 11024
+    max_tokens = 8192
+    order = 5
+    pass = "first-pass"
+    record_count = 0
+    records_reached = 0
+    status = "structurally_admissible"
+    validation_issues = []
+    wall_seconds = 17.000534057617188
+
+        [document_results.first_pass.runtime_checks]
+        context_matches = true
+        finished_normally = true
+        fully_gpu_loaded = true
+        model_digest_matches = true
+        thinking_disabled = true
+        token_counts_consistent = true
+
+        [document_results.first_pass.usage]
+        completion_tokens = 10
+        prompt_tokens = 11024
+        total_tokens = 11034
+
+            [document_results.first_pass.usage.prompt_tokens_details]
+            cached_tokens = 0
+[[document_results]]
+admitted = true
+answer_used = "first_pass"
+count_method = "exact_from_julia_counter"
+document_id = "2e9e974164f26d84111cac39134c136b0ffb9442a7a82c3f5148b706426bfd00"
+input_token_bound = 19640
+order = 6
+status = "structurally_admissible"
+
+    [document_results.first_pass]
+    attempted = true
+    count_method = "exact_from_julia_counter"
+    document_id = "2e9e974164f26d84111cac39134c136b0ffb9442a7a82c3f5148b706426bfd00"
+    finish_reason = "stop"
+    input_token_bound = 19640
+    max_tokens = 8192
+    order = 6
+    pass = "first-pass"
+    record_count = 0
+    records_reached = 0
+    status = "structurally_admissible"
+    validation_issues = []
+    wall_seconds = 30.830030918121338
+
+        [document_results.first_pass.runtime_checks]
+        context_matches = true
+        finished_normally = true
+        fully_gpu_loaded = true
+        model_digest_matches = true
+        thinking_disabled = true
+        token_counts_consistent = true
+
+        [document_results.first_pass.usage]
+        completion_tokens = 6
+        prompt_tokens = 19640
+        total_tokens = 19646
+
+            [document_results.first_pass.usage.prompt_tokens_details]
+            cached_tokens = 0
+[[document_results]]
+admitted = true
+answer_used = "first_pass"
+count_method = "exact_from_julia_counter"
+document_id = "b8925ced2f5eaa04d85ed965c3c6920619e1b96bc0e60760efab5c0a8360e743"
+input_token_bound = 19118
+order = 7
+status = "structurally_admissible"
+
+    [document_results.first_pass]
+    attempted = true
+    count_method = "exact_from_julia_counter"
+    document_id = "b8925ced2f5eaa04d85ed965c3c6920619e1b96bc0e60760efab5c0a8360e743"
+    finish_reason = "stop"
+    input_token_bound = 19118
+    max_tokens = 8192
+    order = 7
+    pass = "first-pass"
+    record_count = 0
+    records_reached = 0
+    status = "structurally_admissible"
+    validation_issues = []
+    wall_seconds = 30.51987886428833
+
+        [document_results.first_pass.runtime_checks]
+        context_matches = true
+        finished_normally = true
+        fully_gpu_loaded = true
+        model_digest_matches = true
+        thinking_disabled = true
+        token_counts_consistent = true
+
+        [document_results.first_pass.usage]
+        completion_tokens = 10
+        prompt_tokens = 19118
+        total_tokens = 19128
+
+            [document_results.first_pass.usage.prompt_tokens_details]
+            cached_tokens = 0
+[[document_results]]
+admitted = true
+answer_used = "first_pass"
+count_method = "exact_from_julia_counter"
+document_id = "a343592ab92f09be01907bc8dab4680b606a76db9a50dd6ad84599c8b8bf95af"
+input_token_bound = 16591
+order = 8
+status = "structurally_admissible"
+
+    [document_results.first_pass]
+    attempted = true
+    count_method = "exact_from_julia_counter"
+    document_id = "a343592ab92f09be01907bc8dab4680b606a76db9a50dd6ad84599c8b8bf95af"
+    finish_reason = "stop"
+    input_token_bound = 16591
+    max_tokens = 8192
+    order = 8
+    pass = "first-pass"
+    record_count = 0
+    records_reached = 0
+    status = "structurally_admissible"
+    validation_issues = []
+    wall_seconds = 26.153398990631104
+
+        [document_results.first_pass.runtime_checks]
+        context_matches = true
+        finished_normally = true
+        fully_gpu_loaded = true
+        model_digest_matches = true
+        thinking_disabled = true
+        token_counts_consistent = true
+
+        [document_results.first_pass.usage]
+        completion_tokens = 10
+        prompt_tokens = 16591
+        total_tokens = 16601
+
+            [document_results.first_pass.usage.prompt_tokens_details]
+            cached_tokens = 0
+[[document_results]]
+admitted = true
+answer_used = "first_pass"
+count_method = "exact_from_julia_counter"
+document_id = "3aa39ccd56fb03c24549da4fdefe229fc36f5b6a889847be1a10b109d9e340a5"
+input_token_bound = 8710
+order = 9
+status = "structurally_admissible"
+
+    [document_results.first_pass]
+    attempted = true
+    count_method = "exact_from_julia_counter"
+    document_id = "3aa39ccd56fb03c24549da4fdefe229fc36f5b6a889847be1a10b109d9e340a5"
+    finish_reason = "stop"
+    input_token_bound = 8710
+    max_tokens = 8192
+    order = 9
+    pass = "first-pass"
+    record_count = 0
+    records_reached = 0
+    status = "structurally_admissible"
+    validation_issues = []
+    wall_seconds = 13.575965166091919
+
+        [document_results.first_pass.runtime_checks]
+        context_matches = true
+        finished_normally = true
+        fully_gpu_loaded = true
+        model_digest_matches = true
+        thinking_disabled = true
+        token_counts_consistent = true
+
+        [document_results.first_pass.usage]
+        completion_tokens = 6
+        prompt_tokens = 8710
+        total_tokens = 8716
+
+            [document_results.first_pass.usage.prompt_tokens_details]
+            cached_tokens = 0
+[[document_results]]
+admitted = true
+answer_used = "first_pass"
+count_method = "exact_from_julia_counter"
+document_id = "94bcba2fb595d02127859fe0e2e5e49942d2baf3c3f06495baf10ee97031339c"
+input_token_bound = 10258
+order = 10
+status = "structurally_admissible"
+
+    [document_results.first_pass]
+    attempted = true
+    count_method = "exact_from_julia_counter"
+    document_id = "94bcba2fb595d02127859fe0e2e5e49942d2baf3c3f06495baf10ee97031339c"
+    finish_reason = "stop"
+    input_token_bound = 10258
+    max_tokens = 8192
+    order = 10
+    pass = "first-pass"
+    record_count = 0
+    records_reached = 0
+    status = "structurally_admissible"
+    validation_issues = []
+    wall_seconds = 15.174938917160034
+
+        [document_results.first_pass.runtime_checks]
+        context_matches = true
+        finished_normally = true
+        fully_gpu_loaded = true
+        model_digest_matches = true
+        thinking_disabled = true
+        token_counts_consistent = true
+
+        [document_results.first_pass.usage]
+        completion_tokens = 6
+        prompt_tokens = 10258
+        total_tokens = 10264
+
+            [document_results.first_pass.usage.prompt_tokens_details]
+            cached_tokens = 0
+[[document_results]]
+admitted = true
+answer_used = "first_pass"
+count_method = "exact_from_julia_counter"
+document_id = "213b799b8d4270565e7a118709163bf97695ab760b90ffc53a86a28a65e826ec"
+input_token_bound = 9226
+order = 11
+status = "structurally_admissible"
+
+    [document_results.first_pass]
+    attempted = true
+    count_method = "exact_from_julia_counter"
+    document_id = "213b799b8d4270565e7a118709163bf97695ab760b90ffc53a86a28a65e826ec"
+    finish_reason = "stop"
+    input_token_bound = 9226
+    max_tokens = 8192
+    order = 11
+    pass = "first-pass"
+    record_count = 0
+    records_reached = 0
+    status = "structurally_admissible"
+    validation_issues = []
+    wall_seconds = 13.924340009689331
+
+        [document_results.first_pass.runtime_checks]
+        context_matches = true
+        finished_normally = true
+        fully_gpu_loaded = true
+        model_digest_matches = true
+        thinking_disabled = true
+        token_counts_consistent = true
+
+        [document_results.first_pass.usage]
+        completion_tokens = 6
+        prompt_tokens = 9226
+        total_tokens = 9232
+
+            [document_results.first_pass.usage.prompt_tokens_details]
+            cached_tokens = 0
+[[document_results]]
+admitted = true
+answer_used = "first_pass"
+count_method = "exact_from_julia_counter"
+document_id = "a81c5266abab14bb3a2f9c23f0220ee88054ef3fb939633e7b143554a34b0f16"
+input_token_bound = 8629
+order = 12
+status = "structurally_admissible"
+
+    [document_results.first_pass]
+    attempted = true
+    count_method = "exact_from_julia_counter"
+    document_id = "a81c5266abab14bb3a2f9c23f0220ee88054ef3fb939633e7b143554a34b0f16"
+    finish_reason = "stop"
+    input_token_bound = 8629
+    max_tokens = 8192
+    order = 12
+    pass = "first-pass"
+    record_count = 0
+    records_reached = 0
+    status = "structurally_admissible"
+    validation_issues = []
+    wall_seconds = 13.126600980758667
+
+        [document_results.first_pass.runtime_checks]
+        context_matches = true
+        finished_normally = true
+        fully_gpu_loaded = true
+        model_digest_matches = true
+        thinking_disabled = true
+        token_counts_consistent = true
+
+        [document_results.first_pass.usage]
+        completion_tokens = 10
+        prompt_tokens = 8629
+        total_tokens = 8639
+
+            [document_results.first_pass.usage.prompt_tokens_details]
+            cached_tokens = 0
+[[document_results]]
+admitted = true
+answer_used = "first_pass"
+count_method = "exact_from_julia_counter"
+document_id = "ec51133f9f8a82526063bffcf55773307777616d1aae27d0769b1b1cbc41729e"
+input_token_bound = 9089
+order = 13
+status = "structurally_admissible"
+
+    [document_results.first_pass]
+    attempted = true
+    count_method = "exact_from_julia_counter"
+    document_id = "ec51133f9f8a82526063bffcf55773307777616d1aae27d0769b1b1cbc41729e"
+    finish_reason = "stop"
+    input_token_bound = 9089
+    max_tokens = 8192
+    order = 13
+    pass = "first-pass"
+    record_count = 0
+    records_reached = 0
+    status = "structurally_admissible"
+    validation_issues = []
+    wall_seconds = 13.495914936065674
+
+        [document_results.first_pass.runtime_checks]
+        context_matches = true
+        finished_normally = true
+        fully_gpu_loaded = true
+        model_digest_matches = true
+        thinking_disabled = true
+        token_counts_consistent = true
+
+        [document_results.first_pass.usage]
+        completion_tokens = 6
+        prompt_tokens = 9089
+        total_tokens = 9095
+
+            [document_results.first_pass.usage.prompt_tokens_details]
+            cached_tokens = 0
+[[document_results]]
+admitted = true
+answer_used = "first_pass"
+count_method = "exact_from_julia_counter"
+document_id = "5019057ee7d17137aecf3a45c8ddbaa38ad7b351ec23748fe76ae9aea52323de"
+input_token_bound = 23415
+order = 14
+status = "structurally_admissible"
+
+    [document_results.first_pass]
+    attempted = true
+    count_method = "exact_from_julia_counter"
+    document_id = "5019057ee7d17137aecf3a45c8ddbaa38ad7b351ec23748fe76ae9aea52323de"
+    finish_reason = "stop"
+    input_token_bound = 23415
+    max_tokens = 8192
+    order = 14
+    pass = "first-pass"
+    record_count = 0
+    records_reached = 0
+    status = "structurally_admissible"
+    validation_issues = []
+    wall_seconds = 37.6707329750061
+
+        [document_results.first_pass.runtime_checks]
+        context_matches = true
+        finished_normally = true
+        fully_gpu_loaded = true
+        model_digest_matches = true
+        thinking_disabled = true
+        token_counts_consistent = true
+
+        [document_results.first_pass.usage]
+        completion_tokens = 10
+        prompt_tokens = 23415
+        total_tokens = 23425
+
+            [document_results.first_pass.usage.prompt_tokens_details]
+            cached_tokens = 0
+[[document_results]]
+admitted = true
+answer_used = "first_pass"
+count_method = "exact_from_julia_counter"
+document_id = "393bc9f0cb51afcb3ac10b9153172204dc25511e87e4486dab35827f40214ae5"
+input_token_bound = 38413
+order = 15
+status = "structurally_admissible"
+
+    [document_results.first_pass]
+    attempted = true
+    count_method = "exact_from_julia_counter"
+    document_id = "393bc9f0cb51afcb3ac10b9153172204dc25511e87e4486dab35827f40214ae5"
+    finish_reason = "stop"
+    input_token_bound = 38413
+    max_tokens = 8192
+    order = 15
+    pass = "first-pass"
+    record_count = 0
+    records_reached = 0
+    status = "structurally_admissible"
+    validation_issues = []
+    wall_seconds = 68.03910708427429
+
+        [document_results.first_pass.runtime_checks]
+        context_matches = true
+        finished_normally = true
+        fully_gpu_loaded = true
+        model_digest_matches = true
+        thinking_disabled = true
+        token_counts_consistent = true
+
+        [document_results.first_pass.usage]
+        completion_tokens = 6
+        prompt_tokens = 38413
+        total_tokens = 38419
+
+            [document_results.first_pass.usage.prompt_tokens_details]
+            cached_tokens = 0
+[[document_results]]
+admitted = true
+answer_used = "first_pass"
+count_method = "exact_from_julia_counter"
+document_id = "62428789367f6ee07daec67a2225d50abbe48eebf2a90625c33675f4a37dde8a"
+input_token_bound = 10628
+order = 16
+status = "structurally_admissible"
+
+    [document_results.first_pass]
+    attempted = true
+    count_method = "exact_from_julia_counter"
+    document_id = "62428789367f6ee07daec67a2225d50abbe48eebf2a90625c33675f4a37dde8a"
+    finish_reason = "stop"
+    input_token_bound = 10628
+    max_tokens = 8192
+    order = 16
+    pass = "first-pass"
+    record_count = 0
+    records_reached = 0
+    status = "structurally_admissible"
+    validation_issues = []
+    wall_seconds = 17.171842098236084
+
+        [document_results.first_pass.runtime_checks]
+        context_matches = true
+        finished_normally = true
+        fully_gpu_loaded = true
+        model_digest_matches = true
+        thinking_disabled = true
+        token_counts_consistent = true
+
+        [document_results.first_pass.usage]
+        completion_tokens = 10
+        prompt_tokens = 10628
+        total_tokens = 10638
+
+            [document_results.first_pass.usage.prompt_tokens_details]
+            cached_tokens = 0
+[[document_results]]
+admitted = true
+answer_used = "first_pass"
+count_method = "exact_from_julia_counter"
+document_id = "6e59d6f98657be6c15e2e0df6c1fffb4fad8ef8a2c817b680691248173f5e3d7"
+input_token_bound = 8429
+order = 17
+status = "structurally_admissible"
+
+    [document_results.first_pass]
+    attempted = true
+    count_method = "exact_from_julia_counter"
+    document_id = "6e59d6f98657be6c15e2e0df6c1fffb4fad8ef8a2c817b680691248173f5e3d7"
+    finish_reason = "stop"
+    input_token_bound = 8429
+    max_tokens = 8192
+    order = 17
+    pass = "first-pass"
+    record_count = 0
+    records_reached = 0
+    status = "structurally_admissible"
+    validation_issues = []
+    wall_seconds = 13.14697790145874
+
+        [document_results.first_pass.runtime_checks]
+        context_matches = true
+        finished_normally = true
+        fully_gpu_loaded = true
+        model_digest_matches = true
+        thinking_disabled = true
+        token_counts_consistent = true
+
+        [document_results.first_pass.usage]
+        completion_tokens = 10
+        prompt_tokens = 8429
+        total_tokens = 8439
+
+            [document_results.first_pass.usage.prompt_tokens_details]
+            cached_tokens = 0
+[[document_results]]
+admitted = true
+answer_used = "first_pass"
+count_method = "exact_from_julia_counter"
+document_id = "90a97712a838d1418efdc05880485a5127137d9c90479e257be1b63a61cbff91"
+input_token_bound = 8775
+order = 18
+status = "structural_or_evidence_issue"
+
+    [document_results.first_pass]
+    attempted = true
+    count_method = "exact_from_julia_counter"
+    document_id = "90a97712a838d1418efdc05880485a5127137d9c90479e257be1b63a61cbff91"
+    finish_reason = "stop"
+    input_token_bound = 8775
+    max_tokens = 8192
+    order = 18
+    pass = "first-pass"
+    record_count = 1
+    records_reached = 1
+    status = "structural_or_evidence_issue"
+    validation_issues = ["#/records/0/place: as_written text does not occur in its supporting quote"]
+    wall_seconds = 61.259501934051514
+
+        [document_results.first_pass.runtime_checks]
+        context_matches = true
+        finished_normally = true
+        fully_gpu_loaded = true
+        model_digest_matches = true
+        thinking_disabled = true
+        token_counts_consistent = true
+
+        [document_results.first_pass.usage]
+        completion_tokens = 495
+        prompt_tokens = 8775
+        total_tokens = 9270
+
+            [document_results.first_pass.usage.prompt_tokens_details]
+            cached_tokens = 0
+[[document_results]]
+admitted = true
+answer_used = "first_pass"
+count_method = "exact_from_julia_counter"
+document_id = "d810583a5551b403283896e7d8faed432c2c551ea25a2e7238abdfd74ac55e29"
+input_token_bound = 23420
+order = 19
+status = "structurally_admissible"
+
+    [document_results.first_pass]
+    attempted = true
+    count_method = "exact_from_julia_counter"
+    document_id = "d810583a5551b403283896e7d8faed432c2c551ea25a2e7238abdfd74ac55e29"
+    finish_reason = "stop"
+    input_token_bound = 23420
+    max_tokens = 8192
+    order = 19
+    pass = "first-pass"
+    record_count = 0
+    records_reached = 0
+    status = "structurally_admissible"
+    validation_issues = []
+    wall_seconds = 37.66272282600403
+
+        [document_results.first_pass.runtime_checks]
+        context_matches = true
+        finished_normally = true
+        fully_gpu_loaded = true
+        model_digest_matches = true
+        thinking_disabled = true
+        token_counts_consistent = true
+
+        [document_results.first_pass.usage]
+        completion_tokens = 10
+        prompt_tokens = 23420
+        total_tokens = 23430
+
+            [document_results.first_pass.usage.prompt_tokens_details]
+            cached_tokens = 0
+
+[model]
+capabilities = ["completion", "vision", "tools", "thinking"]
+digest = "5d8657a1f48fa1104d23aa586f4f760cd57cd1cbbc809b99153ef7f9c2821073"
+model = "weather-extraction-qwen3.8-27b-q8-48k-gpu-v1:latest"
+modified_at = "2026-11-02T16:03:45.973501683+01:00"
+name = "weather-extraction-qwen3.8-27b-q8-48k-gpu-v1:latest"
+size = 29978242079
+
+    [model.details]
+    context_length = 262144
+    embedding_length = 5120
+    families = ["qwen35"]
+    family = "qwen35"
+    format = "gguf"
+    parameter_size = "27.3B"
+    parent_model = "qwen3.8:27b-q8_0"
+    quantization_level = "Q8_0"
+    runner = "llamacpp"
+
+[status_counts]
+structural_or_evidence_issue = 1
+structurally_admissible = 18

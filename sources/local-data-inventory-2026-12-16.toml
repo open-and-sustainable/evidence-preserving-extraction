@@ -1,0 +1,34 @@
+articles_parsed = 0
+checked_at_utc = "2026-12-16T14:30:38.324Z"
+data_root_env = "WEATHER_EXTREMES_DATA"
+model_calls = 0
+passed = true
+reserved_input_files_opened = 0
+version = "local-source-inventory-v1"
+
+[[collections]]
+declared_bytes = 360753215
+declared_files = 235
+manifest = "sources/noaa-storm-events-2026-11-01.toml"
+manifest_sha256 = "5706f9d2ba889012507f136791776f7fa5219cc0be1d630019e149588b9c9c91"
+missing_files = []
+passed = true
+present_files = 235
+sha256_checked = true
+sha256_mismatches = []
+size_mismatches = []
+snapshot_date = "2026-11-01"
+source = "NOAA NCEI Storm Events"
+[[collections]]
+declared_bytes = 4898665526
+declared_files = 10
+manifest = "sources/latimes-2026-11-01.toml"
+manifest_sha256 = "4d12bd8ff97317f82956e60421d2551496450a3d187d1a7dfba9dcc0dba43f53"
+missing_files = []
+passed = true
+present_files = 10
+sha256_checked = true
+sha256_mismatches = []
+size_mismatches = []
+snapshot_date = "2026-11-01"
+source = "Astris/LA-Times"

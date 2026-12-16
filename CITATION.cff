@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Cite the archived release or exact commit used, together with the underlying data and model sources."
+type: software
+title: Evidence-Preserving Extraction
+abstract: "Julia research software for assessing source fidelity, uncertainty, coverage and cost in LLM information extraction."
+authors:
+  - family-names: Boero
+    given-names: Riccardo
+repository-code: "https://github.com/open-and-sustainable/evidence-preserving-extraction"
+license: Apache-2.0

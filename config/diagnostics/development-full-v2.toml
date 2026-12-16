@@ -1,0 +1,33 @@
+version = "development-full-v2"
+status = "prepared_not_run"
+run_status = "blocked_until_the_24_GB_GPU_is_usable"
+baseline_manifest = "sources/extraction-v2-frozen.toml"
+compared_run_configuration = "config/diagnostics/development-full-v1.toml"
+selection_manifest = "sources/development-full-v1-cohort.toml"
+cohort_directory = "experiments/development-full-v1/cohort"
+token_manifest = "sources/development-full-v2-tokens.toml"
+token_directory = "experiments/development-full-v2/tokens"
+output_directory = "experiments/development-full-v2/runs"
+native_base_url = "http://127.0.0.1:11434"
+required_gpu_count = 2
+telemetry_interval_seconds = 5
+token_count_tolerance = 32
+automatic_retries = 0
+
+scope = "The same 568 development news documents, in the same order, as development-full-v1, run with the frozen extraction-v2 protocol (event and hazard fields added) on the same Gemma and Qwen aliases. Only the Extraction protocol differs from development-full-v1."
+length_policy = "The cohort is not re-filtered: the longer protocol adds the same number of tokens to every request, and every request must still fit the planned context with the output reserve. Token counts are fixed before inference by prepare_development_full_v2.jl."
+order_policy = "Documents run in the development-full-v1 salted-hash order, so a run stopped part-way still leaves an unbiased subset."
+stop_policy = "Stop on transport/API failure, GPU loss, incomplete response, unexpected thinking, context or placement mismatch, or token-count inconsistency. No silent retry. --resume continues the same run directory explicitly, skipping documents with a saved non-failure diagnostic."
+comparison_policy = "Compare with development-full-v1 per model on the same documents: target-field outcomes, evidence failures, omissions and new unsupported claims, before any adoption. Then compare linking with link-ranking-v5 (event and hazard from the record) against link-ranking-v4 on development-full-v1 outputs. No reference value enters extraction input."
+
+[models.gemma]
+alias = "weather-extraction-gemma4-31b-q8-48k-gpu-v2:latest"
+digest = "35103440600c25e4c5c878d412ce41080a6b770d0e467c9d41cc23efe5216720"
+token_field = "gemma_input_tokens"
+manifest_path = "sources/gemma-development-full-v2.toml"
+
+[models.qwen]
+alias = "weather-extraction-qwen3.8-27b-q8-48k-gpu-v1:latest"
+digest = "5d8657a1f48fa1104d23aa586f4f760cd57cd1cbbc809b99153ef7f9c2821073"
+token_field = "qwen_input_tokens"
+manifest_path = "sources/qwen-development-full-v2.toml"

@@ -1,0 +1,388 @@
+at_utc = "2026-11-02T11:52:46.154"
+config_sha256 = "130e6ed9909918dddedfd721495b02a49f610925081bc62d40ebb336c62237a1"
+context_tokens = 49152
+corpus_documents_read = 0
+corpus_model_calls = 0
+errors = ["""long-context: HTTP 500 at /v1/chat/completions: {\"error\":{\"message\":\"an error was encountered while running the model: CUDA error\\nCUDA error: unspecified launch failure\",\"type\":\"api_error\",\"param\":null,\"code\":null}}\n"""]
+gpu_hardware_csv = """index, name, memory.total [MiB], driver_version\n0, NVIDIA RTX 2000E Ada Generation, 16380 MiB, 615.71.10\n"""
+host_architecture = "x86_64"
+host_cpu = "raptorlake"
+host_cpu_threads = 32
+host_memory_bytes = 0x07a9fba000
+jinja2_version = "3.1.6"
+julia_manifest_sha256 = "7749eb9f175d0b66515403070bdc49baa1fa1431eedba7037901eb9a9dc19ea7"
+julia_version = "1.13.3"
+limitation = "Synthetic infrastructure checks do not validate article extraction, the research prompt, field accuracy or the sufficiency of the 8192-token response allowance for real articles."
+model_capabilities = ["completion", "vision", "tools", "thinking"]
+model_configuration_sha256 = "1d784ba3b9143207831802d419bfbfbfcd3de98078c2f7475141229b8c2ffd65"
+passed = false
+project_sha256 = "044cfb93df0439d641873ddebc522c89ed3b9127b18f1fd1245336e0de5bd32c"
+python_version = "3.12.14"
+research_prompt_sent_to_model = false
+schema_sha256 = "c0406021f8c4f4210def1452107be0793adaeb363cbdf91d01561b4267f3fff0"
+scope = "Synthetic deployment checks only. Do not read or run extraction on any development or evaluation article. The research prompt, tracing and validation workflow must be reviewed with the user before article extraction."
+script_sha256 = "0216ba550b4d8c9a93b0229b45e6cee6b3f4e6a7798f94fb6f46107f8e5dd5a1"
+server_version = "0.40.11"
+source_url = "https://ollama.com/library/gemma4:31b-it-q8_0"
+synthetic_model_calls = 4
+tokenizer_manifest_sha256 = "d22272a574f4c6abbf5d277506fbcf3c5b0c871ab45a8676ae097028d19e836f"
+tokenizers_version = "0.23.3"
+version = "deployment-smoke-v3"
+
+[after_unload]
+at_utc = "2026-11-02T11:52:46.135"
+host_free_bytes = 0x0719bea000
+
+    [[after_unload.gpus]]
+    free_mib = 16030
+    index = 0
+    used_mib = 2
+    utilization_percent = 0
+
+[[artifacts]]
+bytes = 30
+path = "experiments/deployment-smoke-v3/20261102T115209/base-model-show-request.json"
+sha256 = "ec305705612af6227b3752ccb600644b433c7e02eaa0b733c13fb67ab8353015"
+[[artifacts]]
+bytes = 27614
+path = "experiments/deployment-smoke-v3/20261102T115209/base-model-show-response.json"
+sha256 = "aecc810441b1704a8f21faf597587041bb276d8933da7934dff9c2c85804056b"
+[[artifacts]]
+bytes = 194
+path = "experiments/deployment-smoke-v3/20261102T115209/create-alias-request.json"
+sha256 = "348345153c6fcc630a3c743cae4978691e96e23225bea9210b4875b431164934"
+[[artifacts]]
+bytes = 20
+path = "experiments/deployment-smoke-v3/20261102T115209/create-alias-response.json"
+sha256 = "912d0c07da7bdb22cdae025b96da26d01523aaab7362edb28544e3949deb369d"
+[[artifacts]]
+bytes = 487
+path = "experiments/deployment-smoke-v3/20261102T115209/final-running-response.json"
+sha256 = "1d9d33d54fabb001ad0aa11d8d1976b501408e2810dbd968f5501ee18a2a4cc7"
+[[artifacts]]
+bytes = 879
+path = "experiments/deployment-smoke-v3/20261102T115209/fresh-request-1-checks.json"
+sha256 = "c3f5b18a78b27dd9213096a43e0bc2b351edc0577220a56fe2f9365c64649d54"
+[[artifacts]]
+bytes = 675
+path = "experiments/deployment-smoke-v3/20261102T115209/fresh-request-1-request.json"
+sha256 = "b6e9ca8c0d602212d43b441b4eaca623d45d69361183e07189900e0b48c2996e"
+[[artifacts]]
+bytes = 395
+path = "experiments/deployment-smoke-v3/20261102T115209/fresh-request-1-response.json"
+sha256 = "58dde266c3a280050f561de2befca3b79e10de81098af49a2b568cac86a3dad1"
+[[artifacts]]
+bytes = 486
+path = "experiments/deployment-smoke-v3/20261102T115209/fresh-request-1-running-response.json"
+sha256 = "cda03c9b19009ed7029713ba88b2daa90d435374534b03f020d9b959b7880346"
+[[artifacts]]
+bytes = 881
+path = "experiments/deployment-smoke-v3/20261102T115209/fresh-request-2-checks.json"
+sha256 = "12464df9b588aee58605957588d7e54c02a1c2f0df43f6f5624fa7408842fbd6"
+[[artifacts]]
+bytes = 675
+path = "experiments/deployment-smoke-v3/20261102T115209/fresh-request-2-request.json"
+sha256 = "c48bc5724c68be06a796c4b4b72199fa4e413fc26c7a9f58d78aa62e6adf6cce"
+[[artifacts]]
+bytes = 395
+path = "experiments/deployment-smoke-v3/20261102T115209/fresh-request-2-response.json"
+sha256 = "e9caacec5fe6ff6bc3444dd95df9639a0766538ed10f4b2c6b38eabec38d9d43"
+[[artifacts]]
+bytes = 487
+path = "experiments/deployment-smoke-v3/20261102T115209/fresh-request-2-running-response.json"
+sha256 = "b1d6b13d2e9d6b6678ecd56cc1b9370f8c04089df3f9d2cdff67e46ace53f143"
+[[artifacts]]
+bytes = 1771
+path = "experiments/deployment-smoke-v3/20261102T115209/gpu-telemetry.jsonl"
+sha256 = "9577e4a07625ff89fd50447bc98b087c3d288007b389343ba01a695a95787b03"
+[[artifacts]]
+bytes = 1617
+path = "experiments/deployment-smoke-v3/20261102T115209/installed-after-response.json"
+sha256 = "c81126ad3ffad9f612e2cf0012a6837f2d7daa6fec104d4745a7843f12e46736"
+[[artifacts]]
+bytes = 1617
+path = "experiments/deployment-smoke-v3/20261102T115209/installed-before-response.json"
+sha256 = "575c5df98a9b00815931f926addac928c1ae4f4c73748a3434388b6a2fed5091"
+[[artifacts]]
+bytes = 153916
+path = "experiments/deployment-smoke-v3/20261102T115209/long-context-request.json"
+sha256 = "07459de8163f8458c989b751db578afc6b6abfcad3b6d61c8ed199473eb06166"
+[[artifacts]]
+bytes = 169
+path = "experiments/deployment-smoke-v3/20261102T115209/long-context-response.json"
+sha256 = "cf8873ce3ae00ec07f0150f34fe6eac38d936e3a33732cb95d1c2cac1b4536e3"
+[[artifacts]]
+bytes = 150
+path = "experiments/deployment-smoke-v3/20261102T115209/long-input-construction.json"
+sha256 = "7b1b6657a56c01cc44d71941e5416f3c19ba0580f0fdef864e937a27f339b610"
+[[artifacts]]
+bytes = 4362257
+path = "experiments/deployment-smoke-v3/20261102T115209/model-pull.ndjson"
+sha256 = "3a0d1f31e2ad3828d3fc0b846867ed81623329fc5aee99daa2ec6ed38fa90dec"
+[[artifacts]]
+bytes = 55
+path = "experiments/deployment-smoke-v3/20261102T115209/model-show-request.json"
+sha256 = "7c36bcd11cad4b28540063be222aec07fb2a0689465662ae100d5e1bdc9b3377"
+[[artifacts]]
+bytes = 27876
+path = "experiments/deployment-smoke-v3/20261102T115209/model-show-response.json"
+sha256 = "2c88181540865a0bb00d07593e4ee4316dcb61fa91aa6165e0b89b6a574c9b57"
+[[artifacts]]
+bytes = 888
+path = "experiments/deployment-smoke-v3/20261102T115209/project-response-schema-checks.json"
+sha256 = "379b6fe3efe27196c1f90e0d953f4a593501e3ddd194d7516282da46d4ed7d97"
+[[artifacts]]
+bytes = 2904
+path = "experiments/deployment-smoke-v3/20261102T115209/project-response-schema-request.json"
+sha256 = "31d3d90ae52a1fed9d34ad3c86d1bb1da574225d61e04c1625c6915e5472c4e8"
+[[artifacts]]
+bytes = 377
+path = "experiments/deployment-smoke-v3/20261102T115209/project-response-schema-response.json"
+sha256 = "80eb06b3d2d0ca5ec1491a8a8dd2ae11246645f9098b1a5f19c1c7dfdb94c925"
+[[artifacts]]
+bytes = 487
+path = "experiments/deployment-smoke-v3/20261102T115209/project-response-schema-running-response.json"
+sha256 = "1f0650bad113861962212ea40d83b9b8c3795ab8b0200b41315b05c10317fda7"
+[[artifacts]]
+bytes = 1086
+path = "experiments/deployment-smoke-v3/20261102T115209/registry-manifest.json"
+sha256 = "ac97b596ee1f1eca8cc5e35b7aab3226051c0204cd8324f3de4e0bb46b00c533"
+[[artifacts]]
+bytes = 21
+path = "experiments/deployment-smoke-v3/20261102T115209/server-version-response.json"
+sha256 = "63f2fd8d6986831e7655600d9ba0dcba9b39582159cac5a84c6f5ba71c706fea"
+[[artifacts]]
+bytes = 70
+path = "experiments/deployment-smoke-v3/20261102T115209/unload-request.json"
+sha256 = "9050e851ec8dc7d9b95808553c5f7d7e3c23a5462f9377065b3546df9f071844"
+[[artifacts]]
+bytes = 150
+path = "experiments/deployment-smoke-v3/20261102T115209/unload-response.json"
+sha256 = "6534985db2089c93d243d6fab32b7e961a2f937625e3e0ea8d121590d315b90d"
+[[artifacts]]
+bytes = 86
+path = "experiments/deployment-smoke-v3/20261102T115209/configuration/CondaPkg.toml"
+sha256 = "a41700232f813ce49273025a5669fe64afaa55f4355bcf12189eac969a01605b"
+[[artifacts]]
+bytes = 14200
+path = "experiments/deployment-smoke-v3/20261102T115209/configuration/Manifest.toml"
+sha256 = "7749eb9f175d0b66515403070bdc49baa1fa1431eedba7037901eb9a9dc19ea7"
+[[artifacts]]
+bytes = 281
+path = "experiments/deployment-smoke-v3/20261102T115209/configuration/Modelfile"
+sha256 = "1d784ba3b9143207831802d419bfbfbfcd3de98078c2f7475141229b8c2ffd65"
+[[artifacts]]
+bytes = 522
+path = "experiments/deployment-smoke-v3/20261102T115209/configuration/Project.toml"
+sha256 = "044cfb93df0439d641873ddebc522c89ed3b9127b18f1fd1245336e0de5bd32c"
+[[artifacts]]
+bytes = 2364
+path = "experiments/deployment-smoke-v3/20261102T115209/configuration/deployment-smoke-config.toml"
+sha256 = "130e6ed9909918dddedfd721495b02a49f610925081bc62d40ebb336c62237a1"
+[[artifacts]]
+bytes = 2942
+path = "experiments/deployment-smoke-v3/20261102T115209/configuration/extraction-v1.schema.json"
+sha256 = "c0406021f8c4f4210def1452107be0793adaeb363cbdf91d01561b4267f3fff0"
+[[artifacts]]
+bytes = 8352
+path = "experiments/deployment-smoke-v3/20261102T115209/configuration/extraction-v1.toml"
+sha256 = "eca7f1be99305d8f7b02256769a9e8e1c690d04c7e54606019d029553d9483c7"
+[[artifacts]]
+bytes = 16066
+path = "experiments/deployment-smoke-v3/20261102T115209/configuration/test_local_setup.jl"
+sha256 = "0216ba550b4d8c9a93b0229b45e6cee6b3f4e6a7798f94fb6f46107f8e5dd5a1"
+
+[base_model]
+capabilities = ["completion", "vision", "tools", "thinking"]
+digest = "ac97b596ee1f1eca8cc5e35b7aab3226051c0204cd8324f3de4e0bb46b00c533"
+model = "gemma4:31b-it-q8_0"
+modified_at = "2026-11-02T12:42:42.643792438+01:00"
+name = "gemma4:31b-it-q8_0"
+size = 33836414838
+
+    [base_model.details]
+    context_length = 262144
+    embedding_length = 5376
+    families = ["gemma4"]
+    family = "gemma4"
+    format = "gguf"
+    parameter_size = "30.7B"
+    parent_model = "dhiltgen/gemma4:31b-it-q8_0-llamacpp"
+    quantization_level = "Q8_0"
+    runner = "llamacpp"
+
+[baseline]
+at_utc = "2026-11-02T11:52:11.026"
+host_free_bytes = 0x0702fad000
+
+    [[baseline.gpus]]
+    free_mib = 16030
+    index = 0
+    used_mib = 2
+    utilization_percent = 0
+    [[baseline.gpus]]
+    free_mib = 24079
+    index = 1
+    used_mib = 2
+    utilization_percent = 0
+
+[[final_running.models]]
+context_length = 49152
+digest = "35103440600c25e4c5c878d412ce41080a6b770d0e467c9d41cc23efe5216720"
+expires_at = "2026-11-02T12:57:44.903445676+01:00"
+model = "weather-extraction-gemma4-31b-q8-48k-gpu-v2:latest"
+name = "weather-extraction-gemma4-31b-q8-48k-gpu-v2:latest"
+runner = "llamacpp"
+size = 33978780219
+size_vram = 33978780219
+
+    [final_running.models.details]
+    families = ["gemma4"]
+    family = "gemma4"
+    format = "gguf"
+    parameter_size = "30.7B"
+    parent_model = ""
+    quantization_level = "Q8_0"
+
+[model_alias]
+capabilities = ["completion", "vision", "tools", "thinking"]
+digest = "35103440600c25e4c5c878d412ce41080a6b770d0e467c9d41cc23efe5216720"
+model = "weather-extraction-gemma4-31b-q8-48k-gpu-v2:latest"
+modified_at = "2026-11-02T12:52:11.465820212+01:00"
+name = "weather-extraction-gemma4-31b-q8-48k-gpu-v2:latest"
+size = 33836414903
+
+    [model_alias.details]
+    context_length = 262144
+    embedding_length = 5376
+    families = ["gemma4"]
+    family = "gemma4"
+    format = "gguf"
+    parameter_size = "30.7B"
+    parent_model = "gemma4:31b-it-q8_0"
+    quantization_level = "Q8_0"
+    runner = "llamacpp"
+
+[model_parameters]
+num_batch = 128
+num_ctx = 49152
+num_gpu = 999
+num_predict = 8192
+temperature = 0
+
+[peak_used_mib_by_gpu]
+0 = 14952
+1 = 22838
+
+[[probes]]
+actual_input_tokens = 77
+completion_tokens = 16
+expected_input_tokens = 77
+finish_reason = "stop"
+passed = true
+probe = "fresh-request-1"
+wall_seconds = 20.57748007774353
+
+    [probes.checks]
+    effective_context_matches = true
+    expected_response = true
+    finished_normally = true
+    fully_gpu_loaded = true
+    input_not_truncated = true
+    schema_valid = true
+    thinking_disabled = true
+    token_count_matches = true
+
+    [probes.running_model]
+    context_length = 49152
+    digest = "35103440600c25e4c5c878d412ce41080a6b770d0e467c9d41cc23efe5216720"
+    expires_at = "2026-11-02T12:57:34.45103417+01:00"
+    model = "weather-extraction-gemma4-31b-q8-48k-gpu-v2:latest"
+    name = "weather-extraction-gemma4-31b-q8-48k-gpu-v2:latest"
+    runner = "llamacpp"
+    size = 33978780219
+    size_vram = 33978780219
+
+        [probes.running_model.details]
+        families = ["gemma4"]
+        family = "gemma4"
+        format = "gguf"
+        parameter_size = "30.7B"
+        parent_model = ""
+        quantization_level = "Q8_0"
+[[probes]]
+actual_input_tokens = 77
+completion_tokens = 16
+expected_input_tokens = 77
+finish_reason = "stop"
+passed = true
+probe = "fresh-request-2"
+wall_seconds = 2.0523908138275146
+
+    [probes.checks]
+    effective_context_matches = true
+    expected_response = true
+    finished_normally = true
+    fully_gpu_loaded = true
+    input_not_truncated = true
+    schema_valid = true
+    thinking_disabled = true
+    token_count_matches = true
+
+    [probes.running_model]
+    context_length = 49152
+    digest = "35103440600c25e4c5c878d412ce41080a6b770d0e467c9d41cc23efe5216720"
+    expires_at = "2026-11-02T12:57:38.119710807+01:00"
+    model = "weather-extraction-gemma4-31b-q8-48k-gpu-v2:latest"
+    name = "weather-extraction-gemma4-31b-q8-48k-gpu-v2:latest"
+    runner = "llamacpp"
+    size = 33978780219
+    size_vram = 33978780219
+
+        [probes.running_model.details]
+        families = ["gemma4"]
+        family = "gemma4"
+        format = "gguf"
+        parameter_size = "30.7B"
+        parent_model = ""
+        quantization_level = "Q8_0"
+[[probes]]
+actual_input_tokens = 64
+completion_tokens = 5
+expected_input_tokens = 64
+finish_reason = "stop"
+passed = true
+probe = "project-response-schema"
+wall_seconds = 0.8412349224090576
+
+    [probes.checks]
+    effective_context_matches = true
+    expected_response = true
+    finished_normally = true
+    fully_gpu_loaded = true
+    input_not_truncated = true
+    schema_valid = true
+    thinking_disabled = true
+    token_count_matches = true
+
+    [probes.running_model]
+    context_length = 49152
+    digest = "35103440600c25e4c5c878d412ce41080a6b770d0e467c9d41cc23efe5216720"
+    expires_at = "2026-11-02T12:57:39.155891341+01:00"
+    model = "weather-extraction-gemma4-31b-q8-48k-gpu-v2:latest"
+    name = "weather-extraction-gemma4-31b-q8-48k-gpu-v2:latest"
+    runner = "llamacpp"
+    size = 33978780219
+    size_vram = 33978780219
+
+        [probes.running_model.details]
+        families = ["gemma4"]
+        family = "gemma4"
+        format = "gguf"
+        parameter_size = "30.7B"
+        parent_model = ""
+        quantization_level = "Q8_0"
+[[probes]]
+error = """HTTP 500 at /v1/chat/completions: {\"error\":{\"message\":\"an error was encountered while running the model: CUDA error\\nCUDA error: unspecified launch failure\",\"type\":\"api_error\",\"param\":null,\"code\":null}}\n"""
+passed = false
+probe = "long-context"

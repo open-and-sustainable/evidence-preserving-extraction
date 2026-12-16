@@ -1,0 +1,13 @@
+version = "development-full-evaluation-v1"
+run_config = "config/diagnostics/development-full-v1.toml"
+link_config = "config/link-proposals-v5.toml"
+ranking_config = "config/link-ranking-v3.toml"
+models = ["gemma", "qwen"]
+output_directory = "experiments/development-full-v1/evaluation"
+manifest_path = "sources/development-full-evaluation-v1.toml"
+pilot_manifests = ["sources/gemma-development-pilot-v1.toml", "sources/gemma-development-news-pilot-v1.toml", "sources/qwen-comparison-v1.toml"]
+
+linked_claim_rule = "A claim is linked when ranking gives a unique top episode whose dates contain the claim date and whose hazard is not incompatible. Its comparison rows are the rows of that episode that matched the claim's place."
+comparison_rule = "Compare counts only when exactly one reference row matched; several matched rows are reported, not summed. Counts are compared as asserted: below_reference is expected under publication lag and is reported by lag bucket. Money: single US-dollar amounts against property plus crop damage, as ratio classes; tolerance unset."
+magnitude_rule = "Link resolution is reported by each document's reference magnitude bucket on all four axes, with empty cells retained."
+interpretation = "Development material only. Links are deterministic proposals, not human-confirmed; agreement is conditional on linking and is not article-level recall."

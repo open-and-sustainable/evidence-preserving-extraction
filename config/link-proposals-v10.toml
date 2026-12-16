@@ -1,0 +1,71 @@
+version = "link-proposals-v10"
+status = "offline_relinking_of_existing_outputs_no_model_calls"
+input_review_manifest = "sources/diagnostic-review-v2.toml"
+input_case_review = "experiments/diagnostic-review-v2/20261102T154521/case-review.json"
+prepared_reference_manifest = "sources/preparation-v1.1.toml"
+reference_path = "experiments/preparation-v1.1/references.jsonl"
+partition = "development"
+gazetteer_manifest = "sources/census-place-county-2020-2026-11-03.toml"
+gazetteer_path = "gazetteer/census-place-county-2020/2026-11-03/national_place_by_county2020.txt"
+gazetteer_state = "CA"
+post_end_days = 30
+output_directory = "experiments/link-proposals-v10"
+manifest_path = "sources/link-proposals-v10.toml"
+zone_crosswalk_manifest = "sources/nws-zone-county-2026-11-03.toml"
+zone_crosswalk_path = "gazetteer/nws-zone-county/2026-11-03/bp16ap26.dbx"
+county_mentions = true
+narrative_places = true
+noaa_manifest = "sources/noaa-storm-events-2026-11-01.toml"
+noaa_state = "CALIFORNIA"
+bare_county_exclusions = ["lake", "sierra", "nevada", "alpine", "orange", "butte"]
+date_rules = "v5"
+date_table = "config/date-rules/english-v1.toml"
+region_table = "config/regions/california-v1.toml"
+unstated_window_days = 7
+capitalised_places = true
+proper_noun_boundaries = true
+geonames_manifest = "sources/geonames-us-2026-11-04.toml"
+geonames_path = "gazetteer/geonames/2026-11-04/US/US.txt"
+geonames_admin2_path = "gazetteer/geonames/2026-11-04/admin2Codes.txt"
+geonames_country = "US"
+geonames_feature_classes = ["P", "A", "L", "T"]
+
+changes_from_v9 = [
+  "Regional names in claim places (Southern California, Northern California, the state, Inland Empire, San Joaquin Valley, Bay Area, East Bay) resolve to the counties listed in region_table, with the source of each definition. A region matches only NOAA rows that no more specific place of the same claim matches, and ranks below every gazetteer and county match (place relation region_in_*). NOAA narratives do not use regions. A region name followed by a number is a road ('California 1').",
+  "Everything else is unchanged from v9.",
+]
+changes_from_v8 = [
+  "Claim dates resolve with a Julia reader (date_rules v5, src/DateReader.jl) whose words come from a language table (date_table), replacing the external dateparser library: no Python in linking. It keeps the v4 rules (publication anchor, widening to day, week, month or year, all dates in a phrase must agree, capped at publication, after-publication and unreadable phrases unresolved, unstated dates keep the publication window). On the 65 date phrases of development-full-evaluation-v4 it gives the same outcome (resolved or not) and period as v4, apart from the deliberate differences below; link outcomes are compared with v4 in development-full-evaluation-v6.",
+  "Deliberate differences from v4: 'last <month>' is the occurrence before the current one ('last July' in a July article is the previous July; v4 took the current month); 'the last/past N days|weeks|months|years' is the span up to publication; a phrase giving only a time of day ('midafternoon', 'about 1 p.m.') states no date and gets the unstated-date window (v4: unresolved or the publication day).",
+  "Places, NOAA frames, GeoNames and every other setting are unchanged from v8.",
+]
+changes_from_v7 = [
+  "Claim places resolve through GeoNames (populated places, administrative areas, parks/areas and terrain features such as islands, passes and valleys) to second-order units (US counties), instead of the US Census place list. GeoNames exists for every country, so the step is not US-specific. Features without a county, water bodies, roads and buildings are not used. NOAA narratives keep the Census list, to change one component at a time.",
+  "Claim dates resolve with the multilingual dateparser library (date_rules v4, src/DateWindows.jl), anchored on publication: the parsed date is widened to its period (day, week, month, year) and capped at publication; a date found inside a longer phrase ('late Tuesday') is used only when all found dates agree; results after publication ('a week later') and unreadable phrases ('last summer') stay unresolved; an unstated date keeps the publication window. The English rules of v6 are no longer used.",
+  "A gazetteer name counts only when it is not part of a longer capitalised name (proper_noun_boundaries): 'Gulf Coast' does not resolve to the Kern County settlement Gulf, 'Ortega Highway' not to Ortega. GeoNames lists many small places named after common words, which the Census list did not. Cost: 'Upland High School' no longer yields Upland.",
+  "capitalised_places is kept but is a Latin-script, English-style heuristic; it is reported as language-specific and must be revisited before non-English use.",
+]
+changes_from_v6 = [
+  "A Census place in a claim place counts only when written capitalised (function words such as 'of', 'la' excepted). 'Giumarra vineyard' no longer resolves to the Sacramento County CDP Vineyard. County mentions and NOAA narratives are unchanged.",
+]
+changes_from_v5 = [
+  "Claim dates resolve to an interval (date_rules v3). An unstated date, or a time of day only, means on or up to unstated_window_days before publication. Month-day and month without a year take the publication year (previous year if that would fall after publication). 'today', 'yesterday', 'this week', 'last week' (1-14 days before), 'this month', 'last month', 'last weekend' and 'last <weekday>' become windows relative to publication.",
+  "A claim interval proposes a row when it overlaps the row's dates extended by post_end_days; it is 'inside' when it overlaps the row's own dates. Single dates behave exactly as in v5.",
+  "Years, seasons, named events and phrases relative to other events ('a week later') stay unresolved, so historical mentions are not linked to current events.",
+]
+date_policy = "Rules resolve only the claim's date as written plus the publication date; no NOAA date, hazard or damage value is used. A wider window yields more candidates and ties; ranking and the magnitude audit decide whether that helps."
+changes_from_v4 = [
+  "Forecast-zone rows take the counties named in their NOAA event narrative, else episode narrative (Census places, 'X County', or bare county names except bare_county_exclusions). Only names are read from narratives, never numbers. Correction of the v4 assumption that zone rows carry no place detail.",
+]
+changes_from_v3 = [
+  "Forecast-zone rows are related to counties through the current NWS zone-county file, only where the NOAA zone name still agrees with the current zone of that code; renumbered or renamed zones stay unmapped and are counted.",
+  "'X County' and 'X counties' in a claim place resolve to that county.",
+]
+changes_from_v2 = [
+  "A claim place naming a Census 2020 place (city, town or CDP) proposes county rows in that place's county; relative wording such as 'north of X' is marked relative_to_census_place_county_unverified.",
+  "A claim date may fall up to post_end_days after the reference row ends: articles report the state of an event after it ended. The claim date must still not precede the row's begin date.",
+]
+unchanged_from_v2 = "Date resolution, literal county/zone/location rules, development partition only, no county-zone equivalence, no damage or hazard values, no confirmation."
+gazetteer_policy = "The Census list is independent of NOAA, so place resolution does not favour places that already have damage records. Neighbourhoods, roads, rivers and forests are not resolved."
+event_policy = "Each claim is a dated snapshot of a developing event; multiple claims per episode are expected and are assembled into events downstream. Proposals are not confirmations."
+magnitude_audit = "Report v2 and v3 claim-to-row proposals by the proposed row's magnitude bucket on each axis, and candidate counts per claim, with empty cells retained."

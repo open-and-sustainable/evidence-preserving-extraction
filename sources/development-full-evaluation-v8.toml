@@ -1,0 +1,86 @@
+config_sha256 = "96af3aa54ce29b6152029e574af9f30447d572f1482ed38f1c8c7f0b9cb6cccb"
+confirmed_by_human = 0
+created_at_utc = "2026-11-19T08:13:27.336"
+date_parser = "DateReader, date-rules-english-v1, sha256 94e9963562851ccc80f4ea8f4caf15d9b44ace21c57073d1a8d03634114a5e1f"
+interpretation = "Development material only. Links are deterministic proposals, not human-confirmed; agreement is conditional on linking and is not article-level recall. Against development-full-evaluation-v5 (same outputs, linking and ranking) only the summing of several NOAA rows differs; single-row comparisons must be identical."
+model_calls = 0
+version = "development-full-evaluation-v8"
+
+[[artifacts]]
+bytes = 90980
+path = "experiments/development-full-v2/evaluation/20261119T081321/claims.csv"
+sha256 = "6072140ad4d0f6532426cffbe363503d75e663627d952588709abe8151303e15"
+[[artifacts]]
+bytes = 11765
+path = "experiments/development-full-v2/evaluation/20261119T081321/field-outcomes.csv"
+sha256 = "b09dd0d932e7a519b112ef6aa0623361533e3a9db392307cc11cca8fa98f75bb"
+[[artifacts]]
+bytes = 8801
+path = "experiments/development-full-v2/evaluation/20261119T081321/link-resolution-by-magnitude.csv"
+sha256 = "dcfaaaa6c8f9292d39af4b7b5f686e0e8b444a83791cbcbc522f01d42a9ae564"
+[[artifacts]]
+bytes = 35
+path = "experiments/development-full-v2/evaluation/20261119T081321/repeatability.csv"
+sha256 = "f6a7d1bd60a7160426031fc954207de46e314a9145e92c4717e38ce054b95ec0"
+[[artifacts]]
+bytes = 10378
+path = "experiments/development-full-v2/evaluation/20261119T081321/configuration/DateReader.jl"
+sha256 = "7e7cf57913272ee046d7f223891e2cc6d081feb35ffbf9763416770f9ae4dcd0"
+[[artifacts]]
+bytes = 7815
+path = "experiments/development-full-v2/evaluation/20261119T081321/configuration/LinkRanking.jl"
+sha256 = "ba78bc6732414eccedc764294e83661e6bbf2037600ff5a58000924e053fa83f"
+[[artifacts]]
+bytes = 1229
+path = "experiments/development-full-v2/evaluation/20261119T081321/configuration/NoaaText.jl"
+sha256 = "ea2e14babd6ae4b233d4fbad6032f415705b1c74880d921f178a5cac5a2313fb"
+[[artifacts]]
+bytes = 3087
+path = "experiments/development-full-v2/evaluation/20261119T081321/configuration/ReferenceComparison.jl"
+sha256 = "80e6f315b391986148540d4868aba454321b11afe3a926afa6fab519977f1446"
+[[artifacts]]
+bytes = 18290
+path = "experiments/development-full-v2/evaluation/20261119T081321/configuration/ReferenceMatchingV3.jl"
+sha256 = "0903fc6be936ecc5af6c5985098109977552d23cc03a5e40b036608f17f2b6ab"
+[[artifacts]]
+bytes = 2345
+path = "experiments/development-full-v2/evaluation/20261119T081321/configuration/development-full-evaluation-v8.toml"
+sha256 = "96af3aa54ce29b6152029e574af9f30447d572f1482ed38f1c8c7f0b9cb6cccb"
+[[artifacts]]
+bytes = 2421
+path = "experiments/development-full-v2/evaluation/20261119T081321/configuration/english-v1.toml"
+sha256 = "94e9963562851ccc80f4ea8f4caf15d9b44ace21c57073d1a8d03634114a5e1f"
+[[artifacts]]
+bytes = 7260
+path = "experiments/development-full-v2/evaluation/20261119T081321/configuration/link-proposals-v9.toml"
+sha256 = "001eebadf00f7fa7686184bb71008cbc4e387a7b5e1fe760dcc9d738f1e8b320"
+[[artifacts]]
+bytes = 7198
+path = "experiments/development-full-v2/evaluation/20261119T081321/configuration/link-ranking-v5.toml"
+sha256 = "c2e40518745959587f250f0a0d4ce0c1a143f2da9923532dc57130522c02f39f"
+[[artifacts]]
+bytes = 17925
+path = "experiments/development-full-v2/evaluation/20261119T081321/configuration/report_development_full.jl"
+sha256 = "8270342a60a436f5e0da5eb6f6c6a8ac07ba73ae7845b9d0046c3d26be5ef979"
+
+[overview.gemma]
+claims = 129
+claims_aggregate_comparable = 40
+claims_single_row_comparable = 26
+claims_uniquely_linked = 37
+documents = 568
+documents_with_claims = 44
+repeat_documents = 0
+repeat_identical = 0
+run_status = "completed"
+
+[overview.qwen]
+claims = 105
+claims_aggregate_comparable = 31
+claims_single_row_comparable = 24
+claims_uniquely_linked = 31
+documents = 568
+documents_with_claims = 37
+repeat_documents = 0
+repeat_identical = 0
+run_status = "completed"

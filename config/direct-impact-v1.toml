@@ -1,0 +1,86 @@
+version = "direct-impact-v1"
+status = "development_protocol"
+language = "en"
+region = "California"
+schema = "schemas/direct-impact-v1.schema.json"
+extraction_protocol = "config/direct-impact-v1/extraction-protocol.txt"
+previous_protocol = "sources/evaluation-protocol-v1-frozen.toml"
+development_replay = "sources/scoped-reference-comparison-v1-development.toml"
+preparation_manifest = "sources/preparation-v1.1.toml"
+verification_baseline = "config/jacquard-verification-v1.toml"
+archive_manifest = "sources/latimes-2026-11-01.toml"
+
+[runtime]
+model_plan = "config/evaluation-protocol-v1.toml"
+request_policy = "config/baselines/extraction-v2-frozen/protocol.toml"
+output_policy = "config/output-policy-v2.toml"
+base_url = "http://127.0.0.1:11434"
+
+[design]
+question = "Can one frozen whole-document Extraction protocol recover direct impacts faithfully and comparably across distinct weather episodes and hazards?"
+unit = "One source assertion about an impact and its link to a specific event, with its own scope and reporting cutoff."
+development = "Use saved whole-document Gemma and Qwen outputs on the common news inputs. Keep the enriched monetary pilot separate because of selection and protocol differences. Review disagreements, evidence failures, and candidate omissions. Use synthetic pairs with known changes and use cases apart from prompt examples to test the claim logic."
+held_out = "Reserve entire episodes and audit shared historical references, repeated stories and near duplicates. Freeze the extraction, verification, matching and decision rules before reviewing reserved article bodies for extraction performance. Apply agreed leakage exclusions uniformly."
+transfer = "Evaluate new episodes within each hazard using the same protocol. Report hazard, field and regional results separately across English news. A test of generalization to an unseen hazard requires excluding that hazard from protocol development."
+model_arm_rule = "Use original whole articles in fresh independent chats. Hold the model, Source text, decoding and admission policy fixed for a protocol comparison. Hold the protocol fixed for a model comparison. Record model digest, request, response, schema, protocol and verifier versions."
+
+[sampling]
+seed = 20261211
+first_year = 1996
+last_year = 2018
+year_band_width = 4
+episodes_per_stratum = 3
+articles_per_episode_lag = 1
+archive_articles_per_year = 20
+archive_outlet = "Los Angeles Times"
+positive_bins = 10
+lag_bands = ["minus_one", "days_0_1", "days_2_7", "days_8_30", "days_31_plus"]
+reference_frame = "Within each partition draw distinct episodes without replacement within each combination of four-year band, direct-impact field and row-level magnitude bin. Classify an episode's band by its earliest event start year. An episode is eligible for each bin occupied by any of its source rows. Use nearest-rank positive deciles of eligible reference rows across the two partitions, preserving ties. Keep missing, unparsed and zero distinct. Union overlapping selections by episode ID."
+candidate_frame = "Within sampled episodes, use the prepared literal place and publication lag rules to find articles. Randomize eligible news within predeclared lag strata and retain episodes with no candidates in coverage counts. Use a census for small candidate pools. Keep every selected article whole."
+article_frame = "Independently sample whole English articles from the eligible source archive, stratified across publication years or year bands and outlets when there is more than one. Draw without regard to weather keywords, extraction output or NOAA links. An unscreened article can contain a direct claim."
+deduplication = "Identify support shared across the two draws by canonical document and story and process an article once. Preserve each draw's membership and denominator. Quarantine confirmed cross-partition stories and events consistently across arms."
+selection_order = "Freeze design, quotas, seed and fixture expectations before model inference. Use a seeded random draw with stable episode and document identifiers. Publish frame counts, strata, inclusion probabilities when calculable, and realized draws. Never use external hazard measurements or known answers to screen or rank articles. Report by hazard after selection."
+precision_rule = "Use a census when a stratum is smaller than its quota. Publish realized counts including empty bands. These are feasibility quotas. Increase them only in a versioned plan informed by development coverage. Per-draw inclusion fractions describe individual strata, and do not give archive-wide weights for an episode selected in several strata."
+
+[source_checks.occurrence]
+measure = "For expected synthetic claims and disclosed development disagreement cases, count supported direct-impact assertions, false actual claims and audited omissions. Preserve explicit absence, possible occurrence and absence of reports as distinct states. Report duplicated claims and emissions of indirect losses."
+
+[source_checks.quantity]
+measure = "For source-aligned, quantified claims, count exact agreement with the source's value or endpoints, units, quantity kind and qualification. Report missed stated values and invented values on unquantified cases separately. Retain qualitative physical damage."
+
+[source_checks.attribution]
+measure = "For cases with an adjudicable event relation, count supported, unsupported, wrong, missed and overstated links. Measure preservation of suspected and denied links. Mere proximity and chronology provide no causal support."
+
+[source_checks.identification]
+measure = "For identifiable claims, count correct and wrong events separately from missing or unsupported descriptors. Check that the impact place, impact date, event date and reporting cutoff belong to their respective assertions. Check severity details only where expressed in the article."
+
+[scoring]
+direct_candidate = "The article asserts an occurred impact or explicitly states its absence, supports its direct scope and event relation, and identifies the referenced event. Quote presence is one verification condition, and contextual support is another. For explicit absence the relation identifies what event the zero covers."
+reference_axes = ["deaths_direct", "injuries_direct", "damage_property_usd_cents", "damage_crops_usd_cents"]
+reference_match = "Link to NOAA by episode using documentary place, date and event identity without using agreement in the damage value to select a link. Compare only compatible field scope and reporting cutoff. Preserve individual source rows and require disjoint complete scope for any reviewed sum. Retain disagreements due to reporting lag, scope, or a reference issue separately from extraction errors."
+reference_measure = "Report exact numeric agreement on comparable exact claims, explicit zero separately, and range or bound compatibility in distinct counts. Assess monetary scope and valuation compatibility before differences. Unquantified claims count in source fidelity and coverage. Monetary tolerances remain open."
+coverage = "Report article admission and completion, expected claim recovery in diagnostics, verified outputs, comparable claims and distinct episodes per field and hazard. Keep missing, unknown and noncomparable outcomes visible. Audit filters by reference magnitude decile. Review-based omissions cover only inspected disagreements."
+uncertainty = "Use episode-level counts and uncertainty where link identity is known. Preserve story variants and avoid counting repeated editions or repeated as-of statements as independent evidence. Indicate possible shared sources."
+
+[diagnostics]
+cases = [
+  "Same amount and place, causal wording changed to temporal co-occurrence. Retain the impact and amount and remove asserted causation.",
+  "Same direct physical impact and event, monetary estimate removed. Retain the impact and event link with an empty measurements array.",
+  "Add a nearby town that sent responders, or a historical flood. Keep each impact with its source-supported place and event.",
+  "Move a number from damage incurred to damage prevented. Do not emit it as actual damage.",
+  "Change no one was injured to no injuries had been reported. Preserve the reporting status without encoding a measured zero.",
+  "Vary local versus regional scope and early versus revised toll. Preserve the stated scopes and separate reporting cutoffs."
+]
+
+[verification]
+schema_name = "direct_impact_v1"
+text_paths = ["affected_scope", "impact_place", "impact_date", "reported_as_of", "speaker", "event/name", "event/description", "event/place", "event/date", "event/characterization/*"]
+occurrence_quote = "occurrence/evidence"
+attribution_quotes = "attribution/evidence/*"
+measurements = "measurements/*"
+qualification_markers = {approximate = '\b(about|around|roughly|approximate(?:ly)?|estimated|estimates?|nearly|almost|some|or so)\b', at_least = '\b(at least|no fewer than|a minimum of)\b|\+[ ]*$', more_than = '\b(more than|over|in excess of|exceed(?:ed|ing)?|upwards? of)\b|>', at_most = '\b(at most|up to|no more than|a maximum of)\b|≤', less_than = '\b(less than|fewer than|under|below)\b|<', range = '\b(to|between|through)\b|(?<=[\d ])[–—-](?=[ $\d])'}
+rule = "Use Jacquard to check structure, exact quotes, measurement and unit spans, and nominal monetary parsing where supported. Flag missing or conflicting bound wording for review, since textual cues are incomplete. Use the source rubric for contextual support and source meaning."
+
+[decision]
+acceptance_status = "open"
+rule = "Set minimum acceptable evidence fidelity, reference agreement and coverage per field before reserved scoring. Sparse evidence is inconclusive. Compare a targeted change against the existing baseline after diagnosis."

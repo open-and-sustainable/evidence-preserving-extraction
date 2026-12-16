@@ -1,0 +1,227 @@
+case_count = 41
+config_sha256 = "28e7e3fb82ce4eec7715f1d6ad9e91d23d85e524ac47db14962424fe5aac19e6"
+corpus_documents = 26
+created_at_utc = "2026-11-02T15:07:55.461"
+maximum_input_tokens = 5742
+model_calls = 0
+requests_differ_only_by_model_identifier = true
+reserved_input_files_opened = 0
+runtime_manifest_sha256 = "080e6b4063d888f3f954280204740f430ddb36c8d652b34b3654ac2eb54d88f7"
+status = "fixed_before_comparison_inference"
+synthetic_cases = 15
+version = "qwen-comparison-v1"
+
+[[artifacts]]
+bytes = 173415
+path = "experiments/qwen-comparison-v1/runs/20261102T150754/fixed-cases.json"
+sha256 = "5f549c0ce8fc805b2fd09dd50d3bcca066d775a448484230b0e68eca379ed8e7"
+[[artifacts]]
+bytes = 24628
+path = "experiments/qwen-comparison-v1/runs/20261102T150754/cases/headline_news_supplement__02a755b7527a884232509766c35452976e9ccf73851966a6e35da2c0f392ba11/request.json"
+sha256 = "616a32d861d609d6b65ffbf41c2e9cf6ab4bcb5b2f76723fb8882a525482e8f9"
+[[artifacts]]
+bytes = 28443
+path = "experiments/qwen-comparison-v1/runs/20261102T150754/cases/headline_news_supplement__0cd80fd83d53bf6028608368670341c1bbba1c32923642c97cca1df937fb8951/request.json"
+sha256 = "40feeaf5842b2f4c38d4fc1b4eaedc26b077a7288f1f298732716aacf3f13a82"
+[[artifacts]]
+bytes = 28413
+path = "experiments/qwen-comparison-v1/runs/20261102T150754/cases/headline_news_supplement__aaab29305d14a37e109c42270f76c0c0b08cfa59bddae72fcaeb303bb117c4ab/request.json"
+sha256 = "5895a830642112367083090dd22a7361b6cc0a53340e4288cf4fc16de48d3fcb"
+[[artifacts]]
+bytes = 32211
+path = "experiments/qwen-comparison-v1/runs/20261102T150754/cases/headline_news_supplement__bcd46f344614832e0fea28aff5656e23adfef3ef2e11100f4ccf2b08d545b96d/request.json"
+sha256 = "a136128a345d0a3cda3c16c2f734d5a87a75be2777eb4dcbc76230004c4addcd"
+[[artifacts]]
+bytes = 22606
+path = "experiments/qwen-comparison-v1/runs/20261102T150754/cases/headline_news_supplement__ce342bbfeedb5d26e1df7b74821475de7ea1b81e71c1142ae330524fc9c5262e/request.json"
+sha256 = "bd73cb978a0f5fdbdc74ca6e12dbe336fa2def0c067afe4619d192d96de1915f"
+[[artifacts]]
+bytes = 29774
+path = "experiments/qwen-comparison-v1/runs/20261102T150754/cases/headline_news_supplement__f00036add13503205994e5707166d2d62f5ac58fdef5e25d30f4b085d85453d3/request.json"
+sha256 = "9a96eecc14fae83e5524f100dc5df36c64086b6617dfe5e8ceb5caeade8b88ad"
+[[artifacts]]
+bytes = 23137
+path = "experiments/qwen-comparison-v1/runs/20261102T150754/cases/original_development_pilot__681abfc81df9d10f0f193980b5488964ab3708c1494ca7336d700c5d028f8a21/request.json"
+sha256 = "6b2b181235f3a714b6e741ac99cac3b4ab0326c21d33be3805497aae1ba7f99e"
+[[artifacts]]
+bytes = 25564
+path = "experiments/qwen-comparison-v1/runs/20261102T150754/cases/original_development_pilot__705fefa7dfd1c2192056e1555c6622b32d1afdfc337ffb1f589297844108e159/request.json"
+sha256 = "30fe8187e14cde9cf178779dc6b2447dbfea323ea3608218410d5d5e72cf6ba5"
+[[artifacts]]
+bytes = 24778
+path = "experiments/qwen-comparison-v1/runs/20261102T150754/cases/original_development_pilot__762903c7727a6e21e3f5043e34b2ddb3c1cbc121befbdb7da485d86a33fddfbd/request.json"
+sha256 = "47ad300f6ca8e30da4ef2e97ef69922433829d76e9923020a6c62982923e74a4"
+[[artifacts]]
+bytes = 29564
+path = "experiments/qwen-comparison-v1/runs/20261102T150754/cases/original_development_pilot__80235b0acd0a117991f8d081d5e22ffed145c0b21bc79478c0e8707d8d5dc329/request.json"
+sha256 = "727a3af0094192be57dabbb74d33bd79c2a5105b206e35e8b539bec41d4949df"
+[[artifacts]]
+bytes = 35310
+path = "experiments/qwen-comparison-v1/runs/20261102T150754/cases/original_development_pilot__9642e4cafaf72166ae7370959a4a0f0c86f976f69bdfd9ec0b6464285a7c4a5a/request.json"
+sha256 = "68b8f88dd426ea00fc4bcc05308772ea15d4731ad91e17380799e0bec1186356"
+[[artifacts]]
+bytes = 22136
+path = "experiments/qwen-comparison-v1/runs/20261102T150754/cases/original_development_pilot__a2fb52f74039481b06fc091f377065c690977a22aacefb9083ab9f29f23410f2/request.json"
+sha256 = "d127dad357a09dfcd3500bd55a87c2ee2286ef8d282e1f8d1fb577b3752128ef"
+[[artifacts]]
+bytes = 31112
+path = "experiments/qwen-comparison-v1/runs/20261102T150754/cases/original_development_pilot__e6232e3e696b5db35187164fee036ef90884d77791f11c390e701341496e5a20/request.json"
+sha256 = "4267ced57bef3558dbc4c6a6a5d9ab64d5050c7b92470d19586e4677522d15df"
+[[artifacts]]
+bytes = 26035
+path = "experiments/qwen-comparison-v1/runs/20261102T150754/cases/original_development_pilot__f3d105e641cc6f7b88571c2206fcc9ad7ee906308f2028d3e136bcb4615fb290/request.json"
+sha256 = "9db7f49deb5ef923da647b3d3ad23b6f7bca1bda5b63f08653f0979d3a590c35"
+[[artifacts]]
+bytes = 20784
+path = "experiments/qwen-comparison-v1/runs/20261102T150754/cases/original_development_pilot__noaa-109fb81979611a994df685bc5a2a26a8e902d6fd790ef768b719684d35fa2a8b/request.json"
+sha256 = "5688af9ad58675832b82ac563142dbd9d039f834e2e489c54d0f5425f696d1d3"
+[[artifacts]]
+bytes = 20671
+path = "experiments/qwen-comparison-v1/runs/20261102T150754/cases/original_development_pilot__noaa-28e6dc037c3697d01fa4eb15321366c415cc04d694ad4ee2cd0072ac4755e745/request.json"
+sha256 = "1f88957f179dce336b86b963cee386af8625c4f7287ab8205e82394a25f8088a"
+[[artifacts]]
+bytes = 20790
+path = "experiments/qwen-comparison-v1/runs/20261102T150754/cases/original_development_pilot__noaa-2dd4cbd1bc943797a1a2e5bf59da162ae3bc2714301bda84bda4ea545a93f3fe/request.json"
+sha256 = "9878aee4f5bff5ed99ab4b9553e3265862a77bab7dc0b279c53bdd6eb489192e"
+[[artifacts]]
+bytes = 20789
+path = "experiments/qwen-comparison-v1/runs/20261102T150754/cases/original_development_pilot__noaa-2f61b5b3e48f31ebd7c6d205d779c1de607b3220a6e21d77c8ade4eb60946187/request.json"
+sha256 = "0ed3b31ef99f9a521a564271ab146177e2899446a7011385ee206e0092a8a14c"
+[[artifacts]]
+bytes = 20769
+path = "experiments/qwen-comparison-v1/runs/20261102T150754/cases/original_development_pilot__noaa-41be5aed6f3907262cbe29bb53b0c4ee3f3c03533e7f963841c3f4b49a3cad94/request.json"
+sha256 = "d5fb67011fcdbd0fca521285ade637efbae340d1e1481cbcaed2548bf2516ca7"
+[[artifacts]]
+bytes = 20697
+path = "experiments/qwen-comparison-v1/runs/20261102T150754/cases/original_development_pilot__noaa-4e1b3721a432f7f43dd8a033a3390c71bb23fde6066faf7c9ded3fda3f8a927e/request.json"
+sha256 = "d9df5085f033908947fab965bdebf6eba21bd09cc33c619cddb114c1c0111fe2"
+[[artifacts]]
+bytes = 20710
+path = "experiments/qwen-comparison-v1/runs/20261102T150754/cases/original_development_pilot__noaa-94ffb501bd203fb659ee29eef0f161004385ecdaacac81e2a27d43811260bdea/request.json"
+sha256 = "cd0eaee33ae5b87c58b7aeebd55f5fdc42beb3b707c45884d6ec73f5f315e1f6"
+[[artifacts]]
+bytes = 20821
+path = "experiments/qwen-comparison-v1/runs/20261102T150754/cases/original_development_pilot__noaa-ac0ba8fece19b2ab354f03da769e3c5c18d4b516bcbaee23f321c6f270fb54d1/request.json"
+sha256 = "b68adba8a2d834fdc3b2125255f119bd1beccf546853e810fdaf8828f41659c0"
+[[artifacts]]
+bytes = 20801
+path = "experiments/qwen-comparison-v1/runs/20261102T150754/cases/original_development_pilot__noaa-cc8a9fd15c8f5fa505858342df411e10056febb992b1c4313ce2ab71fac13a86/request.json"
+sha256 = "4c6cc95aa33c9700f9394e794fb7dd4db8610bc1665725c05758fa3a61b1c23c"
+[[artifacts]]
+bytes = 20866
+path = "experiments/qwen-comparison-v1/runs/20261102T150754/cases/original_development_pilot__noaa-cfb6db74c136b415fe442981be63005ba31f098a1830779c1b308c8f0d10617c/request.json"
+sha256 = "6bcf6630a9910f33d7c35b25f4bbc83be4a12d0ab8ac709126c09157ea0fa695"
+[[artifacts]]
+bytes = 20819
+path = "experiments/qwen-comparison-v1/runs/20261102T150754/cases/original_development_pilot__noaa-e6181bb736d0820b0bbac8775bdf18cfe5d086a0ec453127a3592e774f2695bc/request.json"
+sha256 = "9e0e7266494a25c79d407c6e6c4b35b9a12e23111256ffcfa481a86ae5120402"
+[[artifacts]]
+bytes = 20871
+path = "experiments/qwen-comparison-v1/runs/20261102T150754/cases/original_development_pilot__noaa-fba6ec132fce95b154008efbfdc789eaa966ae1620a01ed7640cad04dd0192e6/request.json"
+sha256 = "87947ee63e65474bc6c0b4b28e767e88c2a5ea17b6170c73ff0af84389d6ccae"
+[[artifacts]]
+bytes = 20707
+path = "experiments/qwen-comparison-v1/runs/20261102T150754/cases/synthetic__count_range/request.json"
+sha256 = "6a91d05145fd74b9ff43db57f48d0bfb43a311ef2c8154bcebfa65dc38436b5d"
+[[artifacts]]
+bytes = 20698
+path = "experiments/qwen-comparison-v1/runs/20261102T150754/cases/synthetic__explicit_zero_damage/request.json"
+sha256 = "158173422a1386436c42b2223cb05ab58f37a8ba041015b71cf614bfa9638a3b"
+[[artifacts]]
+bytes = 20693
+path = "experiments/qwen-comparison-v1/runs/20261102T150754/cases/synthetic__forecast_only/request.json"
+sha256 = "46fd60e1eaddaaa0bf8e94858875e169f099e84b30af6f24843724acb4bb9147"
+[[artifacts]]
+bytes = 20711
+path = "experiments/qwen-comparison-v1/runs/20261102T150754/cases/synthetic__historical_claim/request.json"
+sha256 = "475e8564447e50a88e0145870057ef5530412f20bd3f3cd90ef62d105b677868"
+[[artifacts]]
+bytes = 20698
+path = "experiments/qwen-comparison-v1/runs/20261102T150754/cases/synthetic__instructions_in_text/request.json"
+sha256 = "dceb55f654f56007df95a92e819fbbfb87dd837c81f828187177f0bcf3b3be3a"
+[[artifacts]]
+bytes = 20784
+path = "experiments/qwen-comparison-v1/runs/20261102T150754/cases/synthetic__lower_bound_and_money/request.json"
+sha256 = "620e4a726e055286dd40d318dcff19c5d47efcf238c55ea41959452eb9278df8"
+[[artifacts]]
+bytes = 20730
+path = "experiments/qwen-comparison-v1/runs/20261102T150754/cases/synthetic__multiple_records/request.json"
+sha256 = "688e2feec73778d4f1c1393440a554760c27e0f579a18fa7f302f90618e51e82"
+[[artifacts]]
+bytes = 20691
+path = "experiments/qwen-comparison-v1/runs/20261102T150754/cases/synthetic__number_words/request.json"
+sha256 = "b4f90cf201251de801864e623fef069f42fcd57a666080c1bc52de02839e0c92"
+[[artifacts]]
+bytes = 20707
+path = "experiments/qwen-comparison-v1/runs/20261102T150754/cases/synthetic__qualitative_damage/request.json"
+sha256 = "5e697e415deb32afb5bd9589450cacacb649f6e5a161a084460d1b297f38f7e8"
+[[artifacts]]
+bytes = 20688
+path = "experiments/qwen-comparison-v1/runs/20261102T150754/cases/synthetic__relative_date_and_early_toll/request.json"
+sha256 = "c49989692d7edfdf07786fa01ea431fed305e5e0e3601e33e7e0f4a964a81d29"
+[[artifacts]]
+bytes = 20711
+path = "experiments/qwen-comparison-v1/runs/20261102T150754/cases/synthetic__unallocated_loss/request.json"
+sha256 = "2cb7a08020b9fcd890be8e368c043201f4d57bff5cdab2da557aaedb69af902e"
+[[artifacts]]
+bytes = 20693
+path = "experiments/qwen-comparison-v1/runs/20261102T150754/cases/synthetic__undefined_casualties/request.json"
+sha256 = "cb1a81942230e206dad02d03d6ffc6cd7635b4b5e65eb7f8f0460dd7d055084b"
+[[artifacts]]
+bytes = 20714
+path = "experiments/qwen-comparison-v1/runs/20261102T150754/cases/synthetic__unrelated_injuries/request.json"
+sha256 = "bedfcc2f71f46a525b9ad78e410df7b5a61681e5e1eb021a094822573f17b043"
+[[artifacts]]
+bytes = 20707
+path = "experiments/qwen-comparison-v1/runs/20261102T150754/cases/synthetic__vague_injuries/request.json"
+sha256 = "7f58bf397632a6946196a58ff00fd8c1c5d56527b6d67ab862504fed96103532"
+[[artifacts]]
+bytes = 20723
+path = "experiments/qwen-comparison-v1/runs/20261102T150754/cases/synthetic__zero_and_missing/request.json"
+sha256 = "f6b5d92d9bfd1f54f8a3ac70c00f913fad535b2acdec8d52801b70d8861f89d5"
+[[artifacts]]
+bytes = 2965
+path = "experiments/qwen-comparison-v1/runs/20261102T150754/configuration/LocalModelDiagnostics.jl"
+sha256 = "6cc56eab8f4b37eafd864a3ca50b24cadd4ddaf05b6d3c2b3d19a5b65e66ee0e"
+[[artifacts]]
+bytes = 1619
+path = "experiments/qwen-comparison-v1/runs/20261102T150754/configuration/QwenTokenizer.jl"
+sha256 = "4d4206eae3c54cf563a8102a869578df66d13fc6288707efa5ea0ec2d00c2c09"
+[[artifacts]]
+bytes = 3091
+path = "experiments/qwen-comparison-v1/runs/20261102T150754/configuration/SyntheticDiagnostics.jl"
+sha256 = "b77444614d5c97e0b4a2ba95cba19b24deb87de29fff14d33cde92e658774d5e"
+[[artifacts]]
+bytes = 4671
+path = "experiments/qwen-comparison-v1/runs/20261102T150754/configuration/extraction-baseline-v1.toml"
+sha256 = "6b94081b9f3d5096cc13a9a964c74fead4dc3b75b73cf7cc5f3f4ed5d5689438"
+[[artifacts]]
+bytes = 2570
+path = "experiments/qwen-comparison-v1/runs/20261102T150754/configuration/qwen-comparison-v1.toml"
+sha256 = "28e7e3fb82ce4eec7715f1d6ad9e91d23d85e524ac47db14962424fe5aac19e6"
+[[artifacts]]
+bytes = 6080
+path = "experiments/qwen-comparison-v1/runs/20261102T150754/configuration/qwen-runtime-v1.toml"
+sha256 = "080e6b4063d888f3f954280204740f430ddb36c8d652b34b3654ac2eb54d88f7"
+[[artifacts]]
+bytes = 1659
+path = "experiments/qwen-comparison-v1/runs/20261102T150754/configuration/qwen3.8-tokenizer-2026-11-02.toml"
+sha256 = "5d831df9a828e93d21f3f77f5696fe44bceaaa368acfaf317de16c0f43959aee"
+[[artifacts]]
+bytes = 13839
+path = "experiments/qwen-comparison-v1/runs/20261102T150754/configuration/run_qwen_comparison.jl"
+sha256 = "d54de609f83ea39e47cc1dbe674af514d8c7c9a16c985df56c2bd386d1013d0b"
+
+[contract]
+config_sha256 = "e3ee5b4e8254344110f867c99c11ba2f8c7924c8704b14d8c643df783de9ffba"
+config_version = "extraction-baseline-v1"
+examples_sha256 = "36744ab7411847258244c3fc13996f3d675a98488a3dc2d886cb164d1d0567d1"
+julia_manifest_sha256 = "7749eb9f175d0b66515403070bdc49baa1fa1431eedba7037901eb9a9dc19ea7"
+julia_version = "1.13.3"
+language = "en"
+project_sha256 = "044cfb93df0439d641873ddebc522c89ed3b9127b18f1fd1245336e0de5bd32c"
+prompt_version = "prompt-v2"
+rendered_prompt_sha256 = "097d51d47096aafd52488207beea24fc3efa194f2279c34f57d20965626f8b34"
+schema_sha256 = "c0406021f8c4f4210def1452107be0793adaeb363cbdf91d01561b4267f3fff0"
+schema_version = "extraction-v1"
+validator_sha256 = "9d8a73515df52f04297c14e1b2d1f76693838a0ece0a0ac53875d412d54fa13c"

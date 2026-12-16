@@ -1,0 +1,14 @@
+version = "gemma-token-counter-check-v1"
+tokenizer_manifest = "sources/gemma4-tokenizer-2026-11-02.toml"
+counter_module = "src/GemmaTokenCounter.jl"
+result_manifest = "sources/gemma-token-counter-check-v1.toml"
+run_manifests = [
+    "sources/gemma-development-full-v1.toml",
+    "sources/gemma-development-full-v2.toml",
+    "sources/gemma-development-full-v3.toml",
+    "sources/gemma-development-full-v4.toml",
+    "sources/gemma-development-full-v5.toml",
+    "sources/gemma-development-money-v1.toml",
+    "sources/gemma-development-long-v1.toml",
+]
+purpose = "Check the Julia Gemma token counter (no tokenizer library) against Ollama's native prompt-token counts: every saved request of the listed Gemma runs that has a recorded usage (the first pass for development-long-v1) is counted, and the count must equal the native count exactly. Only an exact agreement on every request lets the counter count inputs that have no recorded count, such as the reserved evaluation documents."

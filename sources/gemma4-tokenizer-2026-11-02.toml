@@ -1,0 +1,30 @@
+downloaded_at_utc = "2026-11-02T11:08:43.225"
+model = "google/gemma-4-31B-it"
+model_weights_downloaded = false
+revision = "842da3794eaa0b77d5f08bae87a17459d91ff475"
+snapshot_date = "2026-11-02"
+
+[[files]]
+bytes = 32169626
+name = "tokenizer.json"
+path = "models/gemma-4-31B-it/tokenizer/842da3794eaa0b77d5f08bae87a17459d91ff475/tokenizer.json"
+sha256 = "cc8d3a0ce36466ccc1278bf987df5f71db1719b9ca6b4118264f45cb627bfe0f"
+url = "https://huggingface.co/google/gemma-4-31B-it/resolve/842da3794eaa0b77d5f08bae87a17459d91ff475/tokenizer.json"
+[[files]]
+bytes = 3082
+name = "tokenizer_config.json"
+path = "models/gemma-4-31B-it/tokenizer/842da3794eaa0b77d5f08bae87a17459d91ff475/tokenizer_config.json"
+sha256 = "9f4fec4b1dc6ecddf8f4a92e9caea5971c0e67d81309f3f9066a2bee8c362633"
+url = "https://huggingface.co/google/gemma-4-31B-it/resolve/842da3794eaa0b77d5f08bae87a17459d91ff475/tokenizer_config.json"
+[[files]]
+bytes = 18683
+name = "chat_template.jinja"
+path = "models/gemma-4-31B-it/tokenizer/842da3794eaa0b77d5f08bae87a17459d91ff475/chat_template.jinja"
+sha256 = "ae53464bf3be25802b3a5b37def7fd89667067d7577049b3b2d74c4d8de4c6d4"
+url = "https://huggingface.co/google/gemma-4-31B-it/resolve/842da3794eaa0b77d5f08bae87a17459d91ff475/chat_template.jinja"
+[[files]]
+bytes = 4621
+name = "config.json"
+path = "models/gemma-4-31B-it/tokenizer/842da3794eaa0b77d5f08bae87a17459d91ff475/config.json"
+sha256 = "e967dd38bc5cfd38bd09a995a7bf4a754075df2b46aba68f7fbb5a791e6d8dd1"
+url = "https://huggingface.co/google/gemma-4-31B-it/resolve/842da3794eaa0b77d5f08bae87a17459d91ff475/config.json"

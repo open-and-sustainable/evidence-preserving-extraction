@@ -1,0 +1,35 @@
+config_sha256 = "398ab008a693226e70958336d2bde19c1ce64c4844f89b553dad6e43cdc7d3d1"
+corpus_documents_read = 0
+download_bytes = 29978241837
+downloader_sha256 = "58d4040ab382261506b60f666d9ee73d506c447321a7b56e711a1e2926b68596"
+expected_model_digest = "8f5fb6b71ea00052cbe8545738c55ce61112c4e571cb60ca4dad00b131766039"
+extraction_validation = "not_attempted"
+model = "qwen3.8:27b-q8_0"
+model_calls = 0
+progress_path = "models/qwen3.8-27b-q8/downloads/20261102T123728/model-pull.jsonl"
+registry_manifest_url = "https://registry.ollama.ai/v2/library/qwen3.8/manifests/27b-q8_0"
+runtime_validation = "not_attempted"
+scope = "Download and record model provenance only. Do not load a model, run inference or read corpus documents."
+server_version = "0.40.11"
+snapshot_date = "2026-11-02"
+source_url = "https://ollama.com/library/qwen3.8:27b-q8_0"
+started_at_utc = "2026-11-02T12:37:28.858"
+status = "downloading"
+version = "download-qwen-v1"
+
+[[layers]]
+bytes = 931146016
+media_type = "application/vnd.ollama.image.projector"
+sha256 = "sha256:ac3714bfdddeca31351f2752bf1a63f266f4df87c0b68c895e44945ca704448e"
+[[layers]]
+bytes = 29047084384
+media_type = "application/vnd.ollama.image.model"
+sha256 = "sha256:2bb22714289826d7b9e0ba376c3ce47d08bce39abe598745857c44d88c09bdbf"
+[[layers]]
+bytes = 11345
+media_type = "application/vnd.ollama.image.license"
+sha256 = "sha256:4c6a8e842ef0d8504549facfb03f1273a8d0022991519bc1888522cc1a5517d1"
+[[layers]]
+bytes = 92
+media_type = "application/vnd.ollama.image.params"
+sha256 = "sha256:448d29437397713495b408d51b4ccbc5ba95240a7583643efb2304921950b111"

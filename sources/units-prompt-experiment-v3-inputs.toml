@@ -1,0 +1,324 @@
+compared_experiment_config_sha256 = "16e0c445db6046e5e998ae8e3aa7c35b600431f94e49607e5920f2532b7259f4"
+compared_experiment_inputs_sha256 = "ea2047f139ce5924e215b46e8afa0e9c7f3abc7907f5c5efd14bfe1af08a5395"
+config_sha256 = "471f3851c4fa34230f1bca3d62d2afc6802431e82baa1ecd5ce236c9e5bc903e"
+created_at_utc = "2026-11-12T10:39:58.194"
+documents = 60
+model_alias = "weather-extraction-gemma4-31b-q8-48k-offload-v1:latest"
+model_calls = 0
+modelfile_sha256 = "5e5463e25e40a8723917a868860845f8e49db966577662e11e7a6f1133063a6b"
+only_extraction_protocol_message_differs_from_compared_baseline = true
+preparer_sha256 = "d274d37c8bcbc6e93baa9509f8f49f83628c7af2f00bba09368d44dc4add6e8c"
+repeat_requests_are_byte_copies = true
+requests = 70
+reserved_input_files_opened = 0
+status = "all_requests_fixed_before_first_inference"
+total_input_tokens = 323306
+variant_manifest_sha256 = "f07dc2ea6d4e709fc9dee48cc0210cfe0402967bdf47de58cf9c96079da332bf"
+version = "units-prompt-experiment-v3"
+
+[[artifacts]]
+bytes = 54606
+path = "experiments/units-prompt-experiment-v3/prepared/fixed-trials.json"
+sha256 = "fdb48f658b817f4c472c612d4dce6fd68f955ea535514280f7d6aa0d6eb8a8bc"
+[[artifacts]]
+bytes = 24032
+path = "experiments/units-prompt-experiment-v3/prepared/documents/01da0e39ddce80bde2cae36132d7e6ea6f1127663132b693dabfcd12effdbd3d/variant-request.json"
+sha256 = "9ffc560efc9716f897b382f0b885e569f9880f6ee2bade50436f22361be4ddbe"
+[[artifacts]]
+bytes = 27148
+path = "experiments/units-prompt-experiment-v3/prepared/documents/02a755b7527a884232509766c35452976e9ccf73851966a6e35da2c0f392ba11/variant-request.json"
+sha256 = "8e40eab213b23214d3fd84e3488263b1c1c22e8f21be6883d4f7100ef0ddb895"
+[[artifacts]]
+bytes = 30579
+path = "experiments/units-prompt-experiment-v3/prepared/documents/09f0f1b4f0a9674405210d284da0f882f91332c5374f93468a987dd224dbf1f3/variant-request.json"
+sha256 = "4c376037467d2f6c3b2b048014d56a3d1ae39cde0e24fb41e23e9cf1193d03f8"
+[[artifacts]]
+bytes = 30963
+path = "experiments/units-prompt-experiment-v3/prepared/documents/0cd80fd83d53bf6028608368670341c1bbba1c32923642c97cca1df937fb8951/variant-request.json"
+sha256 = "2d64177e11320e679e76f0361ce97e466c7f8f064b5aef5d7f966d3c259d6234"
+[[artifacts]]
+bytes = 24947
+path = "experiments/units-prompt-experiment-v3/prepared/documents/0e99954ae06c5e3bcb3dd1283ea6115609cf28f6f5ddb172ed65e37f7f495f7e/variant-request.json"
+sha256 = "72a8a0da410a3aa780515b920269808a80dcf242a0bb7da70bf57bf3205255ca"
+[[artifacts]]
+bytes = 25105
+path = "experiments/units-prompt-experiment-v3/prepared/documents/0f765df364b9ff64ff661545e5d7edcc517a3c4cfbc9b6f9d4adafae53987813/variant-request.json"
+sha256 = "11e9be2e0d33ee7f16b9c1864a13d0adf6ca259cf42a787299ddd41d31c30789"
+[[artifacts]]
+bytes = 28069
+path = "experiments/units-prompt-experiment-v3/prepared/documents/0fc82473cf10089985ab3fc219c8aad3e6fc0eed0e11a584d6f7cd6a1c2a24c7/variant-request.json"
+sha256 = "1917c9577463576b8f402149bcc7472cbe9ae68b0bb4a7056ad4561872c1f140"
+[[artifacts]]
+bytes = 27709
+path = "experiments/units-prompt-experiment-v3/prepared/documents/18883fdd44f10d128eb8fef85260204f41792234d3797576edabe92c805c60f0/variant-request.json"
+sha256 = "7416e803635a055a4741adee9d74a8142cdd92653af9f7e02928606e10314a42"
+[[artifacts]]
+bytes = 30641
+path = "experiments/units-prompt-experiment-v3/prepared/documents/1a66d054a65689dfac85864b3b48e36934487044faffb2b91d46c2b574343769/variant-request.json"
+sha256 = "f7c860a954a29bdfb629129acc4b86a523fd8dc48c0272d846995820d4909519"
+[[artifacts]]
+bytes = 25290
+path = "experiments/units-prompt-experiment-v3/prepared/documents/1f83cb750fb89ffb000700dec9f1652f870d7d7ae48bf91fce9cd04ecf21aeea/repeat_baseline-request.json"
+sha256 = "30a4a498d34dcd0900633d60feceb1d139d7887b9ad7f10b5f403462a34f2f8d"
+[[artifacts]]
+bytes = 27807
+path = "experiments/units-prompt-experiment-v3/prepared/documents/1f83cb750fb89ffb000700dec9f1652f870d7d7ae48bf91fce9cd04ecf21aeea/variant-request.json"
+sha256 = "1cc89a53759d8a15816c062f00e0166afadfb92c355b3a311953302abac273b8"
+[[artifacts]]
+bytes = 27202
+path = "experiments/units-prompt-experiment-v3/prepared/documents/2335eb9d7e4b80768394329285b0d1c6e689662a701f2e534d669b01995702fd/variant-request.json"
+sha256 = "fd1fdea8869b6bbcacbf839a9f9ec4b332281dab6f45859c9d55a9fae971e7ce"
+[[artifacts]]
+bytes = 28642
+path = "experiments/units-prompt-experiment-v3/prepared/documents/26d4c5484cb639e6804e026f4515b41b43e339047101ae14d035596f6f86f73f/variant-request.json"
+sha256 = "667c41c5a0d0031a38ac5f354a5b8feac615bb5a604a62eae9bd746c241748d8"
+[[artifacts]]
+bytes = 25328
+path = "experiments/units-prompt-experiment-v3/prepared/documents/2e3039cdd313fd2e998040858352a92c7b31f8d780ddffd3b6cad25049622142/variant-request.json"
+sha256 = "a6b67bb848ecd5161fd9ce7545a35cd4a81579cad3ac6ce740de29f044e74d14"
+[[artifacts]]
+bytes = 32848
+path = "experiments/units-prompt-experiment-v3/prepared/documents/2f3c4de79a70a22f0c9d57bf799f4859640f973866ffece05ba0ee5cfa6bcf00/variant-request.json"
+sha256 = "0c5c10aa9cb6d01a8d7859a90240b1c03e325ad0872a1f04e1880fc43bad2aba"
+[[artifacts]]
+bytes = 26496
+path = "experiments/units-prompt-experiment-v3/prepared/documents/3175010089c465e8be32eaf97c20bd4a33c31179ab2a60e05887abc28f364426/variant-request.json"
+sha256 = "afc6d54d5cf44a519f51084674bad4ea153801df4aa9853527f0c9497dd0aea6"
+[[artifacts]]
+bytes = 28926
+path = "experiments/units-prompt-experiment-v3/prepared/documents/3669adaf4fdecdc309e47f326c4b65741d22de6ac736500080e3efa0ef2a4e32/variant-request.json"
+sha256 = "574231f6805609ec1b2ea043ba66d4b8fc5fd1ef5b6e5d79426543de281420fc"
+[[artifacts]]
+bytes = 29040
+path = "experiments/units-prompt-experiment-v3/prepared/documents/382342eaf549a0ec1f20df26727a98c242e6dc5012d79f3ab5e22abc40d71c88/variant-request.json"
+sha256 = "0320700f57f7b0ea02eea0066e55e26de0b6e49a0220b616cfdc5037fc0b970c"
+[[artifacts]]
+bytes = 27493
+path = "experiments/units-prompt-experiment-v3/prepared/documents/3bfb7a218cdbcf352292539ad3f81fdcbd47de00e4cb983f9f9f619f516658b7/variant-request.json"
+sha256 = "5c16f8e06cc6f6473fe67de4527bf3d7484a78de9c999a44a31d8550a3c6b88d"
+[[artifacts]]
+bytes = 25595
+path = "experiments/units-prompt-experiment-v3/prepared/documents/50d8d2cca590ca153cfa9843f57f1963564c4620c153fc939ad437f0b40157d6/variant-request.json"
+sha256 = "ad736e6b02910fc686069044803ab1b5273d04b64fa1e693cfdd5fdd018aa5e1"
+[[artifacts]]
+bytes = 23753
+path = "experiments/units-prompt-experiment-v3/prepared/documents/58f1414227c45ce03f2b9ed685274174b18f6ca16a613207dad7c327511b938e/variant-request.json"
+sha256 = "fed14bd08f5eb00cedb76ee8ec070ac22dd32ce164032ced850860b753a42f11"
+[[artifacts]]
+bytes = 28636
+path = "experiments/units-prompt-experiment-v3/prepared/documents/64a7248bdae642f3e0d685c0c786c253585b5b88353573d4bb322d6cb0782fd0/variant-request.json"
+sha256 = "859e81e5315b89470ef52baafdad663fee2ec1775ab027784d72aa5d4e7ed0e1"
+[[artifacts]]
+bytes = 24193
+path = "experiments/units-prompt-experiment-v3/prepared/documents/66157d82134111cf030923422be555d66abcf6c086359949934d2179b8ea634f/variant-request.json"
+sha256 = "834364c9994bdbdd4a30ea6db537201a43ebe2cac45277af1810ec5a7727f649"
+[[artifacts]]
+bytes = 36467
+path = "experiments/units-prompt-experiment-v3/prepared/documents/675ce144a5462ab17036782ac53caf2c8e8ded14081700878b73e9312f9b032c/variant-request.json"
+sha256 = "86ed24105398bf9cab6152a2b57a9c199a04ae569ed4065d5a2ea61f88cffd85"
+[[artifacts]]
+bytes = 27639
+path = "experiments/units-prompt-experiment-v3/prepared/documents/6b637949d74c7c19b678a1d48acd4d145773856af244eb2ebe8ad972b3f08a43/variant-request.json"
+sha256 = "f6a0f6699ded053ace536ef32eee6050489a44acf95f8eb7fac1ae02b728487d"
+[[artifacts]]
+bytes = 21286
+path = "experiments/units-prompt-experiment-v3/prepared/documents/6c6c822a2f7a4af73e4deca821d90bf5186e6788194745323f7c5f5f7e8e8826/repeat_baseline-request.json"
+sha256 = "ed9b7238c5d9f8c231abd494d789a485062777d3c4e380455cee8fdc92248bdd"
+[[artifacts]]
+bytes = 23803
+path = "experiments/units-prompt-experiment-v3/prepared/documents/6c6c822a2f7a4af73e4deca821d90bf5186e6788194745323f7c5f5f7e8e8826/variant-request.json"
+sha256 = "8960096c90e46eb092bd6e6432226967328678db3f38f37b26e7d8b4a6a63abb"
+[[artifacts]]
+bytes = 26541
+path = "experiments/units-prompt-experiment-v3/prepared/documents/71eae9cfc1273dd8400de4e9941aae852b56f7aedf7dafda2c81a1cbc1faebda/repeat_baseline-request.json"
+sha256 = "31e1956cdedf83d2d60f5fd18dd0c50caf5888185c76a3b9ea012ebca7b70032"
+[[artifacts]]
+bytes = 29058
+path = "experiments/units-prompt-experiment-v3/prepared/documents/71eae9cfc1273dd8400de4e9941aae852b56f7aedf7dafda2c81a1cbc1faebda/variant-request.json"
+sha256 = "4fb92603a0c4b2928f42d7061b510af7dc203b7b08bf27264e850063a3d5ee1f"
+[[artifacts]]
+bytes = 26624
+path = "experiments/units-prompt-experiment-v3/prepared/documents/76e1772fe95ebfecd369e1bb6777d3161aa83e77d4a21ef13050976b5771f972/variant-request.json"
+sha256 = "5541c657c186a979c20d915e54bbc8fcd5202da06ce39e60f9fcb33c347f9db2"
+[[artifacts]]
+bytes = 27352
+path = "experiments/units-prompt-experiment-v3/prepared/documents/7834b243a5154e00069910776133eff357163a908195ae61a331de0e0cc5e72f/variant-request.json"
+sha256 = "f010eebb3c3b791826b59fec7246c9939dcccba6bc0235ffbb585d544ee8f30f"
+[[artifacts]]
+bytes = 26754
+path = "experiments/units-prompt-experiment-v3/prepared/documents/791823a823cd7eca7f57dbfb76322d8bc30fa06755be5da1e1916fc982f39e57/repeat_baseline-request.json"
+sha256 = "8551a0fde9aae918646c3b57d0786d7749a41aa807dbe0b643d9f45015ab6fd6"
+[[artifacts]]
+bytes = 29271
+path = "experiments/units-prompt-experiment-v3/prepared/documents/791823a823cd7eca7f57dbfb76322d8bc30fa06755be5da1e1916fc982f39e57/variant-request.json"
+sha256 = "a0d0ae8c38d3e2aa02a564a61f36d78fec7cf54e07b69942a72acd1923c58329"
+[[artifacts]]
+bytes = 34360
+path = "experiments/units-prompt-experiment-v3/prepared/documents/79afb581883b707c7f18b2034a3b43ce4026332757663e9180df8c30be2427c9/variant-request.json"
+sha256 = "ff57f41c3312bb9465a2b6796a7dceca9b7c0099437dab2f2e0e81b89a28af1c"
+[[artifacts]]
+bytes = 25400
+path = "experiments/units-prompt-experiment-v3/prepared/documents/84cbdb9b899b7d295f633b93413c6bc70c656bcc48552291469127604a87c23a/variant-request.json"
+sha256 = "bcc6e3e29038ca2012a3bf5b81543562f5df741ada92973ebcfc653c02bdc811"
+[[artifacts]]
+bytes = 26267
+path = "experiments/units-prompt-experiment-v3/prepared/documents/8f45a73e95ff4d6b460e2789afe121d8e52d6a28005734737592efd979e02f43/variant-request.json"
+sha256 = "24fc588f7393f4c91e9c33b49f0598ebdcdee77bbf82954de6134b84cf449f76"
+[[artifacts]]
+bytes = 25995
+path = "experiments/units-prompt-experiment-v3/prepared/documents/965ed3c6e4d6f0535c41ec3d8b1f1227bfaabac074af9921abf2ab2de764dedc/repeat_baseline-request.json"
+sha256 = "b229e4187699a175b1d63a9b7eadfca7382d3566c1109c043000dd62796700d7"
+[[artifacts]]
+bytes = 28512
+path = "experiments/units-prompt-experiment-v3/prepared/documents/965ed3c6e4d6f0535c41ec3d8b1f1227bfaabac074af9921abf2ab2de764dedc/variant-request.json"
+sha256 = "5aecdb30decbb1765baa6f90107c9b3b204edf4a7b797a131745c0a053fb05a7"
+[[artifacts]]
+bytes = 32865
+path = "experiments/units-prompt-experiment-v3/prepared/documents/98122035f63ee3bdeb9ddcebc32660b6337dd09a2c9c5ebc3eca8ea67f39c9bd/repeat_baseline-request.json"
+sha256 = "bef720dfb0acfa3a0eae9fc71b25154259c4c0906a4c5024fcdcd799135e12a2"
+[[artifacts]]
+bytes = 35382
+path = "experiments/units-prompt-experiment-v3/prepared/documents/98122035f63ee3bdeb9ddcebc32660b6337dd09a2c9c5ebc3eca8ea67f39c9bd/variant-request.json"
+sha256 = "0255059e63980a640673042466a813a5c118d9fa5828b6fdce847eebe7f31588"
+[[artifacts]]
+bytes = 29040
+path = "experiments/units-prompt-experiment-v3/prepared/documents/98f120d40d424a77d52c0aa5244fafb51029b9a2e50fa7f06eeb7e3b900f32e2/variant-request.json"
+sha256 = "13cb374d1ed4decb5a8fe0a3fa3c46b5bc7210fd2773785aa70e944cbe15df19"
+[[artifacts]]
+bytes = 30934
+path = "experiments/units-prompt-experiment-v3/prepared/documents/9913dceb62978d0e54a7b442fd035c5f655ffeca87e37d40bf9bd504869c68a9/variant-request.json"
+sha256 = "f953f947dd759b67270b4c092c7958336680733c2f33b700c89225a706cb7c66"
+[[artifacts]]
+bytes = 37312
+path = "experiments/units-prompt-experiment-v3/prepared/documents/a0952f9ccc31f35dba0b2068238c54f1c4a69b0960fe14799ce5743ad9d7b69b/variant-request.json"
+sha256 = "83ee649a72c47cd5c5f45e102818c9fc5f7b8fcda1ecc6a8432f777e4245a2b6"
+[[artifacts]]
+bytes = 27717
+path = "experiments/units-prompt-experiment-v3/prepared/documents/a2d0b074299183406f26bad5722e082e16bcbc91b952aa7b78a40beb598b2efb/variant-request.json"
+sha256 = "0f59d453bfc2680d671a63203ad199030a03f489518343c619ba2aceb40a9afa"
+[[artifacts]]
+bytes = 27116
+path = "experiments/units-prompt-experiment-v3/prepared/documents/a313032718edbf4232726ce2be0ef2859679a6f09ae38cafb823ad332434d7e4/variant-request.json"
+sha256 = "ba6c9bbc243c50d7db19b674d646f4ee9e2940d58b29e680e6b599f5843d0f76"
+[[artifacts]]
+bytes = 33849
+path = "experiments/units-prompt-experiment-v3/prepared/documents/afd222d3100fdaad29b45577681ba56739a78b75ccf1ec49b220ab0a706590f7/variant-request.json"
+sha256 = "a4a53b1015adbc3e8a4d9de34e9be07a4539833a8083670058ec28084db5f339"
+[[artifacts]]
+bytes = 34731
+path = "experiments/units-prompt-experiment-v3/prepared/documents/bcd46f344614832e0fea28aff5656e23adfef3ef2e11100f4ccf2b08d545b96d/variant-request.json"
+sha256 = "3b8e3218eb31dd23e42cf73f580132d46057eab60ab3633f90da9c9c13c6dca5"
+[[artifacts]]
+bytes = 26613
+path = "experiments/units-prompt-experiment-v3/prepared/documents/c0e3df02399a1c6808fe69fecc23d3e48070d2d8c6cf58244fc92e093e032eee/variant-request.json"
+sha256 = "e488640e5175aa4a6165ff40a2b31e970a8e4ce6aac21c7c6c0890defcaa894b"
+[[artifacts]]
+bytes = 24744
+path = "experiments/units-prompt-experiment-v3/prepared/documents/c1395a5799e16d40435173c9c7cdfc3f1d1341459ee7b0d9a36ed7bcd1307da7/variant-request.json"
+sha256 = "fabd859fecb4f4b397216b4a7cb45b793d3e24f8202c11c4befef03d3486fd76"
+[[artifacts]]
+bytes = 29398
+path = "experiments/units-prompt-experiment-v3/prepared/documents/c6cec4ded1e1227572746c63b82fae9da3887b112371c08ec60a1eb7d327b299/variant-request.json"
+sha256 = "8c5abe17edc46a7bd36856e8bc9b365e569cfbec1ad51c1b04325f4bb52daec4"
+[[artifacts]]
+bytes = 26481
+path = "experiments/units-prompt-experiment-v3/prepared/documents/cc32d015a890669e6f60dd3ff22e8e38e5783e087a64fc5df13ae15205af08fe/variant-request.json"
+sha256 = "9d3b539bc7bf88b4b87cd0872ea1ddae136bdaa15450f5af1133c7cf0d262acd"
+[[artifacts]]
+bytes = 25126
+path = "experiments/units-prompt-experiment-v3/prepared/documents/ce342bbfeedb5d26e1df7b74821475de7ea1b81e71c1142ae330524fc9c5262e/variant-request.json"
+sha256 = "76d4e229fd38cfb5e2047bb6e638c7def60e92d84bfe3eb412123f333beb9786"
+[[artifacts]]
+bytes = 26496
+path = "experiments/units-prompt-experiment-v3/prepared/documents/e40318169d04d997f56264fd4d927f8a781580f8bd8b9d4eab4fd41a43d98eaf/repeat_baseline-request.json"
+sha256 = "ec72aa1cb2105d289949f35cc6567fecd542b379741822d2075df2d854f1d222"
+[[artifacts]]
+bytes = 29013
+path = "experiments/units-prompt-experiment-v3/prepared/documents/e40318169d04d997f56264fd4d927f8a781580f8bd8b9d4eab4fd41a43d98eaf/variant-request.json"
+sha256 = "4dc8fb74b8f91fe8db50f3edb922d53f4052ac042e63c084343ed1cd7b9ca093"
+[[artifacts]]
+bytes = 37330
+path = "experiments/units-prompt-experiment-v3/prepared/documents/e67791b940475f503999d55dd2a099f5cad0943c8b12a343b0561ddaa53f900d/variant-request.json"
+sha256 = "f6092553bf499fb1fe518836a8941df15ee9c7f2176a1a19d924e82b807eb081"
+[[artifacts]]
+bytes = 36788
+path = "experiments/units-prompt-experiment-v3/prepared/documents/ea3d191b6cab0a2cc64de1280e6e83be354396c8c575463520aee7b7a903d0f7/variant-request.json"
+sha256 = "a8dd705efb2751771c873c3689f2de02d9409359f727a3cf6a66802040d27601"
+[[artifacts]]
+bytes = 28814
+path = "experiments/units-prompt-experiment-v3/prepared/documents/eabccaa7be47e3940c4e5dee387ed5ae80377e8d953e78a2435f039edc1153a6/repeat_baseline-request.json"
+sha256 = "3b92f86de8b16f2bfa01b167c6bc675238756a21001c2ddc9bfbed0f495be675"
+[[artifacts]]
+bytes = 31331
+path = "experiments/units-prompt-experiment-v3/prepared/documents/eabccaa7be47e3940c4e5dee387ed5ae80377e8d953e78a2435f039edc1153a6/variant-request.json"
+sha256 = "2944bc26ed5a2a57c4ef1af77e51ed32a3ec92023511c3468c941523d05576f5"
+[[artifacts]]
+bytes = 36495
+path = "experiments/units-prompt-experiment-v3/prepared/documents/edb43851eef86a9c3fb300dd032ebcc4a52a9e9d20b91742677238c64cb9c8b1/variant-request.json"
+sha256 = "c58a6f0013c2da005cb8aac0f5bc751e8e961d54cfefb3b2933dd08bba9869ca"
+[[artifacts]]
+bytes = 32294
+path = "experiments/units-prompt-experiment-v3/prepared/documents/f00036add13503205994e5707166d2d62f5ac58fdef5e25d30f4b085d85453d3/variant-request.json"
+sha256 = "8615ba1f0f4654c4a4584abec8bed4824ab1134e7491911c110429a58436b84b"
+[[artifacts]]
+bytes = 23889
+path = "experiments/units-prompt-experiment-v3/prepared/documents/f0c9637ea361ddbe7fa5f6ebbcaebcf7041c940fbf58609d4d4e289d5597bbb9/variant-request.json"
+sha256 = "5b93ce95cd576ca355a09b4965c1ce2eb1c683b5e8ad5008dd4b798ba93fc7f6"
+[[artifacts]]
+bytes = 27359
+path = "experiments/units-prompt-experiment-v3/prepared/documents/f1a033a86708fa7731c5b9854316f29776d7292b72c0e2545046f7796fa789e8/repeat_baseline-request.json"
+sha256 = "48261594869f217065eedf3a1452c2b2ccee01ec58b598c316e672fb24b8fc45"
+[[artifacts]]
+bytes = 29876
+path = "experiments/units-prompt-experiment-v3/prepared/documents/f1a033a86708fa7731c5b9854316f29776d7292b72c0e2545046f7796fa789e8/variant-request.json"
+sha256 = "1d3681c22e0da76af1b58347e953b5e1e88cfde73b7caa1b750547c344973e83"
+[[artifacts]]
+bytes = 29604
+path = "experiments/units-prompt-experiment-v3/prepared/documents/f32a78b13aca1f6184564ca16cc5ce00157729994ec46867c11434399067bd89/variant-request.json"
+sha256 = "6a02a414505415c48692a757874033e3574f72ad38cc6cbfaf768dcc8b72908f"
+[[artifacts]]
+bytes = 25945
+path = "experiments/units-prompt-experiment-v3/prepared/documents/f3e63c333184a83c5f388c68a6e27a423de2ff938d85666f3aa3d4a7db9b74e4/repeat_baseline-request.json"
+sha256 = "d5884bbc59b82095e721b6fd3119a6bf8a638f1ce9b9252834484c6a74e71f3b"
+[[artifacts]]
+bytes = 28462
+path = "experiments/units-prompt-experiment-v3/prepared/documents/f3e63c333184a83c5f388c68a6e27a423de2ff938d85666f3aa3d4a7db9b74e4/variant-request.json"
+sha256 = "213450d1c7ec31f236ba4d6a56fafc92fccf05c63b561d1df021698a313059c7"
+[[artifacts]]
+bytes = 34574
+path = "experiments/units-prompt-experiment-v3/prepared/documents/f635acc2b35f3af3fb51a5d7e990b9d1540aa085006bd344c127107adfd07e0b/variant-request.json"
+sha256 = "e18648e1da75d733af288aa810323d022125dbcb50d5efb26aa0453235875a29"
+[[artifacts]]
+bytes = 25526
+path = "experiments/units-prompt-experiment-v3/prepared/documents/f7298eccbfde44039f44c268527ac4128c6fa1aa507110c14b88219f8629293d/variant-request.json"
+sha256 = "3727b18169a1156c29eab4bb8bc29394190c2af0b7f4e7ba5618e841dd7ea445"
+[[artifacts]]
+bytes = 29897
+path = "experiments/units-prompt-experiment-v3/prepared/documents/f7b441b08a6e109b7644193a2d1db41b906e125cae1b2e4126fb98e9f9850082/variant-request.json"
+sha256 = "53895ed8932f5050137755f708b31c3da482d34e67aabb7b658badab430f4cec"
+[[artifacts]]
+bytes = 23302
+path = "experiments/units-prompt-experiment-v3/prepared/documents/fcf3673c498a4a33cbf61171571494749b7d97f05473c3f16022f7edc52ee3ea/variant-request.json"
+sha256 = "38c81c3d86344597e4b6d982c046e14ac361ac9977d8b27c394eff29b9d50dc8"
+
+[contract]
+config_sha256 = "e3ee5b4e8254344110f867c99c11ba2f8c7924c8704b14d8c643df783de9ffba"
+config_version = "extraction-baseline-v1"
+examples_sha256 = "36744ab7411847258244c3fc13996f3d675a98488a3dc2d886cb164d1d0567d1"
+julia_manifest_sha256 = "7749eb9f175d0b66515403070bdc49baa1fa1431eedba7037901eb9a9dc19ea7"
+julia_version = "1.13.3"
+language = "en"
+project_sha256 = "044cfb93df0439d641873ddebc522c89ed3b9127b18f1fd1245336e0de5bd32c"
+prompt_version = "prompt-v2"
+rendered_prompt_sha256 = "097d51d47096aafd52488207beea24fc3efa194f2279c34f57d20965626f8b34"
+schema_sha256 = "c0406021f8c4f4210def1452107be0793adaeb363cbdf91d01561b4267f3fff0"
+schema_version = "extraction-v1"
+validator_sha256 = "9d8a73515df52f04297c14e1b2d1f76693838a0ece0a0ac53875d412d54fa13c"
+
+[maximum_input_tokens]
+repeat_baseline = 5572
+variant = 6370
+
+[requests_per_arm]
+repeat_baseline = 10
+variant = 60

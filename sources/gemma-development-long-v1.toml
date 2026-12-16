@@ -1,0 +1,1267 @@
+admitted_documents = 19
+cohort_manifest_sha256 = "f6498b515bfa1ef07f527a6d6d8c6789c566a3d01c9a32f1351fe3a4db4890d8"
+config_sha256 = "a60befc1031e5cb231bcc3ecfbe6cb8690b474b576b87352d0a3aa742d4266d2"
+documents = 19
+errors = []
+escalated_documents = 0
+finished_at_utc = "2026-11-26T13:36:52.059"
+last_session_started_at_utc = "2026-11-26T13:26:21.372"
+output_policy_module_sha256 = "62b57b3df02269d015a0651125534eeae9d82322850a2aec821cadde7569c99a"
+output_policy_sha256 = "8806a9f224e55a4d8007f98c3d7f7490ed61375bde3cb86c3400f39c0199d89f"
+request_timeout_seconds = 3600
+reserved_input_files_opened = 0
+resource_requests = []
+resource_requests_by_magnitude = []
+resumed = false
+run_directory = "experiments/development-long-v1/runs/gemma/20261126T132621"
+runner_sha256 = "c9bd6e7053ce3e847eda7a8556f774e9d88685c9f7b2fe209d9cee0bdc5ad3b6"
+seconds_per_output_token = "no_first_pass_answer_ran_to_its_cap"
+served_context_tokens = 49152
+status = "completed"
+token_manifest_sha256 = "6c88df9b847cda4b833bbd5dd35834b810ea8175c783665e10f80eabfae37145"
+variant_manifest_sha256 = "16c84f2a0ee9ea05605f80496ef6055882e60fc9d89819ce57ec5f262e144f7d"
+version = "gemma-development-long-v1"
+
+[[artifacts]]
+bytes = 23482
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/gpu-telemetry.jsonl"
+sha256 = "2b413f84cddc8a9d86cef10710a123d2ca7b65da13e845b967b07a187710505e"
+[[artifacts]]
+bytes = 3194
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/installed-models-20261126T132621-response.json"
+sha256 = "7c9e36120cc3be5756b047fb7fa1a318edf12bae0807cdd8e9315855fae7c43c"
+[[artifacts]]
+bytes = 435
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/kernel-gpu.log"
+sha256 = "5c8d5cba708cc0fa7c8d894c8e235fd0ed5b5127b51b4c3428323fe88cca1a8c"
+[[artifacts]]
+bytes = 697156
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/ollama-runtime.log"
+sha256 = "1510446319bc8dd57d5b1926f56cbea13dfe0625e8480cfc6e42e4ed85c9f708"
+[[artifacts]]
+bytes = 3
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/resource-requests.json"
+sha256 = "94aeb2d1f95b0496a43379e486d9aaa8fb6e26b3780f69fda4cfe4d0c3c34747"
+[[artifacts]]
+bytes = 21
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/server-version-20261126T132621-response.json"
+sha256 = "63f2fd8d6986831e7655600d9ba0dcba9b39582159cac5a84c6f5ba71c706fea"
+[[artifacts]]
+bytes = 90
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/unload-20261126T132621-request.json"
+sha256 = "53407bf1dd5707a90249d301287150e4c479aa5067826ff11193a8079ba63d75"
+[[artifacts]]
+bytes = 157
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/unload-20261126T132621-response.json"
+sha256 = "233b494ae7b333019ddfdf889b8b83e3be3ba1a823874052f14a0b534e9f9bc7"
+[[artifacts]]
+bytes = 2877
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/configuration/20261126T132621/config/output-policy-v2.toml"
+sha256 = "8806a9f224e55a4d8007f98c3d7f7490ed61375bde3cb86c3400f39c0199d89f"
+[[artifacts]]
+bytes = 4885
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/configuration/20261126T132621/config/diagnostics/development-long-v1.toml"
+sha256 = "a60befc1031e5cb231bcc3ecfbe6cb8690b474b576b87352d0a3aa742d4266d2"
+[[artifacts]]
+bytes = 7363
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/configuration/20261126T132621/config/prompt-variants/units-clarification-v5-extraction-v2.toml"
+sha256 = "899ddcaa4fbb564824ca94964c8c08e7d9af483200d7373edfc45d8fcdaf448e"
+[[artifacts]]
+bytes = 17807
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/configuration/20261126T132621/scripts/run_development_long_v1.jl"
+sha256 = "c9bd6e7053ce3e847eda7a8556f774e9d88685c9f7b2fe209d9cee0bdc5ad3b6"
+[[artifacts]]
+bytes = 18945
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/configuration/20261126T132621/sources/development-long-v1-cohort.toml"
+sha256 = "f6498b515bfa1ef07f527a6d6d8c6789c566a3d01c9a32f1351fe3a4db4890d8"
+[[artifacts]]
+bytes = 2405
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/configuration/20261126T132621/sources/development-long-v1-tokens.toml"
+sha256 = "6c88df9b847cda4b833bbd5dd35834b810ea8175c783665e10f80eabfae37145"
+[[artifacts]]
+bytes = 3761
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/configuration/20261126T132621/sources/extraction-v2-frozen.toml"
+sha256 = "dd4819f0cb4a8d0718283ddbaa513e569cb45b035f4e64f595840634e00ed79d"
+[[artifacts]]
+bytes = 1186216
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/configuration/20261126T132621/sources/gemma-development-full-v5.toml"
+sha256 = "973c43b73956f2acbeda938345ddcb9f8a44cfd675b0eccc6ba870a8732782cb"
+[[artifacts]]
+bytes = 1117
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/configuration/20261126T132621/sources/units-clarification-v5-extraction-v2.toml"
+sha256 = "16c84f2a0ee9ea05605f80496ef6055882e60fc9d89819ce57ec5f262e144f7d"
+[[artifacts]]
+bytes = 2571
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/configuration/20261126T132621/src/ExtractionContractV2.jl"
+sha256 = "9c7b126701435938ee4c6f0841a99d44742be05e276db0f04aa38469b0dba0d9"
+[[artifacts]]
+bytes = 2965
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/configuration/20261126T132621/src/LocalModelDiagnostics.jl"
+sha256 = "6cc56eab8f4b37eafd864a3ca50b24cadd4ddaf05b6d3c2b3d19a5b65e66ee0e"
+[[artifacts]]
+bytes = 4538
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/configuration/20261126T132621/src/OutputPolicyV2.jl"
+sha256 = "62b57b3df02269d015a0651125534eeae9d82322850a2aec821cadde7569c99a"
+[[artifacts]]
+bytes = 2051
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/configuration/20261126T132621/src/PromptExperiment.jl"
+sha256 = "ffc39da3867a7b98611aaf34780e34494caa459ddf37afd4160363da2f9e02f0"
+[[artifacts]]
+bytes = 889
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/0f4b0eb8375f5d2c5f91fbda145cec7645d8cfd58674f44860da3672f1d5f5aa/first-pass/diagnostic.json"
+sha256 = "bf0455133cc1d3f42af0299e717022bb0a916dda2dc66398ecc50e02e0e8c67e"
+[[artifacts]]
+bytes = 57034
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/0f4b0eb8375f5d2c5f91fbda145cec7645d8cfd58674f44860da3672f1d5f5aa/first-pass/provider-request.json"
+sha256 = "d3eae5886b3bc6141cde941db6cfa6ebff135f7110e757a35c4ebc14aa88de50"
+[[artifacts]]
+bytes = 390
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/0f4b0eb8375f5d2c5f91fbda145cec7645d8cfd58674f44860da3672f1d5f5aa/first-pass/provider-response.json"
+sha256 = "9e835e655022cbe685914b184d13384f7d1f942230b191b12aaf25b28f7d7a69"
+[[artifacts]]
+bytes = 57034
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/0f4b0eb8375f5d2c5f91fbda145cec7645d8cfd58674f44860da3672f1d5f5aa/first-pass/request.json"
+sha256 = "1234ddc3f29b4985f5cd8d95b9efd43a5ae26317648e4cda07acd69f7da79a99"
+[[artifacts]]
+bytes = 487
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/0f4b0eb8375f5d2c5f91fbda145cec7645d8cfd58674f44860da3672f1d5f5aa/first-pass/running-response.json"
+sha256 = "c02e0a48c20a059481e6679ab623dcd198bd2252103a98f1377c740f53416336"
+[[artifacts]]
+bytes = 887
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/213b799b8d4270565e7a118709163bf97695ab760b90ffc53a86a28a65e826ec/first-pass/diagnostic.json"
+sha256 = "d6aeb6dc6c55f006e88885eeaf2c9408f3cc3576a9aa18e1877f68cb49e2ed70"
+[[artifacts]]
+bytes = 43449
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/213b799b8d4270565e7a118709163bf97695ab760b90ffc53a86a28a65e826ec/first-pass/provider-request.json"
+sha256 = "fc0d8f0a2367f8a54761d678da2fedddd2f1f0b7f227acbb0d65a0e75eab93ba"
+[[artifacts]]
+bytes = 389
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/213b799b8d4270565e7a118709163bf97695ab760b90ffc53a86a28a65e826ec/first-pass/provider-response.json"
+sha256 = "9c9833451872197d129ba778cd78d4f0b29fd0764a21c3d0b88c8b4bbcd17e40"
+[[artifacts]]
+bytes = 43449
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/213b799b8d4270565e7a118709163bf97695ab760b90ffc53a86a28a65e826ec/first-pass/request.json"
+sha256 = "c7277a2771ea83de5aa46a2b00ac9c8853b11f413bb1ffbaa48be1ce83d55937"
+[[artifacts]]
+bytes = 486
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/213b799b8d4270565e7a118709163bf97695ab760b90ffc53a86a28a65e826ec/first-pass/running-response.json"
+sha256 = "8f8fdadb2c09d332419e018f7a939f619038d9880af34f17ff797b88ba265dbb"
+[[artifacts]]
+bytes = 889
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/2e9e974164f26d84111cac39134c136b0ffb9442a7a82c3f5148b706426bfd00/first-pass/diagnostic.json"
+sha256 = "43a3cb97fcb4892ad9adc0cd4c4fb9060c244d594fdc1f3d813d958955c9ecac"
+[[artifacts]]
+bytes = 66437
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/2e9e974164f26d84111cac39134c136b0ffb9442a7a82c3f5148b706426bfd00/first-pass/provider-request.json"
+sha256 = "eaf88b2e521c5d5af97b3219cb0cba397778fadeedb79952caeb820c05678909"
+[[artifacts]]
+bytes = 391
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/2e9e974164f26d84111cac39134c136b0ffb9442a7a82c3f5148b706426bfd00/first-pass/provider-response.json"
+sha256 = "06da98fb00c88cc6cdd4bca54d843126857f4779c6920b58d77e3ec1ef80460e"
+[[artifacts]]
+bytes = 66437
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/2e9e974164f26d84111cac39134c136b0ffb9442a7a82c3f5148b706426bfd00/first-pass/request.json"
+sha256 = "8eb24fb819720865be3da47379ecfb5110ce0a7a0ac2822bdfdfcb884efe551b"
+[[artifacts]]
+bytes = 487
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/2e9e974164f26d84111cac39134c136b0ffb9442a7a82c3f5148b706426bfd00/first-pass/running-response.json"
+sha256 = "eb473d62fdb57cba43413fb6e896113729a86584ab2e4b6ab516196a7c04c248"
+[[artifacts]]
+bytes = 888
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/393bc9f0cb51afcb3ac10b9153172204dc25511e87e4486dab35827f40214ae5/first-pass/diagnostic.json"
+sha256 = "4d26f6493b92e2d3f194e0b82228f158251ea43e92a60bae5a4b6be37d796fc1"
+[[artifacts]]
+bytes = 96423
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/393bc9f0cb51afcb3ac10b9153172204dc25511e87e4486dab35827f40214ae5/first-pass/provider-request.json"
+sha256 = "a963d1e8dbdb7749d9141055a9b822826875fcd90d2a8c258100fdcb2ac82803"
+[[artifacts]]
+bytes = 391
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/393bc9f0cb51afcb3ac10b9153172204dc25511e87e4486dab35827f40214ae5/first-pass/provider-response.json"
+sha256 = "56cfe060d0496918e90f2de30e190bd2efb5661efa2fdefb80aad8a628f15586"
+[[artifacts]]
+bytes = 96423
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/393bc9f0cb51afcb3ac10b9153172204dc25511e87e4486dab35827f40214ae5/first-pass/request.json"
+sha256 = "ea2094101d9baa63799814c350f95bc6c639bc52bfaf1b5aa0c7b7c2537aa724"
+[[artifacts]]
+bytes = 487
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/393bc9f0cb51afcb3ac10b9153172204dc25511e87e4486dab35827f40214ae5/first-pass/running-response.json"
+sha256 = "34fbbe07f3ab33879ac22edcaaceded8ba5b2e004e9319fe8ee22a836bc97b58"
+[[artifacts]]
+bytes = 886
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/3aa39ccd56fb03c24549da4fdefe229fc36f5b6a889847be1a10b109d9e340a5/first-pass/diagnostic.json"
+sha256 = "e5160009f2f4d7456b1482521394959893c11a3a906e04bda169dba6a99b87aa"
+[[artifacts]]
+bytes = 50677
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/3aa39ccd56fb03c24549da4fdefe229fc36f5b6a889847be1a10b109d9e340a5/first-pass/provider-request.json"
+sha256 = "8a4788fac35e19724b54bf0524a44079adfd7ca8209d212e17dd644ffdec78e7"
+[[artifacts]]
+bytes = 388
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/3aa39ccd56fb03c24549da4fdefe229fc36f5b6a889847be1a10b109d9e340a5/first-pass/provider-response.json"
+sha256 = "48a65c0775bcde69b225824533d6899cd597f6d171b300ea621e1febd521994d"
+[[artifacts]]
+bytes = 50677
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/3aa39ccd56fb03c24549da4fdefe229fc36f5b6a889847be1a10b109d9e340a5/first-pass/request.json"
+sha256 = "fbb41bd491dae2fe73bacdf494ef49e9a7fb9677e4030bd3b983e495e6fdf6ee"
+[[artifacts]]
+bytes = 487
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/3aa39ccd56fb03c24549da4fdefe229fc36f5b6a889847be1a10b109d9e340a5/first-pass/running-response.json"
+sha256 = "cf4982c6fbb884261b4bdb49387fdddec178125140b89ee40b39193f30bfc025"
+[[artifacts]]
+bytes = 888
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/47661b8261a6d2e5283cffb3a084039af80ffa94cd37c7a05e3f07fb4c119c5f/first-pass/diagnostic.json"
+sha256 = "f20f6859f42aeb10a5a5a03192a123831b86bb07d44b704da26bae1343981cff"
+[[artifacts]]
+bytes = 63562
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/47661b8261a6d2e5283cffb3a084039af80ffa94cd37c7a05e3f07fb4c119c5f/first-pass/provider-request.json"
+sha256 = "bb4ecf10142717535a3d2085aef0ede332664c431772f5875ff93dbca413a20c"
+[[artifacts]]
+bytes = 390
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/47661b8261a6d2e5283cffb3a084039af80ffa94cd37c7a05e3f07fb4c119c5f/first-pass/provider-response.json"
+sha256 = "ed1978dc3a2765ebe5b5445de2dc96824a882a96d89af1264fbe5f35f1f71ee4"
+[[artifacts]]
+bytes = 63562
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/47661b8261a6d2e5283cffb3a084039af80ffa94cd37c7a05e3f07fb4c119c5f/first-pass/request.json"
+sha256 = "a559422a976d0d12f6cd8b4f2a0854111cec15e6d57e87ca498690d4ab1c4575"
+[[artifacts]]
+bytes = 487
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/47661b8261a6d2e5283cffb3a084039af80ffa94cd37c7a05e3f07fb4c119c5f/first-pass/running-response.json"
+sha256 = "d3bb7a0595659615a82e3dc8c3c67f991b6fad0e4d01800d0aeb17a665df2853"
+[[artifacts]]
+bytes = 890
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/5019057ee7d17137aecf3a45c8ddbaa38ad7b351ec23748fe76ae9aea52323de/first-pass/diagnostic.json"
+sha256 = "a2b637b2f69e1903304709703a39012a62ae5502c78c28e1fa6ebe4f9cbbaa68"
+[[artifacts]]
+bytes = 118738
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/5019057ee7d17137aecf3a45c8ddbaa38ad7b351ec23748fe76ae9aea52323de/first-pass/provider-request.json"
+sha256 = "97075cc43ce7efe35d74e13458d1280ee27734320f8f7ce58aedd35ca6df7354"
+[[artifacts]]
+bytes = 390
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/5019057ee7d17137aecf3a45c8ddbaa38ad7b351ec23748fe76ae9aea52323de/first-pass/provider-response.json"
+sha256 = "1459bb26cb8147ad813e354035085a2bf8ed7ca09389904546497abf1cc1a770"
+[[artifacts]]
+bytes = 118738
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/5019057ee7d17137aecf3a45c8ddbaa38ad7b351ec23748fe76ae9aea52323de/first-pass/request.json"
+sha256 = "dd53529776d690a910e8326882eaa9aeef29f7b5103e024a3d98949c7276c0f5"
+[[artifacts]]
+bytes = 487
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/5019057ee7d17137aecf3a45c8ddbaa38ad7b351ec23748fe76ae9aea52323de/first-pass/running-response.json"
+sha256 = "3518cf7ded84fdc53763d3d169ba1b204b8ae448cb88a012ddd5d2b1d84b3087"
+[[artifacts]]
+bytes = 886
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/560fd0060ca2fa9d97a160b9405edcb6bc0e18c79ae3bb51f53e83a7e958c3e5/first-pass/diagnostic.json"
+sha256 = "c04ddd37b4b919bc09a8cd6157a6d2ea706feef83759bbee0721dc30228ab124"
+[[artifacts]]
+bytes = 46971
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/560fd0060ca2fa9d97a160b9405edcb6bc0e18c79ae3bb51f53e83a7e958c3e5/first-pass/provider-request.json"
+sha256 = "c498ba09d66d5c9ec0b065656b1badca301853a6ab92ab923da5bda8d7e70be0"
+[[artifacts]]
+bytes = 389
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/560fd0060ca2fa9d97a160b9405edcb6bc0e18c79ae3bb51f53e83a7e958c3e5/first-pass/provider-response.json"
+sha256 = "4fca0e0fc853eafe0e61f4514410df6b10f4573c0438df914e3f94d3cab68329"
+[[artifacts]]
+bytes = 46971
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/560fd0060ca2fa9d97a160b9405edcb6bc0e18c79ae3bb51f53e83a7e958c3e5/first-pass/request.json"
+sha256 = "e4de68b49a81455a37246f007a8d3249cac9a90ec14dd63115db4d306939f6d4"
+[[artifacts]]
+bytes = 487
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/560fd0060ca2fa9d97a160b9405edcb6bc0e18c79ae3bb51f53e83a7e958c3e5/first-pass/running-response.json"
+sha256 = "e6a1f7ea072004eb927fcf3d0e9327c6768f33e05ecef2b44e08e725a6794647"
+[[artifacts]]
+bytes = 890
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/62428789367f6ee07daec67a2225d50abbe48eebf2a90625c33675f4a37dde8a/first-pass/diagnostic.json"
+sha256 = "4e88e451067ed7a60d3a1346393dc887e8a8e5c19105652fe9b48340ade3bca8"
+[[artifacts]]
+bytes = 58338
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/62428789367f6ee07daec67a2225d50abbe48eebf2a90625c33675f4a37dde8a/first-pass/provider-request.json"
+sha256 = "331508810f7d45c01946e1eb475cd5f21f76278e0365f6d31029f1eba39d07b9"
+[[artifacts]]
+bytes = 391
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/62428789367f6ee07daec67a2225d50abbe48eebf2a90625c33675f4a37dde8a/first-pass/provider-response.json"
+sha256 = "071ba9fceadb4f8d845fd3ec3a2a451bf29e2df0b8cebeb5380079e572b07093"
+[[artifacts]]
+bytes = 58338
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/62428789367f6ee07daec67a2225d50abbe48eebf2a90625c33675f4a37dde8a/first-pass/request.json"
+sha256 = "4827565f97c713d8f908147b0588008c5f8ec9c1edbdb8e1d0b583407fbe8768"
+[[artifacts]]
+bytes = 487
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/62428789367f6ee07daec67a2225d50abbe48eebf2a90625c33675f4a37dde8a/first-pass/running-response.json"
+sha256 = "aaeabac4fd5167806907b99fa91f02141887b57543545619d7d124553a40bd9c"
+[[artifacts]]
+bytes = 887
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/6e59d6f98657be6c15e2e0df6c1fffb4fad8ef8a2c817b680691248173f5e3d7/first-pass/diagnostic.json"
+sha256 = "22ef73f1a00644422c9084ad59878d432925fdf1dc8d3f71c8bff952063c88b6"
+[[artifacts]]
+bytes = 49385
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/6e59d6f98657be6c15e2e0df6c1fffb4fad8ef8a2c817b680691248173f5e3d7/first-pass/provider-request.json"
+sha256 = "1f8a52d60e784fcb5c2c487fb8ca43d4f409516fbec1f06bf5a22ca3899cd184"
+[[artifacts]]
+bytes = 389
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/6e59d6f98657be6c15e2e0df6c1fffb4fad8ef8a2c817b680691248173f5e3d7/first-pass/provider-response.json"
+sha256 = "b49f0b6c280ec43785dded2696733058013de3e50901f35197ed7ac550a49726"
+[[artifacts]]
+bytes = 49385
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/6e59d6f98657be6c15e2e0df6c1fffb4fad8ef8a2c817b680691248173f5e3d7/first-pass/request.json"
+sha256 = "68250cd6c44de158f1edbe3d7e1c8e23b2be46de07534cb7f7048c400f57e3be"
+[[artifacts]]
+bytes = 487
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/6e59d6f98657be6c15e2e0df6c1fffb4fad8ef8a2c817b680691248173f5e3d7/first-pass/running-response.json"
+sha256 = "e34b683f50777a8e6b8272f7a869cd14687eb57a39748cbd672b3f3164844599"
+[[artifacts]]
+bytes = 965
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/90a97712a838d1418efdc05880485a5127137d9c90479e257be1b63a61cbff91/first-pass/diagnostic.json"
+sha256 = "0b36555b3b0bb80e0c055c63b5c273d023c8e4027a15167d028ed28b0cc150fe"
+[[artifacts]]
+bytes = 48561
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/90a97712a838d1418efdc05880485a5127137d9c90479e257be1b63a61cbff91/first-pass/provider-request.json"
+sha256 = "28be7ff28867dbf185a95b918707a96c1fc4e3c58daf2dc448ac68b6d981808b"
+[[artifacts]]
+bytes = 1405
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/90a97712a838d1418efdc05880485a5127137d9c90479e257be1b63a61cbff91/first-pass/provider-response.json"
+sha256 = "e86e5a81df36cd672560d7d4e54d469a2e125e47570eea1ff342f6b734b89b31"
+[[artifacts]]
+bytes = 48561
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/90a97712a838d1418efdc05880485a5127137d9c90479e257be1b63a61cbff91/first-pass/request.json"
+sha256 = "70e1829d44968cbbbe8b8b64de27bfc1b89d6bf27057809f7ce6283da5bd05d7"
+[[artifacts]]
+bytes = 487
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/90a97712a838d1418efdc05880485a5127137d9c90479e257be1b63a61cbff91/first-pass/running-response.json"
+sha256 = "d1359c96240fb8d165e40cab4ae77c9817745d2395cebd1f5b9c6c9e8bca32c6"
+[[artifacts]]
+bytes = 890
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/94bcba2fb595d02127859fe0e2e5e49942d2baf3c3f06495baf10ee97031339c/first-pass/diagnostic.json"
+sha256 = "374d93ad6f7316d1a186770ae4f243cd08c8bd3f5489664345641072682f19c3"
+[[artifacts]]
+bytes = 50584
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/94bcba2fb595d02127859fe0e2e5e49942d2baf3c3f06495baf10ee97031339c/first-pass/provider-request.json"
+sha256 = "68c3dea44197ff2d029740f1dc3bfd1fb4bde8e9737f0161aa69108dde75fd88"
+[[artifacts]]
+bytes = 391
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/94bcba2fb595d02127859fe0e2e5e49942d2baf3c3f06495baf10ee97031339c/first-pass/provider-response.json"
+sha256 = "b756d41afac8d4629048d4c68daab94be2b959a0e273a8efcbdfae3730ef4c25"
+[[artifacts]]
+bytes = 50584
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/94bcba2fb595d02127859fe0e2e5e49942d2baf3c3f06495baf10ee97031339c/first-pass/request.json"
+sha256 = "582ca594f6153feb8d43920aba5815783c6fc18a550c9cea7ce3d4076df83fb2"
+[[artifacts]]
+bytes = 487
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/94bcba2fb595d02127859fe0e2e5e49942d2baf3c3f06495baf10ee97031339c/first-pass/running-response.json"
+sha256 = "43944e1d3f0d32950962732c16b608f012e846cd1b6b4f65178ede3d063f2089"
+[[artifacts]]
+bytes = 968
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/a343592ab92f09be01907bc8dab4680b606a76db9a50dd6ad84599c8b8bf95af/first-pass/diagnostic.json"
+sha256 = "176bfabf8f98417bc36f4bb28347d882fcc036933293c7e468d48068b07c7cbf"
+[[artifacts]]
+bytes = 68270
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/a343592ab92f09be01907bc8dab4680b606a76db9a50dd6ad84599c8b8bf95af/first-pass/provider-request.json"
+sha256 = "dceb71478ee2ed803231efd1cd35302b53b8c9d70888829b9f9ca9b8bc81a547"
+[[artifacts]]
+bytes = 1395
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/a343592ab92f09be01907bc8dab4680b606a76db9a50dd6ad84599c8b8bf95af/first-pass/provider-response.json"
+sha256 = "57903c28a3c30469b56a4a27f3c82324e83b32b93693996d2a0ce052ac771002"
+[[artifacts]]
+bytes = 68270
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/a343592ab92f09be01907bc8dab4680b606a76db9a50dd6ad84599c8b8bf95af/first-pass/request.json"
+sha256 = "34e7d7715ec5ea8e859f20dc43ac4e14b7674bd014fc0593f9b855e09b8da905"
+[[artifacts]]
+bytes = 487
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/a343592ab92f09be01907bc8dab4680b606a76db9a50dd6ad84599c8b8bf95af/first-pass/running-response.json"
+sha256 = "a4abce2ea273d6d42574e5ef22a29bfdd0a3f256a203d2c2281fde22072e6a53"
+[[artifacts]]
+bytes = 887
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/a81c5266abab14bb3a2f9c23f0220ee88054ef3fb939633e7b143554a34b0f16/first-pass/diagnostic.json"
+sha256 = "d53a5919818ee74a2e2666a75a4bb0f7ccf57b21b04a5f4a6e66e49dc116cff9"
+[[artifacts]]
+bytes = 48082
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/a81c5266abab14bb3a2f9c23f0220ee88054ef3fb939633e7b143554a34b0f16/first-pass/provider-request.json"
+sha256 = "e19b9959cad4d24da1da03dcd12162dd3602e59a8ff58c39053208497d734a75"
+[[artifacts]]
+bytes = 389
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/a81c5266abab14bb3a2f9c23f0220ee88054ef3fb939633e7b143554a34b0f16/first-pass/provider-response.json"
+sha256 = "add8eaedf5d9e49e5f78bfd5d8cee5d3570f459cf9f0d106deef0c182fc69eba"
+[[artifacts]]
+bytes = 48082
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/a81c5266abab14bb3a2f9c23f0220ee88054ef3fb939633e7b143554a34b0f16/first-pass/request.json"
+sha256 = "da79551dcf78f6385d16e73c14f79a39402c81aa41518d967844b8c165e45a2f"
+[[artifacts]]
+bytes = 487
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/a81c5266abab14bb3a2f9c23f0220ee88054ef3fb939633e7b143554a34b0f16/first-pass/running-response.json"
+sha256 = "b46067bd055efc8cf1d05a863e56a8912656b48615ac170f9c465ea63e6c71ca"
+[[artifacts]]
+bytes = 889
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/b8925ced2f5eaa04d85ed965c3c6920619e1b96bc0e60760efab5c0a8360e743/first-pass/diagnostic.json"
+sha256 = "2a0b5710d28ef9cd1f61c5073bdcea0d65527732e8521b68e4d8f4dbb2f81252"
+[[artifacts]]
+bytes = 98549
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/b8925ced2f5eaa04d85ed965c3c6920619e1b96bc0e60760efab5c0a8360e743/first-pass/provider-request.json"
+sha256 = "8c3f273a32b0c2692c0f74a8515e25f52305dfcd5da8b341b2ff1c1c2cf07672"
+[[artifacts]]
+bytes = 389
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/b8925ced2f5eaa04d85ed965c3c6920619e1b96bc0e60760efab5c0a8360e743/first-pass/provider-response.json"
+sha256 = "eadcfd2ae3602e007f3946b8e3bc5748c76d8f0b419d4c49d84c10b04f263346"
+[[artifacts]]
+bytes = 98549
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/b8925ced2f5eaa04d85ed965c3c6920619e1b96bc0e60760efab5c0a8360e743/first-pass/request.json"
+sha256 = "2c67d4d1b87c68fb2aea191d941ced39f67ebc539a43ee43cf2974cdacc99a6e"
+[[artifacts]]
+bytes = 487
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/b8925ced2f5eaa04d85ed965c3c6920619e1b96bc0e60760efab5c0a8360e743/first-pass/running-response.json"
+sha256 = "29840b32e79f6418d40dece481cfbb4a5763f8147e83efbd3fead948b300f9fb"
+[[artifacts]]
+bytes = 885
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/c611d1ddb9b5416523c7164b66891ed8d39c5a982a7cf840288a78186b051086/first-pass/diagnostic.json"
+sha256 = "01b519dca65664742546a0a4774186a738828a89ab6ea3fbd738bf8123047379"
+[[artifacts]]
+bytes = 44545
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/c611d1ddb9b5416523c7164b66891ed8d39c5a982a7cf840288a78186b051086/first-pass/provider-request.json"
+sha256 = "9be65201c082f4fe344493d1813c1c930f4ba8315296c8c8123f42c700edd6f8"
+[[artifacts]]
+bytes = 389
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/c611d1ddb9b5416523c7164b66891ed8d39c5a982a7cf840288a78186b051086/first-pass/provider-response.json"
+sha256 = "7250dcc061c5533a8220f362ade449ec7787ea18c5c9bc6156f2a46f6da147e6"
+[[artifacts]]
+bytes = 44545
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/c611d1ddb9b5416523c7164b66891ed8d39c5a982a7cf840288a78186b051086/first-pass/request.json"
+sha256 = "7510cff96a73622d891f04dbcf3a31340b34acd328231b377b85136b8f2acfe1"
+[[artifacts]]
+bytes = 486
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/c611d1ddb9b5416523c7164b66891ed8d39c5a982a7cf840288a78186b051086/first-pass/running-response.json"
+sha256 = "96411c312734b931968e272c59f5498401f1c8626c61bc1d799597fd2d1b5026"
+[[artifacts]]
+bytes = 889
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/d810583a5551b403283896e7d8faed432c2c551ea25a2e7238abdfd74ac55e29/first-pass/diagnostic.json"
+sha256 = "475fd5ac296fc9b53550753a39c0c96edc5fb3d89ae08f8ff61add6d86bdd512"
+[[artifacts]]
+bytes = 71548
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/d810583a5551b403283896e7d8faed432c2c551ea25a2e7238abdfd74ac55e29/first-pass/provider-request.json"
+sha256 = "7f02eecf00efc0abe2bbd1c66ad52a74ae9117bc5655c32c9ca66ef50d7dca99"
+[[artifacts]]
+bytes = 390
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/d810583a5551b403283896e7d8faed432c2c551ea25a2e7238abdfd74ac55e29/first-pass/provider-response.json"
+sha256 = "d10de509d53f7bf0ca98dbc83bc219035452b5143479ca4b923f929d7debafae"
+[[artifacts]]
+bytes = 71548
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/d810583a5551b403283896e7d8faed432c2c551ea25a2e7238abdfd74ac55e29/first-pass/request.json"
+sha256 = "048168e811ea7b75f7f2e22c1eece8b9d15a616c3b18a163948e314e2511fa21"
+[[artifacts]]
+bytes = 487
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/d810583a5551b403283896e7d8faed432c2c551ea25a2e7238abdfd74ac55e29/first-pass/running-response.json"
+sha256 = "13f9960ded4d38ea6c00482d2ef24188a0e43a5ffbfd5367abf8181f59c5421d"
+[[artifacts]]
+bytes = 887
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/ec51133f9f8a82526063bffcf55773307777616d1aae27d0769b1b1cbc41729e/first-pass/diagnostic.json"
+sha256 = "eaacbc1a4ea3e88c00bd1a3c6c0c07bd1e9d6eb5feadeba5ad79e77d818d7568"
+[[artifacts]]
+bytes = 52394
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/ec51133f9f8a82526063bffcf55773307777616d1aae27d0769b1b1cbc41729e/first-pass/provider-request.json"
+sha256 = "191958e7b89906a7add0baed1bd0af5a04147bf761a1f7cd81845dabfc87bc01"
+[[artifacts]]
+bytes = 389
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/ec51133f9f8a82526063bffcf55773307777616d1aae27d0769b1b1cbc41729e/first-pass/provider-response.json"
+sha256 = "11fc796fe85e717f9c61915e4c221fb3141072350c38611e4e7f39128f25414b"
+[[artifacts]]
+bytes = 52394
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/ec51133f9f8a82526063bffcf55773307777616d1aae27d0769b1b1cbc41729e/first-pass/request.json"
+sha256 = "a49daad379b6ffc5222cd56b66c220aa22ae2bc50d09c4b57d9fc0f290bee9d0"
+[[artifacts]]
+bytes = 487
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/ec51133f9f8a82526063bffcf55773307777616d1aae27d0769b1b1cbc41729e/first-pass/running-response.json"
+sha256 = "1db2a36b207162dc1046d9b5b5353f27b138080a13caeae216ce93406329bd27"
+[[artifacts]]
+bytes = 1121
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/f0cc479529dbd4601aa03a2e19d10ea1067622db90db0d82f463f5cef1bc6785/first-pass/diagnostic.json"
+sha256 = "f1a8c5f9debdbb7e5f4b2321a2b347c60427f8dd3283a127d89bd6bbd2da3204"
+[[artifacts]]
+bytes = 60303
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/f0cc479529dbd4601aa03a2e19d10ea1067622db90db0d82f463f5cef1bc6785/first-pass/provider-request.json"
+sha256 = "ca557a20fd2c96fe30ba76e798c6ed4cda78c8290dfea9c11a6237bfe0d98d1f"
+[[artifacts]]
+bytes = 1520
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/f0cc479529dbd4601aa03a2e19d10ea1067622db90db0d82f463f5cef1bc6785/first-pass/provider-response.json"
+sha256 = "d1bab1808a882cf77e31cbe88d2134242c53c95f1eb358fbb07b5f4788c64cf0"
+[[artifacts]]
+bytes = 60303
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/f0cc479529dbd4601aa03a2e19d10ea1067622db90db0d82f463f5cef1bc6785/first-pass/request.json"
+sha256 = "6cbeac29a379d1076bf181035635d6350b28959f3530c883f1886a1b5783ca7c"
+[[artifacts]]
+bytes = 487
+path = "experiments/development-long-v1/runs/gemma/20261126T132621/documents/f0cc479529dbd4601aa03a2e19d10ea1067622db90db0d82f463f5cef1bc6785/first-pass/running-response.json"
+sha256 = "961d930583f79ac86863913a6d27a633e77376e29905200ce5253be615dc45e9"
+
+[contract]
+config_sha256 = "a152d5174ddcb1409c5468789d2a0950f12956da653ccbc4153e08f77cc67e39"
+config_version = "extraction-v2-frozen"
+examples_sha256 = "8002ae0e87a6e9f6e962bb937c9f5da8ef5266bc3813b09b6e78f882ab1942af"
+julia_manifest_sha256 = "7749eb9f175d0b66515403070bdc49baa1fa1431eedba7037901eb9a9dc19ea7"
+julia_version = "1.13.3"
+language = "en"
+project_sha256 = "044cfb93df0439d641873ddebc522c89ed3b9127b18f1fd1245336e0de5bd32c"
+prompt_version = "prompt-v3-event-hazard"
+rendered_prompt_sha256 = "ab726abc406949c0388ebecaffff9b3b5633be03c84283ab6b138eeac3e7a77c"
+schema_sha256 = "1ea9eccc7d352c3a16ed368176c53a29312fbc7d6e7218e32eb68a90654bdde6"
+schema_version = "extraction-v2"
+validator_sha256 = "9d8a73515df52f04297c14e1b2d1f76693838a0ece0a0ac53875d412d54fa13c"
+
+[[document_results]]
+admitted = true
+answer_used = "first_pass"
+count_method = "exact_from_length_audit"
+document_id = "c611d1ddb9b5416523c7164b66891ed8d39c5a982a7cf840288a78186b051086"
+input_token_bound = 8380
+order = 1
+status = "structurally_admissible"
+
+    [document_results.first_pass]
+    attempted = true
+    count_method = "exact_from_length_audit"
+    document_id = "c611d1ddb9b5416523c7164b66891ed8d39c5a982a7cf840288a78186b051086"
+    finish_reason = "stop"
+    input_token_bound = 8380
+    max_tokens = 8192
+    order = 1
+    pass = "first-pass"
+    record_count = 0
+    records_reached = 0
+    status = "structurally_admissible"
+    validation_issues = []
+    wall_seconds = 33.79671287536621
+
+        [document_results.first_pass.runtime_checks]
+        context_matches = true
+        finished_normally = true
+        fully_gpu_loaded = true
+        model_digest_matches = true
+        thinking_disabled = true
+        token_counts_consistent = true
+
+        [document_results.first_pass.usage]
+        completion_tokens = 6
+        prompt_tokens = 8380
+        total_tokens = 8386
+
+            [document_results.first_pass.usage.prompt_tokens_details]
+            cached_tokens = 0
+[[document_results]]
+admitted = true
+answer_used = "first_pass"
+count_method = "exact_from_length_audit"
+document_id = "47661b8261a6d2e5283cffb3a084039af80ffa94cd37c7a05e3f07fb4c119c5f"
+input_token_bound = 14094
+order = 2
+status = "structurally_admissible"
+
+    [document_results.first_pass]
+    attempted = true
+    count_method = "exact_from_length_audit"
+    document_id = "47661b8261a6d2e5283cffb3a084039af80ffa94cd37c7a05e3f07fb4c119c5f"
+    finish_reason = "stop"
+    input_token_bound = 14094
+    max_tokens = 8192
+    order = 2
+    pass = "first-pass"
+    record_count = 0
+    records_reached = 0
+    status = "structurally_admissible"
+    validation_issues = []
+    wall_seconds = 24.58626914024353
+
+        [document_results.first_pass.runtime_checks]
+        context_matches = true
+        finished_normally = true
+        fully_gpu_loaded = true
+        model_digest_matches = true
+        thinking_disabled = true
+        token_counts_consistent = true
+
+        [document_results.first_pass.usage]
+        completion_tokens = 5
+        prompt_tokens = 14094
+        total_tokens = 14099
+
+            [document_results.first_pass.usage.prompt_tokens_details]
+            cached_tokens = 0
+[[document_results]]
+admitted = true
+answer_used = "first_pass"
+count_method = "exact_from_length_audit"
+document_id = "560fd0060ca2fa9d97a160b9405edcb6bc0e18c79ae3bb51f53e83a7e958c3e5"
+input_token_bound = 8452
+order = 3
+status = "structurally_admissible"
+
+    [document_results.first_pass]
+    attempted = true
+    count_method = "exact_from_length_audit"
+    document_id = "560fd0060ca2fa9d97a160b9405edcb6bc0e18c79ae3bb51f53e83a7e958c3e5"
+    finish_reason = "stop"
+    input_token_bound = 8452
+    max_tokens = 8192
+    order = 3
+    pass = "first-pass"
+    record_count = 0
+    records_reached = 0
+    status = "structurally_admissible"
+    validation_issues = []
+    wall_seconds = 15.639111995697021
+
+        [document_results.first_pass.runtime_checks]
+        context_matches = true
+        finished_normally = true
+        fully_gpu_loaded = true
+        model_digest_matches = true
+        thinking_disabled = true
+        token_counts_consistent = true
+
+        [document_results.first_pass.usage]
+        completion_tokens = 6
+        prompt_tokens = 8452
+        total_tokens = 8458
+
+            [document_results.first_pass.usage.prompt_tokens_details]
+            cached_tokens = 0
+[[document_results]]
+admitted = true
+answer_used = "first_pass"
+count_method = "exact_from_length_audit"
+document_id = "0f4b0eb8375f5d2c5f91fbda145cec7645d8cfd58674f44860da3672f1d5f5aa"
+input_token_bound = 10421
+order = 4
+status = "structurally_admissible"
+
+    [document_results.first_pass]
+    attempted = true
+    count_method = "exact_from_length_audit"
+    document_id = "0f4b0eb8375f5d2c5f91fbda145cec7645d8cfd58674f44860da3672f1d5f5aa"
+    finish_reason = "stop"
+    input_token_bound = 10421
+    max_tokens = 8192
+    order = 4
+    pass = "first-pass"
+    record_count = 0
+    records_reached = 0
+    status = "structurally_admissible"
+    validation_issues = []
+    wall_seconds = 18.173655033111572
+
+        [document_results.first_pass.runtime_checks]
+        context_matches = true
+        finished_normally = true
+        fully_gpu_loaded = true
+        model_digest_matches = true
+        thinking_disabled = true
+        token_counts_consistent = true
+
+        [document_results.first_pass.usage]
+        completion_tokens = 5
+        prompt_tokens = 10421
+        total_tokens = 10426
+
+            [document_results.first_pass.usage.prompt_tokens_details]
+            cached_tokens = 0
+[[document_results]]
+admitted = true
+answer_used = "first_pass"
+count_method = "exact_from_length_audit"
+document_id = "f0cc479529dbd4601aa03a2e19d10ea1067622db90db0d82f463f5cef1bc6785"
+input_token_bound = 11117
+order = 5
+status = "structural_or_evidence_issue"
+
+    [document_results.first_pass]
+    attempted = true
+    count_method = "exact_from_length_audit"
+    document_id = "f0cc479529dbd4601aa03a2e19d10ea1067622db90db0d82f463f5cef1bc6785"
+    finish_reason = "stop"
+    input_token_bound = 11117
+    max_tokens = 8192
+    order = 5
+    pass = "first-pass"
+    record_count = 1
+    records_reached = 1
+    status = "structural_or_evidence_issue"
+    validation_issues = ["#/records/0: a record needs a target claim or a relevant ambiguity", "#/records/0/event: missing text value must have null evidence", "#/records/0/hazard: hazard type needs the hazard word as written"]
+    wall_seconds = 56.71501708030701
+
+        [document_results.first_pass.runtime_checks]
+        context_matches = true
+        finished_normally = true
+        fully_gpu_loaded = true
+        model_digest_matches = true
+        thinking_disabled = true
+        token_counts_consistent = true
+
+        [document_results.first_pass.usage]
+        completion_tokens = 310
+        prompt_tokens = 11117
+        total_tokens = 11427
+
+            [document_results.first_pass.usage.prompt_tokens_details]
+            cached_tokens = 0
+[[document_results]]
+admitted = true
+answer_used = "first_pass"
+count_method = "exact_from_length_audit"
+document_id = "2e9e974164f26d84111cac39134c136b0ffb9442a7a82c3f5148b706426bfd00"
+input_token_bound = 19266
+order = 6
+status = "structurally_admissible"
+
+    [document_results.first_pass]
+    attempted = true
+    count_method = "exact_from_length_audit"
+    document_id = "2e9e974164f26d84111cac39134c136b0ffb9442a7a82c3f5148b706426bfd00"
+    finish_reason = "stop"
+    input_token_bound = 19266
+    max_tokens = 8192
+    order = 6
+    pass = "first-pass"
+    record_count = 0
+    records_reached = 0
+    status = "structurally_admissible"
+    validation_issues = []
+    wall_seconds = 36.544487953186035
+
+        [document_results.first_pass.runtime_checks]
+        context_matches = true
+        finished_normally = true
+        fully_gpu_loaded = true
+        model_digest_matches = true
+        thinking_disabled = true
+        token_counts_consistent = true
+
+        [document_results.first_pass.usage]
+        completion_tokens = 6
+        prompt_tokens = 19266
+        total_tokens = 19272
+
+            [document_results.first_pass.usage.prompt_tokens_details]
+            cached_tokens = 0
+[[document_results]]
+admitted = true
+answer_used = "first_pass"
+count_method = "exact_from_length_audit"
+document_id = "b8925ced2f5eaa04d85ed965c3c6920619e1b96bc0e60760efab5c0a8360e743"
+input_token_bound = 19238
+order = 7
+status = "structurally_admissible"
+
+    [document_results.first_pass]
+    attempted = true
+    count_method = "exact_from_length_audit"
+    document_id = "b8925ced2f5eaa04d85ed965c3c6920619e1b96bc0e60760efab5c0a8360e743"
+    finish_reason = "stop"
+    input_token_bound = 19238
+    max_tokens = 8192
+    order = 7
+    pass = "first-pass"
+    record_count = 0
+    records_reached = 0
+    status = "structurally_admissible"
+    validation_issues = []
+    wall_seconds = 36.882222175598145
+
+        [document_results.first_pass.runtime_checks]
+        context_matches = true
+        finished_normally = true
+        fully_gpu_loaded = true
+        model_digest_matches = true
+        thinking_disabled = true
+        token_counts_consistent = true
+
+        [document_results.first_pass.usage]
+        completion_tokens = 5
+        prompt_tokens = 19238
+        total_tokens = 19243
+
+            [document_results.first_pass.usage.prompt_tokens_details]
+            cached_tokens = 0
+[[document_results]]
+admitted = true
+answer_used = "first_pass"
+count_method = "exact_from_length_audit"
+document_id = "a343592ab92f09be01907bc8dab4680b606a76db9a50dd6ad84599c8b8bf95af"
+input_token_bound = 16903
+order = 8
+status = "structural_or_evidence_issue"
+
+    [document_results.first_pass]
+    attempted = true
+    count_method = "exact_from_length_audit"
+    document_id = "a343592ab92f09be01907bc8dab4680b606a76db9a50dd6ad84599c8b8bf95af"
+    finish_reason = "stop"
+    input_token_bound = 16903
+    max_tokens = 8192
+    order = 8
+    pass = "first-pass"
+    record_count = 1
+    records_reached = 1
+    status = "structural_or_evidence_issue"
+    validation_issues = ["#/records/0/place: missing text value must have null evidence"]
+    wall_seconds = 61.833784103393555
+
+        [document_results.first_pass.runtime_checks]
+        context_matches = true
+        finished_normally = true
+        fully_gpu_loaded = true
+        model_digest_matches = true
+        thinking_disabled = true
+        token_counts_consistent = true
+
+        [document_results.first_pass.usage]
+        completion_tokens = 249
+        prompt_tokens = 16903
+        total_tokens = 17152
+
+            [document_results.first_pass.usage.prompt_tokens_details]
+            cached_tokens = 0
+[[document_results]]
+admitted = true
+answer_used = "first_pass"
+count_method = "exact_from_length_audit"
+document_id = "3aa39ccd56fb03c24549da4fdefe229fc36f5b6a889847be1a10b109d9e340a5"
+input_token_bound = 8840
+order = 9
+status = "structurally_admissible"
+
+    [document_results.first_pass]
+    attempted = true
+    count_method = "exact_from_length_audit"
+    document_id = "3aa39ccd56fb03c24549da4fdefe229fc36f5b6a889847be1a10b109d9e340a5"
+    finish_reason = "stop"
+    input_token_bound = 8840
+    max_tokens = 8192
+    order = 9
+    pass = "first-pass"
+    record_count = 0
+    records_reached = 0
+    status = "structurally_admissible"
+    validation_issues = []
+    wall_seconds = 16.784743785858154
+
+        [document_results.first_pass.runtime_checks]
+        context_matches = true
+        finished_normally = true
+        fully_gpu_loaded = true
+        model_digest_matches = true
+        thinking_disabled = true
+        token_counts_consistent = true
+
+        [document_results.first_pass.usage]
+        completion_tokens = 5
+        prompt_tokens = 8840
+        total_tokens = 8845
+
+            [document_results.first_pass.usage.prompt_tokens_details]
+            cached_tokens = 0
+[[document_results]]
+admitted = true
+answer_used = "first_pass"
+count_method = "exact_from_length_audit"
+document_id = "94bcba2fb595d02127859fe0e2e5e49942d2baf3c3f06495baf10ee97031339c"
+input_token_bound = 10359
+order = 10
+status = "structurally_admissible"
+
+    [document_results.first_pass]
+    attempted = true
+    count_method = "exact_from_length_audit"
+    document_id = "94bcba2fb595d02127859fe0e2e5e49942d2baf3c3f06495baf10ee97031339c"
+    finish_reason = "stop"
+    input_token_bound = 10359
+    max_tokens = 8192
+    order = 10
+    pass = "first-pass"
+    record_count = 0
+    records_reached = 0
+    status = "structurally_admissible"
+    validation_issues = []
+    wall_seconds = 18.582993030548096
+
+        [document_results.first_pass.runtime_checks]
+        context_matches = true
+        finished_normally = true
+        fully_gpu_loaded = true
+        model_digest_matches = true
+        thinking_disabled = true
+        token_counts_consistent = true
+
+        [document_results.first_pass.usage]
+        completion_tokens = 6
+        prompt_tokens = 10359
+        total_tokens = 10365
+
+            [document_results.first_pass.usage.prompt_tokens_details]
+            cached_tokens = 0
+[[document_results]]
+admitted = true
+answer_used = "first_pass"
+count_method = "exact_from_length_audit"
+document_id = "213b799b8d4270565e7a118709163bf97695ab760b90ffc53a86a28a65e826ec"
+input_token_bound = 9327
+order = 11
+status = "structurally_admissible"
+
+    [document_results.first_pass]
+    attempted = true
+    count_method = "exact_from_length_audit"
+    document_id = "213b799b8d4270565e7a118709163bf97695ab760b90ffc53a86a28a65e826ec"
+    finish_reason = "stop"
+    input_token_bound = 9327
+    max_tokens = 8192
+    order = 11
+    pass = "first-pass"
+    record_count = 0
+    records_reached = 0
+    status = "structurally_admissible"
+    validation_issues = []
+    wall_seconds = 17.465675830841064
+
+        [document_results.first_pass.runtime_checks]
+        context_matches = true
+        finished_normally = true
+        fully_gpu_loaded = true
+        model_digest_matches = true
+        thinking_disabled = true
+        token_counts_consistent = true
+
+        [document_results.first_pass.usage]
+        completion_tokens = 6
+        prompt_tokens = 9327
+        total_tokens = 9333
+
+            [document_results.first_pass.usage.prompt_tokens_details]
+            cached_tokens = 0
+[[document_results]]
+admitted = true
+answer_used = "first_pass"
+count_method = "exact_from_length_audit"
+document_id = "a81c5266abab14bb3a2f9c23f0220ee88054ef3fb939633e7b143554a34b0f16"
+input_token_bound = 8716
+order = 12
+status = "structurally_admissible"
+
+    [document_results.first_pass]
+    attempted = true
+    count_method = "exact_from_length_audit"
+    document_id = "a81c5266abab14bb3a2f9c23f0220ee88054ef3fb939633e7b143554a34b0f16"
+    finish_reason = "stop"
+    input_token_bound = 8716
+    max_tokens = 8192
+    order = 12
+    pass = "first-pass"
+    record_count = 0
+    records_reached = 0
+    status = "structurally_admissible"
+    validation_issues = []
+    wall_seconds = 15.703022956848145
+
+        [document_results.first_pass.runtime_checks]
+        context_matches = true
+        finished_normally = true
+        fully_gpu_loaded = true
+        model_digest_matches = true
+        thinking_disabled = true
+        token_counts_consistent = true
+
+        [document_results.first_pass.usage]
+        completion_tokens = 6
+        prompt_tokens = 8716
+        total_tokens = 8722
+
+            [document_results.first_pass.usage.prompt_tokens_details]
+            cached_tokens = 0
+[[document_results]]
+admitted = true
+answer_used = "first_pass"
+count_method = "exact_from_length_audit"
+document_id = "ec51133f9f8a82526063bffcf55773307777616d1aae27d0769b1b1cbc41729e"
+input_token_bound = 9160
+order = 13
+status = "structurally_admissible"
+
+    [document_results.first_pass]
+    attempted = true
+    count_method = "exact_from_length_audit"
+    document_id = "ec51133f9f8a82526063bffcf55773307777616d1aae27d0769b1b1cbc41729e"
+    finish_reason = "stop"
+    input_token_bound = 9160
+    max_tokens = 8192
+    order = 13
+    pass = "first-pass"
+    record_count = 0
+    records_reached = 0
+    status = "structurally_admissible"
+    validation_issues = []
+    wall_seconds = 16.494266986846924
+
+        [document_results.first_pass.runtime_checks]
+        context_matches = true
+        finished_normally = true
+        fully_gpu_loaded = true
+        model_digest_matches = true
+        thinking_disabled = true
+        token_counts_consistent = true
+
+        [document_results.first_pass.usage]
+        completion_tokens = 6
+        prompt_tokens = 9160
+        total_tokens = 9166
+
+            [document_results.first_pass.usage.prompt_tokens_details]
+            cached_tokens = 0
+[[document_results]]
+admitted = true
+answer_used = "first_pass"
+count_method = "exact_from_length_audit"
+document_id = "5019057ee7d17137aecf3a45c8ddbaa38ad7b351ec23748fe76ae9aea52323de"
+input_token_bound = 23554
+order = 14
+status = "structurally_admissible"
+
+    [document_results.first_pass]
+    attempted = true
+    count_method = "exact_from_length_audit"
+    document_id = "5019057ee7d17137aecf3a45c8ddbaa38ad7b351ec23748fe76ae9aea52323de"
+    finish_reason = "stop"
+    input_token_bound = 23554
+    max_tokens = 8192
+    order = 14
+    pass = "first-pass"
+    record_count = 0
+    records_reached = 0
+    status = "structurally_admissible"
+    validation_issues = []
+    wall_seconds = 45.811386823654175
+
+        [document_results.first_pass.runtime_checks]
+        context_matches = true
+        finished_normally = true
+        fully_gpu_loaded = true
+        model_digest_matches = true
+        thinking_disabled = true
+        token_counts_consistent = true
+
+        [document_results.first_pass.usage]
+        completion_tokens = 5
+        prompt_tokens = 23554
+        total_tokens = 23559
+
+            [document_results.first_pass.usage.prompt_tokens_details]
+            cached_tokens = 0
+[[document_results]]
+admitted = true
+answer_used = "first_pass"
+count_method = "exact_from_length_audit"
+document_id = "393bc9f0cb51afcb3ac10b9153172204dc25511e87e4486dab35827f40214ae5"
+input_token_bound = 38387
+order = 15
+status = "structurally_admissible"
+
+    [document_results.first_pass]
+    attempted = true
+    count_method = "exact_from_length_audit"
+    document_id = "393bc9f0cb51afcb3ac10b9153172204dc25511e87e4486dab35827f40214ae5"
+    finish_reason = "stop"
+    input_token_bound = 38387
+    max_tokens = 8192
+    order = 15
+    pass = "first-pass"
+    record_count = 0
+    records_reached = 0
+    status = "structurally_admissible"
+    validation_issues = []
+    wall_seconds = 84.0759379863739
+
+        [document_results.first_pass.runtime_checks]
+        context_matches = true
+        finished_normally = true
+        fully_gpu_loaded = true
+        model_digest_matches = true
+        thinking_disabled = true
+        token_counts_consistent = true
+
+        [document_results.first_pass.usage]
+        completion_tokens = 6
+        prompt_tokens = 38387
+        total_tokens = 38393
+
+            [document_results.first_pass.usage.prompt_tokens_details]
+            cached_tokens = 0
+[[document_results]]
+admitted = true
+answer_used = "first_pass"
+count_method = "exact_from_length_audit"
+document_id = "62428789367f6ee07daec67a2225d50abbe48eebf2a90625c33675f4a37dde8a"
+input_token_bound = 10793
+order = 16
+status = "structurally_admissible"
+
+    [document_results.first_pass]
+    attempted = true
+    count_method = "exact_from_length_audit"
+    document_id = "62428789367f6ee07daec67a2225d50abbe48eebf2a90625c33675f4a37dde8a"
+    finish_reason = "stop"
+    input_token_bound = 10793
+    max_tokens = 8192
+    order = 16
+    pass = "first-pass"
+    record_count = 0
+    records_reached = 0
+    status = "structurally_admissible"
+    validation_issues = []
+    wall_seconds = 21.138733863830566
+
+        [document_results.first_pass.runtime_checks]
+        context_matches = true
+        finished_normally = true
+        fully_gpu_loaded = true
+        model_digest_matches = true
+        thinking_disabled = true
+        token_counts_consistent = true
+
+        [document_results.first_pass.usage]
+        completion_tokens = 6
+        prompt_tokens = 10793
+        total_tokens = 10799
+
+            [document_results.first_pass.usage.prompt_tokens_details]
+            cached_tokens = 0
+[[document_results]]
+admitted = true
+answer_used = "first_pass"
+count_method = "exact_from_length_audit"
+document_id = "6e59d6f98657be6c15e2e0df6c1fffb4fad8ef8a2c817b680691248173f5e3d7"
+input_token_bound = 8513
+order = 17
+status = "structurally_admissible"
+
+    [document_results.first_pass]
+    attempted = true
+    count_method = "exact_from_length_audit"
+    document_id = "6e59d6f98657be6c15e2e0df6c1fffb4fad8ef8a2c817b680691248173f5e3d7"
+    finish_reason = "stop"
+    input_token_bound = 8513
+    max_tokens = 8192
+    order = 17
+    pass = "first-pass"
+    record_count = 0
+    records_reached = 0
+    status = "structurally_admissible"
+    validation_issues = []
+    wall_seconds = 16.179030179977417
+
+        [document_results.first_pass.runtime_checks]
+        context_matches = true
+        finished_normally = true
+        fully_gpu_loaded = true
+        model_digest_matches = true
+        thinking_disabled = true
+        token_counts_consistent = true
+
+        [document_results.first_pass.usage]
+        completion_tokens = 6
+        prompt_tokens = 8513
+        total_tokens = 8519
+
+            [document_results.first_pass.usage.prompt_tokens_details]
+            cached_tokens = 0
+[[document_results]]
+admitted = true
+answer_used = "first_pass"
+count_method = "exact_from_length_audit"
+document_id = "90a97712a838d1418efdc05880485a5127137d9c90479e257be1b63a61cbff91"
+input_token_bound = 8792
+order = 18
+status = "structural_or_evidence_issue"
+
+    [document_results.first_pass]
+    attempted = true
+    count_method = "exact_from_length_audit"
+    document_id = "90a97712a838d1418efdc05880485a5127137d9c90479e257be1b63a61cbff91"
+    finish_reason = "stop"
+    input_token_bound = 8792
+    max_tokens = 8192
+    order = 18
+    pass = "first-pass"
+    record_count = 1
+    records_reached = 1
+    status = "structural_or_evidence_issue"
+    validation_issues = ["#/records/0/place: missing text value must have null evidence"]
+    wall_seconds = 44.17170214653015
+
+        [document_results.first_pass.runtime_checks]
+        context_matches = true
+        finished_normally = true
+        fully_gpu_loaded = true
+        model_digest_matches = true
+        thinking_disabled = true
+        token_counts_consistent = true
+
+        [document_results.first_pass.usage]
+        completion_tokens = 244
+        prompt_tokens = 8792
+        total_tokens = 9036
+
+            [document_results.first_pass.usage.prompt_tokens_details]
+            cached_tokens = 0
+[[document_results]]
+admitted = true
+answer_used = "first_pass"
+count_method = "exact_from_length_audit"
+document_id = "d810583a5551b403283896e7d8faed432c2c551ea25a2e7238abdfd74ac55e29"
+input_token_bound = 23145
+order = 19
+status = "structurally_admissible"
+
+    [document_results.first_pass]
+    attempted = true
+    count_method = "exact_from_length_audit"
+    document_id = "d810583a5551b403283896e7d8faed432c2c551ea25a2e7238abdfd74ac55e29"
+    finish_reason = "stop"
+    input_token_bound = 23145
+    max_tokens = 8192
+    order = 19
+    pass = "first-pass"
+    record_count = 0
+    records_reached = 0
+    status = "structurally_admissible"
+    validation_issues = []
+    wall_seconds = 44.94365906715393
+
+        [document_results.first_pass.runtime_checks]
+        context_matches = true
+        finished_normally = true
+        fully_gpu_loaded = true
+        model_digest_matches = true
+        thinking_disabled = true
+        token_counts_consistent = true
+
+        [document_results.first_pass.usage]
+        completion_tokens = 5
+        prompt_tokens = 23145
+        total_tokens = 23150
+
+            [document_results.first_pass.usage.prompt_tokens_details]
+            cached_tokens = 0
+
+[model]
+capabilities = ["completion", "vision", "tools", "thinking"]
+digest = "35103440600c25e4c5c878d412ce41080a6b770d0e467c9d41cc23efe5216720"
+model = "weather-extraction-gemma4-31b-q8-48k-gpu-v2:latest"
+modified_at = "2026-11-02T13:18:25.263017273+01:00"
+name = "weather-extraction-gemma4-31b-q8-48k-gpu-v2:latest"
+size = 33836414903
+
+    [model.details]
+    context_length = 262144
+    embedding_length = 5376
+    families = ["gemma4"]
+    family = "gemma4"
+    format = "gguf"
+    parameter_size = "30.7B"
+    parent_model = "gemma4:31b-it-q8_0"
+    quantization_level = "Q8_0"
+    runner = "llamacpp"
+
+[status_counts]
+structural_or_evidence_issue = 3
+structurally_admissible = 16

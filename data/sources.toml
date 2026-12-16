@@ -1,0 +1,38 @@
+version = "source-registry-v1"
+data_root_env = "WEATHER_EXTREMES_DATA"
+default_data_root = "/home/riccardo/data/weather-extremes-corpus"
+distribution = "Metadata and retrieval code only; no source datasets are distributed."
+
+[[collections]]
+id = "noaa"
+name = "NOAA NCEI Storm Events"
+role = "external_benchmark"
+manifest = "sources/noaa-storm-events-2026-11-01.toml"
+manifest_sha256 = "5706f9d2ba889012507f136791776f7fa5219cc0be1d630019e149588b9c9c91"
+directory = "noaa-storm-events/2026-11-01"
+snapshot = "2026-11-01"
+period = "1950–2026; the latest year is partial and event-type coverage changes over time"
+files = 235
+bytes = 360753215
+rights = "NOAA public-domain information with applicable source and third-party notices; not redistributed here."
+source_url = "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/"
+fresh_acquisition_script = "scripts/fetch_storm_events.jl"
+derived_path = "noaa-storm-events/2026-11-01/california-1996-2018.csv"
+derived_provenance = "sources/coverage-2026-11-01.toml"
+
+[[collections]]
+id = "latimes"
+name = "LA Times via Astris/LA-Times"
+role = "source_text"
+manifest = "sources/latimes-2026-11-01.toml"
+manifest_sha256 = "4d12bd8ff97317f82956e60421d2551496450a3d187d1a7dfba9dcc0dba43f53"
+directory = "news/latimes/2026-11-01"
+snapshot = "2026-11-01"
+revision = "67b0901083f16a8b74d5f9640b32cb8742febe2c"
+period = "Downloaded shards span 1994–2024; study-window coverage was audited for 1996–2018"
+files = 10
+bytes = 4898665526
+rights = "No redistribution permission verified. Users must obtain access under applicable source terms."
+source_url = "https://huggingface.co/datasets/Astris/LA-Times"
+fresh_acquisition_script = "scripts/fetch_latimes.jl"
+coverage_provenance = "sources/latimes-shard-coverage.toml"

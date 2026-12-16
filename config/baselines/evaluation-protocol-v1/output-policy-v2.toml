@@ -1,0 +1,14 @@
+version = "output-policy-v2"
+purpose = "Fix the rules of output size, not the numbers: the numbers come from the machine that runs the protocol (the served context of the loaded model and its measured decoding rate) and from the time the operator allows per answer, and are recorded with every run. A long answer gets the resources the machine has; one that still does not fit, or an input the context cannot hold, is put on a machine-readable resource-request list instead of being lost silently. The same protocol then runs on a smaller or a larger machine and reports what that machine could not hold."
+supersedes = "output-policy-v1 (a fixed maximum of 16384 output tokens)"
+
+base_output_tokens = 8192
+admission_rule = "A document is run when its input bound plus base_output_tokens plus the frozen safety margin fit the served context. base_output_tokens equals the frozen output reserve, so admission is the frozen rule. A document that is not admitted is never truncated: it goes on the resource-request list as input_exceeds_context."
+first_pass_rule = "Every admitted request runs with max_tokens = base_output_tokens. This bounds the cost of an answer that loops."
+escalation_rule = "Every first-pass answer that reaches its max_tokens with every other runtime check passing is rerun once, with the same saved request except max_tokens, which becomes min(context room, time cap). Context room = served context - input bound - safety margin. Time cap = floor((maximum_request_seconds - prompt_allowance_seconds) / (seconds_per_output_token * rate_safety_factor)). The cap must exceed the first-pass max_tokens; otherwise the answer goes straight to the resource-request list. Both answers are kept; the escalated one is used when it finishes."
+maximum_request_seconds = 3600
+prompt_allowance_seconds = 120
+rate_safety_factor = 1.25
+rate_rule = "seconds_per_output_token is measured on the machine: the slowest wall time per output token among the first-pass answers of the same model that ran to their cap (they generated exactly max_tokens), so decoding speed and prompt time are both inside it. The escalation timeout is maximum_request_seconds."
+resource_request_rule = "An escalated answer that still reaches its cap is listed as output_exceeds_context_room or output_exceeds_time_budget, whichever limit set the cap, with the model, input bound, native prompt tokens, cap, output tokens and records reached, served context, measured rate, and the time the answer would need at the context room. A document not admitted is listed as input_exceeds_context with its input bound and the served context."
+reporting_rule = "Each resource request carries the document's reference magnitude buckets per field from its cohort sidecar (or missing_sidecar), and the escalation manifest counts requests by field and bucket, so a resource limit cannot hide a size threshold."

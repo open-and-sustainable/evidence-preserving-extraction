@@ -1,0 +1,9 @@
+# Same weights and generation parameters as gemma4-31b-q8-48k-gpu-v2. Only the
+# placement differs: num_gpu is left to Ollama, which puts the layers that fit
+# on the one 16 GB GPU and runs the rest on the CPU. Slower; outputs may differ
+# slightly from the two-GPU placement, so compare arms under this placement only.
+FROM gemma4:31b-it-q8_0
+PARAMETER num_ctx 49152
+PARAMETER num_predict 8192
+PARAMETER temperature 0
+PARAMETER num_batch 128

@@ -1,0 +1,1399 @@
+baseline_id = "extraction-baseline-v1"
+cohort_manifest_sha256 = "e89e4290fc5c06861d8b5c5bdfc5a595480201436167770561f3ce8426b74d61"
+comparison_status = "pending_separate_reference_link_and_scope_review"
+errors = []
+finished_at_utc = "2026-11-02T14:35:29.274"
+gpu_inventory_intact = true
+long_input_test_run = false
+model_calls = 20
+reserved_input_files_opened = 0
+run_config_sha256 = "fc19c389234247e89a87a6e2f81155aa57c5971015d4078d3d925e3aea6c81ba"
+run_directory = "experiments/development-pilot-v1/runs/20261102T143130"
+runner_sha256 = "702d85235ec50563813b0863879601183fb3b97ff8dff071e48bec3c9429e173"
+started_at_utc = "2026-11-02T14:31:31.305"
+status = "completed"
+version = "gemma-development-pilot-v1"
+
+[[artifacts]]
+bytes = 35239
+path = "experiments/development-pilot-v1/runs/20261102T143130/document-results.json"
+sha256 = "7597cec40c1c8ef89944c73dde60b7a3ff2e85679f8214e24ae238cb7db5d7f2"
+[[artifacts]]
+bytes = 12806
+path = "experiments/development-pilot-v1/runs/20261102T143130/gpu-telemetry.jsonl"
+sha256 = "f6da9d03b83ff4749451a9ed0242e6413f4bfa633a9bb0b20cda22c295e42277"
+[[artifacts]]
+bytes = 2080
+path = "experiments/development-pilot-v1/runs/20261102T143130/installed-models-response.json"
+sha256 = "444ff2144c390920447b08c52a19432a29e91d700e02f2ead63e6407cadc9d0a"
+[[artifacts]]
+bytes = 62
+path = "experiments/development-pilot-v1/runs/20261102T143130/model-show-request.json"
+sha256 = "138746433403a11b17ab695f5891644f246e651735247dd4857dd8aef08ac89c"
+[[artifacts]]
+bytes = 27876
+path = "experiments/development-pilot-v1/runs/20261102T143130/model-show-response.json"
+sha256 = "d88c6c3dfeed6dd790acf09b6c76ffc179e283500a145f31b2f238d8d751ebf3"
+[[artifacts]]
+bytes = 21
+path = "experiments/development-pilot-v1/runs/20261102T143130/server-version-response.json"
+sha256 = "63f2fd8d6986831e7655600d9ba0dcba9b39582159cac5a84c6f5ba71c706fea"
+[[artifacts]]
+bytes = 83
+path = "experiments/development-pilot-v1/runs/20261102T143130/unload-request.json"
+sha256 = "8a5aeefa3353f6f1860c9fca167c97a4292acb282b66ddde6038db8fbec1970c"
+[[artifacts]]
+bytes = 150
+path = "experiments/development-pilot-v1/runs/20261102T143130/unload-response.json"
+sha256 = "9368113bd9374919e0f85f16dfa894531076c1d18c57d714a7537f171d451bec"
+[[artifacts]]
+bytes = 4671
+path = "experiments/development-pilot-v1/runs/20261102T143130/configuration/baseline-lock.toml"
+sha256 = "6b94081b9f3d5096cc13a9a964c74fead4dc3b75b73cf7cc5f3f4ed5d5689438"
+[[artifacts]]
+bytes = 36012
+path = "experiments/development-pilot-v1/runs/20261102T143130/configuration/cohort-manifest.toml"
+sha256 = "e89e4290fc5c06861d8b5c5bdfc5a595480201436167770561f3ce8426b74d61"
+[[artifacts]]
+bytes = 10160
+path = "experiments/development-pilot-v1/runs/20261102T143130/configuration/comparison-rules.toml"
+sha256 = "b89c8be7fb1344cd4daa564c64f28d2dbd9d34a99f8bf22ff26a94ce4ae96636"
+[[artifacts]]
+bytes = 2681
+path = "experiments/development-pilot-v1/runs/20261102T143130/configuration/run-config.toml"
+sha256 = "fc19c389234247e89a87a6e2f81155aa57c5971015d4078d3d925e3aea6c81ba"
+[[artifacts]]
+bytes = 10936
+path = "experiments/development-pilot-v1/runs/20261102T143130/configuration/run_development_pilot.jl"
+sha256 = "702d85235ec50563813b0863879601183fb3b97ff8dff071e48bec3c9429e173"
+[[artifacts]]
+bytes = 1549
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/681abfc81df9d10f0f193980b5488964ab3708c1494ca7336d700c5d028f8a21/diagnostic.json"
+sha256 = "5d421cb86f5c27c672a9ebcdd8ceef2d68b386016b1f5246e3b9d2ebc54a1589"
+[[artifacts]]
+bytes = 23129
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/681abfc81df9d10f0f193980b5488964ab3708c1494ca7336d700c5d028f8a21/provider-request.json"
+sha256 = "83f21bd3206945e812ee3822082d15952844d1fa65f335320887067bd5e57c3e"
+[[artifacts]]
+bytes = 385
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/681abfc81df9d10f0f193980b5488964ab3708c1494ca7336d700c5d028f8a21/provider-response.json"
+sha256 = "0254cf51ffb311a4caf371764002e6071f476c82eabc1bfb9d1ddedd03b40ec0"
+[[artifacts]]
+bytes = 23129
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/681abfc81df9d10f0f193980b5488964ab3708c1494ca7336d700c5d028f8a21/request.json"
+sha256 = "83f21bd3206945e812ee3822082d15952844d1fa65f335320887067bd5e57c3e"
+[[artifacts]]
+bytes = 487
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/681abfc81df9d10f0f193980b5488964ab3708c1494ca7336d700c5d028f8a21/running-response.json"
+sha256 = "dd9273a6dccb6b3f9102d0822d84add23ad32b7ef25ca5e2ee7356295aef1430"
+[[artifacts]]
+bytes = 1550
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/705fefa7dfd1c2192056e1555c6622b32d1afdfc337ffb1f589297844108e159/diagnostic.json"
+sha256 = "99b424c726cfb65af62ed13bca98210004c375388cb1de2181a25b7a1abacd1d"
+[[artifacts]]
+bytes = 25556
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/705fefa7dfd1c2192056e1555c6622b32d1afdfc337ffb1f589297844108e159/provider-request.json"
+sha256 = "9df0ab59a164255f75176e24806b0a2d72bb1227d6c44d3597093b9bf0ff9159"
+[[artifacts]]
+bytes = 385
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/705fefa7dfd1c2192056e1555c6622b32d1afdfc337ffb1f589297844108e159/provider-response.json"
+sha256 = "c000fccc92ac68b55dd87d9dd9a060fca4feb231a9da2931802aaae450569d21"
+[[artifacts]]
+bytes = 25556
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/705fefa7dfd1c2192056e1555c6622b32d1afdfc337ffb1f589297844108e159/request.json"
+sha256 = "9df0ab59a164255f75176e24806b0a2d72bb1227d6c44d3597093b9bf0ff9159"
+[[artifacts]]
+bytes = 487
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/705fefa7dfd1c2192056e1555c6622b32d1afdfc337ffb1f589297844108e159/running-response.json"
+sha256 = "f34da0ed5e88f139c96ca374f50259c66881d8089445a440745a4febc802dd94"
+[[artifacts]]
+bytes = 1551
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/762903c7727a6e21e3f5043e34b2ddb3c1cbc121befbdb7da485d86a33fddfbd/diagnostic.json"
+sha256 = "3d7a7097df7c09711c515f5c5d56b0e10c7ef198a439d31985172dce19117888"
+[[artifacts]]
+bytes = 24770
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/762903c7727a6e21e3f5043e34b2ddb3c1cbc121befbdb7da485d86a33fddfbd/provider-request.json"
+sha256 = "6b6a6c2981f6aa1d4aabc3ab05c76ce56c371eb67fcb90bce5cd14f23d6dbef3"
+[[artifacts]]
+bytes = 385
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/762903c7727a6e21e3f5043e34b2ddb3c1cbc121befbdb7da485d86a33fddfbd/provider-response.json"
+sha256 = "495e996851a44863c170827800ec8c80eec74716968e9d55d0e3a7a43dff2ec6"
+[[artifacts]]
+bytes = 24770
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/762903c7727a6e21e3f5043e34b2ddb3c1cbc121befbdb7da485d86a33fddfbd/request.json"
+sha256 = "6b6a6c2981f6aa1d4aabc3ab05c76ce56c371eb67fcb90bce5cd14f23d6dbef3"
+[[artifacts]]
+bytes = 487
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/762903c7727a6e21e3f5043e34b2ddb3c1cbc121befbdb7da485d86a33fddfbd/running-response.json"
+sha256 = "ca6cdebe288ce1290743dfef2bcebd79d2e819fb0496d1fa79f2888e6035ea30"
+[[artifacts]]
+bytes = 1549
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/80235b0acd0a117991f8d081d5e22ffed145c0b21bc79478c0e8707d8d5dc329/diagnostic.json"
+sha256 = "2f1c1f36b9022c70483c7ee7b83ad36dd41a8b64cf64e9ab4ade475190c41e17"
+[[artifacts]]
+bytes = 29556
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/80235b0acd0a117991f8d081d5e22ffed145c0b21bc79478c0e8707d8d5dc329/provider-request.json"
+sha256 = "a3b9e7bb104bf406ae9924b3a0918855d75be26fa949fbbd7e4253b15201c329"
+[[artifacts]]
+bytes = 384
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/80235b0acd0a117991f8d081d5e22ffed145c0b21bc79478c0e8707d8d5dc329/provider-response.json"
+sha256 = "65981f837be578b9bcf6c4385b479a686c328466398dcdb38fb8420b76f056f4"
+[[artifacts]]
+bytes = 29556
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/80235b0acd0a117991f8d081d5e22ffed145c0b21bc79478c0e8707d8d5dc329/request.json"
+sha256 = "a3b9e7bb104bf406ae9924b3a0918855d75be26fa949fbbd7e4253b15201c329"
+[[artifacts]]
+bytes = 486
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/80235b0acd0a117991f8d081d5e22ffed145c0b21bc79478c0e8707d8d5dc329/running-response.json"
+sha256 = "3fb6deffd7221ca1e70833ec868a0abf5feaf872625176c7fe5567744d423530"
+[[artifacts]]
+bytes = 1550
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/9642e4cafaf72166ae7370959a4a0f0c86f976f69bdfd9ec0b6464285a7c4a5a/diagnostic.json"
+sha256 = "9c8ab12d4ef90c123cf77688b3aff93304371ab79c78ee3d459914f45d48b735"
+[[artifacts]]
+bytes = 35302
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/9642e4cafaf72166ae7370959a4a0f0c86f976f69bdfd9ec0b6464285a7c4a5a/provider-request.json"
+sha256 = "6138b9b2a97afdc6fd5675c84afa1b3c0040e544c8391fed1186889e07beaa6d"
+[[artifacts]]
+bytes = 384
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/9642e4cafaf72166ae7370959a4a0f0c86f976f69bdfd9ec0b6464285a7c4a5a/provider-response.json"
+sha256 = "61cc1f050696999ae2f461bbffe718720ce910b0f1255eea630ca9e74db5a09b"
+[[artifacts]]
+bytes = 35302
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/9642e4cafaf72166ae7370959a4a0f0c86f976f69bdfd9ec0b6464285a7c4a5a/request.json"
+sha256 = "6138b9b2a97afdc6fd5675c84afa1b3c0040e544c8391fed1186889e07beaa6d"
+[[artifacts]]
+bytes = 487
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/9642e4cafaf72166ae7370959a4a0f0c86f976f69bdfd9ec0b6464285a7c4a5a/running-response.json"
+sha256 = "9d06458d2351bd98afbc0854fcbc959e5fc46ca91700774272ec5676c7af593a"
+[[artifacts]]
+bytes = 1550
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/a2fb52f74039481b06fc091f377065c690977a22aacefb9083ab9f29f23410f2/diagnostic.json"
+sha256 = "5a158e04d0a30ad945dbc45d6ca6e8d678a33225e5ad8873c99653a398784101"
+[[artifacts]]
+bytes = 22128
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/a2fb52f74039481b06fc091f377065c690977a22aacefb9083ab9f29f23410f2/provider-request.json"
+sha256 = "ffa58331dd4f006f40d617a58225b76320f2bf674ca3b38ac423167a460639a1"
+[[artifacts]]
+bytes = 385
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/a2fb52f74039481b06fc091f377065c690977a22aacefb9083ab9f29f23410f2/provider-response.json"
+sha256 = "8aa0c231a6dd5127e892ca89e9507ece8481fb4bab76f33aba0cebae92902fa9"
+[[artifacts]]
+bytes = 22128
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/a2fb52f74039481b06fc091f377065c690977a22aacefb9083ab9f29f23410f2/request.json"
+sha256 = "ffa58331dd4f006f40d617a58225b76320f2bf674ca3b38ac423167a460639a1"
+[[artifacts]]
+bytes = 487
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/a2fb52f74039481b06fc091f377065c690977a22aacefb9083ab9f29f23410f2/running-response.json"
+sha256 = "6c0ff69f8a3f9e2e8d304c5a684d659a98c17d09e9481b05ddef6d465c35390b"
+[[artifacts]]
+bytes = 1550
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/e6232e3e696b5db35187164fee036ef90884d77791f11c390e701341496e5a20/diagnostic.json"
+sha256 = "caf81ca4ff100d8063e07a3f4f42a87531cb21acc67d0b5d6ac55ccc4a19025b"
+[[artifacts]]
+bytes = 31104
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/e6232e3e696b5db35187164fee036ef90884d77791f11c390e701341496e5a20/provider-request.json"
+sha256 = "03fda9e7a811075a3998a48357fd5640690a8d1a9f1086961ce7d119dab31e92"
+[[artifacts]]
+bytes = 385
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/e6232e3e696b5db35187164fee036ef90884d77791f11c390e701341496e5a20/provider-response.json"
+sha256 = "ed0f7091ffdebf67a44ac171d82dc5ca83d2b2e35b250fa5a8736ad46e7d36cb"
+[[artifacts]]
+bytes = 31104
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/e6232e3e696b5db35187164fee036ef90884d77791f11c390e701341496e5a20/request.json"
+sha256 = "03fda9e7a811075a3998a48357fd5640690a8d1a9f1086961ce7d119dab31e92"
+[[artifacts]]
+bytes = 487
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/e6232e3e696b5db35187164fee036ef90884d77791f11c390e701341496e5a20/running-response.json"
+sha256 = "1a86d5bedb6aaf049d28985b26cdacf231d69e578ba7bae8c3bd0e55c441f266"
+[[artifacts]]
+bytes = 1551
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/f3d105e641cc6f7b88571c2206fcc9ad7ee906308f2028d3e136bcb4615fb290/diagnostic.json"
+sha256 = "972bfcc33e420591119de28423a38751dc6f7dade8bf134085c5e0588f81c858"
+[[artifacts]]
+bytes = 26027
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/f3d105e641cc6f7b88571c2206fcc9ad7ee906308f2028d3e136bcb4615fb290/provider-request.json"
+sha256 = "b3f2f1ee3242a05f81131c770cd42fe20fc05c68a2b5c7b59e2f98347721e703"
+[[artifacts]]
+bytes = 385
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/f3d105e641cc6f7b88571c2206fcc9ad7ee906308f2028d3e136bcb4615fb290/provider-response.json"
+sha256 = "462d93858def608db69a37bf77f5d1d32cfa7ab18fcb291d232ce853a1b98bad"
+[[artifacts]]
+bytes = 26027
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/f3d105e641cc6f7b88571c2206fcc9ad7ee906308f2028d3e136bcb4615fb290/request.json"
+sha256 = "b3f2f1ee3242a05f81131c770cd42fe20fc05c68a2b5c7b59e2f98347721e703"
+[[artifacts]]
+bytes = 487
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/f3d105e641cc6f7b88571c2206fcc9ad7ee906308f2028d3e136bcb4615fb290/running-response.json"
+sha256 = "643b5c57ba78289c7d04281d17ce94bcd90921c57fc4522ed8afd66af45ebffd"
+[[artifacts]]
+bytes = 1574
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/noaa-109fb81979611a994df685bc5a2a26a8e902d6fd790ef768b719684d35fa2a8b/diagnostic.json"
+sha256 = "98373fd5affaac52426b22537a8aabdbbeaa9a1c0674e1649b003c9370ef7ef5"
+[[artifacts]]
+bytes = 20776
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/noaa-109fb81979611a994df685bc5a2a26a8e902d6fd790ef768b719684d35fa2a8b/provider-request.json"
+sha256 = "38d525c7ea4fe83f88258ef6f1439fe950e3c8f5f895a15d8341ff6fc4c66a3d"
+[[artifacts]]
+bytes = 1230
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/noaa-109fb81979611a994df685bc5a2a26a8e902d6fd790ef768b719684d35fa2a8b/provider-response.json"
+sha256 = "8775dbc00da001399f86bd92092a469dd6175aa4a5213ae99ec0554bda8ee347"
+[[artifacts]]
+bytes = 20776
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/noaa-109fb81979611a994df685bc5a2a26a8e902d6fd790ef768b719684d35fa2a8b/request.json"
+sha256 = "38d525c7ea4fe83f88258ef6f1439fe950e3c8f5f895a15d8341ff6fc4c66a3d"
+[[artifacts]]
+bytes = 487
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/noaa-109fb81979611a994df685bc5a2a26a8e902d6fd790ef768b719684d35fa2a8b/running-response.json"
+sha256 = "d952dac8ac458ed3bff949a9036b498fd41396f1ff862849057551fef7a64a0a"
+[[artifacts]]
+bytes = 1571
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/noaa-28e6dc037c3697d01fa4eb15321366c415cc04d694ad4ee2cd0072ac4755e745/diagnostic.json"
+sha256 = "b45dbd0a6553d697ce152105243f10dd91c6fdf330a111afd153dc6dd4c31588"
+[[artifacts]]
+bytes = 20663
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/noaa-28e6dc037c3697d01fa4eb15321366c415cc04d694ad4ee2cd0072ac4755e745/provider-request.json"
+sha256 = "bc817bc7cf6a4f8e35467e0c1adc1950e483cf12307fa1d59cfa52af086b0504"
+[[artifacts]]
+bytes = 383
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/noaa-28e6dc037c3697d01fa4eb15321366c415cc04d694ad4ee2cd0072ac4755e745/provider-response.json"
+sha256 = "84b8346bb7b838388b7fdad7320b292e9117ac4d8f2430ff8e367bf14c85af17"
+[[artifacts]]
+bytes = 20663
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/noaa-28e6dc037c3697d01fa4eb15321366c415cc04d694ad4ee2cd0072ac4755e745/request.json"
+sha256 = "bc817bc7cf6a4f8e35467e0c1adc1950e483cf12307fa1d59cfa52af086b0504"
+[[artifacts]]
+bytes = 487
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/noaa-28e6dc037c3697d01fa4eb15321366c415cc04d694ad4ee2cd0072ac4755e745/running-response.json"
+sha256 = "dd0073be85058fec4bb5466dfd9f2f3d1835c8667e87aa2eaa3fa8462caca627"
+[[artifacts]]
+bytes = 1574
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/noaa-2dd4cbd1bc943797a1a2e5bf59da162ae3bc2714301bda84bda4ea545a93f3fe/diagnostic.json"
+sha256 = "88ac578995f309ad00a4597dfbb502dd8161082762a92a9a7419d85b447246d0"
+[[artifacts]]
+bytes = 20782
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/noaa-2dd4cbd1bc943797a1a2e5bf59da162ae3bc2714301bda84bda4ea545a93f3fe/provider-request.json"
+sha256 = "d60167a2bc61efc791670acf1bca1e50a7da90845d342d6f8dc12fb6bd9135e3"
+[[artifacts]]
+bytes = 1233
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/noaa-2dd4cbd1bc943797a1a2e5bf59da162ae3bc2714301bda84bda4ea545a93f3fe/provider-response.json"
+sha256 = "1b3b24e9441f23358c51f243fcf2c563fa9eebe7cbd94dc5534236a5e976d973"
+[[artifacts]]
+bytes = 20782
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/noaa-2dd4cbd1bc943797a1a2e5bf59da162ae3bc2714301bda84bda4ea545a93f3fe/request.json"
+sha256 = "d60167a2bc61efc791670acf1bca1e50a7da90845d342d6f8dc12fb6bd9135e3"
+[[artifacts]]
+bytes = 487
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/noaa-2dd4cbd1bc943797a1a2e5bf59da162ae3bc2714301bda84bda4ea545a93f3fe/running-response.json"
+sha256 = "507abc7cbf3c0af280f8c560a69e61a3bfdeb50ff89b261c1f3462cb5b054958"
+[[artifacts]]
+bytes = 1574
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/noaa-2f61b5b3e48f31ebd7c6d205d779c1de607b3220a6e21d77c8ade4eb60946187/diagnostic.json"
+sha256 = "a26ae99f36e8e1498661311de75f3d16f22cba7ce22ae5f4e5e408b5ace0cb9f"
+[[artifacts]]
+bytes = 20781
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/noaa-2f61b5b3e48f31ebd7c6d205d779c1de607b3220a6e21d77c8ade4eb60946187/provider-request.json"
+sha256 = "e4edc13b6442c9d43093d77aee497ec3676b06566a230c2bcefc64a570adae92"
+[[artifacts]]
+bytes = 1271
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/noaa-2f61b5b3e48f31ebd7c6d205d779c1de607b3220a6e21d77c8ade4eb60946187/provider-response.json"
+sha256 = "594bc023d9cf1fa9f0ba25e1f13420d13b5496a6aebade2aa660f8287acb57a6"
+[[artifacts]]
+bytes = 20781
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/noaa-2f61b5b3e48f31ebd7c6d205d779c1de607b3220a6e21d77c8ade4eb60946187/request.json"
+sha256 = "e4edc13b6442c9d43093d77aee497ec3676b06566a230c2bcefc64a570adae92"
+[[artifacts]]
+bytes = 487
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/noaa-2f61b5b3e48f31ebd7c6d205d779c1de607b3220a6e21d77c8ade4eb60946187/running-response.json"
+sha256 = "5a6d29f1c2b2a7cceaed67a53ea39882208a76c210b47c8e33df583fc1bb124e"
+[[artifacts]]
+bytes = 1572
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/noaa-41be5aed6f3907262cbe29bb53b0c4ee3f3c03533e7f963841c3f4b49a3cad94/diagnostic.json"
+sha256 = "3944cf2ea176c570b689e0000d127f150a0983f6965e0d93acfb18e159a120ff"
+[[artifacts]]
+bytes = 20761
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/noaa-41be5aed6f3907262cbe29bb53b0c4ee3f3c03533e7f963841c3f4b49a3cad94/provider-request.json"
+sha256 = "0e7e86ed2876ceb7ba4c2ab9a29d95565245509ee7fbc8e583dec11a5d6b81e2"
+[[artifacts]]
+bytes = 384
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/noaa-41be5aed6f3907262cbe29bb53b0c4ee3f3c03533e7f963841c3f4b49a3cad94/provider-response.json"
+sha256 = "a169c6904042e5cdc3d7674dc92734d58f4ce6caa707094259e9a919bf44d7ae"
+[[artifacts]]
+bytes = 20761
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/noaa-41be5aed6f3907262cbe29bb53b0c4ee3f3c03533e7f963841c3f4b49a3cad94/request.json"
+sha256 = "0e7e86ed2876ceb7ba4c2ab9a29d95565245509ee7fbc8e583dec11a5d6b81e2"
+[[artifacts]]
+bytes = 487
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/noaa-41be5aed6f3907262cbe29bb53b0c4ee3f3c03533e7f963841c3f4b49a3cad94/running-response.json"
+sha256 = "960bb801ddcd40f51055851b69494b2d3c739a150bdde5e078eee604e950cd06"
+[[artifacts]]
+bytes = 1574
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/noaa-4e1b3721a432f7f43dd8a033a3390c71bb23fde6066faf7c9ded3fda3f8a927e/diagnostic.json"
+sha256 = "bbcdb6d679592ee7beb27907f4a23a75cad1428e334e0357159194257f82f63c"
+[[artifacts]]
+bytes = 20689
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/noaa-4e1b3721a432f7f43dd8a033a3390c71bb23fde6066faf7c9ded3fda3f8a927e/provider-request.json"
+sha256 = "0c1f593698e9260b2982f83ef0cf1ec62fa63835efdd6d2f57e0c7e5ef9e58c4"
+[[artifacts]]
+bytes = 1111
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/noaa-4e1b3721a432f7f43dd8a033a3390c71bb23fde6066faf7c9ded3fda3f8a927e/provider-response.json"
+sha256 = "50184459f2dc0fed64ed87bcd68af32eb6a57f0d674daa40e542f4dcaea104e2"
+[[artifacts]]
+bytes = 20689
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/noaa-4e1b3721a432f7f43dd8a033a3390c71bb23fde6066faf7c9ded3fda3f8a927e/request.json"
+sha256 = "0c1f593698e9260b2982f83ef0cf1ec62fa63835efdd6d2f57e0c7e5ef9e58c4"
+[[artifacts]]
+bytes = 487
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/noaa-4e1b3721a432f7f43dd8a033a3390c71bb23fde6066faf7c9ded3fda3f8a927e/running-response.json"
+sha256 = "821208bf052e49d837f6cf8852d4a5d8e0a4a024d284a2b7669c495591c3c826"
+[[artifacts]]
+bytes = 1570
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/noaa-94ffb501bd203fb659ee29eef0f161004385ecdaacac81e2a27d43811260bdea/diagnostic.json"
+sha256 = "4ed879468c4ab751df80e2618868afbabf3a0db7784e15c56336d5726c617e60"
+[[artifacts]]
+bytes = 20702
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/noaa-94ffb501bd203fb659ee29eef0f161004385ecdaacac81e2a27d43811260bdea/provider-request.json"
+sha256 = "ace51052d895a59ddf57917abe2a3c8e6eccf569758436cff6d8d38e830c386a"
+[[artifacts]]
+bytes = 384
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/noaa-94ffb501bd203fb659ee29eef0f161004385ecdaacac81e2a27d43811260bdea/provider-response.json"
+sha256 = "4dc3b7404ea9a99b00295c0992cad316baed13f66609a909cef3ac1c87c652e6"
+[[artifacts]]
+bytes = 20702
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/noaa-94ffb501bd203fb659ee29eef0f161004385ecdaacac81e2a27d43811260bdea/request.json"
+sha256 = "ace51052d895a59ddf57917abe2a3c8e6eccf569758436cff6d8d38e830c386a"
+[[artifacts]]
+bytes = 486
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/noaa-94ffb501bd203fb659ee29eef0f161004385ecdaacac81e2a27d43811260bdea/running-response.json"
+sha256 = "8c0ed031d2b94ef444501be6ba3a0bc6e5246c8a4d47573b78b5c9c3e591bfab"
+[[artifacts]]
+bytes = 1572
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/noaa-ac0ba8fece19b2ab354f03da769e3c5c18d4b516bcbaee23f321c6f270fb54d1/diagnostic.json"
+sha256 = "8d1cba1b1d229fcc2af554315a276d784ac60976a677bb3b8d22df6b84f6a460"
+[[artifacts]]
+bytes = 20813
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/noaa-ac0ba8fece19b2ab354f03da769e3c5c18d4b516bcbaee23f321c6f270fb54d1/provider-request.json"
+sha256 = "ed4ee95afb87dea16457ceb1606a601703dad4caeed4cdf59c4740a74cd19bfa"
+[[artifacts]]
+bytes = 384
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/noaa-ac0ba8fece19b2ab354f03da769e3c5c18d4b516bcbaee23f321c6f270fb54d1/provider-response.json"
+sha256 = "dcb453721d6540856aeb689322da1fc067d022d71859723b8e8e9dd4de29a54e"
+[[artifacts]]
+bytes = 20813
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/noaa-ac0ba8fece19b2ab354f03da769e3c5c18d4b516bcbaee23f321c6f270fb54d1/request.json"
+sha256 = "ed4ee95afb87dea16457ceb1606a601703dad4caeed4cdf59c4740a74cd19bfa"
+[[artifacts]]
+bytes = 487
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/noaa-ac0ba8fece19b2ab354f03da769e3c5c18d4b516bcbaee23f321c6f270fb54d1/running-response.json"
+sha256 = "c99972aec4c7b263c5f80197a2fdbacf3f99fbdeb2dece3e7f98c4eb47e50bd2"
+[[artifacts]]
+bytes = 1574
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/noaa-cc8a9fd15c8f5fa505858342df411e10056febb992b1c4313ce2ab71fac13a86/diagnostic.json"
+sha256 = "d4f29368aacdd2b972a7b91e2ddc3c5a7b9d0e18043a304612eaa12fb0dac02e"
+[[artifacts]]
+bytes = 20793
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/noaa-cc8a9fd15c8f5fa505858342df411e10056febb992b1c4313ce2ab71fac13a86/provider-request.json"
+sha256 = "a07ea05edb92038ea8f3f9fc0096468955581be24128eb7a03bd7c084034ee56"
+[[artifacts]]
+bytes = 1249
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/noaa-cc8a9fd15c8f5fa505858342df411e10056febb992b1c4313ce2ab71fac13a86/provider-response.json"
+sha256 = "057780f43c7929f64f4ac7d33b3ffce96f1f2470c951a0095b5fb091391173be"
+[[artifacts]]
+bytes = 20793
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/noaa-cc8a9fd15c8f5fa505858342df411e10056febb992b1c4313ce2ab71fac13a86/request.json"
+sha256 = "a07ea05edb92038ea8f3f9fc0096468955581be24128eb7a03bd7c084034ee56"
+[[artifacts]]
+bytes = 487
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/noaa-cc8a9fd15c8f5fa505858342df411e10056febb992b1c4313ce2ab71fac13a86/running-response.json"
+sha256 = "74ded6f09e188dd9f68942b80ae0758ca95c036d41a569709fb94ea29b744fde"
+[[artifacts]]
+bytes = 1572
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/noaa-cfb6db74c136b415fe442981be63005ba31f098a1830779c1b308c8f0d10617c/diagnostic.json"
+sha256 = "6911feafb1f33e08824b70eb33c92d2f9d0f3348e1601b6bf1f0457049d3a195"
+[[artifacts]]
+bytes = 20858
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/noaa-cfb6db74c136b415fe442981be63005ba31f098a1830779c1b308c8f0d10617c/provider-request.json"
+sha256 = "440c9f0ae2a9d95d03290bea25176494c7074ca20af46bcc20e6705b39758100"
+[[artifacts]]
+bytes = 384
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/noaa-cfb6db74c136b415fe442981be63005ba31f098a1830779c1b308c8f0d10617c/provider-response.json"
+sha256 = "ee18d9e6bd2cee8c41150552f19ae07940c491ab38a6b2d1d22fb7f0f9fbe4c8"
+[[artifacts]]
+bytes = 20858
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/noaa-cfb6db74c136b415fe442981be63005ba31f098a1830779c1b308c8f0d10617c/request.json"
+sha256 = "440c9f0ae2a9d95d03290bea25176494c7074ca20af46bcc20e6705b39758100"
+[[artifacts]]
+bytes = 487
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/noaa-cfb6db74c136b415fe442981be63005ba31f098a1830779c1b308c8f0d10617c/running-response.json"
+sha256 = "2332f1396e82363ae58e03aff9ff4f602f629934d0f4bf04f4a25ff9c7911fc2"
+[[artifacts]]
+bytes = 1652
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/noaa-e6181bb736d0820b0bbac8775bdf18cfe5d086a0ec453127a3592e774f2695bc/diagnostic.json"
+sha256 = "8e71941fca1883f385de906444a4f18d81e4619b252ec19d269a0deecb56d130"
+[[artifacts]]
+bytes = 20811
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/noaa-e6181bb736d0820b0bbac8775bdf18cfe5d086a0ec453127a3592e774f2695bc/provider-request.json"
+sha256 = "074056ce4453e63d1c885614bc991e3d6ab79437be5747923928a50f13c1b4b2"
+[[artifacts]]
+bytes = 1153
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/noaa-e6181bb736d0820b0bbac8775bdf18cfe5d086a0ec453127a3592e774f2695bc/provider-response.json"
+sha256 = "91e6618cfb4b5550d7728dced84ab78f4e9df3c5f0d8615463ba8b872657bcca"
+[[artifacts]]
+bytes = 20811
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/noaa-e6181bb736d0820b0bbac8775bdf18cfe5d086a0ec453127a3592e774f2695bc/request.json"
+sha256 = "074056ce4453e63d1c885614bc991e3d6ab79437be5747923928a50f13c1b4b2"
+[[artifacts]]
+bytes = 487
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/noaa-e6181bb736d0820b0bbac8775bdf18cfe5d086a0ec453127a3592e774f2695bc/running-response.json"
+sha256 = "3583a693778a6431853fa7e3576fb49e46bf48a2571e0015bc3caa1ba10e2ad8"
+[[artifacts]]
+bytes = 1574
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/noaa-fba6ec132fce95b154008efbfdc789eaa966ae1620a01ed7640cad04dd0192e6/diagnostic.json"
+sha256 = "9bf3d52b7e329827d8830098eeca673954e6e5fdfd4a3c0b33fd69a663b34a6f"
+[[artifacts]]
+bytes = 20863
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/noaa-fba6ec132fce95b154008efbfdc789eaa966ae1620a01ed7640cad04dd0192e6/provider-request.json"
+sha256 = "f406b61db96d09295e812cf2542df2ee4ec17e8d85adec700dbbba091f8a52ed"
+[[artifacts]]
+bytes = 1274
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/noaa-fba6ec132fce95b154008efbfdc789eaa966ae1620a01ed7640cad04dd0192e6/provider-response.json"
+sha256 = "5d3d8b0f15b74c4d196cf9d16abcae06c63d9d168046b7098013b4bac6568fc9"
+[[artifacts]]
+bytes = 20863
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/noaa-fba6ec132fce95b154008efbfdc789eaa966ae1620a01ed7640cad04dd0192e6/request.json"
+sha256 = "f406b61db96d09295e812cf2542df2ee4ec17e8d85adec700dbbba091f8a52ed"
+[[artifacts]]
+bytes = 487
+path = "experiments/development-pilot-v1/runs/20261102T143130/documents/noaa-fba6ec132fce95b154008efbfdc789eaa966ae1620a01ed7640cad04dd0192e6/running-response.json"
+sha256 = "5e08187918d3bd152112b1fd3653689635a22f755c4ad6fc68e1ed696e024b47"
+
+[contract]
+config_sha256 = "e3ee5b4e8254344110f867c99c11ba2f8c7924c8704b14d8c643df783de9ffba"
+config_version = "extraction-baseline-v1"
+examples_sha256 = "36744ab7411847258244c3fc13996f3d675a98488a3dc2d886cb164d1d0567d1"
+julia_manifest_sha256 = "7749eb9f175d0b66515403070bdc49baa1fa1431eedba7037901eb9a9dc19ea7"
+julia_version = "1.13.3"
+language = "en"
+project_sha256 = "044cfb93df0439d641873ddebc522c89ed3b9127b18f1fd1245336e0de5bd32c"
+prompt_version = "prompt-v2"
+rendered_prompt_sha256 = "097d51d47096aafd52488207beea24fc3efa194f2279c34f57d20965626f8b34"
+schema_sha256 = "c0406021f8c4f4210def1452107be0793adaeb363cbdf91d01561b4267f3fff0"
+schema_version = "extraction-v1"
+validator_sha256 = "9d8a73515df52f04297c14e1b2d1f76693838a0ece0a0ac53875d412d54fa13c"
+
+[[document_results]]
+attempted = true
+document_id = "noaa-e6181bb736d0820b0bbac8775bdf18cfe5d086a0ec453127a3592e774f2695bc"
+genre = "noaa_event_narrative"
+native_minus_offline_tokens = 0
+offline_input_tokens = 2916
+record_count = 1
+status = "structural_or_evidence_issue"
+validation_issues = ["#/records/0/deaths/value: numeric value is not supported by a recognised literal in its quote"]
+wall_seconds = 46.97275996208191
+
+    [document_results.running_model]
+    context_length = 49152
+    digest = "35103440600c25e4c5c878d412ce41080a6b770d0e467c9d41cc23efe5216720"
+    expires_at = "2026-11-02T15:37:18.767891806+01:00"
+    model = "weather-extraction-gemma4-31b-q8-48k-gpu-v2:latest"
+    name = "weather-extraction-gemma4-31b-q8-48k-gpu-v2:latest"
+    runner = "llamacpp"
+    size = 33978780219
+    size_vram = 33978780219
+
+        [document_results.running_model.details]
+        families = ["gemma4"]
+        family = "gemma4"
+        format = "gguf"
+        parameter_size = "30.7B"
+        parent_model = ""
+        quantization_level = "Q8_0"
+
+    [document_results.runtime_checks]
+    effective_context_matches = true
+    finished_normally = true
+    fully_gpu_loaded = true
+    reported_input_and_output_budget_fit = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [document_results.usage]
+    completion_tokens = 190
+    prompt_tokens = 2916
+    total_tokens = 3106
+
+        [document_results.usage.prompt_tokens_details]
+        cached_tokens = 0
+[[document_results]]
+attempted = true
+document_id = "762903c7727a6e21e3f5043e34b2ddb3c1cbc121befbdb7da485d86a33fddfbd"
+genre = "news"
+native_minus_offline_tokens = 0
+offline_input_tokens = 3824
+record_count = 0
+status = "structurally_admissible_needs_reference_comparison"
+validation_issues = []
+wall_seconds = 2.7783901691436768
+
+    [document_results.running_model]
+    context_length = 49152
+    digest = "35103440600c25e4c5c878d412ce41080a6b770d0e467c9d41cc23efe5216720"
+    expires_at = "2026-11-02T15:37:23.203803521+01:00"
+    model = "weather-extraction-gemma4-31b-q8-48k-gpu-v2:latest"
+    name = "weather-extraction-gemma4-31b-q8-48k-gpu-v2:latest"
+    runner = "llamacpp"
+    size = 33978780219
+    size_vram = 33978780219
+
+        [document_results.running_model.details]
+        families = ["gemma4"]
+        family = "gemma4"
+        format = "gguf"
+        parameter_size = "30.7B"
+        parent_model = ""
+        quantization_level = "Q8_0"
+
+    [document_results.runtime_checks]
+    effective_context_matches = true
+    finished_normally = true
+    fully_gpu_loaded = true
+    reported_input_and_output_budget_fit = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [document_results.usage]
+    completion_tokens = 6
+    prompt_tokens = 3824
+    total_tokens = 3830
+
+        [document_results.usage.prompt_tokens_details]
+        cached_tokens = 2860
+[[document_results]]
+attempted = true
+document_id = "noaa-41be5aed6f3907262cbe29bb53b0c4ee3f3c03533e7f963841c3f4b49a3cad94"
+genre = "noaa_event_narrative"
+native_minus_offline_tokens = 0
+offline_input_tokens = 2906
+record_count = 0
+status = "structurally_admissible_needs_reference_comparison"
+validation_issues = []
+wall_seconds = 1.6569788455963135
+
+    [document_results.running_model]
+    context_length = 49152
+    digest = "35103440600c25e4c5c878d412ce41080a6b770d0e467c9d41cc23efe5216720"
+    expires_at = "2026-11-02T15:37:24.902632724+01:00"
+    model = "weather-extraction-gemma4-31b-q8-48k-gpu-v2:latest"
+    name = "weather-extraction-gemma4-31b-q8-48k-gpu-v2:latest"
+    runner = "llamacpp"
+    size = 33978780219
+    size_vram = 33978780219
+
+        [document_results.running_model.details]
+        families = ["gemma4"]
+        family = "gemma4"
+        format = "gguf"
+        parameter_size = "30.7B"
+        parent_model = ""
+        quantization_level = "Q8_0"
+
+    [document_results.runtime_checks]
+    effective_context_matches = true
+    finished_normally = true
+    fully_gpu_loaded = true
+    reported_input_and_output_budget_fit = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [document_results.usage]
+    completion_tokens = 5
+    prompt_tokens = 2906
+    total_tokens = 2911
+
+        [document_results.usage.prompt_tokens_details]
+        cached_tokens = 2787
+[[document_results]]
+attempted = true
+document_id = "f3d105e641cc6f7b88571c2206fcc9ad7ee906308f2028d3e136bcb4615fb290"
+genre = "news"
+native_minus_offline_tokens = 0
+offline_input_tokens = 4085
+record_count = 0
+status = "structurally_admissible_needs_reference_comparison"
+validation_issues = []
+wall_seconds = 3.1362390518188477
+
+    [document_results.running_model]
+    context_length = 49152
+    digest = "35103440600c25e4c5c878d412ce41080a6b770d0e467c9d41cc23efe5216720"
+    expires_at = "2026-11-02T15:37:28.069715613+01:00"
+    model = "weather-extraction-gemma4-31b-q8-48k-gpu-v2:latest"
+    name = "weather-extraction-gemma4-31b-q8-48k-gpu-v2:latest"
+    runner = "llamacpp"
+    size = 33978780219
+    size_vram = 33978780219
+
+        [document_results.running_model.details]
+        families = ["gemma4"]
+        family = "gemma4"
+        format = "gguf"
+        parameter_size = "30.7B"
+        parent_model = ""
+        quantization_level = "Q8_0"
+
+    [document_results.runtime_checks]
+    effective_context_matches = true
+    finished_normally = true
+    fully_gpu_loaded = true
+    reported_input_and_output_budget_fit = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [document_results.usage]
+    completion_tokens = 6
+    prompt_tokens = 4085
+    total_tokens = 4091
+
+        [document_results.usage.prompt_tokens_details]
+        cached_tokens = 2860
+[[document_results]]
+attempted = true
+document_id = "noaa-109fb81979611a994df685bc5a2a26a8e902d6fd790ef768b719684d35fa2a8b"
+genre = "noaa_event_narrative"
+native_minus_offline_tokens = 0
+offline_input_tokens = 2915
+record_count = 1
+status = "structurally_admissible_needs_reference_comparison"
+validation_issues = []
+wall_seconds = 26.481087923049927
+
+    [document_results.running_model]
+    context_length = 49152
+    digest = "35103440600c25e4c5c878d412ce41080a6b770d0e467c9d41cc23efe5216720"
+    expires_at = "2026-11-02T15:37:54.579893486+01:00"
+    model = "weather-extraction-gemma4-31b-q8-48k-gpu-v2:latest"
+    name = "weather-extraction-gemma4-31b-q8-48k-gpu-v2:latest"
+    runner = "llamacpp"
+    size = 33978780219
+    size_vram = 33978780219
+
+        [document_results.running_model.details]
+        families = ["gemma4"]
+        family = "gemma4"
+        format = "gguf"
+        parameter_size = "30.7B"
+        parent_model = ""
+        quantization_level = "Q8_0"
+
+    [document_results.runtime_checks]
+    effective_context_matches = true
+    finished_normally = true
+    fully_gpu_loaded = true
+    reported_input_and_output_budget_fit = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [document_results.usage]
+    completion_tokens = 215
+    prompt_tokens = 2915
+    total_tokens = 3130
+
+        [document_results.usage.prompt_tokens_details]
+        cached_tokens = 2786
+[[document_results]]
+attempted = true
+document_id = "80235b0acd0a117991f8d081d5e22ffed145c0b21bc79478c0e8707d8d5dc329"
+genre = "news"
+native_minus_offline_tokens = 0
+offline_input_tokens = 4689
+record_count = 0
+status = "structurally_admissible_needs_reference_comparison"
+validation_issues = []
+wall_seconds = 4.293176889419556
+
+    [document_results.running_model]
+    context_length = 49152
+    digest = "35103440600c25e4c5c878d412ce41080a6b770d0e467c9d41cc23efe5216720"
+    expires_at = "2026-11-02T15:37:58.90462538+01:00"
+    model = "weather-extraction-gemma4-31b-q8-48k-gpu-v2:latest"
+    name = "weather-extraction-gemma4-31b-q8-48k-gpu-v2:latest"
+    runner = "llamacpp"
+    size = 33978780219
+    size_vram = 33978780219
+
+        [document_results.running_model.details]
+        families = ["gemma4"]
+        family = "gemma4"
+        format = "gguf"
+        parameter_size = "30.7B"
+        parent_model = ""
+        quantization_level = "Q8_0"
+
+    [document_results.runtime_checks]
+    effective_context_matches = true
+    finished_normally = true
+    fully_gpu_loaded = true
+    reported_input_and_output_budget_fit = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [document_results.usage]
+    completion_tokens = 5
+    prompt_tokens = 4689
+    total_tokens = 4694
+
+        [document_results.usage.prompt_tokens_details]
+        cached_tokens = 2786
+[[document_results]]
+attempted = true
+document_id = "noaa-cc8a9fd15c8f5fa505858342df411e10056febb992b1c4313ce2ab71fac13a86"
+genre = "noaa_event_narrative"
+native_minus_offline_tokens = 0
+offline_input_tokens = 2904
+record_count = 1
+status = "structurally_admissible_needs_reference_comparison"
+validation_issues = []
+wall_seconds = 24.335036993026733
+
+    [document_results.running_model]
+    context_length = 49152
+    digest = "35103440600c25e4c5c878d412ce41080a6b770d0e467c9d41cc23efe5216720"
+    expires_at = "2026-11-02T15:38:23.269654982+01:00"
+    model = "weather-extraction-gemma4-31b-q8-48k-gpu-v2:latest"
+    name = "weather-extraction-gemma4-31b-q8-48k-gpu-v2:latest"
+    runner = "llamacpp"
+    size = 33978780219
+    size_vram = 33978780219
+
+        [document_results.running_model.details]
+        families = ["gemma4"]
+        family = "gemma4"
+        format = "gguf"
+        parameter_size = "30.7B"
+        parent_model = ""
+        quantization_level = "Q8_0"
+
+    [document_results.runtime_checks]
+    effective_context_matches = true
+    finished_normally = true
+    fully_gpu_loaded = true
+    reported_input_and_output_budget_fit = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [document_results.usage]
+    completion_tokens = 197
+    prompt_tokens = 2904
+    total_tokens = 3101
+
+        [document_results.usage.prompt_tokens_details]
+        cached_tokens = 2786
+[[document_results]]
+attempted = true
+document_id = "a2fb52f74039481b06fc091f377065c690977a22aacefb9083ab9f29f23410f2"
+genre = "news"
+native_minus_offline_tokens = 0
+offline_input_tokens = 3271
+record_count = 0
+status = "structurally_admissible_needs_reference_comparison"
+validation_issues = []
+wall_seconds = 1.922389030456543
+
+    [document_results.running_model]
+    context_length = 49152
+    digest = "35103440600c25e4c5c878d412ce41080a6b770d0e467c9d41cc23efe5216720"
+    expires_at = "2026-11-02T15:38:25.223299245+01:00"
+    model = "weather-extraction-gemma4-31b-q8-48k-gpu-v2:latest"
+    name = "weather-extraction-gemma4-31b-q8-48k-gpu-v2:latest"
+    runner = "llamacpp"
+    size = 33978780219
+    size_vram = 33978780219
+
+        [document_results.running_model.details]
+        families = ["gemma4"]
+        family = "gemma4"
+        format = "gguf"
+        parameter_size = "30.7B"
+        parent_model = ""
+        quantization_level = "Q8_0"
+
+    [document_results.runtime_checks]
+    effective_context_matches = true
+    finished_normally = true
+    fully_gpu_loaded = true
+    reported_input_and_output_budget_fit = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [document_results.usage]
+    completion_tokens = 6
+    prompt_tokens = 3271
+    total_tokens = 3277
+
+        [document_results.usage.prompt_tokens_details]
+        cached_tokens = 2860
+[[document_results]]
+attempted = true
+document_id = "noaa-ac0ba8fece19b2ab354f03da769e3c5c18d4b516bcbaee23f321c6f270fb54d1"
+genre = "noaa_event_narrative"
+native_minus_offline_tokens = 0
+offline_input_tokens = 2911
+record_count = 0
+status = "structurally_admissible_needs_reference_comparison"
+validation_issues = []
+wall_seconds = 1.6618540287017822
+
+    [document_results.running_model]
+    context_length = 49152
+    digest = "35103440600c25e4c5c878d412ce41080a6b770d0e467c9d41cc23efe5216720"
+    expires_at = "2026-11-02T15:38:26.912590961+01:00"
+    model = "weather-extraction-gemma4-31b-q8-48k-gpu-v2:latest"
+    name = "weather-extraction-gemma4-31b-q8-48k-gpu-v2:latest"
+    runner = "llamacpp"
+    size = 33978780219
+    size_vram = 33978780219
+
+        [document_results.running_model.details]
+        families = ["gemma4"]
+        family = "gemma4"
+        format = "gguf"
+        parameter_size = "30.7B"
+        parent_model = ""
+        quantization_level = "Q8_0"
+
+    [document_results.runtime_checks]
+    effective_context_matches = true
+    finished_normally = true
+    fully_gpu_loaded = true
+    reported_input_and_output_budget_fit = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [document_results.usage]
+    completion_tokens = 5
+    prompt_tokens = 2911
+    total_tokens = 2916
+
+        [document_results.usage.prompt_tokens_details]
+        cached_tokens = 2785
+[[document_results]]
+attempted = true
+document_id = "9642e4cafaf72166ae7370959a4a0f0c86f976f69bdfd9ec0b6464285a7c4a5a"
+genre = "news"
+native_minus_offline_tokens = 0
+offline_input_tokens = 5833
+record_count = 0
+status = "structurally_admissible_needs_reference_comparison"
+validation_issues = []
+wall_seconds = 5.863032102584839
+
+    [document_results.running_model]
+    context_length = 49152
+    digest = "35103440600c25e4c5c878d412ce41080a6b770d0e467c9d41cc23efe5216720"
+    expires_at = "2026-11-02T15:38:32.808011273+01:00"
+    model = "weather-extraction-gemma4-31b-q8-48k-gpu-v2:latest"
+    name = "weather-extraction-gemma4-31b-q8-48k-gpu-v2:latest"
+    runner = "llamacpp"
+    size = 33978780219
+    size_vram = 33978780219
+
+        [document_results.running_model.details]
+        families = ["gemma4"]
+        family = "gemma4"
+        format = "gguf"
+        parameter_size = "30.7B"
+        parent_model = ""
+        quantization_level = "Q8_0"
+
+    [document_results.runtime_checks]
+    effective_context_matches = true
+    finished_normally = true
+    fully_gpu_loaded = true
+    reported_input_and_output_budget_fit = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [document_results.usage]
+    completion_tokens = 6
+    prompt_tokens = 5833
+    total_tokens = 5839
+
+        [document_results.usage.prompt_tokens_details]
+        cached_tokens = 2860
+[[document_results]]
+attempted = true
+document_id = "noaa-2f61b5b3e48f31ebd7c6d205d779c1de607b3220a6e21d77c8ade4eb60946187"
+genre = "noaa_event_narrative"
+native_minus_offline_tokens = 0
+offline_input_tokens = 2905
+record_count = 1
+status = "structurally_admissible_needs_reference_comparison"
+validation_issues = []
+wall_seconds = 26.279623985290527
+
+    [document_results.running_model]
+    context_length = 49152
+    digest = "35103440600c25e4c5c878d412ce41080a6b770d0e467c9d41cc23efe5216720"
+    expires_at = "2026-11-02T15:38:59.117795681+01:00"
+    model = "weather-extraction-gemma4-31b-q8-48k-gpu-v2:latest"
+    name = "weather-extraction-gemma4-31b-q8-48k-gpu-v2:latest"
+    runner = "llamacpp"
+    size = 33978780219
+    size_vram = 33978780219
+
+        [document_results.running_model.details]
+        families = ["gemma4"]
+        family = "gemma4"
+        format = "gguf"
+        parameter_size = "30.7B"
+        parent_model = ""
+        quantization_level = "Q8_0"
+
+    [document_results.runtime_checks]
+    effective_context_matches = true
+    finished_normally = true
+    fully_gpu_loaded = true
+    reported_input_and_output_budget_fit = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [document_results.usage]
+    completion_tokens = 205
+    prompt_tokens = 2905
+    total_tokens = 3110
+
+        [document_results.usage.prompt_tokens_details]
+        cached_tokens = 2784
+[[document_results]]
+attempted = true
+document_id = "e6232e3e696b5db35187164fee036ef90884d77791f11c390e701341496e5a20"
+genre = "news"
+native_minus_offline_tokens = 0
+offline_input_tokens = 5484
+record_count = 0
+status = "structurally_admissible_needs_reference_comparison"
+validation_issues = []
+wall_seconds = 5.342525959014893
+
+    [document_results.running_model]
+    context_length = 49152
+    digest = "35103440600c25e4c5c878d412ce41080a6b770d0e467c9d41cc23efe5216720"
+    expires_at = "2026-11-02T15:39:04.488229846+01:00"
+    model = "weather-extraction-gemma4-31b-q8-48k-gpu-v2:latest"
+    name = "weather-extraction-gemma4-31b-q8-48k-gpu-v2:latest"
+    runner = "llamacpp"
+    size = 33978780219
+    size_vram = 33978780219
+
+        [document_results.running_model.details]
+        families = ["gemma4"]
+        family = "gemma4"
+        format = "gguf"
+        parameter_size = "30.7B"
+        parent_model = ""
+        quantization_level = "Q8_0"
+
+    [document_results.runtime_checks]
+    effective_context_matches = true
+    finished_normally = true
+    fully_gpu_loaded = true
+    reported_input_and_output_budget_fit = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [document_results.usage]
+    completion_tokens = 6
+    prompt_tokens = 5484
+    total_tokens = 5490
+
+        [document_results.usage.prompt_tokens_details]
+        cached_tokens = 2860
+[[document_results]]
+attempted = true
+document_id = "noaa-94ffb501bd203fb659ee29eef0f161004385ecdaacac81e2a27d43811260bdea"
+genre = "noaa_event_narrative"
+native_minus_offline_tokens = 0
+offline_input_tokens = 2895
+record_count = 0
+status = "structurally_admissible_needs_reference_comparison"
+validation_issues = []
+wall_seconds = 1.644068956375122
+
+    [document_results.running_model]
+    context_length = 49152
+    digest = "35103440600c25e4c5c878d412ce41080a6b770d0e467c9d41cc23efe5216720"
+    expires_at = "2026-11-02T15:39:06.16025014+01:00"
+    model = "weather-extraction-gemma4-31b-q8-48k-gpu-v2:latest"
+    name = "weather-extraction-gemma4-31b-q8-48k-gpu-v2:latest"
+    runner = "llamacpp"
+    size = 33978780219
+    size_vram = 33978780219
+
+        [document_results.running_model.details]
+        families = ["gemma4"]
+        family = "gemma4"
+        format = "gguf"
+        parameter_size = "30.7B"
+        parent_model = ""
+        quantization_level = "Q8_0"
+
+    [document_results.runtime_checks]
+    effective_context_matches = true
+    finished_normally = true
+    fully_gpu_loaded = true
+    reported_input_and_output_budget_fit = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [document_results.usage]
+    completion_tokens = 5
+    prompt_tokens = 2895
+    total_tokens = 2900
+
+        [document_results.usage.prompt_tokens_details]
+        cached_tokens = 2783
+[[document_results]]
+attempted = true
+document_id = "705fefa7dfd1c2192056e1555c6622b32d1afdfc337ffb1f589297844108e159"
+genre = "news"
+native_minus_offline_tokens = 0
+offline_input_tokens = 3910
+record_count = 0
+status = "structurally_admissible_needs_reference_comparison"
+validation_issues = []
+wall_seconds = 2.985337018966675
+
+    [document_results.running_model]
+    context_length = 49152
+    digest = "35103440600c25e4c5c878d412ce41080a6b770d0e467c9d41cc23efe5216720"
+    expires_at = "2026-11-02T15:39:09.176964036+01:00"
+    model = "weather-extraction-gemma4-31b-q8-48k-gpu-v2:latest"
+    name = "weather-extraction-gemma4-31b-q8-48k-gpu-v2:latest"
+    runner = "llamacpp"
+    size = 33978780219
+    size_vram = 33978780219
+
+        [document_results.running_model.details]
+        families = ["gemma4"]
+        family = "gemma4"
+        format = "gguf"
+        parameter_size = "30.7B"
+        parent_model = ""
+        quantization_level = "Q8_0"
+
+    [document_results.runtime_checks]
+    effective_context_matches = true
+    finished_normally = true
+    fully_gpu_loaded = true
+    reported_input_and_output_budget_fit = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [document_results.usage]
+    completion_tokens = 6
+    prompt_tokens = 3910
+    total_tokens = 3916
+
+        [document_results.usage.prompt_tokens_details]
+        cached_tokens = 2860
+[[document_results]]
+attempted = true
+document_id = "noaa-2dd4cbd1bc943797a1a2e5bf59da162ae3bc2714301bda84bda4ea545a93f3fe"
+genre = "noaa_event_narrative"
+native_minus_offline_tokens = 0
+offline_input_tokens = 2903
+record_count = 1
+status = "structurally_admissible_needs_reference_comparison"
+validation_issues = []
+wall_seconds = 24.355018854141235
+
+    [document_results.running_model]
+    context_length = 49152
+    digest = "35103440600c25e4c5c878d412ce41080a6b770d0e467c9d41cc23efe5216720"
+    expires_at = "2026-11-02T15:39:33.558186263+01:00"
+    model = "weather-extraction-gemma4-31b-q8-48k-gpu-v2:latest"
+    name = "weather-extraction-gemma4-31b-q8-48k-gpu-v2:latest"
+    runner = "llamacpp"
+    size = 33978780219
+    size_vram = 33978780219
+
+        [document_results.running_model.details]
+        families = ["gemma4"]
+        family = "gemma4"
+        format = "gguf"
+        parameter_size = "30.7B"
+        parent_model = ""
+        quantization_level = "Q8_0"
+
+    [document_results.runtime_checks]
+    effective_context_matches = true
+    finished_normally = true
+    fully_gpu_loaded = true
+    reported_input_and_output_budget_fit = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [document_results.usage]
+    completion_tokens = 197
+    prompt_tokens = 2903
+    total_tokens = 3100
+
+        [document_results.usage.prompt_tokens_details]
+        cached_tokens = 2782
+[[document_results]]
+attempted = true
+document_id = "681abfc81df9d10f0f193980b5488964ab3708c1494ca7336d700c5d028f8a21"
+genre = "news"
+native_minus_offline_tokens = 0
+offline_input_tokens = 3535
+record_count = 0
+status = "structurally_admissible_needs_reference_comparison"
+validation_issues = []
+wall_seconds = 2.32328200340271
+
+    [document_results.running_model]
+    context_length = 49152
+    digest = "35103440600c25e4c5c878d412ce41080a6b770d0e467c9d41cc23efe5216720"
+    expires_at = "2026-11-02T15:39:35.913307054+01:00"
+    model = "weather-extraction-gemma4-31b-q8-48k-gpu-v2:latest"
+    name = "weather-extraction-gemma4-31b-q8-48k-gpu-v2:latest"
+    runner = "llamacpp"
+    size = 33978780219
+    size_vram = 33978780219
+
+        [document_results.running_model.details]
+        families = ["gemma4"]
+        family = "gemma4"
+        format = "gguf"
+        parameter_size = "30.7B"
+        parent_model = ""
+        quantization_level = "Q8_0"
+
+    [document_results.runtime_checks]
+    effective_context_matches = true
+    finished_normally = true
+    fully_gpu_loaded = true
+    reported_input_and_output_budget_fit = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [document_results.usage]
+    completion_tokens = 6
+    prompt_tokens = 3535
+    total_tokens = 3541
+
+        [document_results.usage.prompt_tokens_details]
+        cached_tokens = 2860
+[[document_results]]
+attempted = true
+document_id = "noaa-28e6dc037c3697d01fa4eb15321366c415cc04d694ad4ee2cd0072ac4755e745"
+genre = "noaa_event_narrative"
+native_minus_offline_tokens = 0
+offline_input_tokens = 2882
+record_count = 0
+status = "structurally_admissible_needs_reference_comparison"
+validation_issues = []
+wall_seconds = 1.636847972869873
+
+    [document_results.running_model]
+    context_length = 49152
+    digest = "35103440600c25e4c5c878d412ce41080a6b770d0e467c9d41cc23efe5216720"
+    expires_at = "2026-11-02T15:39:37.578315792+01:00"
+    model = "weather-extraction-gemma4-31b-q8-48k-gpu-v2:latest"
+    name = "weather-extraction-gemma4-31b-q8-48k-gpu-v2:latest"
+    runner = "llamacpp"
+    size = 33978780219
+    size_vram = 33978780219
+
+        [document_results.running_model.details]
+        families = ["gemma4"]
+        family = "gemma4"
+        format = "gguf"
+        parameter_size = "30.7B"
+        parent_model = ""
+        quantization_level = "Q8_0"
+
+    [document_results.runtime_checks]
+    effective_context_matches = true
+    finished_normally = true
+    fully_gpu_loaded = true
+    reported_input_and_output_budget_fit = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [document_results.usage]
+    completion_tokens = 5
+    prompt_tokens = 2882
+    total_tokens = 2887
+
+        [document_results.usage.prompt_tokens_details]
+        cached_tokens = 2781
+[[document_results]]
+attempted = true
+document_id = "noaa-4e1b3721a432f7f43dd8a033a3390c71bb23fde6066faf7c9ded3fda3f8a927e"
+genre = "noaa_event_narrative"
+native_minus_offline_tokens = 0
+offline_input_tokens = 2887
+record_count = 1
+status = "structurally_admissible_needs_reference_comparison"
+validation_issues = []
+wall_seconds = 21.538915872573853
+
+    [document_results.running_model]
+    context_length = 49152
+    digest = "35103440600c25e4c5c878d412ce41080a6b770d0e467c9d41cc23efe5216720"
+    expires_at = "2026-11-02T15:39:59.123761212+01:00"
+    model = "weather-extraction-gemma4-31b-q8-48k-gpu-v2:latest"
+    name = "weather-extraction-gemma4-31b-q8-48k-gpu-v2:latest"
+    runner = "llamacpp"
+    size = 33978780219
+    size_vram = 33978780219
+
+        [document_results.running_model.details]
+        families = ["gemma4"]
+        family = "gemma4"
+        format = "gguf"
+        parameter_size = "30.7B"
+        parent_model = ""
+        quantization_level = "Q8_0"
+
+    [document_results.runtime_checks]
+    effective_context_matches = true
+    finished_normally = true
+    fully_gpu_loaded = true
+    reported_input_and_output_budget_fit = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [document_results.usage]
+    completion_tokens = 176
+    prompt_tokens = 2887
+    total_tokens = 3063
+
+        [document_results.usage.prompt_tokens_details]
+        cached_tokens = 2860
+[[document_results]]
+attempted = true
+document_id = "noaa-cfb6db74c136b415fe442981be63005ba31f098a1830779c1b308c8f0d10617c"
+genre = "noaa_event_narrative"
+native_minus_offline_tokens = 0
+offline_input_tokens = 2927
+record_count = 0
+status = "structurally_admissible_needs_reference_comparison"
+validation_issues = []
+wall_seconds = 1.3419890403747559
+
+    [document_results.running_model]
+    context_length = 49152
+    digest = "35103440600c25e4c5c878d412ce41080a6b770d0e467c9d41cc23efe5216720"
+    expires_at = "2026-11-02T15:40:00.517922208+01:00"
+    model = "weather-extraction-gemma4-31b-q8-48k-gpu-v2:latest"
+    name = "weather-extraction-gemma4-31b-q8-48k-gpu-v2:latest"
+    runner = "llamacpp"
+    size = 33978780219
+    size_vram = 33978780219
+
+        [document_results.running_model.details]
+        families = ["gemma4"]
+        family = "gemma4"
+        format = "gguf"
+        parameter_size = "30.7B"
+        parent_model = ""
+        quantization_level = "Q8_0"
+
+    [document_results.runtime_checks]
+    effective_context_matches = true
+    finished_normally = true
+    fully_gpu_loaded = true
+    reported_input_and_output_budget_fit = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [document_results.usage]
+    completion_tokens = 5
+    prompt_tokens = 2927
+    total_tokens = 2932
+
+        [document_results.usage.prompt_tokens_details]
+        cached_tokens = 2860
+[[document_results]]
+attempted = true
+document_id = "noaa-fba6ec132fce95b154008efbfdc789eaa966ae1620a01ed7640cad04dd0192e6"
+genre = "noaa_event_narrative"
+native_minus_offline_tokens = 0
+offline_input_tokens = 2933
+record_count = 1
+status = "structurally_admissible_needs_reference_comparison"
+validation_issues = []
+wall_seconds = 26.154407024383545
+
+    [document_results.running_model]
+    context_length = 49152
+    digest = "35103440600c25e4c5c878d412ce41080a6b770d0e467c9d41cc23efe5216720"
+    expires_at = "2026-11-02T15:40:26.706617097+01:00"
+    model = "weather-extraction-gemma4-31b-q8-48k-gpu-v2:latest"
+    name = "weather-extraction-gemma4-31b-q8-48k-gpu-v2:latest"
+    runner = "llamacpp"
+    size = 33978780219
+    size_vram = 33978780219
+
+        [document_results.running_model.details]
+        families = ["gemma4"]
+        family = "gemma4"
+        format = "gguf"
+        parameter_size = "30.7B"
+        parent_model = ""
+        quantization_level = "Q8_0"
+
+    [document_results.runtime_checks]
+    effective_context_matches = true
+    finished_normally = true
+    fully_gpu_loaded = true
+    reported_input_and_output_budget_fit = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [document_results.usage]
+    completion_tokens = 215
+    prompt_tokens = 2933
+    total_tokens = 3148
+
+        [document_results.usage.prompt_tokens_details]
+        cached_tokens = 2860
+
+[[groups]]
+attempted = 8
+documents = 8
+genre = "news"
+
+    [groups.status_counts]
+    structural_or_evidence_issue = 0
+    structurally_admissible_needs_reference_comparison = 8
+[[groups]]
+attempted = 12
+documents = 12
+genre = "noaa_event_narrative"
+
+    [groups.status_counts]
+    structural_or_evidence_issue = 1
+    structurally_admissible_needs_reference_comparison = 11
+
+[model]
+capabilities = ["completion", "vision", "tools", "thinking"]
+digest = "35103440600c25e4c5c878d412ce41080a6b770d0e467c9d41cc23efe5216720"
+model = "weather-extraction-gemma4-31b-q8-48k-gpu-v2:latest"
+modified_at = "2026-11-02T13:18:25.263017273+01:00"
+name = "weather-extraction-gemma4-31b-q8-48k-gpu-v2:latest"
+size = 33836414903
+
+    [model.details]
+    context_length = 262144
+    embedding_length = 5376
+    families = ["gemma4"]
+    family = "gemma4"
+    format = "gguf"
+    parameter_size = "30.7B"
+    parent_model = "gemma4:31b-it-q8_0"
+    quantization_level = "Q8_0"
+    runner = "llamacpp"

@@ -1,0 +1,35 @@
+version = "jacquard-verification-v1"
+language = "en"
+region = "California"
+environment = "environments/jacquard"
+jacquard_version = "0.1.0"
+jacquard_revision = "b2ecd278dd79c862b2e39badd565c87efd573d26"
+linux_amd64_library_sha256 = "67e0afb9237a02a51b617f9617ece142f6905beeafbfe4158a2725bf5121c9ef"
+
+[source_text]
+prefix = "Source text:\n<document>\n"
+suffix = "\n</document>"
+
+[schemas]
+extraction_baseline_v1 = "config/baselines/extraction-baseline-v1/extraction-v1.schema.json"
+extraction_v2_frozen = "config/baselines/extraction-v2-frozen/extraction-v2.schema.json"
+
+[contract]
+language_table = "en"
+record_evidence = ["#/deaths", "#/injuries", "#/damage_direct", "#/loss_indirect", "#/ambiguities/*"]
+
+[contract.fields]
+place = {kind = "text"}
+date = {kind = "text"}
+event = {kind = "text"}
+hazard = {kind = "category"}
+deaths = {kind = "count", count_support = "literal_or_implied", field_words = ["deaths", "fatalities", "reported deaths", "heat-related deaths", "one died", "one was killed", "one killed"], required_parts = ["causal_scope"]}
+injuries = {kind = "count", count_support = "literal_or_implied", field_words = ["injuries", "reported injuries", "heat-related injuries", "one was hurt", "one was injured", "one hurt", "one injured"], required_parts = ["causal_scope"]}
+damage_direct = {kind = "amount"}
+loss_indirect = {kind = "amount"}
+"ambiguities/*" = {kind = "note"}
+
+[magnitude]
+reference_manifest = "sources/preparation-v1.1.toml"
+axes = ["deaths_total", "injuries_total", "damage_property_usd_cents", "damage_crops_usd_cents"]
+cohorts = ["sources/development-full-v1-cohort.toml", "sources/development-long-v1-cohort.toml", "sources/development-money-v1-cohort.toml"]

@@ -1,0 +1,14 @@
+version = "scoped-reference-comparison-v1"
+language = "en"
+region = "California"
+partition = "development"
+link_config = "config/link-proposals-v10.toml"
+ranking_config = "config/link-ranking-v6.toml"
+verification_archive = "sources/jacquard-verification-v1-archive.toml"
+verification_configuration = "config/jacquard-verification-v1.toml"
+policy = "Keep place/date proposals and reasons for review. Rank by documentary identifiers without using damage values. Numeric comparisons require supported evidence and a field-specific scope review that pins the response, identifies its reference rows, and records its basis. A sum requires explicit complete and nonoverlapping coverage. Indirect loss remains qualitative."
+
+[cohorts]
+main = ["sources/gemma-development-full-v5.toml", "sources/qwen-development-full-v5.toml"]
+long_input = ["sources/gemma-development-long-v1.toml", "sources/qwen-development-long-v1.toml"]
+monetary_pilot = ["sources/gemma-development-money-v1.toml", "sources/qwen-development-money-v1.toml"]

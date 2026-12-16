@@ -1,0 +1,241 @@
+corpus_documents_read = 0
+declaration_path = "config/evaluation-protocol-v1.toml"
+declaration_sha256 = "b044dcaff11983d093233ec2215c7936e9ac618409641e178b478a649d18d004"
+extraction_protocol_path = "config/baselines/evaluation-protocol-v1/extraction-protocol.txt"
+extraction_protocol_sha256 = "d1767660f5f39d94cff9cdbf3d700c9f708664d2c3158e708c004193e8470b18"
+freezer_sha256 = "83f7595ed8050af617724ea8acdee366b5ab46a7795aea9ff15507cbde270e1c"
+frozen_at_utc = "2026-11-26T14:36:53.469"
+limitation = "This freezes the evaluation protocol and checks that it renders as frozen. It measures no model and does not open the evaluation: acceptance targets, the matching and leakage audits and the near-duplicate rule remain open."
+model_calls = 0
+prompt_version = "extraction-v2-units-v5"
+protocol_path = "config/baselines/evaluation-protocol-v1/protocol.toml"
+reserved_input_files_opened = 0
+status = "frozen"
+version = "evaluation-protocol-v1"
+
+[contract]
+config_sha256 = "a152d5174ddcb1409c5468789d2a0950f12956da653ccbc4153e08f77cc67e39"
+config_version = "extraction-v2-frozen"
+examples_sha256 = "8002ae0e87a6e9f6e962bb937c9f5da8ef5266bc3813b09b6e78f882ab1942af"
+julia_manifest_sha256 = "7749eb9f175d0b66515403070bdc49baa1fa1431eedba7037901eb9a9dc19ea7"
+julia_version = "1.13.3"
+language = "en"
+project_sha256 = "044cfb93df0439d641873ddebc522c89ed3b9127b18f1fd1245336e0de5bd32c"
+prompt_version = "prompt-v3-event-hazard"
+rendered_prompt_sha256 = "ab726abc406949c0388ebecaffff9b3b5633be03c84283ab6b138eeac3e7a77c"
+schema_sha256 = "1ea9eccc7d352c3a16ed368176c53a29312fbc7d6e7218e32eb68a90654bdde6"
+schema_version = "extraction-v2"
+validator_sha256 = "9d8a73515df52f04297c14e1b2d1f76693838a0ece0a0ac53875d412d54fa13c"
+
+[[files]]
+bytes = 20863
+path = "config/baselines/evaluation-protocol-v1/extraction-protocol.txt"
+sha256 = "d1767660f5f39d94cff9cdbf3d700c9f708664d2c3158e708c004193e8470b18"
+[[files]]
+bytes = 281
+path = "config/baselines/evaluation-protocol-v1/gemma4-31b-q8-48k-gpu-v2.Modelfile"
+sha256 = "1d784ba3b9143207831802d419bfbfbfcd3de98078c2f7475141229b8c2ffd65"
+[[files]]
+bytes = 2877
+path = "config/baselines/evaluation-protocol-v1/output-policy-v2.toml"
+sha256 = "8806a9f224e55a4d8007f98c3d7f7490ed61375bde3cb86c3400f39c0199d89f"
+[[files]]
+bytes = 7447
+path = "config/baselines/evaluation-protocol-v1/protocol.toml"
+sha256 = "320f47eb2de84de0e839dfd4c2970910cc5f81caa4a4fdb3cb0683ec25791d01"
+[[files]]
+bytes = 220
+path = "config/baselines/evaluation-protocol-v1/qwen3.8-27b-q8-48k-gpu-v1.Modelfile"
+sha256 = "0805d675d8535edfde5ef118628edb1126b132b2cd3ee8c2c5709474284f40c3"
+[[files]]
+bytes = 32393
+path = "config/baselines/evaluation-protocol-v1/request-preview-gemma.json"
+sha256 = "f1ab246b271749357ee4a640cf154d405c3917d6f2eef34ca3302236b8f126d3"
+[[files]]
+bytes = 32394
+path = "config/baselines/evaluation-protocol-v1/request-preview-qwen.json"
+sha256 = "ec49fe523624c73494f747909ed893839403f6331264ebe58d8ffe866e59bae1"
+[[files]]
+bytes = 7450
+path = "config/evaluation-protocol-v1.toml"
+sha256 = "b044dcaff11983d093233ec2215c7936e9ac618409641e178b478a649d18d004"
+[[files]]
+bytes = 3761
+path = "sources/extraction-v2-frozen.toml"
+sha256 = "dd4819f0cb4a8d0718283ddbaa513e569cb45b035f4e64f595840634e00ed79d"
+[[files]]
+bytes = 1117
+path = "sources/units-clarification-v5-extraction-v2.toml"
+sha256 = "16c84f2a0ee9ea05605f80496ef6055882e60fc9d89819ce57ec5f262e144f7d"
+[[files]]
+bytes = 7363
+path = "config/prompt-variants/units-clarification-v5-extraction-v2.toml"
+sha256 = "899ddcaa4fbb564824ca94964c8c08e7d9af483200d7373edfc45d8fcdaf448e"
+[[files]]
+bytes = 12231
+path = "src/ExtractionContract.jl"
+sha256 = "9d8a73515df52f04297c14e1b2d1f76693838a0ece0a0ac53875d412d54fa13c"
+[[files]]
+bytes = 2571
+path = "src/ExtractionContractV2.jl"
+sha256 = "9c7b126701435938ee4c6f0841a99d44742be05e276db0f04aa38469b0dba0d9"
+[[files]]
+bytes = 2051
+path = "src/PromptExperiment.jl"
+sha256 = "ffc39da3867a7b98611aaf34780e34494caa459ddf37afd4160363da2f9e02f0"
+[[files]]
+bytes = 2877
+path = "config/output-policy-v2.toml"
+sha256 = "8806a9f224e55a4d8007f98c3d7f7490ed61375bde3cb86c3400f39c0199d89f"
+[[files]]
+bytes = 4538
+path = "src/OutputPolicyV2.jl"
+sha256 = "62b57b3df02269d015a0651125534eeae9d82322850a2aec821cadde7569c99a"
+[[files]]
+bytes = 2965
+path = "src/LocalModelDiagnostics.jl"
+sha256 = "6cc56eab8f4b37eafd864a3ca50b24cadd4ddaf05b6d3c2b3d19a5b65e66ee0e"
+[[files]]
+bytes = 3975
+path = "src/EvaluationProtocol.jl"
+sha256 = "70d6b2645c977da81bd0ec6a0254023e7a22705fca158f83d13d5e6dbb919276"
+[[files]]
+bytes = 61775
+path = "sources/preparation-v1.1.toml"
+sha256 = "83a06db7901af0c8f00bb6a89672487dec98224bfcab6195bf599a233652d46a"
+[[files]]
+bytes = 281
+path = "config/models/gemma4-31b-q8-48k-gpu-v2.Modelfile"
+sha256 = "1d784ba3b9143207831802d419bfbfbfcd3de98078c2f7475141229b8c2ffd65"
+[[files]]
+bytes = 6700
+path = "src/GemmaTokenCounter.jl"
+sha256 = "2b4e85bf8f8bedc4dff35e1f1133e70fb2b7fd0192ada35b61db84f2f7dc6ecb"
+[[files]]
+bytes = 1575
+path = "sources/gemma4-tokenizer-2026-11-02.toml"
+sha256 = "d22272a574f4c6abbf5d277506fbcf3c5b0c871ab45a8676ae097028d19e836f"
+[[files]]
+bytes = 2810
+path = "sources/gemma-token-counter-check-v1.toml"
+sha256 = "c5a9a90a81016bbec44d3cc9172349657fc1e602bac4c34540d286815a668e2c"
+[[files]]
+bytes = 220
+path = "config/models/qwen3.8-27b-q8-48k-gpu-v1.Modelfile"
+sha256 = "0805d675d8535edfde5ef118628edb1126b132b2cd3ee8c2c5709474284f40c3"
+[[files]]
+bytes = 5967
+path = "src/QwenTokenCounter.jl"
+sha256 = "87184a913546797303d95d328b570c3fc51b4e25e4e1c809ecdad7eab012d305"
+[[files]]
+bytes = 1659
+path = "sources/qwen3.8-tokenizer-2026-11-02.toml"
+sha256 = "5d831df9a828e93d21f3f77f5696fe44bceaaa368acfaf317de16c0f43959aee"
+[[files]]
+bytes = 2802
+path = "sources/qwen-token-counter-check-v2.toml"
+sha256 = "75c3dc88421ebf6e8a821bafba60f37629caeb29af0d518214b608d03d4b841e"
+[[files]]
+bytes = 2955
+path = "config/diagnostics/development-full-evaluation-v13.toml"
+sha256 = "026879c5b87d37a6fa0b043790f557163c14fb708d5f8e07eaf4efc380674767"
+[[files]]
+bytes = 7873
+path = "config/link-proposals-v10.toml"
+sha256 = "2364feddf852c7f2779aa03daaa7b81b266622527c67ae527bb7fabfbc3a22ad"
+[[files]]
+bytes = 7786
+path = "config/link-ranking-v6.toml"
+sha256 = "5f5f534ea9ea592c9c6507d5745700d76d2e836a5b2df43625c1889b28913c0c"
+[[files]]
+bytes = 2647
+path = "config/evidence-checks-v1.toml"
+sha256 = "dc6931e82675a85643640f1335af028c20768b2ac971c8fd19f4b17372a0ab42"
+[[files]]
+bytes = 2421
+path = "config/date-rules/english-v1.toml"
+sha256 = "94e9963562851ccc80f4ea8f4caf15d9b44ace21c57073d1a8d03634114a5e1f"
+[[files]]
+bytes = 2512
+path = "config/regions/california-v1.toml"
+sha256 = "05c3a58e5f95ca2b0fb4576086440dc6e1c43c5634af3c13bbb01b51a07b0443"
+[[files]]
+bytes = 26643
+path = "scripts/report_development_full.jl"
+sha256 = "d33b85ebe691560052fbcf4b11bba9617d629926df5d5b1fc86f25140145ca9f"
+[[files]]
+bytes = 5747
+path = "src/ReferenceMatchingV2.jl"
+sha256 = "e92c4379cc8a6f710bc0e2d55252afa86dd5e0f2851a8d5a1200edc0544dab3f"
+[[files]]
+bytes = 20219
+path = "src/ReferenceMatchingV3.jl"
+sha256 = "ce3bcb5c902aee6950220026cf9de2d4d4f18d6b7ca1cfb8862e387c4b3db605"
+[[files]]
+bytes = 8453
+path = "src/LinkRanking.jl"
+sha256 = "4961ee8983c4076ceabc645e5e6865362ff81cac4a018f64164b6bbf471a7b1d"
+[[files]]
+bytes = 3134
+path = "src/ReferenceComparison.jl"
+sha256 = "846caff2f0df4c5f6c68ce0e21b45341adef4dac9655175f897362c4a57fd385"
+[[files]]
+bytes = 1229
+path = "src/NoaaText.jl"
+sha256 = "ea2e14babd6ae4b233d4fbad6032f415705b1c74880d921f178a5cac5a2313fb"
+[[files]]
+bytes = 10378
+path = "src/DateReader.jl"
+sha256 = "7e7cf57913272ee046d7f223891e2cc6d081feb35ffbf9763416770f9ae4dcd0"
+[[files]]
+bytes = 2355
+path = "src/EvidenceChecks.jl"
+sha256 = "a46ed68e845f5bab1b2ef57eb40d1fa5b899d21b065cfd919c657322fd737c53"
+[[files]]
+bytes = 5992
+path = "src/MoneyScope.jl"
+sha256 = "5e88f3447da86fd90a235cb3116a93f44615fb901ccc08962b8bbb8c8a17dab7"
+[[files]]
+bytes = 98302
+path = "sources/noaa-storm-events-2026-11-01.toml"
+sha256 = "5706f9d2ba889012507f136791776f7fa5219cc0be1d630019e149588b9c9c91"
+[[files]]
+bytes = 825
+path = "sources/census-place-county-2020-2026-11-03.toml"
+sha256 = "ed58f46915ecfc979fc50800338e967af397b38879875ec2ad78fabbf9e9ba67"
+[[files]]
+bytes = 810
+path = "sources/nws-zone-county-2026-11-03.toml"
+sha256 = "64cf3db90bd446c14d063167a450d95260dec578045e6f25543126a596850560"
+[[files]]
+bytes = 1169
+path = "sources/geonames-us-2026-11-04.toml"
+sha256 = "3ca9d0ce93091df7f4072de80fbbc64ce46b21808a2c481d212facc3110f70d2"
+
+[models.gemma]
+alias = "weather-extraction-gemma4-31b-q8-48k-gpu-v2:latest"
+digest = "35103440600c25e4c5c878d412ce41080a6b770d0e467c9d41cc23efe5216720"
+
+[models.qwen]
+alias = "weather-extraction-qwen3.8-27b-q8-48k-gpu-v1:latest"
+digest = "5d8657a1f48fa1104d23aa586f4f760cd57cd1cbbc809b99153ef7f9c2821073"
+
+[open_before_reserved_inputs]
+acceptance_targets = "Not set. AGENTS.md leaves numerical acceptance targets open, and preparation-v1.1 records the evaluation as reserved_pending_acceptance_targets_and_matching_audit."
+leakage_audit = "Not done: before final scoring, check resolved episode links, historical references and near-duplicate stories across partitions (preparation-v1.1 remaining_leakage_audit)."
+matching_audit = "Not done: an audit of the deterministic links (the matching audit named by preparation-v1.1) before evaluation links are scored."
+model_selection = "Open: both models run; no model is selected by this protocol."
+near_duplicate_editions = "Not set: development holds the same story in two editions (663190f6 and 500ff773; b8925ced and 5019057e; 47661b82 and d810583a). A rule for reporting such pairs in the evaluation cohort is needed before its results are counted."
+
+[request_previews]
+gemma = "config/baselines/evaluation-protocol-v1/request-preview-gemma.json"
+qwen = "config/baselines/evaluation-protocol-v1/request-preview-qwen.json"
+
+[[reserved_files_by_recorded_digest]]
+bytes = 4636793
+path = "experiments/preparation-v1.1/evaluation/news-inputs.jsonl"
+sha256 = "0a77c6c8873b20e107f7a6a8c0a7543c4600fcd916cb89dcd95f61203944d03d"
+[[reserved_files_by_recorded_digest]]
+bytes = 723004
+path = "experiments/preparation-v1.1/evaluation/news-candidate-links.jsonl"
+sha256 = "8e419b0e3505e75703fcd8e3c04b831d85ef3d544350190c309726acd161d905"

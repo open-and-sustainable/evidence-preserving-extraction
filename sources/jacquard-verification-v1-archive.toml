@@ -1,0 +1,22 @@
+version = "jacquard-verification-v1"
+status = "completed"
+created_at_utc = "2026-12-08T13:56:27.279"
+config = "config/jacquard-verification-v1.toml"
+language = "en"
+region = "California"
+scope = "Every manifest in sources/ containing a saved provider response from a schema-driven extraction. Includes synthetic tests, both models, prompt arms, news and NOAA narrative pilots, full development runs, the monetary cohort and output-cap diagnostics."
+report_directory = "experiments/jacquard-verification-v1/20261208-archive"
+manifest_path = "experiments/jacquard-verification-v1/20261208-archive/manifest.toml"
+manifest_sha256 = "90fe14031c4e4b1af169e2b3ba00c70748b7ef54309772f9001b0739099a1092"
+model_calls = 0
+reserved_input_files_opened = 0
+responses = 6816
+runs = 24
+comparison_tables = 17
+magnitude_audits = 14
+interpretation = "Checks measure documentary evidence under the declared rules. Reported comparison outcomes remain conditional on the original proposed links and scope. Evidence screening does not adjudicate attribution, actual versus prevented loss, completeness or NOAA comparability."
+
+[response_statuses]
+valid = 6036
+has_findings = 762
+output_cut_off = 18

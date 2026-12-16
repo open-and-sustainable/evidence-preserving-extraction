@@ -1,0 +1,3289 @@
+compared_experiment_manifest_sha256 = "4f5c677bb3aa986a8ff3924d591076838e546bdaa04e00ce123ae451e9c249ec"
+complete_documents = 60
+config_sha256 = "471f3851c4fa34230f1bca3d62d2afc6802431e82baa1ecd5ce236c9e5bc903e"
+errors = []
+expected_placement_size_vram_and_size = [12763801845, 13505207991]
+finished_at_utc = "2026-11-13T03:22:31.382"
+last_session_started_at_utc = "2026-11-12T20:48:12.326"
+model_alias = "weather-extraction-gemma4-31b-q8-48k-offload-v1:latest"
+model_calls = 70
+model_digest = "f6972d2632f0e25f06d9706c1bf5b7fc7407506aa208a7a085a61c42ed0e3313"
+placements_size_vram_and_size = [[12763801845, 13505207991]]
+prepared_manifest_sha256 = "a5c9139252988ef4eb4f886fa37badcee19f789add3c4649475e374d88fbdb67"
+requests = 70
+reserved_input_files_opened = 0
+resumed = false
+run_directory = "experiments/units-prompt-experiment-v3/runs/20261112T204812"
+runner_sha256 = "a5999e7dc4b95fefb2c3fb71aa879c1837008211483ba695682c816f18149666"
+status = "completed"
+version = "units-prompt-experiment-v3"
+
+[[artifacts]]
+bytes = 90295
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/gpu-telemetry.jsonl"
+sha256 = "9d8014dcd61cb19a1a9b4d5054533dc5994e9bdbcf099acf0fbb3eb2499ef3f5"
+[[artifacts]]
+bytes = 284
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/hardware-20261112T204812.json"
+sha256 = "f4cc6bb58099ee91142adc3cb2180b4fbd0174ba1e6db929f11607f1bb9de4ff"
+[[artifacts]]
+bytes = 13
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/initial-running-20261112T204812-response.json"
+sha256 = "a6fe9ec6e26a38d99fca418b69826e0238b7a2bb319ff05eb153a6fcfd1fa28d"
+[[artifacts]]
+bytes = 3194
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/installed-models-20261112T204812-response.json"
+sha256 = "7c9e36120cc3be5756b047fb7fa1a318edf12bae0807cdd8e9315855fae7c43c"
+[[artifacts]]
+bytes = 116
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/load-20261112T204812-request.json"
+sha256 = "db9837e8aacdadff5ce45ede236552e26e5bfb1f748fd596c4451e772d8420c6"
+[[artifacts]]
+bytes = 158
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/load-20261112T204812-response.json"
+sha256 = "f3d87115f3eca4169aeeea70ad96d36f13ea65e01f57acae63fdbb2b07e8c2e9"
+[[artifacts]]
+bytes = 495
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/loaded-20261112T204812-response.json"
+sha256 = "b61fa77348d34800ef176e5660701ca902bc8402739e0731409a5772ad200833"
+[[artifacts]]
+bytes = 510
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/model-pin.json"
+sha256 = "e7d094f531456eddb4f967e069d0e6f867c831d313f4268254016827a0d01b95"
+[[artifacts]]
+bytes = 73
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/model-show-20261112T204812-request.json"
+sha256 = "e805dc0f1ab8e5c817365e4ae7e7bdb6f9db4373d567c91a4183c916613e2a83"
+[[artifacts]]
+bytes = 27821
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/model-show-20261112T204812-response.json"
+sha256 = "fa1a17737d4dbf9571f6c20b8a2cd8e5f7166206f4e1a9a82222666eae1f5081"
+[[artifacts]]
+bytes = 69
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/reference-model-show-20261112T204812-request.json"
+sha256 = "2a3e9bad7edfab28c4c55e2b3976ae102ec43b1c8d4456888f553a8dcd203d68"
+[[artifacts]]
+bytes = 27876
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/reference-model-show-20261112T204812-response.json"
+sha256 = "676061352f496d811df640bc85198631352da8b7f25b14c1db5ee37d71198e32"
+[[artifacts]]
+bytes = 21
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/server-version-20261112T204812-response.json"
+sha256 = "63f2fd8d6986831e7655600d9ba0dcba9b39582159cac5a84c6f5ba71c706fea"
+[[artifacts]]
+bytes = 94
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/unload-20261112T204812-request.json"
+sha256 = "94b25c4242b89577b71f3266abe5ab93b1092f92b847d4c69a1fb78bf3295c81"
+[[artifacts]]
+bytes = 161
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/unload-20261112T204812-response.json"
+sha256 = "055bd5e9b3b3a50c62214df651ac3970aeac9699a7697e09b1884c8ca65ab822"
+[[artifacts]]
+bytes = 3527
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/configuration/20261112T204812/config/units-prompt-experiment-v3.toml"
+sha256 = "471f3851c4fa34230f1bca3d62d2afc6802431e82baa1ecd5ce236c9e5bc903e"
+[[artifacts]]
+bytes = 443
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/configuration/20261112T204812/config/models/gemma4-31b-q8-48k-offload-v1.Modelfile"
+sha256 = "5e5463e25e40a8723917a868860845f8e49db966577662e11e7a6f1133063a6b"
+[[artifacts]]
+bytes = 4918
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/configuration/20261112T204812/config/prompt-variants/units-clarification-v3.toml"
+sha256 = "d9bc0eae1144e5956cfe56e56f8ec5332bc679141253fcaeb5f49b5b7d6df41f"
+[[artifacts]]
+bytes = 14022
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/configuration/20261112T204812/scripts/run_units_experiment_v3.jl"
+sha256 = "a5999e7dc4b95fefb2c3fb71aa879c1837008211483ba695682c816f18149666"
+[[artifacts]]
+bytes = 4671
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/configuration/20261112T204812/sources/extraction-baseline-v1.toml"
+sha256 = "6b94081b9f3d5096cc13a9a964c74fead4dc3b75b73cf7cc5f3f4ed5d5689438"
+[[artifacts]]
+bytes = 1071
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/configuration/20261112T204812/sources/units-clarification-v3.toml"
+sha256 = "f07dc2ea6d4e709fc9dee48cc0210cfe0402967bdf47de58cf9c96079da332bf"
+[[artifacts]]
+bytes = 247876
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/configuration/20261112T204812/sources/units-prompt-experiment-v2.toml"
+sha256 = "4f5c677bb3aa986a8ff3924d591076838e546bdaa04e00ce123ae451e9c249ec"
+[[artifacts]]
+bytes = 20101
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/configuration/20261112T204812/sources/units-prompt-experiment-v3-inputs.toml"
+sha256 = "a5c9139252988ef4eb4f886fa37badcee19f789add3c4649475e374d88fbdb67"
+[[artifacts]]
+bytes = 2965
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/configuration/20261112T204812/src/LocalModelDiagnostics.jl"
+sha256 = "6cc56eab8f4b37eafd864a3ca50b24cadd4ddaf05b6d3c2b3d19a5b65e66ee0e"
+[[artifacts]]
+bytes = 870
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/01da0e39ddce80bde2cae36132d7e6ea6f1127663132b693dabfcd12effdbd3d/variant-diagnostic.json"
+sha256 = "da3da9b8efe4cf26c03f971f93e619492926471887ca78517b752a845bec7d79"
+[[artifacts]]
+bytes = 24032
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/01da0e39ddce80bde2cae36132d7e6ea6f1127663132b693dabfcd12effdbd3d/variant-provider-request.json"
+sha256 = "9ffc560efc9716f897b382f0b885e569f9880f6ee2bade50436f22361be4ddbe"
+[[artifacts]]
+bytes = 396
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/01da0e39ddce80bde2cae36132d7e6ea6f1127663132b693dabfcd12effdbd3d/variant-provider-response.json"
+sha256 = "9825c3a5ceb28cfe881b7d01af4eff8e50c925f91efed3ea85d86a5d73e604e5"
+[[artifacts]]
+bytes = 495
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/01da0e39ddce80bde2cae36132d7e6ea6f1127663132b693dabfcd12effdbd3d/variant-running-response.json"
+sha256 = "af4a2bac5fd99975958277e77f8ac0bcebd57a45fedf5e9ed57f7da294ae0011"
+[[artifacts]]
+bytes = 962
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/02a755b7527a884232509766c35452976e9ccf73851966a6e35da2c0f392ba11/variant-diagnostic.json"
+sha256 = "3eb905749412d6a4c8950d35fc7f2539d2b026356d36dc9ba712abc696bd517c"
+[[artifacts]]
+bytes = 27148
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/02a755b7527a884232509766c35452976e9ccf73851966a6e35da2c0f392ba11/variant-provider-request.json"
+sha256 = "8e40eab213b23214d3fd84e3488263b1c1c22e8f21be6883d4f7100ef0ddb895"
+[[artifacts]]
+bytes = 4531
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/02a755b7527a884232509766c35452976e9ccf73851966a6e35da2c0f392ba11/variant-provider-response.json"
+sha256 = "a0fb368b891cf9252c5aa88ac607329fb1e710456adab0a11028f44a8394fa02"
+[[artifacts]]
+bytes = 494
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/02a755b7527a884232509766c35452976e9ccf73851966a6e35da2c0f392ba11/variant-running-response.json"
+sha256 = "6f62c0d0652f767a19fc8e481812a7e64f401b0e9cc646adb98baf495a9e0e38"
+[[artifacts]]
+bytes = 873
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/09f0f1b4f0a9674405210d284da0f882f91332c5374f93468a987dd224dbf1f3/variant-diagnostic.json"
+sha256 = "ba647fbd6d4cae2b90b304711a3d73c75040c9e08dc338ecdc804b4fa7ea6e90"
+[[artifacts]]
+bytes = 30579
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/09f0f1b4f0a9674405210d284da0f882f91332c5374f93468a987dd224dbf1f3/variant-provider-request.json"
+sha256 = "4c376037467d2f6c3b2b048014d56a3d1ae39cde0e24fb41e23e9cf1193d03f8"
+[[artifacts]]
+bytes = 3118
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/09f0f1b4f0a9674405210d284da0f882f91332c5374f93468a987dd224dbf1f3/variant-provider-response.json"
+sha256 = "5f8232dfdcd6cb451ddd2d82bae88a34c09e60288dda5da1008f46bd85ffccd9"
+[[artifacts]]
+bytes = 495
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/09f0f1b4f0a9674405210d284da0f882f91332c5374f93468a987dd224dbf1f3/variant-running-response.json"
+sha256 = "dddae15d7444d1d0d219893e8b22a1a25459ba039983951d24d4b4125a5e034d"
+[[artifacts]]
+bytes = 1259
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/0cd80fd83d53bf6028608368670341c1bbba1c32923642c97cca1df937fb8951/variant-diagnostic.json"
+sha256 = "de349ef4ab75f1e12446d15bbaa91f55aaa5d5b5f444b69c39b18540d80f5d24"
+[[artifacts]]
+bytes = 30963
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/0cd80fd83d53bf6028608368670341c1bbba1c32923642c97cca1df937fb8951/variant-provider-request.json"
+sha256 = "2d64177e11320e679e76f0361ce97e466c7f8f064b5aef5d7f966d3c259d6234"
+[[artifacts]]
+bytes = 14186
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/0cd80fd83d53bf6028608368670341c1bbba1c32923642c97cca1df937fb8951/variant-provider-response.json"
+sha256 = "571f7a0560eb23989cf424db266a45a5ecb13c0ba02e0d9081fe1b15041b2b08"
+[[artifacts]]
+bytes = 495
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/0cd80fd83d53bf6028608368670341c1bbba1c32923642c97cca1df937fb8951/variant-running-response.json"
+sha256 = "f911c372e60c705cf6a6cbc0af41a8a1f95904676c784d78a97fd9d4e80d7c57"
+[[artifacts]]
+bytes = 982
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/0e99954ae06c5e3bcb3dd1283ea6115609cf28f6f5ddb172ed65e37f7f495f7e/variant-diagnostic.json"
+sha256 = "244afe6d8f52b7adeeb39ca3ecf0bfdc6963f21d2ebdf66f8aeeee2a993f0d1f"
+[[artifacts]]
+bytes = 24947
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/0e99954ae06c5e3bcb3dd1283ea6115609cf28f6f5ddb172ed65e37f7f495f7e/variant-provider-request.json"
+sha256 = "72a8a0da410a3aa780515b920269808a80dcf242a0bb7da70bf57bf3205255ca"
+[[artifacts]]
+bytes = 1789
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/0e99954ae06c5e3bcb3dd1283ea6115609cf28f6f5ddb172ed65e37f7f495f7e/variant-provider-response.json"
+sha256 = "c39018011e8c89ba8af4a5689eb891ace38b944c41fbc495e5540e7b77214190"
+[[artifacts]]
+bytes = 495
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/0e99954ae06c5e3bcb3dd1283ea6115609cf28f6f5ddb172ed65e37f7f495f7e/variant-running-response.json"
+sha256 = "2487d1e7a7044d7d881f0d433756fa7076ec16c5e617026404d393d5c5912cc1"
+[[artifacts]]
+bytes = 871
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/0f765df364b9ff64ff661545e5d7edcc517a3c4cfbc9b6f9d4adafae53987813/variant-diagnostic.json"
+sha256 = "6c21bca34da8514c9e3944fd214897a0d3b63c7498d94919258b4e24e0b19d83"
+[[artifacts]]
+bytes = 25105
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/0f765df364b9ff64ff661545e5d7edcc517a3c4cfbc9b6f9d4adafae53987813/variant-provider-request.json"
+sha256 = "11e9be2e0d33ee7f16b9c1864a13d0adf6ca259cf42a787299ddd41d31c30789"
+[[artifacts]]
+bytes = 395
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/0f765df364b9ff64ff661545e5d7edcc517a3c4cfbc9b6f9d4adafae53987813/variant-provider-response.json"
+sha256 = "6cf828ecc47d30f902bb2a61369d8d007275f0cfa4be71212bcc0d59053690c2"
+[[artifacts]]
+bytes = 495
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/0f765df364b9ff64ff661545e5d7edcc517a3c4cfbc9b6f9d4adafae53987813/variant-running-response.json"
+sha256 = "98711c0b8706681cad7993a5242145ac398cc6cacae1d9621dc631f8398b3465"
+[[artifacts]]
+bytes = 1194
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/0fc82473cf10089985ab3fc219c8aad3e6fc0eed0e11a584d6f7cd6a1c2a24c7/variant-diagnostic.json"
+sha256 = "f2f66425e0ed8902ab5bf4e70742c8da52ce2f56040ed3bc329085a4eebdaab3"
+[[artifacts]]
+bytes = 28069
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/0fc82473cf10089985ab3fc219c8aad3e6fc0eed0e11a584d6f7cd6a1c2a24c7/variant-provider-request.json"
+sha256 = "1917c9577463576b8f402149bcc7472cbe9ae68b0bb4a7056ad4561872c1f140"
+[[artifacts]]
+bytes = 5102
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/0fc82473cf10089985ab3fc219c8aad3e6fc0eed0e11a584d6f7cd6a1c2a24c7/variant-provider-response.json"
+sha256 = "2d600298543d29c04511b1fec65ec87f9f3fd09685e650cf0624bb4a30b55343"
+[[artifacts]]
+bytes = 495
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/0fc82473cf10089985ab3fc219c8aad3e6fc0eed0e11a584d6f7cd6a1c2a24c7/variant-running-response.json"
+sha256 = "c866dd2db8c635515374153664e2ff56a5494913a4f8e5742effe99d280eacfc"
+[[artifacts]]
+bytes = 1047
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/18883fdd44f10d128eb8fef85260204f41792234d3797576edabe92c805c60f0/variant-diagnostic.json"
+sha256 = "fbdf568df8d033a180189f85fafcab10c2fad02e0d5b8eab0c774393dbba92cc"
+[[artifacts]]
+bytes = 27709
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/18883fdd44f10d128eb8fef85260204f41792234d3797576edabe92c805c60f0/variant-provider-request.json"
+sha256 = "7416e803635a055a4741adee9d74a8142cdd92653af9f7e02928606e10314a42"
+[[artifacts]]
+bytes = 1975
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/18883fdd44f10d128eb8fef85260204f41792234d3797576edabe92c805c60f0/variant-provider-response.json"
+sha256 = "ab4f7f0d6e09f0635ab4f04e40c2df5866cf51228378c80961c14a76fa5150f0"
+[[artifacts]]
+bytes = 495
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/18883fdd44f10d128eb8fef85260204f41792234d3797576edabe92c805c60f0/variant-running-response.json"
+sha256 = "c077390bc4fa37915f7c22aecada56a3ab2982aa4d0b235e1ee3800a982cf3cf"
+[[artifacts]]
+bytes = 873
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/1a66d054a65689dfac85864b3b48e36934487044faffb2b91d46c2b574343769/variant-diagnostic.json"
+sha256 = "bf593fa930952becb8d0ff6b87da2bb5d976e3f61e807598215d20ea0cfed619"
+[[artifacts]]
+bytes = 30641
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/1a66d054a65689dfac85864b3b48e36934487044faffb2b91d46c2b574343769/variant-provider-request.json"
+sha256 = "f7c860a954a29bdfb629129acc4b86a523fd8dc48c0272d846995820d4909519"
+[[artifacts]]
+bytes = 1380
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/1a66d054a65689dfac85864b3b48e36934487044faffb2b91d46c2b574343769/variant-provider-response.json"
+sha256 = "bced3160839a8b61875b57a140fa6fdfe7f60ab15d50324ac97917d67d9a1ab6"
+[[artifacts]]
+bytes = 495
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/1a66d054a65689dfac85864b3b48e36934487044faffb2b91d46c2b574343769/variant-running-response.json"
+sha256 = "a32d25f198a5017547b0e072e9fc314c1cf262b5e571736311d1dfdc67e67a72"
+[[artifacts]]
+bytes = 874
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/1f83cb750fb89ffb000700dec9f1652f870d7d7ae48bf91fce9cd04ecf21aeea/repeat_baseline-diagnostic.json"
+sha256 = "4004c6671f869541e1aad124c92929fc3711702e74504d43b11b957d83bad3d8"
+[[artifacts]]
+bytes = 25290
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/1f83cb750fb89ffb000700dec9f1652f870d7d7ae48bf91fce9cd04ecf21aeea/repeat_baseline-provider-request.json"
+sha256 = "30a4a498d34dcd0900633d60feceb1d139d7887b9ad7f10b5f403462a34f2f8d"
+[[artifacts]]
+bytes = 393
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/1f83cb750fb89ffb000700dec9f1652f870d7d7ae48bf91fce9cd04ecf21aeea/repeat_baseline-provider-response.json"
+sha256 = "69300e7dc820107ce0cda6b509e4a8dfe3be0039c6663c017afb065877d986c2"
+[[artifacts]]
+bytes = 495
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/1f83cb750fb89ffb000700dec9f1652f870d7d7ae48bf91fce9cd04ecf21aeea/repeat_baseline-running-response.json"
+sha256 = "0823a8059fca26c7ae1fa61c35518d03b50406bbaef2775e59f99d9b249a74e5"
+[[artifacts]]
+bytes = 867
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/1f83cb750fb89ffb000700dec9f1652f870d7d7ae48bf91fce9cd04ecf21aeea/variant-diagnostic.json"
+sha256 = "faa4b527b2d6851ce2f7fac406a555a8215e50af6e25bbadd4a3f51674d76887"
+[[artifacts]]
+bytes = 27807
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/1f83cb750fb89ffb000700dec9f1652f870d7d7ae48bf91fce9cd04ecf21aeea/variant-provider-request.json"
+sha256 = "1cc89a53759d8a15816c062f00e0166afadfb92c355b3a311953302abac273b8"
+[[artifacts]]
+bytes = 393
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/1f83cb750fb89ffb000700dec9f1652f870d7d7ae48bf91fce9cd04ecf21aeea/variant-provider-response.json"
+sha256 = "eaf3084def460ac3f07b27c46dd1333fc742c60bdd3791b6d9e592cb5c35a43b"
+[[artifacts]]
+bytes = 495
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/1f83cb750fb89ffb000700dec9f1652f870d7d7ae48bf91fce9cd04ecf21aeea/variant-running-response.json"
+sha256 = "9e82a902c57d3dcd40b820dd220fdc2fbbf841412372fcfeecc47a979dc57f01"
+[[artifacts]]
+bytes = 870
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/2335eb9d7e4b80768394329285b0d1c6e689662a701f2e534d669b01995702fd/variant-diagnostic.json"
+sha256 = "0595c4a4ff778fc0a6c4003ffe6e0927a4f74df031e478f24d4796f0edf58e6d"
+[[artifacts]]
+bytes = 27202
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/2335eb9d7e4b80768394329285b0d1c6e689662a701f2e534d669b01995702fd/variant-provider-request.json"
+sha256 = "fd1fdea8869b6bbcacbf839a9f9ec4b332281dab6f45859c9d55a9fae971e7ce"
+[[artifacts]]
+bytes = 396
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/2335eb9d7e4b80768394329285b0d1c6e689662a701f2e534d669b01995702fd/variant-provider-response.json"
+sha256 = "353a31d4f75f1c4626274f83bcfc1cca064dac9e06062ad5e404726b3928d317"
+[[artifacts]]
+bytes = 495
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/2335eb9d7e4b80768394329285b0d1c6e689662a701f2e534d669b01995702fd/variant-running-response.json"
+sha256 = "3071f7e16a307575837ef40d2d65026098c6a1f920d3834b679df338a76dec45"
+[[artifacts]]
+bytes = 1035
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/26d4c5484cb639e6804e026f4515b41b43e339047101ae14d035596f6f86f73f/variant-diagnostic.json"
+sha256 = "92fd810f1a69cfc71a636b19b7051dc4472a16972a5ba3f9d5b101b56bc9c6e3"
+[[artifacts]]
+bytes = 28642
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/26d4c5484cb639e6804e026f4515b41b43e339047101ae14d035596f6f86f73f/variant-provider-request.json"
+sha256 = "667c41c5a0d0031a38ac5f354a5b8feac615bb5a604a62eae9bd746c241748d8"
+[[artifacts]]
+bytes = 7171
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/26d4c5484cb639e6804e026f4515b41b43e339047101ae14d035596f6f86f73f/variant-provider-response.json"
+sha256 = "50274d6adbdbaea6e5f64b494f20516c58ab860d3195c12eccb6059b0f6e1670"
+[[artifacts]]
+bytes = 495
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/26d4c5484cb639e6804e026f4515b41b43e339047101ae14d035596f6f86f73f/variant-running-response.json"
+sha256 = "00928d47e0e92a0d719b8e36c3459db04c9b8418d543de3ecd0d7c022a92cb54"
+[[artifacts]]
+bytes = 873
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/2e3039cdd313fd2e998040858352a92c7b31f8d780ddffd3b6cad25049622142/variant-diagnostic.json"
+sha256 = "6fc35b7b45768672fe864498870e521656a59126770501a38843f44fe5a5593b"
+[[artifacts]]
+bytes = 25328
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/2e3039cdd313fd2e998040858352a92c7b31f8d780ddffd3b6cad25049622142/variant-provider-request.json"
+sha256 = "a6b67bb848ecd5161fd9ce7545a35cd4a81579cad3ac6ce740de29f044e74d14"
+[[artifacts]]
+bytes = 1248
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/2e3039cdd313fd2e998040858352a92c7b31f8d780ddffd3b6cad25049622142/variant-provider-response.json"
+sha256 = "ddb99422b2f84df074532314ee2ee7ad4947fb9492df2f97ca38141fa1440079"
+[[artifacts]]
+bytes = 494
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/2e3039cdd313fd2e998040858352a92c7b31f8d780ddffd3b6cad25049622142/variant-running-response.json"
+sha256 = "461030ce131018b9278ac2ccb427ff8666b78765e1806542a27b3f9213d0f721"
+[[artifacts]]
+bytes = 868
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/2f3c4de79a70a22f0c9d57bf799f4859640f973866ffece05ba0ee5cfa6bcf00/variant-diagnostic.json"
+sha256 = "eb81ae9084a4747daa52ab6b90d9890bb945b484ada2dc59d7fa77ba85b73a42"
+[[artifacts]]
+bytes = 32848
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/2f3c4de79a70a22f0c9d57bf799f4859640f973866ffece05ba0ee5cfa6bcf00/variant-provider-request.json"
+sha256 = "0c5c10aa9cb6d01a8d7859a90240b1c03e325ad0872a1f04e1880fc43bad2aba"
+[[artifacts]]
+bytes = 393
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/2f3c4de79a70a22f0c9d57bf799f4859640f973866ffece05ba0ee5cfa6bcf00/variant-provider-response.json"
+sha256 = "46d518b50beed07f7a694236309c7c61ecf5beee0c0adea38533f31e525fbb4d"
+[[artifacts]]
+bytes = 495
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/2f3c4de79a70a22f0c9d57bf799f4859640f973866ffece05ba0ee5cfa6bcf00/variant-running-response.json"
+sha256 = "e33fc98f12afa028966dbfe35a42b98c7435ed66018186763cc70b824aff9fe9"
+[[artifacts]]
+bytes = 872
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/3175010089c465e8be32eaf97c20bd4a33c31179ab2a60e05887abc28f364426/variant-diagnostic.json"
+sha256 = "e243ba9485422b6c32195037e0c9eacb72b2c69946315ed09c6ac6c373b26e28"
+[[artifacts]]
+bytes = 26496
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/3175010089c465e8be32eaf97c20bd4a33c31179ab2a60e05887abc28f364426/variant-provider-request.json"
+sha256 = "afc6d54d5cf44a519f51084674bad4ea153801df4aa9853527f0c9497dd0aea6"
+[[artifacts]]
+bytes = 1480
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/3175010089c465e8be32eaf97c20bd4a33c31179ab2a60e05887abc28f364426/variant-provider-response.json"
+sha256 = "a3fee3c4b23058e8f2b0ae4f5c318c58f5a6619ac38a9ad91d5d502c97bbee5d"
+[[artifacts]]
+bytes = 495
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/3175010089c465e8be32eaf97c20bd4a33c31179ab2a60e05887abc28f364426/variant-running-response.json"
+sha256 = "d5ed16a102bf1963552a8021cd9d0c80fe280a4c24b947ccfac0c4ff914318f7"
+[[artifacts]]
+bytes = 1093
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/3669adaf4fdecdc309e47f326c4b65741d22de6ac736500080e3efa0ef2a4e32/variant-diagnostic.json"
+sha256 = "caf51782103189a028ad1410968be37769630260d31ac0e1c1a784f2d1ab650e"
+[[artifacts]]
+bytes = 28926
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/3669adaf4fdecdc309e47f326c4b65741d22de6ac736500080e3efa0ef2a4e32/variant-provider-request.json"
+sha256 = "574231f6805609ec1b2ea043ba66d4b8fc5fd1ef5b6e5d79426543de281420fc"
+[[artifacts]]
+bytes = 7028
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/3669adaf4fdecdc309e47f326c4b65741d22de6ac736500080e3efa0ef2a4e32/variant-provider-response.json"
+sha256 = "fea3564a6bcc4b698407b796820f42ff11f471fd212a736cafea7eca104db67b"
+[[artifacts]]
+bytes = 495
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/3669adaf4fdecdc309e47f326c4b65741d22de6ac736500080e3efa0ef2a4e32/variant-running-response.json"
+sha256 = "a4c2d599292833a7fd85975f84012392b0d5ebd9f7b01701af999068b47415d3"
+[[artifacts]]
+bytes = 873
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/382342eaf549a0ec1f20df26727a98c242e6dc5012d79f3ab5e22abc40d71c88/variant-diagnostic.json"
+sha256 = "45a7ed7bcfab24561d6efd97b429cc0670907f684c11e953aee2084eb1ca95cc"
+[[artifacts]]
+bytes = 29040
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/382342eaf549a0ec1f20df26727a98c242e6dc5012d79f3ab5e22abc40d71c88/variant-provider-request.json"
+sha256 = "0320700f57f7b0ea02eea0066e55e26de0b6e49a0220b616cfdc5037fc0b970c"
+[[artifacts]]
+bytes = 1577
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/382342eaf549a0ec1f20df26727a98c242e6dc5012d79f3ab5e22abc40d71c88/variant-provider-response.json"
+sha256 = "cf2cadfad76d5fe48fe8698246a1628c1be2fa188803e333571c425cadf06d2a"
+[[artifacts]]
+bytes = 495
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/382342eaf549a0ec1f20df26727a98c242e6dc5012d79f3ab5e22abc40d71c88/variant-running-response.json"
+sha256 = "7c96365b8ece06401d50dc3f5237575360f38061532e376f2397d2ac107904fe"
+[[artifacts]]
+bytes = 950
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/3bfb7a218cdbcf352292539ad3f81fdcbd47de00e4cb983f9f9f619f516658b7/variant-diagnostic.json"
+sha256 = "3f75274024b7bac99cf27f96e6fc5cf48d7295b257adf943594e9b0f0e2b2da1"
+[[artifacts]]
+bytes = 27493
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/3bfb7a218cdbcf352292539ad3f81fdcbd47de00e4cb983f9f9f619f516658b7/variant-provider-request.json"
+sha256 = "5c16f8e06cc6f6473fe67de4527bf3d7484a78de9c999a44a31d8550a3c6b88d"
+[[artifacts]]
+bytes = 1188
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/3bfb7a218cdbcf352292539ad3f81fdcbd47de00e4cb983f9f9f619f516658b7/variant-provider-response.json"
+sha256 = "114fedd43512716b1ee2ec55faea8f26771ecea00ab41c7d36346dec24444726"
+[[artifacts]]
+bytes = 495
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/3bfb7a218cdbcf352292539ad3f81fdcbd47de00e4cb983f9f9f619f516658b7/variant-running-response.json"
+sha256 = "6c39e9fa67d894d66f84fbbfa1a56fe05a0e3e26f13268d680b92c2e44f6b3e9"
+[[artifacts]]
+bytes = 1056
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/50d8d2cca590ca153cfa9843f57f1963564c4620c153fc939ad437f0b40157d6/variant-diagnostic.json"
+sha256 = "b6b1bfbe2a6d1cd4616a2ccb30259376c46e0e7f161b897f662a5e96562c3d6e"
+[[artifacts]]
+bytes = 25595
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/50d8d2cca590ca153cfa9843f57f1963564c4620c153fc939ad437f0b40157d6/variant-provider-request.json"
+sha256 = "ad736e6b02910fc686069044803ab1b5273d04b64fa1e693cfdd5fdd018aa5e1"
+[[artifacts]]
+bytes = 3406
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/50d8d2cca590ca153cfa9843f57f1963564c4620c153fc939ad437f0b40157d6/variant-provider-response.json"
+sha256 = "93c39ed60cb2f7d1f47596462fbfd19d77fe3b58894bca7908b9e67234cf8acc"
+[[artifacts]]
+bytes = 495
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/50d8d2cca590ca153cfa9843f57f1963564c4620c153fc939ad437f0b40157d6/variant-running-response.json"
+sha256 = "a8a00e09de7f23283beecf65fe703e6a981a92d610498ff9a3c1ffe1c5983f4c"
+[[artifacts]]
+bytes = 871
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/58f1414227c45ce03f2b9ed685274174b18f6ca16a613207dad7c327511b938e/variant-diagnostic.json"
+sha256 = "7378837354e193c578bc0e95cc6cf0b373ad10b15a9e0fd313ab98a2cefbd958"
+[[artifacts]]
+bytes = 23753
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/58f1414227c45ce03f2b9ed685274174b18f6ca16a613207dad7c327511b938e/variant-provider-request.json"
+sha256 = "fed14bd08f5eb00cedb76ee8ec070ac22dd32ce164032ced850860b753a42f11"
+[[artifacts]]
+bytes = 395
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/58f1414227c45ce03f2b9ed685274174b18f6ca16a613207dad7c327511b938e/variant-provider-response.json"
+sha256 = "09ec9090e4a2f86ebf64487fa7b10125f13959279dd1f8988d3da2fbe5113631"
+[[artifacts]]
+bytes = 495
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/58f1414227c45ce03f2b9ed685274174b18f6ca16a613207dad7c327511b938e/variant-running-response.json"
+sha256 = "486e3d648ae53dae7097e4a9a302129df60bab98f759ccc36663ddb904375aba"
+[[artifacts]]
+bytes = 872
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/64a7248bdae642f3e0d685c0c786c253585b5b88353573d4bb322d6cb0782fd0/variant-diagnostic.json"
+sha256 = "70f78c4c8062dcc551490b856eda86278d3c6faa5fc22ff68d69611456cd5983"
+[[artifacts]]
+bytes = 28636
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/64a7248bdae642f3e0d685c0c786c253585b5b88353573d4bb322d6cb0782fd0/variant-provider-request.json"
+sha256 = "859e81e5315b89470ef52baafdad663fee2ec1775ab027784d72aa5d4e7ed0e1"
+[[artifacts]]
+bytes = 1551
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/64a7248bdae642f3e0d685c0c786c253585b5b88353573d4bb322d6cb0782fd0/variant-provider-response.json"
+sha256 = "8e9ee83e0b9dc703e220511e7787e0039cbcbb25351dcc8569bb0e9bc25e4458"
+[[artifacts]]
+bytes = 495
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/64a7248bdae642f3e0d685c0c786c253585b5b88353573d4bb322d6cb0782fd0/variant-running-response.json"
+sha256 = "473db43d27fa83e24faf0989284950ae23ab60b407e712c28a450929f88dc5ca"
+[[artifacts]]
+bytes = 871
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/66157d82134111cf030923422be555d66abcf6c086359949934d2179b8ea634f/variant-diagnostic.json"
+sha256 = "b864f62b79959415031eb4a87091c2acadb48b4a161b6803ef2bb68efe7ebbd3"
+[[artifacts]]
+bytes = 24193
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/66157d82134111cf030923422be555d66abcf6c086359949934d2179b8ea634f/variant-provider-request.json"
+sha256 = "834364c9994bdbdd4a30ea6db537201a43ebe2cac45277af1810ec5a7727f649"
+[[artifacts]]
+bytes = 395
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/66157d82134111cf030923422be555d66abcf6c086359949934d2179b8ea634f/variant-provider-response.json"
+sha256 = "55ce4decae63dba167d4f1e1e9608fb611535e3584c2264ea76da9b55c1fddb1"
+[[artifacts]]
+bytes = 495
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/66157d82134111cf030923422be555d66abcf6c086359949934d2179b8ea634f/variant-running-response.json"
+sha256 = "1477d29645120e17783027bafd06d88afea02c775517109453b43aee5cce8f33"
+[[artifacts]]
+bytes = 1156
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/675ce144a5462ab17036782ac53caf2c8e8ded14081700878b73e9312f9b032c/variant-diagnostic.json"
+sha256 = "694a39b99ea923ffb0bcfbcaf59b6998e7ba4a167fd69cce67d935b630ff8de7"
+[[artifacts]]
+bytes = 36467
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/675ce144a5462ab17036782ac53caf2c8e8ded14081700878b73e9312f9b032c/variant-provider-request.json"
+sha256 = "86ed24105398bf9cab6152a2b57a9c199a04ae569ed4065d5a2ea61f88cffd85"
+[[artifacts]]
+bytes = 8403
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/675ce144a5462ab17036782ac53caf2c8e8ded14081700878b73e9312f9b032c/variant-provider-response.json"
+sha256 = "7e1c49dcf09bfba8162b354a00ec14d9ea59c8dc31fd3d0421002e177fda6a07"
+[[artifacts]]
+bytes = 494
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/675ce144a5462ab17036782ac53caf2c8e8ded14081700878b73e9312f9b032c/variant-running-response.json"
+sha256 = "6f6884cadfe4499262435f474e4e73e54c0d3b547225b676a63e605c83008c17"
+[[artifacts]]
+bytes = 868
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/6b637949d74c7c19b678a1d48acd4d145773856af244eb2ebe8ad972b3f08a43/variant-diagnostic.json"
+sha256 = "25d60498b0de416780e857a98959a6f105ced7f50387c42e72ef6f07e9f1fe9d"
+[[artifacts]]
+bytes = 27639
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/6b637949d74c7c19b678a1d48acd4d145773856af244eb2ebe8ad972b3f08a43/variant-provider-request.json"
+sha256 = "f6a0f6699ded053ace536ef32eee6050489a44acf95f8eb7fac1ae02b728487d"
+[[artifacts]]
+bytes = 392
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/6b637949d74c7c19b678a1d48acd4d145773856af244eb2ebe8ad972b3f08a43/variant-provider-response.json"
+sha256 = "ce4225f25ce32273e0f7f1057374d80af62f3133404e0bf40540526fd1c8bfcb"
+[[artifacts]]
+bytes = 495
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/6b637949d74c7c19b678a1d48acd4d145773856af244eb2ebe8ad972b3f08a43/variant-running-response.json"
+sha256 = "b4adb79daaeecb36c664bf1f0a5ef165140799a1cd210977d30b563cfc068af1"
+[[artifacts]]
+bytes = 874
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/6c6c822a2f7a4af73e4deca821d90bf5186e6788194745323f7c5f5f7e8e8826/repeat_baseline-diagnostic.json"
+sha256 = "c1b02e1141bd7b6d498588f5643e27eeffc6822dde3e6fb7726d07ac232d90ae"
+[[artifacts]]
+bytes = 21286
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/6c6c822a2f7a4af73e4deca821d90bf5186e6788194745323f7c5f5f7e8e8826/repeat_baseline-provider-request.json"
+sha256 = "ed9b7238c5d9f8c231abd494d789a485062777d3c4e380455cee8fdc92248bdd"
+[[artifacts]]
+bytes = 392
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/6c6c822a2f7a4af73e4deca821d90bf5186e6788194745323f7c5f5f7e8e8826/repeat_baseline-provider-response.json"
+sha256 = "03969a052d8ed070f29d75ea643896e904350e8c9eb3a6e2c024c80dc3b3c36c"
+[[artifacts]]
+bytes = 495
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/6c6c822a2f7a4af73e4deca821d90bf5186e6788194745323f7c5f5f7e8e8826/repeat_baseline-running-response.json"
+sha256 = "d169ef30ac29328ea40f054c9b42eaa4b078758611c019247105f21246c92c05"
+[[artifacts]]
+bytes = 867
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/6c6c822a2f7a4af73e4deca821d90bf5186e6788194745323f7c5f5f7e8e8826/variant-diagnostic.json"
+sha256 = "d5d1f07f9787e0172604a88311606a03d3c18efca0c775f2909e6017c712a29c"
+[[artifacts]]
+bytes = 23803
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/6c6c822a2f7a4af73e4deca821d90bf5186e6788194745323f7c5f5f7e8e8826/variant-provider-request.json"
+sha256 = "8960096c90e46eb092bd6e6432226967328678db3f38f37b26e7d8b4a6a63abb"
+[[artifacts]]
+bytes = 392
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/6c6c822a2f7a4af73e4deca821d90bf5186e6788194745323f7c5f5f7e8e8826/variant-provider-response.json"
+sha256 = "d457ecaa0f5bafb03ae886049e55548e9c3d335116373c294a86fd1e51a917c6"
+[[artifacts]]
+bytes = 494
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/6c6c822a2f7a4af73e4deca821d90bf5186e6788194745323f7c5f5f7e8e8826/variant-running-response.json"
+sha256 = "89d9b37a3202862389bd40f0b2c67f9a0b21331e1693cdcbf7dffa117b97521a"
+[[artifacts]]
+bytes = 875
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/71eae9cfc1273dd8400de4e9941aae852b56f7aedf7dafda2c81a1cbc1faebda/repeat_baseline-diagnostic.json"
+sha256 = "39298ba76b7877d7a6917a78d754963bf703c00d163a650bd961070bd426e115"
+[[artifacts]]
+bytes = 26541
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/71eae9cfc1273dd8400de4e9941aae852b56f7aedf7dafda2c81a1cbc1faebda/repeat_baseline-provider-request.json"
+sha256 = "31e1956cdedf83d2d60f5fd18dd0c50caf5888185c76a3b9ea012ebca7b70032"
+[[artifacts]]
+bytes = 393
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/71eae9cfc1273dd8400de4e9941aae852b56f7aedf7dafda2c81a1cbc1faebda/repeat_baseline-provider-response.json"
+sha256 = "2cc2661a4976787b04433dafc1e634aeb78a59a8b432eec06381a01f88ebccbd"
+[[artifacts]]
+bytes = 495
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/71eae9cfc1273dd8400de4e9941aae852b56f7aedf7dafda2c81a1cbc1faebda/repeat_baseline-running-response.json"
+sha256 = "bdfb927a7e3b7f4762080ed546665a2fecee6e645e7f5ca80fe765f3159fb340"
+[[artifacts]]
+bytes = 866
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/71eae9cfc1273dd8400de4e9941aae852b56f7aedf7dafda2c81a1cbc1faebda/variant-diagnostic.json"
+sha256 = "4228e55aad8ffcec675c09a3586565da41fa2fb2acfe8d878779cb5641aaecc4"
+[[artifacts]]
+bytes = 29058
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/71eae9cfc1273dd8400de4e9941aae852b56f7aedf7dafda2c81a1cbc1faebda/variant-provider-request.json"
+sha256 = "4fb92603a0c4b2928f42d7061b510af7dc203b7b08bf27264e850063a3d5ee1f"
+[[artifacts]]
+bytes = 393
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/71eae9cfc1273dd8400de4e9941aae852b56f7aedf7dafda2c81a1cbc1faebda/variant-provider-response.json"
+sha256 = "9dafb2c1a3e92cf1ccdb9b04d26bb7c1e078ac4246c6f813bdb52cf377f3cb93"
+[[artifacts]]
+bytes = 495
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/71eae9cfc1273dd8400de4e9941aae852b56f7aedf7dafda2c81a1cbc1faebda/variant-running-response.json"
+sha256 = "77b102feac33481083a5a4509b66e167e4478381af865612f1d44991177221be"
+[[artifacts]]
+bytes = 873
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/76e1772fe95ebfecd369e1bb6777d3161aa83e77d4a21ef13050976b5771f972/variant-diagnostic.json"
+sha256 = "bb9b8a854baa9ef091d18f20f7b480abc4857d6c68f6ffe9f334f1aaab364dde"
+[[artifacts]]
+bytes = 26624
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/76e1772fe95ebfecd369e1bb6777d3161aa83e77d4a21ef13050976b5771f972/variant-provider-request.json"
+sha256 = "5541c657c186a979c20d915e54bbc8fcd5202da06ce39e60f9fcb33c347f9db2"
+[[artifacts]]
+bytes = 1236
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/76e1772fe95ebfecd369e1bb6777d3161aa83e77d4a21ef13050976b5771f972/variant-provider-response.json"
+sha256 = "791e735ff334d4c077e8678b7a3e47eeee6d988da8d67042e74843ea1e401370"
+[[artifacts]]
+bytes = 495
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/76e1772fe95ebfecd369e1bb6777d3161aa83e77d4a21ef13050976b5771f972/variant-running-response.json"
+sha256 = "75725b2ea33faf0915388d3af84cf48cfa28b58d3b662577238d5e83bbd11237"
+[[artifacts]]
+bytes = 982
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/7834b243a5154e00069910776133eff357163a908195ae61a331de0e0cc5e72f/variant-diagnostic.json"
+sha256 = "82b95bb8b986fa5bb259646e0440ffcbe44651c1ee7baff563bc90142dbf3843"
+[[artifacts]]
+bytes = 27352
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/7834b243a5154e00069910776133eff357163a908195ae61a331de0e0cc5e72f/variant-provider-request.json"
+sha256 = "f010eebb3c3b791826b59fec7246c9939dcccba6bc0235ffbb585d544ee8f30f"
+[[artifacts]]
+bytes = 6972
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/7834b243a5154e00069910776133eff357163a908195ae61a331de0e0cc5e72f/variant-provider-response.json"
+sha256 = "f7dd75fef9bbc08f9e9197ccb6c853b3c9021990d68cb6c093a5e94f66084c66"
+[[artifacts]]
+bytes = 495
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/7834b243a5154e00069910776133eff357163a908195ae61a331de0e0cc5e72f/variant-running-response.json"
+sha256 = "527a0f4e5aba8abd1cf9a605219fb5179d79e5ccf3c898fb1153b34e5718f8ba"
+[[artifacts]]
+bytes = 875
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/791823a823cd7eca7f57dbfb76322d8bc30fa06755be5da1e1916fc982f39e57/repeat_baseline-diagnostic.json"
+sha256 = "9ab70cfb4f2ee524ad8d445d493b688572e24fd0853059a9dccef8b33bebcd60"
+[[artifacts]]
+bytes = 26754
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/791823a823cd7eca7f57dbfb76322d8bc30fa06755be5da1e1916fc982f39e57/repeat_baseline-provider-request.json"
+sha256 = "8551a0fde9aae918646c3b57d0786d7749a41aa807dbe0b643d9f45015ab6fd6"
+[[artifacts]]
+bytes = 392
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/791823a823cd7eca7f57dbfb76322d8bc30fa06755be5da1e1916fc982f39e57/repeat_baseline-provider-response.json"
+sha256 = "ef57671ac4a41ff1abb3ae8c1b744548cf6eeecd36c8d7f513c49f17c9c63f2a"
+[[artifacts]]
+bytes = 495
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/791823a823cd7eca7f57dbfb76322d8bc30fa06755be5da1e1916fc982f39e57/repeat_baseline-running-response.json"
+sha256 = "e2fabafeabf4c643bc5210a7eadfe0edafff24e06e1b4d6f43b6e8dfda873708"
+[[artifacts]]
+bytes = 870
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/791823a823cd7eca7f57dbfb76322d8bc30fa06755be5da1e1916fc982f39e57/variant-diagnostic.json"
+sha256 = "a3982c4794aa42858c7ae05311d66abfe64f366ecc56f87a5a9597940b3a03d1"
+[[artifacts]]
+bytes = 29271
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/791823a823cd7eca7f57dbfb76322d8bc30fa06755be5da1e1916fc982f39e57/variant-provider-request.json"
+sha256 = "a0d0ae8c38d3e2aa02a564a61f36d78fec7cf54e07b69942a72acd1923c58329"
+[[artifacts]]
+bytes = 396
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/791823a823cd7eca7f57dbfb76322d8bc30fa06755be5da1e1916fc982f39e57/variant-provider-response.json"
+sha256 = "36fb882cc2d70931eb6c2dbe3e100f9eac0ec0e745b2223bcee5d416911cb0aa"
+[[artifacts]]
+bytes = 495
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/791823a823cd7eca7f57dbfb76322d8bc30fa06755be5da1e1916fc982f39e57/variant-running-response.json"
+sha256 = "fc2ad0da2ae52841182b611a21535a28d68fe44e8b84c0ebea4b95b0bae16d91"
+[[artifacts]]
+bytes = 873
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/79afb581883b707c7f18b2034a3b43ce4026332757663e9180df8c30be2427c9/variant-diagnostic.json"
+sha256 = "70dbe96900ab1f304d486e7a678ba440bef49c86d7c4e10b01ff82aae44306ac"
+[[artifacts]]
+bytes = 34360
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/79afb581883b707c7f18b2034a3b43ce4026332757663e9180df8c30be2427c9/variant-provider-request.json"
+sha256 = "ff57f41c3312bb9465a2b6796a7dceca9b7c0099437dab2f2e0e81b89a28af1c"
+[[artifacts]]
+bytes = 1179
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/79afb581883b707c7f18b2034a3b43ce4026332757663e9180df8c30be2427c9/variant-provider-response.json"
+sha256 = "6b2a2f11811b1937ea09657557b774b0392a103d618e5cd01beeac726b55b5a3"
+[[artifacts]]
+bytes = 495
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/79afb581883b707c7f18b2034a3b43ce4026332757663e9180df8c30be2427c9/variant-running-response.json"
+sha256 = "9157f6f5c829338d7f6a073a2fff151eca9039c6856451103b5ac56cc6469ff4"
+[[artifacts]]
+bytes = 873
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/84cbdb9b899b7d295f633b93413c6bc70c656bcc48552291469127604a87c23a/variant-diagnostic.json"
+sha256 = "ca42b4fe6a670f5774b856124484dd9c0c2aade2ac568d1cc6bd54988bbbafed"
+[[artifacts]]
+bytes = 25400
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/84cbdb9b899b7d295f633b93413c6bc70c656bcc48552291469127604a87c23a/variant-provider-request.json"
+sha256 = "bcc6e3e29038ca2012a3bf5b81543562f5df741ada92973ebcfc653c02bdc811"
+[[artifacts]]
+bytes = 1454
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/84cbdb9b899b7d295f633b93413c6bc70c656bcc48552291469127604a87c23a/variant-provider-response.json"
+sha256 = "4aa5a62760f76bc32c0366b10f0a966939e1d6f580c904e82bfeec6738fd91e0"
+[[artifacts]]
+bytes = 494
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/84cbdb9b899b7d295f633b93413c6bc70c656bcc48552291469127604a87c23a/variant-running-response.json"
+sha256 = "6c3664626f700975acb63a3984f759553f9448fe349d23628705a1de0a70fca9"
+[[artifacts]]
+bytes = 873
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/8f45a73e95ff4d6b460e2789afe121d8e52d6a28005734737592efd979e02f43/variant-diagnostic.json"
+sha256 = "e3fbb97005c6a4b31582edb89738051ca1a0c1e0bb3302222b6f74bb21e14e82"
+[[artifacts]]
+bytes = 26267
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/8f45a73e95ff4d6b460e2789afe121d8e52d6a28005734737592efd979e02f43/variant-provider-request.json"
+sha256 = "24fc588f7393f4c91e9c33b49f0598ebdcdee77bbf82954de6134b84cf449f76"
+[[artifacts]]
+bytes = 2366
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/8f45a73e95ff4d6b460e2789afe121d8e52d6a28005734737592efd979e02f43/variant-provider-response.json"
+sha256 = "bd28e2fc9da205c4fc59a8c18760a12a0e17ab36ced88f1defde2a867688fd35"
+[[artifacts]]
+bytes = 495
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/8f45a73e95ff4d6b460e2789afe121d8e52d6a28005734737592efd979e02f43/variant-running-response.json"
+sha256 = "1be6dd2c861dc20261a3c097948261596152f5e43656e7e1daa9665359cc502e"
+[[artifacts]]
+bytes = 875
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/965ed3c6e4d6f0535c41ec3d8b1f1227bfaabac074af9921abf2ab2de764dedc/repeat_baseline-diagnostic.json"
+sha256 = "3c44d08d0f870a900312684f8c6bc92a2e8bc9a7a6c64fb02a440bcf4a55653b"
+[[artifacts]]
+bytes = 25995
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/965ed3c6e4d6f0535c41ec3d8b1f1227bfaabac074af9921abf2ab2de764dedc/repeat_baseline-provider-request.json"
+sha256 = "b229e4187699a175b1d63a9b7eadfca7382d3566c1109c043000dd62796700d7"
+[[artifacts]]
+bytes = 393
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/965ed3c6e4d6f0535c41ec3d8b1f1227bfaabac074af9921abf2ab2de764dedc/repeat_baseline-provider-response.json"
+sha256 = "a8cb3836caab6c9d5fbd2ee8e3a3dff2472ad9afe01952cce6109209f6057a31"
+[[artifacts]]
+bytes = 495
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/965ed3c6e4d6f0535c41ec3d8b1f1227bfaabac074af9921abf2ab2de764dedc/repeat_baseline-running-response.json"
+sha256 = "7d641eea42c13211f62a44f95177e7a6bf0f0cc3c809903fc33fc39a9dfb6bee"
+[[artifacts]]
+bytes = 866
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/965ed3c6e4d6f0535c41ec3d8b1f1227bfaabac074af9921abf2ab2de764dedc/variant-diagnostic.json"
+sha256 = "8b7480286c12e34ef80957d7012fccc716cb002522d3f2ca87a0414f28833928"
+[[artifacts]]
+bytes = 28512
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/965ed3c6e4d6f0535c41ec3d8b1f1227bfaabac074af9921abf2ab2de764dedc/variant-provider-request.json"
+sha256 = "5aecdb30decbb1765baa6f90107c9b3b204edf4a7b797a131745c0a053fb05a7"
+[[artifacts]]
+bytes = 393
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/965ed3c6e4d6f0535c41ec3d8b1f1227bfaabac074af9921abf2ab2de764dedc/variant-provider-response.json"
+sha256 = "c8bbd9ef3e1d0e28cb8b5a9110b8a89b132f916421b499699149eefe93e560bf"
+[[artifacts]]
+bytes = 495
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/965ed3c6e4d6f0535c41ec3d8b1f1227bfaabac074af9921abf2ab2de764dedc/variant-running-response.json"
+sha256 = "53d1346c17493a22f95f9a3091e4d4650617d5427b39b4afbeae8166b948d2e8"
+[[artifacts]]
+bytes = 874
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/98122035f63ee3bdeb9ddcebc32660b6337dd09a2c9c5ebc3eca8ea67f39c9bd/repeat_baseline-diagnostic.json"
+sha256 = "fd7ce3cdbcfc7e8d641810c0e207c036f0cf9b459e83deaf5c151b8617c26464"
+[[artifacts]]
+bytes = 32865
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/98122035f63ee3bdeb9ddcebc32660b6337dd09a2c9c5ebc3eca8ea67f39c9bd/repeat_baseline-provider-request.json"
+sha256 = "bef720dfb0acfa3a0eae9fc71b25154259c4c0906a4c5024fcdcd799135e12a2"
+[[artifacts]]
+bytes = 393
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/98122035f63ee3bdeb9ddcebc32660b6337dd09a2c9c5ebc3eca8ea67f39c9bd/repeat_baseline-provider-response.json"
+sha256 = "429aceef027b79adb3c8b21fe438f9c3b6d7173d13990f781ffcc2a229338fef"
+[[artifacts]]
+bytes = 495
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/98122035f63ee3bdeb9ddcebc32660b6337dd09a2c9c5ebc3eca8ea67f39c9bd/repeat_baseline-running-response.json"
+sha256 = "236e42482bb67c7a4bf8c336d56a2ff96fe74471f1d94adf8a23008abe364297"
+[[artifacts]]
+bytes = 867
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/98122035f63ee3bdeb9ddcebc32660b6337dd09a2c9c5ebc3eca8ea67f39c9bd/variant-diagnostic.json"
+sha256 = "bae07b3e7b2d339d165a0c18de07f206500f880c41f8364290f57ef8a5ea5e23"
+[[artifacts]]
+bytes = 35382
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/98122035f63ee3bdeb9ddcebc32660b6337dd09a2c9c5ebc3eca8ea67f39c9bd/variant-provider-request.json"
+sha256 = "0255059e63980a640673042466a813a5c118d9fa5828b6fdce847eebe7f31588"
+[[artifacts]]
+bytes = 393
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/98122035f63ee3bdeb9ddcebc32660b6337dd09a2c9c5ebc3eca8ea67f39c9bd/variant-provider-response.json"
+sha256 = "f12c2b7bd05bd5f4d5990bf01a2f2b429102b4a210455fa45a2e2ab7786b310a"
+[[artifacts]]
+bytes = 495
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/98122035f63ee3bdeb9ddcebc32660b6337dd09a2c9c5ebc3eca8ea67f39c9bd/variant-running-response.json"
+sha256 = "5354cd0d6bf54e76da07c985341a08e0336a25b6bdb8af60e4feb58c8f2bc59f"
+[[artifacts]]
+bytes = 873
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/98f120d40d424a77d52c0aa5244fafb51029b9a2e50fa7f06eeb7e3b900f32e2/variant-diagnostic.json"
+sha256 = "26476a7165ea99355833afb3aaaa37212c04e6a2ef54fefcc2f4e2547c796c95"
+[[artifacts]]
+bytes = 29040
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/98f120d40d424a77d52c0aa5244fafb51029b9a2e50fa7f06eeb7e3b900f32e2/variant-provider-request.json"
+sha256 = "13cb374d1ed4decb5a8fe0a3fa3c46b5bc7210fd2773785aa70e944cbe15df19"
+[[artifacts]]
+bytes = 1820
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/98f120d40d424a77d52c0aa5244fafb51029b9a2e50fa7f06eeb7e3b900f32e2/variant-provider-response.json"
+sha256 = "7c2be831831b54a34a46f2e3d5eedf79a4301b4730f67f2f8d58f6ab462e8840"
+[[artifacts]]
+bytes = 494
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/98f120d40d424a77d52c0aa5244fafb51029b9a2e50fa7f06eeb7e3b900f32e2/variant-running-response.json"
+sha256 = "690c17180419e3d776b964471b0497b0adf4f49ff6b25615d663132c331070a2"
+[[artifacts]]
+bytes = 1035
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/9913dceb62978d0e54a7b442fd035c5f655ffeca87e37d40bf9bd504869c68a9/variant-diagnostic.json"
+sha256 = "0b757e9a514e5bbb1c4daf3de2933add5c7ed1ed50faceee1715aa6922398517"
+[[artifacts]]
+bytes = 30934
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/9913dceb62978d0e54a7b442fd035c5f655ffeca87e37d40bf9bd504869c68a9/variant-provider-request.json"
+sha256 = "f953f947dd759b67270b4c092c7958336680733c2f33b700c89225a706cb7c66"
+[[artifacts]]
+bytes = 4607
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/9913dceb62978d0e54a7b442fd035c5f655ffeca87e37d40bf9bd504869c68a9/variant-provider-response.json"
+sha256 = "056c62db6779e71be5406feb30982ed40d0b81829f8981aaea04bc049175748f"
+[[artifacts]]
+bytes = 495
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/9913dceb62978d0e54a7b442fd035c5f655ffeca87e37d40bf9bd504869c68a9/variant-running-response.json"
+sha256 = "af114d74abab7e71316a876ee435ee53c3c3a7002999123b6cabe8a177cdac0c"
+[[artifacts]]
+bytes = 873
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/a0952f9ccc31f35dba0b2068238c54f1c4a69b0960fe14799ce5743ad9d7b69b/variant-diagnostic.json"
+sha256 = "fd1c0a13de3187cc67de9ee763d6fdd0050f65226081bee5910ec04cdc74e203"
+[[artifacts]]
+bytes = 37312
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/a0952f9ccc31f35dba0b2068238c54f1c4a69b0960fe14799ce5743ad9d7b69b/variant-provider-request.json"
+sha256 = "83ee649a72c47cd5c5f45e102818c9fc5f7b8fcda1ecc6a8432f777e4245a2b6"
+[[artifacts]]
+bytes = 1484
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/a0952f9ccc31f35dba0b2068238c54f1c4a69b0960fe14799ce5743ad9d7b69b/variant-provider-response.json"
+sha256 = "4763bf0d993e9e3621436338c369bf2e7431ac375997d31bed2cea7a342ed6f1"
+[[artifacts]]
+bytes = 495
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/a0952f9ccc31f35dba0b2068238c54f1c4a69b0960fe14799ce5743ad9d7b69b/variant-running-response.json"
+sha256 = "932b7e13240326fe6a2d068e795551629f629187b1146b1e6c1643706ed26d44"
+[[artifacts]]
+bytes = 981
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/a2d0b074299183406f26bad5722e082e16bcbc91b952aa7b78a40beb598b2efb/variant-diagnostic.json"
+sha256 = "941d6f3af0e8cd0195d662f80d8b4e0925358d5bff74b59de32570cd94190ade"
+[[artifacts]]
+bytes = 27717
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/a2d0b074299183406f26bad5722e082e16bcbc91b952aa7b78a40beb598b2efb/variant-provider-request.json"
+sha256 = "0f59d453bfc2680d671a63203ad199030a03f489518343c619ba2aceb40a9afa"
+[[artifacts]]
+bytes = 1295
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/a2d0b074299183406f26bad5722e082e16bcbc91b952aa7b78a40beb598b2efb/variant-provider-response.json"
+sha256 = "c9c6c729cfa9ca7963981d2713d9a898721397650977e4fd4ce00ae2fbea7799"
+[[artifacts]]
+bytes = 495
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/a2d0b074299183406f26bad5722e082e16bcbc91b952aa7b78a40beb598b2efb/variant-running-response.json"
+sha256 = "e69f780bc9cc46a6c608a27b258afd99159ce6af2d3da7c681f3ef93d2cb22c7"
+[[artifacts]]
+bytes = 983
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/a313032718edbf4232726ce2be0ef2859679a6f09ae38cafb823ad332434d7e4/variant-diagnostic.json"
+sha256 = "80179e862b9fcded768ff9a1594d93ef8620d19748dde5ce75c5a095a67cc248"
+[[artifacts]]
+bytes = 27116
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/a313032718edbf4232726ce2be0ef2859679a6f09ae38cafb823ad332434d7e4/variant-provider-request.json"
+sha256 = "ba6c9bbc243c50d7db19b674d646f4ee9e2940d58b29e680e6b599f5843d0f76"
+[[artifacts]]
+bytes = 2065
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/a313032718edbf4232726ce2be0ef2859679a6f09ae38cafb823ad332434d7e4/variant-provider-response.json"
+sha256 = "9b817eb5eee7d3afc6a966cadb1e57eed16f58d70da111e07d4717bf35ab174f"
+[[artifacts]]
+bytes = 495
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/a313032718edbf4232726ce2be0ef2859679a6f09ae38cafb823ad332434d7e4/variant-running-response.json"
+sha256 = "6f69528272d8400d50a6b440fa8dd656554036e435facab52c011deb27556fc3"
+[[artifacts]]
+bytes = 870
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/afd222d3100fdaad29b45577681ba56739a78b75ccf1ec49b220ab0a706590f7/variant-diagnostic.json"
+sha256 = "4cb3b85e2ff388060673868513ec99ed231bfa176a4cb36c7631492a7ad7731a"
+[[artifacts]]
+bytes = 33849
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/afd222d3100fdaad29b45577681ba56739a78b75ccf1ec49b220ab0a706590f7/variant-provider-request.json"
+sha256 = "a4a53b1015adbc3e8a4d9de34e9be07a4539833a8083670058ec28084db5f339"
+[[artifacts]]
+bytes = 395
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/afd222d3100fdaad29b45577681ba56739a78b75ccf1ec49b220ab0a706590f7/variant-provider-response.json"
+sha256 = "e34304c8f693dfa3a860effae8aea80ef6a96d3a3f8eb635f72c56de6216a074"
+[[artifacts]]
+bytes = 495
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/afd222d3100fdaad29b45577681ba56739a78b75ccf1ec49b220ab0a706590f7/variant-running-response.json"
+sha256 = "a3d180fbbbebd232f0e8ea5f27eae73c422d4a3e7f105a92098a33dfa4d9a062"
+[[artifacts]]
+bytes = 1316
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/bcd46f344614832e0fea28aff5656e23adfef3ef2e11100f4ccf2b08d545b96d/variant-diagnostic.json"
+sha256 = "23f6a0e2886f254092dcbffc871c35450ea4b7950246bfaf816a33817b93a5b6"
+[[artifacts]]
+bytes = 34731
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/bcd46f344614832e0fea28aff5656e23adfef3ef2e11100f4ccf2b08d545b96d/variant-provider-request.json"
+sha256 = "3b8e3218eb31dd23e42cf73f580132d46057eab60ab3633f90da9c9c13c6dca5"
+[[artifacts]]
+bytes = 14073
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/bcd46f344614832e0fea28aff5656e23adfef3ef2e11100f4ccf2b08d545b96d/variant-provider-response.json"
+sha256 = "ffd4ba39d6e55182a33614f62c5cf862a966dc840bf859223082584a1eafe584"
+[[artifacts]]
+bytes = 494
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/bcd46f344614832e0fea28aff5656e23adfef3ef2e11100f4ccf2b08d545b96d/variant-running-response.json"
+sha256 = "d3b31a341f9656660901cbd90634b7cd6add41f92f73af103713e6067cf367c7"
+[[artifacts]]
+bytes = 868
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/c0e3df02399a1c6808fe69fecc23d3e48070d2d8c6cf58244fc92e093e032eee/variant-diagnostic.json"
+sha256 = "cf43d66ba1e2fb03062afc18a1b902ea1c506a2c8250ad0c218d7df8cb88fd46"
+[[artifacts]]
+bytes = 26613
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/c0e3df02399a1c6808fe69fecc23d3e48070d2d8c6cf58244fc92e093e032eee/variant-provider-request.json"
+sha256 = "e488640e5175aa4a6165ff40a2b31e970a8e4ce6aac21c7c6c0890defcaa894b"
+[[artifacts]]
+bytes = 393
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/c0e3df02399a1c6808fe69fecc23d3e48070d2d8c6cf58244fc92e093e032eee/variant-provider-response.json"
+sha256 = "1b01fe0503eb9f5bdabd6f4feba6ab00ad868a80c5773082930054dd5fe0999f"
+[[artifacts]]
+bytes = 495
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/c0e3df02399a1c6808fe69fecc23d3e48070d2d8c6cf58244fc92e093e032eee/variant-running-response.json"
+sha256 = "2ea753d86ffad5d6d57c2b4337715b8821fd7cb312891568abf81035d8c06883"
+[[artifacts]]
+bytes = 871
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/c1395a5799e16d40435173c9c7cdfc3f1d1341459ee7b0d9a36ed7bcd1307da7/variant-diagnostic.json"
+sha256 = "2481075065af78a92d3efa1ad0d2280ed49a9ab61cdfae8c0ecd421d07703db3"
+[[artifacts]]
+bytes = 24744
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/c1395a5799e16d40435173c9c7cdfc3f1d1341459ee7b0d9a36ed7bcd1307da7/variant-provider-request.json"
+sha256 = "fabd859fecb4f4b397216b4a7cb45b793d3e24f8202c11c4befef03d3486fd76"
+[[artifacts]]
+bytes = 395
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/c1395a5799e16d40435173c9c7cdfc3f1d1341459ee7b0d9a36ed7bcd1307da7/variant-provider-response.json"
+sha256 = "5544b6a013062b1264072a982898e4dd0b16a601f5fdf358c7568ec9309fe1f5"
+[[artifacts]]
+bytes = 495
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/c1395a5799e16d40435173c9c7cdfc3f1d1341459ee7b0d9a36ed7bcd1307da7/variant-running-response.json"
+sha256 = "a9d6607fcfd8802a77df175ee2cccb6fe32ee620032a71582ac47e9c31342959"
+[[artifacts]]
+bytes = 868
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/c6cec4ded1e1227572746c63b82fae9da3887b112371c08ec60a1eb7d327b299/variant-diagnostic.json"
+sha256 = "212e02f5740704597a3399302bd041706d552445dc4f2548abf835d705d1d3ed"
+[[artifacts]]
+bytes = 29398
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/c6cec4ded1e1227572746c63b82fae9da3887b112371c08ec60a1eb7d327b299/variant-provider-request.json"
+sha256 = "8c5abe17edc46a7bd36856e8bc9b365e569cfbec1ad51c1b04325f4bb52daec4"
+[[artifacts]]
+bytes = 393
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/c6cec4ded1e1227572746c63b82fae9da3887b112371c08ec60a1eb7d327b299/variant-provider-response.json"
+sha256 = "2529edea4d9cec863fa42d5568989f047ff11f289f96ca336cc98f421e65085b"
+[[artifacts]]
+bytes = 494
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/c6cec4ded1e1227572746c63b82fae9da3887b112371c08ec60a1eb7d327b299/variant-running-response.json"
+sha256 = "63f46bfcf507f327cf46d61ae454fce35bae2588f55f0590a9e23f5630dde785"
+[[artifacts]]
+bytes = 872
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/cc32d015a890669e6f60dd3ff22e8e38e5783e087a64fc5df13ae15205af08fe/variant-diagnostic.json"
+sha256 = "2e4f011e2233dfe2e6c9d4fc17f45395bcb7e227600cdef7f3c755fcb769371c"
+[[artifacts]]
+bytes = 26481
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/cc32d015a890669e6f60dd3ff22e8e38e5783e087a64fc5df13ae15205af08fe/variant-provider-request.json"
+sha256 = "9d3b539bc7bf88b4b87cd0872ea1ddae136bdaa15450f5af1133c7cf0d262acd"
+[[artifacts]]
+bytes = 3888
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/cc32d015a890669e6f60dd3ff22e8e38e5783e087a64fc5df13ae15205af08fe/variant-provider-response.json"
+sha256 = "97c556c31892d6793e6dd426e747147efb737f9facc89423e3a1e3a83e288c33"
+[[artifacts]]
+bytes = 495
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/cc32d015a890669e6f60dd3ff22e8e38e5783e087a64fc5df13ae15205af08fe/variant-running-response.json"
+sha256 = "fce432ba55d6ec5fed57cb2399d4f027f8788b7043b966c80c5927b4709bb154"
+[[artifacts]]
+bytes = 873
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/ce342bbfeedb5d26e1df7b74821475de7ea1b81e71c1142ae330524fc9c5262e/variant-diagnostic.json"
+sha256 = "549da558a4286ee85f5f5ac4964a2e49e5ae7b953799d0c30f546b9e8b0569f3"
+[[artifacts]]
+bytes = 25126
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/ce342bbfeedb5d26e1df7b74821475de7ea1b81e71c1142ae330524fc9c5262e/variant-provider-request.json"
+sha256 = "76d4e229fd38cfb5e2047bb6e638c7def60e92d84bfe3eb412123f333beb9786"
+[[artifacts]]
+bytes = 1630
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/ce342bbfeedb5d26e1df7b74821475de7ea1b81e71c1142ae330524fc9c5262e/variant-provider-response.json"
+sha256 = "4943a014048d28c68e6711a5e711ba62cddaa1e96800f555a662f3f37bb0050a"
+[[artifacts]]
+bytes = 495
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/ce342bbfeedb5d26e1df7b74821475de7ea1b81e71c1142ae330524fc9c5262e/variant-running-response.json"
+sha256 = "bbc42983f3097da055ce305bf8b3ad6224966aa533dcc2171b1f4dec96fb806a"
+[[artifacts]]
+bytes = 876
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/e40318169d04d997f56264fd4d927f8a781580f8bd8b9d4eab4fd41a43d98eaf/repeat_baseline-diagnostic.json"
+sha256 = "d4cbec4bb19ba14e7b5388684675d1c9033a894c8c542c1a155f140c1dce8472"
+[[artifacts]]
+bytes = 26496
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/e40318169d04d997f56264fd4d927f8a781580f8bd8b9d4eab4fd41a43d98eaf/repeat_baseline-provider-request.json"
+sha256 = "ec72aa1cb2105d289949f35cc6567fecd542b379741822d2075df2d854f1d222"
+[[artifacts]]
+bytes = 393
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/e40318169d04d997f56264fd4d927f8a781580f8bd8b9d4eab4fd41a43d98eaf/repeat_baseline-provider-response.json"
+sha256 = "fa9a32d9dbb0a1b99b194b884e2804ab334140a2826c0ce3cb9d38616c349829"
+[[artifacts]]
+bytes = 494
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/e40318169d04d997f56264fd4d927f8a781580f8bd8b9d4eab4fd41a43d98eaf/repeat_baseline-running-response.json"
+sha256 = "ef1594c75a07bb9e0cc56126c1cc2f989e055db49790035d183b00d60d2178e3"
+[[artifacts]]
+bytes = 868
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/e40318169d04d997f56264fd4d927f8a781580f8bd8b9d4eab4fd41a43d98eaf/variant-diagnostic.json"
+sha256 = "8af76d9fc50a9539221f063ad57dbbe3bf6bf840afc12e04fa3acf960dcc6aac"
+[[artifacts]]
+bytes = 29013
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/e40318169d04d997f56264fd4d927f8a781580f8bd8b9d4eab4fd41a43d98eaf/variant-provider-request.json"
+sha256 = "4dc8fb74b8f91fe8db50f3edb922d53f4052ac042e63c084343ed1cd7b9ca093"
+[[artifacts]]
+bytes = 393
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/e40318169d04d997f56264fd4d927f8a781580f8bd8b9d4eab4fd41a43d98eaf/variant-provider-response.json"
+sha256 = "d91c69b4d8903e514c37e62e8272787aa930b30912b07d92c4f78fe024c0de35"
+[[artifacts]]
+bytes = 495
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/e40318169d04d997f56264fd4d927f8a781580f8bd8b9d4eab4fd41a43d98eaf/variant-running-response.json"
+sha256 = "6a5ea75e7b702586b457a6d9f00f0224ff43efa2978ea0ae1ac9229dcaa183ae"
+[[artifacts]]
+bytes = 1873
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/e67791b940475f503999d55dd2a099f5cad0943c8b12a343b0561ddaa53f900d/variant-diagnostic.json"
+sha256 = "6614387beeca580df39e4c7f700e3b74fa4bfd322f75165316cd3ce81a0d5966"
+[[artifacts]]
+bytes = 37330
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/e67791b940475f503999d55dd2a099f5cad0943c8b12a343b0561ddaa53f900d/variant-provider-request.json"
+sha256 = "f6092553bf499fb1fe518836a8941df15ee9c7f2176a1a19d924e82b807eb081"
+[[artifacts]]
+bytes = 13649
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/e67791b940475f503999d55dd2a099f5cad0943c8b12a343b0561ddaa53f900d/variant-provider-response.json"
+sha256 = "3c058e347ebe0434853052814199eebf312c3b88c6556abbf55f11d238b38f34"
+[[artifacts]]
+bytes = 495
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/e67791b940475f503999d55dd2a099f5cad0943c8b12a343b0561ddaa53f900d/variant-running-response.json"
+sha256 = "331df502a4569d880a585dcd56c52b7f0ff4edc7f75b230a693f08a6af4d1745"
+[[artifacts]]
+bytes = 981
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/ea3d191b6cab0a2cc64de1280e6e83be354396c8c575463520aee7b7a903d0f7/variant-diagnostic.json"
+sha256 = "a37ef9d5dc243710dcdf444e9b66803749f3eaef5b256e04b634577897b49981"
+[[artifacts]]
+bytes = 36788
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/ea3d191b6cab0a2cc64de1280e6e83be354396c8c575463520aee7b7a903d0f7/variant-provider-request.json"
+sha256 = "a8dd705efb2751771c873c3689f2de02d9409359f727a3cf6a66802040d27601"
+[[artifacts]]
+bytes = 1352
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/ea3d191b6cab0a2cc64de1280e6e83be354396c8c575463520aee7b7a903d0f7/variant-provider-response.json"
+sha256 = "20020b738be864b6659864830683c3fa248dfe5cca52bfb0678310b1c293e115"
+[[artifacts]]
+bytes = 495
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/ea3d191b6cab0a2cc64de1280e6e83be354396c8c575463520aee7b7a903d0f7/variant-running-response.json"
+sha256 = "7ea4c574a15ffddefa0e87ff6cecc84f146255a547521148d5c71c4ec89e381c"
+[[artifacts]]
+bytes = 875
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/eabccaa7be47e3940c4e5dee387ed5ae80377e8d953e78a2435f039edc1153a6/repeat_baseline-diagnostic.json"
+sha256 = "aafed8c5532dcf0d42551ea0809521ddd9a4b4c5c078e4b27666a49857319c06"
+[[artifacts]]
+bytes = 28814
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/eabccaa7be47e3940c4e5dee387ed5ae80377e8d953e78a2435f039edc1153a6/repeat_baseline-provider-request.json"
+sha256 = "3b92f86de8b16f2bfa01b167c6bc675238756a21001c2ddc9bfbed0f495be675"
+[[artifacts]]
+bytes = 393
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/eabccaa7be47e3940c4e5dee387ed5ae80377e8d953e78a2435f039edc1153a6/repeat_baseline-provider-response.json"
+sha256 = "399b274b11b6c1057350e4aab2cde53c6c9a47bed71ec7ea3d131e9b7fb497da"
+[[artifacts]]
+bytes = 495
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/eabccaa7be47e3940c4e5dee387ed5ae80377e8d953e78a2435f039edc1153a6/repeat_baseline-running-response.json"
+sha256 = "a7d4dd640d622ddea8f2271e0238402e932a46086be733a48349b0b1d77c4e3e"
+[[artifacts]]
+bytes = 867
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/eabccaa7be47e3940c4e5dee387ed5ae80377e8d953e78a2435f039edc1153a6/variant-diagnostic.json"
+sha256 = "ab952d371525b3b1f4f5ba7f89279d2c0484d93fb37c1413385c43a5a422f677"
+[[artifacts]]
+bytes = 31331
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/eabccaa7be47e3940c4e5dee387ed5ae80377e8d953e78a2435f039edc1153a6/variant-provider-request.json"
+sha256 = "2944bc26ed5a2a57c4ef1af77e51ed32a3ec92023511c3468c941523d05576f5"
+[[artifacts]]
+bytes = 393
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/eabccaa7be47e3940c4e5dee387ed5ae80377e8d953e78a2435f039edc1153a6/variant-provider-response.json"
+sha256 = "8f1b8227afd95c1325bea9f58b20d0c7bc920151736175636fee725c668c1ca3"
+[[artifacts]]
+bytes = 495
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/eabccaa7be47e3940c4e5dee387ed5ae80377e8d953e78a2435f039edc1153a6/variant-running-response.json"
+sha256 = "7cce81c1e70f1107c9849a6d33530d15f1496edf2f28fb6bda8cfa6e81c7ca21"
+[[artifacts]]
+bytes = 1023
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/edb43851eef86a9c3fb300dd032ebcc4a52a9e9d20b91742677238c64cb9c8b1/variant-diagnostic.json"
+sha256 = "ebafc741784f1a27a29cb53f6bdd9226b38c62a16a2df6bc215ef7fa014aeec4"
+[[artifacts]]
+bytes = 36495
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/edb43851eef86a9c3fb300dd032ebcc4a52a9e9d20b91742677238c64cb9c8b1/variant-provider-request.json"
+sha256 = "c58a6f0013c2da005cb8aac0f5bc751e8e961d54cfefb3b2933dd08bba9869ca"
+[[artifacts]]
+bytes = 4020
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/edb43851eef86a9c3fb300dd032ebcc4a52a9e9d20b91742677238c64cb9c8b1/variant-provider-response.json"
+sha256 = "daeb4126916d43efb96a3a2e5151bb00313bc33cc8c17b47c2ca148e7e0e88d7"
+[[artifacts]]
+bytes = 495
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/edb43851eef86a9c3fb300dd032ebcc4a52a9e9d20b91742677238c64cb9c8b1/variant-running-response.json"
+sha256 = "1cb2b06f8546930c2eacd4a4aa1c27541d08575b5b550937cbfa16a88e2ac4b0"
+[[artifacts]]
+bytes = 1742
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/f00036add13503205994e5707166d2d62f5ac58fdef5e25d30f4b085d85453d3/variant-diagnostic.json"
+sha256 = "dc62337ae21ced37ed0d8b236c794c5835a707375c034f946759961f72a3482b"
+[[artifacts]]
+bytes = 32294
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/f00036add13503205994e5707166d2d62f5ac58fdef5e25d30f4b085d85453d3/variant-provider-request.json"
+sha256 = "8615ba1f0f4654c4a4584abec8bed4824ab1134e7491911c110429a58436b84b"
+[[artifacts]]
+bytes = 13311
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/f00036add13503205994e5707166d2d62f5ac58fdef5e25d30f4b085d85453d3/variant-provider-response.json"
+sha256 = "07e22e2bfac0ebdff16e9d27283e45b39982ded3907264e43b66ea623b130b2b"
+[[artifacts]]
+bytes = 495
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/f00036add13503205994e5707166d2d62f5ac58fdef5e25d30f4b085d85453d3/variant-running-response.json"
+sha256 = "5fa5cff40496737af9e0337770d2fa0a47449f63ebfc7ce3eb46fcdb7ea02e84"
+[[artifacts]]
+bytes = 873
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/f0c9637ea361ddbe7fa5f6ebbcaebcf7041c940fbf58609d4d4e289d5597bbb9/variant-diagnostic.json"
+sha256 = "25b01ece941f3b454e618655072a633d063ae58476a090bcfee11501ab468b86"
+[[artifacts]]
+bytes = 23889
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/f0c9637ea361ddbe7fa5f6ebbcaebcf7041c940fbf58609d4d4e289d5597bbb9/variant-provider-request.json"
+sha256 = "5b93ce95cd576ca355a09b4965c1ce2eb1c683b5e8ad5008dd4b798ba93fc7f6"
+[[artifacts]]
+bytes = 1385
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/f0c9637ea361ddbe7fa5f6ebbcaebcf7041c940fbf58609d4d4e289d5597bbb9/variant-provider-response.json"
+sha256 = "f39a60767f57a8e0087ec799331a4c467ba3b50c500795de2c9f6bc53008384c"
+[[artifacts]]
+bytes = 495
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/f0c9637ea361ddbe7fa5f6ebbcaebcf7041c940fbf58609d4d4e289d5597bbb9/variant-running-response.json"
+sha256 = "4c1fabc8a4d8fc6deae980628328dc17916a3d740ace84c78a78272ea5be2c2a"
+[[artifacts]]
+bytes = 1062
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/f1a033a86708fa7731c5b9854316f29776d7292b72c0e2545046f7796fa789e8/repeat_baseline-diagnostic.json"
+sha256 = "35d73c61537e1c85f9baea146353caf8817099574dd48bff1468c84aa9ea05be"
+[[artifacts]]
+bytes = 27359
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/f1a033a86708fa7731c5b9854316f29776d7292b72c0e2545046f7796fa789e8/repeat_baseline-provider-request.json"
+sha256 = "48261594869f217065eedf3a1452c2b2ccee01ec58b598c316e672fb24b8fc45"
+[[artifacts]]
+bytes = 1407
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/f1a033a86708fa7731c5b9854316f29776d7292b72c0e2545046f7796fa789e8/repeat_baseline-provider-response.json"
+sha256 = "9e565d1ad276fa53008735cde57da019d1a50c00a56b69c5c9a0e163ce442e43"
+[[artifacts]]
+bytes = 495
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/f1a033a86708fa7731c5b9854316f29776d7292b72c0e2545046f7796fa789e8/repeat_baseline-running-response.json"
+sha256 = "9604e4b540a7645e894441bb33583d901c239c3fdee3dfd35d3d95a14b098b7f"
+[[artifacts]]
+bytes = 1023
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/f1a033a86708fa7731c5b9854316f29776d7292b72c0e2545046f7796fa789e8/variant-diagnostic.json"
+sha256 = "327bd00a51b3e7e315915b3a120b0fab9bde1dddfedcfd390598bbf9fcda56f3"
+[[artifacts]]
+bytes = 29876
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/f1a033a86708fa7731c5b9854316f29776d7292b72c0e2545046f7796fa789e8/variant-provider-request.json"
+sha256 = "1d3681c22e0da76af1b58347e953b5e1e88cfde73b7caa1b750547c344973e83"
+[[artifacts]]
+bytes = 1889
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/f1a033a86708fa7731c5b9854316f29776d7292b72c0e2545046f7796fa789e8/variant-provider-response.json"
+sha256 = "b0a9c374d3a5cd8aa595e112514d1f631fde4e2fa30d66d32eab1f31204372fe"
+[[artifacts]]
+bytes = 495
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/f1a033a86708fa7731c5b9854316f29776d7292b72c0e2545046f7796fa789e8/variant-running-response.json"
+sha256 = "2f377a1f6be43a507c12ceef69abc2d06e5d9f0efb7689a562bc4a2f92f7757d"
+[[artifacts]]
+bytes = 1118
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/f32a78b13aca1f6184564ca16cc5ce00157729994ec46867c11434399067bd89/variant-diagnostic.json"
+sha256 = "039421d7424d829a93f83be9a7ed722d6245f02a4b7f1490f0afa935a8136bce"
+[[artifacts]]
+bytes = 29604
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/f32a78b13aca1f6184564ca16cc5ce00157729994ec46867c11434399067bd89/variant-provider-request.json"
+sha256 = "6a02a414505415c48692a757874033e3574f72ad38cc6cbfaf768dcc8b72908f"
+[[artifacts]]
+bytes = 4456
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/f32a78b13aca1f6184564ca16cc5ce00157729994ec46867c11434399067bd89/variant-provider-response.json"
+sha256 = "d2878efcb76fb93d367fa7f3b87883f838aa73978d6f51b99d0c0132676fd573"
+[[artifacts]]
+bytes = 495
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/f32a78b13aca1f6184564ca16cc5ce00157729994ec46867c11434399067bd89/variant-running-response.json"
+sha256 = "05b32dbc63641a799cc95819ce2aecf5ff9ef9d52b791bf27adde19dd08470dc"
+[[artifacts]]
+bytes = 874
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/f3e63c333184a83c5f388c68a6e27a423de2ff938d85666f3aa3d4a7db9b74e4/repeat_baseline-diagnostic.json"
+sha256 = "840a512136082e674108c6b58394c3a43f8ce59785b39dc8c80df0fc1d432b34"
+[[artifacts]]
+bytes = 25945
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/f3e63c333184a83c5f388c68a6e27a423de2ff938d85666f3aa3d4a7db9b74e4/repeat_baseline-provider-request.json"
+sha256 = "d5884bbc59b82095e721b6fd3119a6bf8a638f1ce9b9252834484c6a74e71f3b"
+[[artifacts]]
+bytes = 393
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/f3e63c333184a83c5f388c68a6e27a423de2ff938d85666f3aa3d4a7db9b74e4/repeat_baseline-provider-response.json"
+sha256 = "256774611333627a00392fea03fec52683082f8f3b6d68789a184fa06d76fc48"
+[[artifacts]]
+bytes = 495
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/f3e63c333184a83c5f388c68a6e27a423de2ff938d85666f3aa3d4a7db9b74e4/repeat_baseline-running-response.json"
+sha256 = "6f5ea6c655876f91e5cc9d9c91b26ddd63eb9bab1966c877d32842e8b2fda001"
+[[artifacts]]
+bytes = 867
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/f3e63c333184a83c5f388c68a6e27a423de2ff938d85666f3aa3d4a7db9b74e4/variant-diagnostic.json"
+sha256 = "a8aa618d0e180d69373bc8f300db737e8208689ff47452231c79e0b70ee5d3de"
+[[artifacts]]
+bytes = 28462
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/f3e63c333184a83c5f388c68a6e27a423de2ff938d85666f3aa3d4a7db9b74e4/variant-provider-request.json"
+sha256 = "213450d1c7ec31f236ba4d6a56fafc92fccf05c63b561d1df021698a313059c7"
+[[artifacts]]
+bytes = 392
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/f3e63c333184a83c5f388c68a6e27a423de2ff938d85666f3aa3d4a7db9b74e4/variant-provider-response.json"
+sha256 = "0135fa870af327e0997d65efcfd1301d3780d1d3716adff98cfdc0078b97431f"
+[[artifacts]]
+bytes = 495
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/f3e63c333184a83c5f388c68a6e27a423de2ff938d85666f3aa3d4a7db9b74e4/variant-running-response.json"
+sha256 = "fcde7b17bd660944394a2901699c094e224271f5d72c72858fb387fca27421f8"
+[[artifacts]]
+bytes = 1564
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/f635acc2b35f3af3fb51a5d7e990b9d1540aa085006bd344c127107adfd07e0b/variant-diagnostic.json"
+sha256 = "3b71305302b42ca8e3f58b83c4eebffdda4af1ba37729b729a768ea587dd8c39"
+[[artifacts]]
+bytes = 34574
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/f635acc2b35f3af3fb51a5d7e990b9d1540aa085006bd344c127107adfd07e0b/variant-provider-request.json"
+sha256 = "e18648e1da75d733af288aa810323d022125dbcb50d5efb26aa0453235875a29"
+[[artifacts]]
+bytes = 5324
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/f635acc2b35f3af3fb51a5d7e990b9d1540aa085006bd344c127107adfd07e0b/variant-provider-response.json"
+sha256 = "a0a110299ab637c3eb1d6713517a910d901ac362fb4addd9341877460f14d19b"
+[[artifacts]]
+bytes = 495
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/f635acc2b35f3af3fb51a5d7e990b9d1540aa085006bd344c127107adfd07e0b/variant-running-response.json"
+sha256 = "01926e15a803828f0af6625ea64de9bbf283f740e8958b3075fd75ec292dc069"
+[[artifacts]]
+bytes = 1022
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/f7298eccbfde44039f44c268527ac4128c6fa1aa507110c14b88219f8629293d/variant-diagnostic.json"
+sha256 = "9a2519a550f775a4f1674fa56ee176f105ae45f14d95a83a24723335edcabf9f"
+[[artifacts]]
+bytes = 25526
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/f7298eccbfde44039f44c268527ac4128c6fa1aa507110c14b88219f8629293d/variant-provider-request.json"
+sha256 = "3727b18169a1156c29eab4bb8bc29394190c2af0b7f4e7ba5618e841dd7ea445"
+[[artifacts]]
+bytes = 3338
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/f7298eccbfde44039f44c268527ac4128c6fa1aa507110c14b88219f8629293d/variant-provider-response.json"
+sha256 = "baf873fb5ec2e834a4cbe1b74d6281448d38b11ff5d31ef474acf20ff1628d2a"
+[[artifacts]]
+bytes = 495
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/f7298eccbfde44039f44c268527ac4128c6fa1aa507110c14b88219f8629293d/variant-running-response.json"
+sha256 = "cd2526e211f703ce3205a5e22b486ba5bea21466480a6112da0e90dc803aebe1"
+[[artifacts]]
+bytes = 1286
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/f7b441b08a6e109b7644193a2d1db41b906e125cae1b2e4126fb98e9f9850082/variant-diagnostic.json"
+sha256 = "6f2e12c12f271ac829847a68b1cf2ff45dd5d89f913aacce606f1cf108cf26bd"
+[[artifacts]]
+bytes = 29897
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/f7b441b08a6e109b7644193a2d1db41b906e125cae1b2e4126fb98e9f9850082/variant-provider-request.json"
+sha256 = "53895ed8932f5050137755f708b31c3da482d34e67aabb7b658badab430f4cec"
+[[artifacts]]
+bytes = 8564
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/f7b441b08a6e109b7644193a2d1db41b906e125cae1b2e4126fb98e9f9850082/variant-provider-response.json"
+sha256 = "c9773d67855899414338e2d404b12199c56062d2fa5506dc37dbccd634a55fd7"
+[[artifacts]]
+bytes = 495
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/f7b441b08a6e109b7644193a2d1db41b906e125cae1b2e4126fb98e9f9850082/variant-running-response.json"
+sha256 = "074f4979b3d5a7d16b770b8637581cfe71e945be362a5a9c25a6b4c4b58f6ca3"
+[[artifacts]]
+bytes = 870
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/fcf3673c498a4a33cbf61171571494749b7d97f05473c3f16022f7edc52ee3ea/variant-diagnostic.json"
+sha256 = "f46404fbec4f3ded8f05e7e4a6da6b407b301f83c7acce33e906b3e30aa73491"
+[[artifacts]]
+bytes = 23302
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/fcf3673c498a4a33cbf61171571494749b7d97f05473c3f16022f7edc52ee3ea/variant-provider-request.json"
+sha256 = "38c81c3d86344597e4b6d982c046e14ac361ac9977d8b27c394eff29b9d50dc8"
+[[artifacts]]
+bytes = 1089
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/fcf3673c498a4a33cbf61171571494749b7d97f05473c3f16022f7edc52ee3ea/variant-provider-response.json"
+sha256 = "333eb906846135b07949ffebc3648db35200ac1eb7f8b18f576498c22f874210"
+[[artifacts]]
+bytes = 495
+path = "experiments/units-prompt-experiment-v3/runs/20261112T204812/documents/fcf3673c498a4a33cbf61171571494749b7d97f05473c3f16022f7edc52ee3ea/variant-running-response.json"
+sha256 = "636b46de61272949b64423899de0eaaad6fb43fb8a2c34cb639fdbe0142b9ef8"
+
+[contract]
+config_sha256 = "e3ee5b4e8254344110f867c99c11ba2f8c7924c8704b14d8c643df783de9ffba"
+config_version = "extraction-baseline-v1"
+examples_sha256 = "36744ab7411847258244c3fc13996f3d675a98488a3dc2d886cb164d1d0567d1"
+julia_manifest_sha256 = "7749eb9f175d0b66515403070bdc49baa1fa1431eedba7037901eb9a9dc19ea7"
+julia_version = "1.13.3"
+language = "en"
+project_sha256 = "044cfb93df0439d641873ddebc522c89ed3b9127b18f1fd1245336e0de5bd32c"
+prompt_version = "prompt-v2"
+rendered_prompt_sha256 = "097d51d47096aafd52488207beea24fc3efa194f2279c34f57d20965626f8b34"
+schema_sha256 = "c0406021f8c4f4210def1452107be0793adaeb363cbdf91d01561b4267f3fff0"
+schema_version = "extraction-v1"
+validator_sha256 = "9d8a73515df52f04297c14e1b2d1f76693838a0ece0a0ac53875d412d54fa13c"
+
+[[request_results]]
+arm = "variant"
+attempted = true
+document_id = "f1a033a86708fa7731c5b9854316f29776d7292b72c0e2545046f7796fa789e8"
+offline_input_tokens = 4796
+order = 1
+record_count = 2
+size = 13505207991
+size_vram = 12763801845
+status = "structural_or_evidence_issue"
+validation_issues = ["#/records/0: a record needs a target claim or a relevant ambiguity", "#/records/1/place: missing text value must have null evidence"]
+wall_seconds = 315.7367649078369
+
+    [request_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    model_digest_matches = true
+    only_one_model_loaded = true
+    placement_matches_compared_run = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [request_results.usage]
+    completion_tokens = 358
+    prompt_tokens = 4796
+    total_tokens = 5154
+
+        [request_results.usage.prompt_tokens_details]
+        cached_tokens = 0
+[[request_results]]
+arm = "repeat_baseline"
+attempted = true
+document_id = "f1a033a86708fa7731c5b9854316f29776d7292b72c0e2545046f7796fa789e8"
+offline_input_tokens = 4250
+order = 1
+record_count = 1
+size = 13505207991
+size_vram = 12763801845
+status = "structural_or_evidence_issue"
+validation_issues = ["#/records/0/place: as_written text does not occur in its supporting quote", "#/records/0/damage_direct: quantified or explicit-zero claim needs amount_as_written"]
+wall_seconds = 238.52548503875732
+
+    [request_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    model_digest_matches = true
+    only_one_model_loaded = true
+    placement_matches_compared_run = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [request_results.usage]
+    completion_tokens = 234
+    prompt_tokens = 4250
+    total_tokens = 4484
+
+        [request_results.usage.prompt_tokens_details]
+        cached_tokens = 0
+[[request_results]]
+arm = "variant"
+attempted = true
+document_id = "98122035f63ee3bdeb9ddcebc32660b6337dd09a2c9c5ebc3eca8ea67f39c9bd"
+offline_input_tokens = 6118
+order = 2
+record_count = 0
+size = 13505207991
+size_vram = 12763801845
+status = "structurally_admissible"
+validation_issues = []
+wall_seconds = 190.39090991020203
+
+    [request_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    model_digest_matches = true
+    only_one_model_loaded = true
+    placement_matches_compared_run = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [request_results.usage]
+    completion_tokens = 6
+    prompt_tokens = 6118
+    total_tokens = 6124
+
+        [request_results.usage.prompt_tokens_details]
+        cached_tokens = 0
+[[request_results]]
+arm = "repeat_baseline"
+attempted = true
+document_id = "98122035f63ee3bdeb9ddcebc32660b6337dd09a2c9c5ebc3eca8ea67f39c9bd"
+offline_input_tokens = 5572
+order = 2
+record_count = 0
+size = 13505207991
+size_vram = 12763801845
+status = "structurally_admissible"
+validation_issues = []
+wall_seconds = 175.0475468635559
+
+    [request_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    model_digest_matches = true
+    only_one_model_loaded = true
+    placement_matches_compared_run = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [request_results.usage]
+    completion_tokens = 6
+    prompt_tokens = 5572
+    total_tokens = 5578
+
+        [request_results.usage.prompt_tokens_details]
+        cached_tokens = 0
+[[request_results]]
+arm = "variant"
+attempted = true
+document_id = "71eae9cfc1273dd8400de4e9941aae852b56f7aedf7dafda2c81a1cbc1faebda"
+offline_input_tokens = 4780
+order = 3
+record_count = 0
+size = 13505207991
+size_vram = 12763801845
+status = "structurally_admissible"
+validation_issues = []
+wall_seconds = 150.8550488948822
+
+    [request_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    model_digest_matches = true
+    only_one_model_loaded = true
+    placement_matches_compared_run = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [request_results.usage]
+    completion_tokens = 6
+    prompt_tokens = 4780
+    total_tokens = 4786
+
+        [request_results.usage.prompt_tokens_details]
+        cached_tokens = 0
+[[request_results]]
+arm = "repeat_baseline"
+attempted = true
+document_id = "71eae9cfc1273dd8400de4e9941aae852b56f7aedf7dafda2c81a1cbc1faebda"
+offline_input_tokens = 4234
+order = 3
+record_count = 0
+size = 13505207991
+size_vram = 12763801845
+status = "structurally_admissible"
+validation_issues = []
+wall_seconds = 132.07752108573914
+
+    [request_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    model_digest_matches = true
+    only_one_model_loaded = true
+    placement_matches_compared_run = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [request_results.usage]
+    completion_tokens = 6
+    prompt_tokens = 4234
+    total_tokens = 4240
+
+        [request_results.usage.prompt_tokens_details]
+        cached_tokens = 0
+[[request_results]]
+arm = "variant"
+attempted = true
+document_id = "f3e63c333184a83c5f388c68a6e27a423de2ff938d85666f3aa3d4a7db9b74e4"
+offline_input_tokens = 4773
+order = 4
+record_count = 0
+size = 13505207991
+size_vram = 12763801845
+status = "structurally_admissible"
+validation_issues = []
+wall_seconds = 150.66021299362183
+
+    [request_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    model_digest_matches = true
+    only_one_model_loaded = true
+    placement_matches_compared_run = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [request_results.usage]
+    completion_tokens = 6
+    prompt_tokens = 4773
+    total_tokens = 4779
+
+        [request_results.usage.prompt_tokens_details]
+        cached_tokens = 0
+[[request_results]]
+arm = "repeat_baseline"
+attempted = true
+document_id = "f3e63c333184a83c5f388c68a6e27a423de2ff938d85666f3aa3d4a7db9b74e4"
+offline_input_tokens = 4227
+order = 4
+record_count = 0
+size = 13505207991
+size_vram = 12763801845
+status = "structurally_admissible"
+validation_issues = []
+wall_seconds = 131.9598729610443
+
+    [request_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    model_digest_matches = true
+    only_one_model_loaded = true
+    placement_matches_compared_run = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [request_results.usage]
+    completion_tokens = 6
+    prompt_tokens = 4227
+    total_tokens = 4233
+
+        [request_results.usage.prompt_tokens_details]
+        cached_tokens = 0
+[[request_results]]
+arm = "variant"
+attempted = true
+document_id = "6c6c822a2f7a4af73e4deca821d90bf5186e6788194745323f7c5f5f7e8e8826"
+offline_input_tokens = 3549
+order = 5
+record_count = 0
+size = 13505207991
+size_vram = 12763801845
+status = "structurally_admissible"
+validation_issues = []
+wall_seconds = 111.41796612739563
+
+    [request_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    model_digest_matches = true
+    only_one_model_loaded = true
+    placement_matches_compared_run = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [request_results.usage]
+    completion_tokens = 6
+    prompt_tokens = 3549
+    total_tokens = 3555
+
+        [request_results.usage.prompt_tokens_details]
+        cached_tokens = 0
+[[request_results]]
+arm = "repeat_baseline"
+attempted = true
+document_id = "6c6c822a2f7a4af73e4deca821d90bf5186e6788194745323f7c5f5f7e8e8826"
+offline_input_tokens = 3003
+order = 5
+record_count = 0
+size = 13505207991
+size_vram = 12763801845
+status = "structurally_admissible"
+validation_issues = []
+wall_seconds = 95.24897694587708
+
+    [request_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    model_digest_matches = true
+    only_one_model_loaded = true
+    placement_matches_compared_run = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [request_results.usage]
+    completion_tokens = 5
+    prompt_tokens = 3003
+    total_tokens = 3008
+
+        [request_results.usage.prompt_tokens_details]
+        cached_tokens = 0
+[[request_results]]
+arm = "variant"
+attempted = true
+document_id = "791823a823cd7eca7f57dbfb76322d8bc30fa06755be5da1e1916fc982f39e57"
+offline_input_tokens = 4771
+order = 6
+record_count = 0
+size = 13505207991
+size_vram = 12763801845
+status = "structurally_admissible"
+validation_issues = []
+wall_seconds = 62.625473976135254
+
+    [request_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    model_digest_matches = true
+    only_one_model_loaded = true
+    placement_matches_compared_run = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [request_results.usage]
+    completion_tokens = 6
+    prompt_tokens = 4771
+    total_tokens = 4777
+
+        [request_results.usage.prompt_tokens_details]
+        cached_tokens = 2847
+[[request_results]]
+arm = "repeat_baseline"
+attempted = true
+document_id = "791823a823cd7eca7f57dbfb76322d8bc30fa06755be5da1e1916fc982f39e57"
+offline_input_tokens = 4225
+order = 6
+record_count = 0
+size = 13505207991
+size_vram = 12763801845
+status = "structurally_admissible"
+validation_issues = []
+wall_seconds = 131.59081602096558
+
+    [request_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    model_digest_matches = true
+    only_one_model_loaded = true
+    placement_matches_compared_run = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [request_results.usage]
+    completion_tokens = 6
+    prompt_tokens = 4225
+    total_tokens = 4231
+
+        [request_results.usage.prompt_tokens_details]
+        cached_tokens = 0
+[[request_results]]
+arm = "variant"
+attempted = true
+document_id = "1f83cb750fb89ffb000700dec9f1652f870d7d7ae48bf91fce9cd04ecf21aeea"
+offline_input_tokens = 4459
+order = 7
+record_count = 0
+size = 13505207991
+size_vram = 12763801845
+status = "structurally_admissible"
+validation_issues = []
+wall_seconds = 138.99964809417725
+
+    [request_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    model_digest_matches = true
+    only_one_model_loaded = true
+    placement_matches_compared_run = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [request_results.usage]
+    completion_tokens = 6
+    prompt_tokens = 4459
+    total_tokens = 4465
+
+        [request_results.usage.prompt_tokens_details]
+        cached_tokens = 0
+[[request_results]]
+arm = "repeat_baseline"
+attempted = true
+document_id = "1f83cb750fb89ffb000700dec9f1652f870d7d7ae48bf91fce9cd04ecf21aeea"
+offline_input_tokens = 3913
+order = 7
+record_count = 0
+size = 13505207991
+size_vram = 12763801845
+status = "structurally_admissible"
+validation_issues = []
+wall_seconds = 123.3482460975647
+
+    [request_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    model_digest_matches = true
+    only_one_model_loaded = true
+    placement_matches_compared_run = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [request_results.usage]
+    completion_tokens = 6
+    prompt_tokens = 3913
+    total_tokens = 3919
+
+        [request_results.usage.prompt_tokens_details]
+        cached_tokens = 0
+[[request_results]]
+arm = "variant"
+attempted = true
+document_id = "965ed3c6e4d6f0535c41ec3d8b1f1227bfaabac074af9921abf2ab2de764dedc"
+offline_input_tokens = 4643
+order = 8
+record_count = 0
+size = 13505207991
+size_vram = 12763801845
+status = "structurally_admissible"
+validation_issues = []
+wall_seconds = 146.7241780757904
+
+    [request_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    model_digest_matches = true
+    only_one_model_loaded = true
+    placement_matches_compared_run = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [request_results.usage]
+    completion_tokens = 6
+    prompt_tokens = 4643
+    total_tokens = 4649
+
+        [request_results.usage.prompt_tokens_details]
+        cached_tokens = 0
+[[request_results]]
+arm = "repeat_baseline"
+attempted = true
+document_id = "965ed3c6e4d6f0535c41ec3d8b1f1227bfaabac074af9921abf2ab2de764dedc"
+offline_input_tokens = 4097
+order = 8
+record_count = 0
+size = 13505207991
+size_vram = 12763801845
+status = "structurally_admissible"
+validation_issues = []
+wall_seconds = 127.69541597366333
+
+    [request_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    model_digest_matches = true
+    only_one_model_loaded = true
+    placement_matches_compared_run = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [request_results.usage]
+    completion_tokens = 6
+    prompt_tokens = 4097
+    total_tokens = 4103
+
+        [request_results.usage.prompt_tokens_details]
+        cached_tokens = 0
+[[request_results]]
+arm = "variant"
+attempted = true
+document_id = "eabccaa7be47e3940c4e5dee387ed5ae80377e8d953e78a2435f039edc1153a6"
+offline_input_tokens = 5486
+order = 9
+record_count = 0
+size = 13505207991
+size_vram = 12763801845
+status = "structurally_admissible"
+validation_issues = []
+wall_seconds = 170.53972005844116
+
+    [request_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    model_digest_matches = true
+    only_one_model_loaded = true
+    placement_matches_compared_run = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [request_results.usage]
+    completion_tokens = 6
+    prompt_tokens = 5486
+    total_tokens = 5492
+
+        [request_results.usage.prompt_tokens_details]
+        cached_tokens = 0
+[[request_results]]
+arm = "repeat_baseline"
+attempted = true
+document_id = "eabccaa7be47e3940c4e5dee387ed5ae80377e8d953e78a2435f039edc1153a6"
+offline_input_tokens = 4940
+order = 9
+record_count = 0
+size = 13505207991
+size_vram = 12763801845
+status = "structurally_admissible"
+validation_issues = []
+wall_seconds = 154.64078497886658
+
+    [request_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    model_digest_matches = true
+    only_one_model_loaded = true
+    placement_matches_compared_run = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [request_results.usage]
+    completion_tokens = 6
+    prompt_tokens = 4940
+    total_tokens = 4946
+
+        [request_results.usage.prompt_tokens_details]
+        cached_tokens = 0
+[[request_results]]
+arm = "variant"
+attempted = true
+document_id = "e40318169d04d997f56264fd4d927f8a781580f8bd8b9d4eab4fd41a43d98eaf"
+offline_input_tokens = 4644
+order = 10
+record_count = 0
+size = 13505207991
+size_vram = 12763801845
+status = "structurally_admissible"
+validation_issues = []
+wall_seconds = 146.71068811416626
+
+    [request_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    model_digest_matches = true
+    only_one_model_loaded = true
+    placement_matches_compared_run = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [request_results.usage]
+    completion_tokens = 6
+    prompt_tokens = 4644
+    total_tokens = 4650
+
+        [request_results.usage.prompt_tokens_details]
+        cached_tokens = 0
+[[request_results]]
+arm = "repeat_baseline"
+attempted = true
+document_id = "e40318169d04d997f56264fd4d927f8a781580f8bd8b9d4eab4fd41a43d98eaf"
+offline_input_tokens = 4098
+order = 10
+record_count = 0
+size = 13505207991
+size_vram = 12763801845
+status = "structurally_admissible"
+validation_issues = []
+wall_seconds = 127.75440001487732
+
+    [request_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    model_digest_matches = true
+    only_one_model_loaded = true
+    placement_matches_compared_run = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [request_results.usage]
+    completion_tokens = 6
+    prompt_tokens = 4098
+    total_tokens = 4104
+
+        [request_results.usage.prompt_tokens_details]
+        cached_tokens = 0
+[[request_results]]
+arm = "variant"
+attempted = true
+document_id = "6b637949d74c7c19b678a1d48acd4d145773856af244eb2ebe8ad972b3f08a43"
+offline_input_tokens = 4774
+order = 11
+record_count = 0
+size = 13505207991
+size_vram = 12763801845
+status = "structurally_admissible"
+validation_issues = []
+wall_seconds = 150.72304606437683
+
+    [request_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    model_digest_matches = true
+    only_one_model_loaded = true
+    placement_matches_compared_run = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [request_results.usage]
+    completion_tokens = 6
+    prompt_tokens = 4774
+    total_tokens = 4780
+
+        [request_results.usage.prompt_tokens_details]
+        cached_tokens = 0
+[[request_results]]
+arm = "variant"
+attempted = true
+document_id = "c0e3df02399a1c6808fe69fecc23d3e48070d2d8c6cf58244fc92e093e032eee"
+offline_input_tokens = 4158
+order = 12
+record_count = 0
+size = 13505207991
+size_vram = 12763801845
+status = "structurally_admissible"
+validation_issues = []
+wall_seconds = 131.01280283927917
+
+    [request_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    model_digest_matches = true
+    only_one_model_loaded = true
+    placement_matches_compared_run = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [request_results.usage]
+    completion_tokens = 6
+    prompt_tokens = 4158
+    total_tokens = 4164
+
+        [request_results.usage.prompt_tokens_details]
+        cached_tokens = 0
+[[request_results]]
+arm = "variant"
+attempted = true
+document_id = "2f3c4de79a70a22f0c9d57bf799f4859640f973866ffece05ba0ee5cfa6bcf00"
+offline_input_tokens = 5659
+order = 13
+record_count = 0
+size = 13505207991
+size_vram = 12763801845
+status = "structurally_admissible"
+validation_issues = []
+wall_seconds = 177.37762093544006
+
+    [request_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    model_digest_matches = true
+    only_one_model_loaded = true
+    placement_matches_compared_run = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [request_results.usage]
+    completion_tokens = 6
+    prompt_tokens = 5659
+    total_tokens = 5665
+
+        [request_results.usage.prompt_tokens_details]
+        cached_tokens = 0
+[[request_results]]
+arm = "variant"
+attempted = true
+document_id = "c6cec4ded1e1227572746c63b82fae9da3887b112371c08ec60a1eb7d327b299"
+offline_input_tokens = 4664
+order = 14
+record_count = 0
+size = 13505207991
+size_vram = 12763801845
+status = "structurally_admissible"
+validation_issues = []
+wall_seconds = 146.75262188911438
+
+    [request_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    model_digest_matches = true
+    only_one_model_loaded = true
+    placement_matches_compared_run = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [request_results.usage]
+    completion_tokens = 6
+    prompt_tokens = 4664
+    total_tokens = 4670
+
+        [request_results.usage.prompt_tokens_details]
+        cached_tokens = 0
+[[request_results]]
+arm = "variant"
+attempted = true
+document_id = "fcf3673c498a4a33cbf61171571494749b7d97f05473c3f16022f7edc52ee3ea"
+offline_input_tokens = 3445
+order = 15
+record_count = 1
+size = 13505207991
+size_vram = 12763801845
+status = "structurally_admissible"
+validation_issues = []
+wall_seconds = 182.96271514892578
+
+    [request_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    model_digest_matches = true
+    only_one_model_loaded = true
+    placement_matches_compared_run = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [request_results.usage]
+    completion_tokens = 170
+    prompt_tokens = 3445
+    total_tokens = 3615
+
+        [request_results.usage.prompt_tokens_details]
+        cached_tokens = 0
+[[request_results]]
+arm = "variant"
+attempted = true
+document_id = "c1395a5799e16d40435173c9c7cdfc3f1d1341459ee7b0d9a36ed7bcd1307da7"
+offline_input_tokens = 3777
+order = 16
+record_count = 0
+size = 13505207991
+size_vram = 12763801845
+status = "structurally_admissible"
+validation_issues = []
+wall_seconds = 14.829035997390747
+
+    [request_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    model_digest_matches = true
+    only_one_model_loaded = true
+    placement_matches_compared_run = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [request_results.usage]
+    completion_tokens = 6
+    prompt_tokens = 3777
+    total_tokens = 3783
+
+        [request_results.usage.prompt_tokens_details]
+        cached_tokens = 3406
+[[request_results]]
+arm = "variant"
+attempted = true
+document_id = "0f765df364b9ff64ff661545e5d7edcc517a3c4cfbc9b6f9d4adafae53987813"
+offline_input_tokens = 3875
+order = 17
+record_count = 0
+size = 13505207991
+size_vram = 12763801845
+status = "structurally_admissible"
+validation_issues = []
+wall_seconds = 22.697449207305908
+
+    [request_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    model_digest_matches = true
+    only_one_model_loaded = true
+    placement_matches_compared_run = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [request_results.usage]
+    completion_tokens = 6
+    prompt_tokens = 3875
+    total_tokens = 3881
+
+        [request_results.usage.prompt_tokens_details]
+        cached_tokens = 3316
+[[request_results]]
+arm = "variant"
+attempted = true
+document_id = "18883fdd44f10d128eb8fef85260204f41792234d3797576edabe92c805c60f0"
+offline_input_tokens = 4417
+order = 18
+record_count = 2
+size = 13505207991
+size_vram = 12763801845
+status = "structural_or_evidence_issue"
+validation_issues = ["#/records/0/place: as_written text does not occur in its supporting quote", "#/records/1/place: as_written text does not occur in its supporting quote"]
+wall_seconds = 210.01325106620789
+
+    [request_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    model_digest_matches = true
+    only_one_model_loaded = true
+    placement_matches_compared_run = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [request_results.usage]
+    completion_tokens = 380
+    prompt_tokens = 4417
+    total_tokens = 4797
+
+        [request_results.usage.prompt_tokens_details]
+        cached_tokens = 3316
+[[request_results]]
+arm = "variant"
+attempted = true
+document_id = "84cbdb9b899b7d295f633b93413c6bc70c656bcc48552291469127604a87c23a"
+offline_input_tokens = 3916
+order = 19
+record_count = 1
+size = 13505207991
+size_vram = 12763801845
+status = "structurally_admissible"
+validation_issues = []
+wall_seconds = 134.16230297088623
+
+    [request_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    model_digest_matches = true
+    only_one_model_loaded = true
+    placement_matches_compared_run = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [request_results.usage]
+    completion_tokens = 247
+    prompt_tokens = 3916
+    total_tokens = 4163
+
+        [request_results.usage.prompt_tokens_details]
+        cached_tokens = 3316
+[[request_results]]
+arm = "variant"
+attempted = true
+document_id = "8f45a73e95ff4d6b460e2789afe121d8e52d6a28005734737592efd979e02f43"
+offline_input_tokens = 4021
+order = 20
+record_count = 2
+size = 13505207991
+size_vram = 12763801845
+status = "structurally_admissible"
+validation_issues = []
+wall_seconds = 229.94788885116577
+
+    [request_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    model_digest_matches = true
+    only_one_model_loaded = true
+    placement_matches_compared_run = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [request_results.usage]
+    completion_tokens = 446
+    prompt_tokens = 4021
+    total_tokens = 4467
+
+        [request_results.usage.prompt_tokens_details]
+        cached_tokens = 3316
+[[request_results]]
+arm = "variant"
+attempted = true
+document_id = "01da0e39ddce80bde2cae36132d7e6ea6f1127663132b693dabfcd12effdbd3d"
+offline_input_tokens = 3640
+order = 21
+record_count = 0
+size = 13505207991
+size_vram = 12763801845
+status = "structurally_admissible"
+validation_issues = []
+wall_seconds = 14.91812801361084
+
+    [request_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    model_digest_matches = true
+    only_one_model_loaded = true
+    placement_matches_compared_run = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [request_results.usage]
+    completion_tokens = 6
+    prompt_tokens = 3640
+    total_tokens = 3646
+
+        [request_results.usage.prompt_tokens_details]
+        cached_tokens = 3316
+[[request_results]]
+arm = "variant"
+attempted = true
+document_id = "09f0f1b4f0a9674405210d284da0f882f91332c5374f93468a987dd224dbf1f3"
+offline_input_tokens = 4855
+order = 22
+record_count = 3
+size = 13505207991
+size_vram = 12763801845
+status = "structurally_admissible"
+validation_issues = []
+wall_seconds = 344.16968607902527
+
+    [request_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    model_digest_matches = true
+    only_one_model_loaded = true
+    placement_matches_compared_run = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [request_results.usage]
+    completion_tokens = 633
+    prompt_tokens = 4855
+    total_tokens = 5488
+
+        [request_results.usage.prompt_tokens_details]
+        cached_tokens = 3406
+[[request_results]]
+arm = "variant"
+attempted = true
+document_id = "3669adaf4fdecdc309e47f326c4b65741d22de6ac736500080e3efa0ef2a4e32"
+offline_input_tokens = 4708
+order = 23
+record_count = 5
+size = 13505207991
+size_vram = 12763801845
+status = "structural_or_evidence_issue"
+validation_issues = ["#/records/1/date: missing text value must have null evidence", "#/records/2/date: missing text value must have null evidence", "#/records/3/date: missing text value must have null evidence"]
+wall_seconds = 869.7736449241638
+
+    [request_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    model_digest_matches = true
+    only_one_model_loaded = true
+    placement_matches_compared_run = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [request_results.usage]
+    completion_tokens = 1752
+    prompt_tokens = 4708
+    total_tokens = 6460
+
+        [request_results.usage.prompt_tokens_details]
+        cached_tokens = 3316
+[[request_results]]
+arm = "variant"
+attempted = true
+document_id = "3175010089c465e8be32eaf97c20bd4a33c31179ab2a60e05887abc28f364426"
+offline_input_tokens = 4265
+order = 24
+record_count = 1
+size = 13505207991
+size_vram = 12763801845
+status = "structurally_admissible"
+validation_issues = []
+wall_seconds = 160.1702480316162
+
+    [request_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    model_digest_matches = true
+    only_one_model_loaded = true
+    placement_matches_compared_run = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [request_results.usage]
+    completion_tokens = 277
+    prompt_tokens = 4265
+    total_tokens = 4542
+
+        [request_results.usage.prompt_tokens_details]
+        cached_tokens = 3316
+[[request_results]]
+arm = "variant"
+attempted = true
+document_id = "f00036add13503205994e5707166d2d62f5ac58fdef5e25d30f4b085d85453d3"
+offline_input_tokens = 5418
+order = 25
+record_count = 9
+size = 13505207991
+size_vram = 12763801845
+status = "structural_or_evidence_issue"
+validation_issues = ["#/records/1/place: as_written text does not occur in its supporting quote", "#/records/1/date: as_written text does not occur in its supporting quote", "#/records/3/date: as_written text does not occur in its supporting quote", "#/records/4/date: as_written text does not occur in its supporting quote", "#/records/5/date: as_written text does not occur in its supporting quote", "#/records/6/date: as_written text does not occur in its supporting quote", "#/records/7/place: as_written text does not occur in its supporting quote", "#/records/7/date: as_written text does not occur in its supporting quote", "#/records/7/damage_direct/scope_as_written: as_written span is absent from its supporting quote", "#/records/8/date: as_written text does not occur in its supporting quote"]
+wall_seconds = 1685.004152059555
+
+    [request_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    model_digest_matches = true
+    only_one_model_loaded = true
+    placement_matches_compared_run = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [request_results.usage]
+    completion_tokens = 3298
+    prompt_tokens = 5418
+    total_tokens = 8716
+
+        [request_results.usage.prompt_tokens_details]
+        cached_tokens = 3316
+[[request_results]]
+arm = "variant"
+attempted = true
+document_id = "bcd46f344614832e0fea28aff5656e23adfef3ef2e11100f4ccf2b08d545b96d"
+offline_input_tokens = 5876
+order = 26
+record_count = 10
+size = 13505207991
+size_vram = 12763801845
+status = "structural_or_evidence_issue"
+validation_issues = ["#/records/1/place: as_written text does not occur in its supporting quote", "#/records/2/place: as_written text does not occur in its supporting quote", "#/records/4/place: quote is not an exact substring of input text", "#/records/6/place: as_written text does not occur in its supporting quote", "#/records/6/injuries/value: numeric value is not supported by a recognised literal in its quote"]
+wall_seconds = 1789.452966928482
+
+    [request_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    model_digest_matches = true
+    only_one_model_loaded = true
+    placement_matches_compared_run = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [request_results.usage]
+    completion_tokens = 3440
+    prompt_tokens = 5876
+    total_tokens = 9316
+
+        [request_results.usage.prompt_tokens_details]
+        cached_tokens = 3316
+[[request_results]]
+arm = "variant"
+attempted = true
+document_id = "afd222d3100fdaad29b45577681ba56739a78b75ccf1ec49b220ab0a706590f7"
+offline_input_tokens = 5805
+order = 27
+record_count = 0
+size = 13505207991
+size_vram = 12763801845
+status = "structurally_admissible"
+validation_issues = []
+wall_seconds = 81.95312690734863
+
+    [request_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    model_digest_matches = true
+    only_one_model_loaded = true
+    placement_matches_compared_run = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [request_results.usage]
+    completion_tokens = 5
+    prompt_tokens = 5805
+    total_tokens = 5810
+
+        [request_results.usage.prompt_tokens_details]
+        cached_tokens = 3316
+[[request_results]]
+arm = "variant"
+attempted = true
+document_id = "9913dceb62978d0e54a7b442fd035c5f655ffeca87e37d40bf9bd504869c68a9"
+offline_input_tokens = 5132
+order = 28
+record_count = 4
+size = 13505207991
+size_vram = 12763801845
+status = "structural_or_evidence_issue"
+validation_issues = ["#/records/1/place: as_written text does not occur in its supporting quote", "#/records/2/place: missing text value must have null evidence"]
+wall_seconds = 507.21613907814026
+
+    [request_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    model_digest_matches = true
+    only_one_model_loaded = true
+    placement_matches_compared_run = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [request_results.usage]
+    completion_tokens = 954
+    prompt_tokens = 5132
+    total_tokens = 6086
+
+        [request_results.usage.prompt_tokens_details]
+        cached_tokens = 3316
+[[request_results]]
+arm = "variant"
+attempted = true
+document_id = "2e3039cdd313fd2e998040858352a92c7b31f8d780ddffd3b6cad25049622142"
+offline_input_tokens = 3874
+order = 29
+record_count = 1
+size = 13505207991
+size_vram = 12763801845
+status = "structurally_admissible"
+validation_issues = []
+wall_seconds = 114.58004903793335
+
+    [request_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    model_digest_matches = true
+    only_one_model_loaded = true
+    placement_matches_compared_run = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [request_results.usage]
+    completion_tokens = 205
+    prompt_tokens = 3874
+    total_tokens = 4079
+
+        [request_results.usage.prompt_tokens_details]
+        cached_tokens = 3316
+[[request_results]]
+arm = "variant"
+attempted = true
+document_id = "26d4c5484cb639e6804e026f4515b41b43e339047101ae14d035596f6f86f73f"
+offline_input_tokens = 4587
+order = 30
+record_count = 5
+size = 13505207991
+size_vram = 12763801845
+status = "structural_or_evidence_issue"
+validation_issues = ["#/records/1/place: as_written text does not occur in its supporting quote", "#/records/4/place: missing text value must have null evidence"]
+wall_seconds = 862.2367539405823
+
+    [request_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    model_digest_matches = true
+    only_one_model_loaded = true
+    placement_matches_compared_run = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [request_results.usage]
+    completion_tokens = 1746
+    prompt_tokens = 4587
+    total_tokens = 6333
+
+        [request_results.usage.prompt_tokens_details]
+        cached_tokens = 3316
+[[request_results]]
+arm = "variant"
+attempted = true
+document_id = "64a7248bdae642f3e0d685c0c786c253585b5b88353573d4bb322d6cb0782fd0"
+offline_input_tokens = 4548
+order = 31
+record_count = 1
+size = 13505207991
+size_vram = 12763801845
+status = "structurally_admissible"
+validation_issues = []
+wall_seconds = 160.7466700077057
+
+    [request_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    model_digest_matches = true
+    only_one_model_loaded = true
+    placement_matches_compared_run = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [request_results.usage]
+    completion_tokens = 264
+    prompt_tokens = 4548
+    total_tokens = 4812
+
+        [request_results.usage.prompt_tokens_details]
+        cached_tokens = 3316
+[[request_results]]
+arm = "variant"
+attempted = true
+document_id = "79afb581883b707c7f18b2034a3b43ce4026332757663e9180df8c30be2427c9"
+offline_input_tokens = 5958
+order = 32
+record_count = 1
+size = 13505207991
+size_vram = 12763801845
+status = "structurally_admissible"
+validation_issues = []
+wall_seconds = 175.90928602218628
+
+    [request_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    model_digest_matches = true
+    only_one_model_loaded = true
+    placement_matches_compared_run = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [request_results.usage]
+    completion_tokens = 194
+    prompt_tokens = 5958
+    total_tokens = 6152
+
+        [request_results.usage.prompt_tokens_details]
+        cached_tokens = 3316
+[[request_results]]
+arm = "variant"
+attempted = true
+document_id = "02a755b7527a884232509766c35452976e9ccf73851966a6e35da2c0f392ba11"
+offline_input_tokens = 4240
+order = 33
+record_count = 4
+size = 13505207991
+size_vram = 12763801845
+status = "structural_or_evidence_issue"
+validation_issues = ["#/records/0/place: as_written text does not occur in its supporting quote"]
+wall_seconds = 506.6572949886322
+
+    [request_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    model_digest_matches = true
+    only_one_model_loaded = true
+    placement_matches_compared_run = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [request_results.usage]
+    completion_tokens = 1028
+    prompt_tokens = 4240
+    total_tokens = 5268
+
+        [request_results.usage.prompt_tokens_details]
+        cached_tokens = 3316
+[[request_results]]
+arm = "variant"
+attempted = true
+document_id = "1a66d054a65689dfac85864b3b48e36934487044faffb2b91d46c2b574343769"
+offline_input_tokens = 4933
+order = 34
+record_count = 1
+size = 13505207991
+size_vram = 12763801845
+status = "structurally_admissible"
+validation_issues = []
+wall_seconds = 162.81813216209412
+
+    [request_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    model_digest_matches = true
+    only_one_model_loaded = true
+    placement_matches_compared_run = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [request_results.usage]
+    completion_tokens = 238
+    prompt_tokens = 4933
+    total_tokens = 5171
+
+        [request_results.usage.prompt_tokens_details]
+        cached_tokens = 3316
+[[request_results]]
+arm = "variant"
+attempted = true
+document_id = "edb43851eef86a9c3fb300dd032ebcc4a52a9e9d20b91742677238c64cb9c8b1"
+offline_input_tokens = 6349
+order = 35
+record_count = 4
+size = 13505207991
+size_vram = 12763801845
+status = "structural_or_evidence_issue"
+validation_issues = ["#/records/1/place: missing text value must have null evidence", "#/records/3/place: missing text value must have null evidence"]
+wall_seconds = 510.93629693984985
+
+    [request_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    model_digest_matches = true
+    only_one_model_loaded = true
+    placement_matches_compared_run = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [request_results.usage]
+    completion_tokens = 854
+    prompt_tokens = 6349
+    total_tokens = 7203
+
+        [request_results.usage.prompt_tokens_details]
+        cached_tokens = 3316
+[[request_results]]
+arm = "variant"
+attempted = true
+document_id = "0fc82473cf10089985ab3fc219c8aad3e6fc0eed0e11a584d6f7cd6a1c2a24c7"
+offline_input_tokens = 4554
+order = 36
+record_count = 4
+size = 13505207991
+size_vram = 12763801845
+status = "structural_or_evidence_issue"
+validation_issues = ["#/records/0/deaths/value: numeric value is not supported by a recognised literal in its quote", "#/records/2/deaths/value: numeric value is not supported by a recognised literal in its quote", "#/records/3/injuries/value: numeric value is not supported by a recognised literal in its quote"]
+wall_seconds = 575.5542418956757
+
+    [request_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    model_digest_matches = true
+    only_one_model_loaded = true
+    placement_matches_compared_run = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [request_results.usage]
+    completion_tokens = 1146
+    prompt_tokens = 4554
+    total_tokens = 5700
+
+        [request_results.usage.prompt_tokens_details]
+        cached_tokens = 3316
+[[request_results]]
+arm = "variant"
+attempted = true
+document_id = "58f1414227c45ce03f2b9ed685274174b18f6ca16a613207dad7c327511b938e"
+offline_input_tokens = 3563
+order = 37
+record_count = 0
+size = 13505207991
+size_vram = 12763801845
+status = "structurally_admissible"
+validation_issues = []
+wall_seconds = 10.685348987579346
+
+    [request_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    model_digest_matches = true
+    only_one_model_loaded = true
+    placement_matches_compared_run = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [request_results.usage]
+    completion_tokens = 5
+    prompt_tokens = 3563
+    total_tokens = 3568
+
+        [request_results.usage.prompt_tokens_details]
+        cached_tokens = 3316
+[[request_results]]
+arm = "variant"
+attempted = true
+document_id = "e67791b940475f503999d55dd2a099f5cad0943c8b12a343b0561ddaa53f900d"
+offline_input_tokens = 6370
+order = 38
+record_count = 14
+size = 13505207991
+size_vram = 12763801845
+status = "structural_or_evidence_issue"
+validation_issues = ["#/records/1/date: missing text value must have null evidence", "#/records/2/place: missing text value must have null evidence", "#/records/2/date: missing text value must have null evidence", "#/records/3/date: missing text value must have null evidence", "#/records/4/date: missing text value must have null evidence", "#/records/5/date: missing text value must have null evidence", "#/records/6/date: missing text value must have null evidence", "#/records/7/date: missing text value must have null evidence", "#/records/10/place: quote is not an exact substring of input text", "#/records/10/date: missing text value must have null evidence", "#/records/13/place: as_written text does not occur in its supporting quote", "#/records/13/date: missing text value must have null evidence", "#/records/13/damage_direct/scope_as_written: as_written span is absent from its supporting quote"]
+wall_seconds = 1828.1340401172638
+
+    [request_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    model_digest_matches = true
+    only_one_model_loaded = true
+    placement_matches_compared_run = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [request_results.usage]
+    completion_tokens = 3440
+    prompt_tokens = 6370
+    total_tokens = 9810
+
+        [request_results.usage.prompt_tokens_details]
+        cached_tokens = 3406
+[[request_results]]
+arm = "variant"
+attempted = true
+document_id = "50d8d2cca590ca153cfa9843f57f1963564c4620c153fc939ad437f0b40157d6"
+offline_input_tokens = 3910
+order = 39
+record_count = 3
+size = 13505207991
+size_vram = 12763801845
+status = "structural_or_evidence_issue"
+validation_issues = ["#/records/1/place: missing text value must have null evidence", "#/records/1/damage_direct/scope_as_written: as_written span is absent from its supporting quote"]
+wall_seconds = 361.2846369743347
+
+    [request_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    model_digest_matches = true
+    only_one_model_loaded = true
+    placement_matches_compared_run = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [request_results.usage]
+    completion_tokens = 738
+    prompt_tokens = 3910
+    total_tokens = 4648
+
+        [request_results.usage.prompt_tokens_details]
+        cached_tokens = 3316
+[[request_results]]
+arm = "variant"
+attempted = true
+document_id = "f635acc2b35f3af3fb51a5d7e990b9d1540aa085006bd344c127107adfd07e0b"
+offline_input_tokens = 6040
+order = 40
+record_count = 5
+size = 13505207991
+size_vram = 12763801845
+status = "structural_or_evidence_issue"
+validation_issues = ["#/records/0/deaths/value: numeric value is not supported by a recognised literal in its quote", "#/records/1/deaths/value: numeric value is not supported by a recognised literal in its quote", "#/records/2/deaths: quote is not an exact substring of input text", "#/records/2/deaths/value: numeric value is not supported by a recognised literal in its quote", "#/records/3/place: as_written text does not occur in its supporting quote", "#/records/3/deaths/value: numeric value is not supported by a recognised literal in its quote", "#/records/4/deaths/value: numeric value is not supported by a recognised literal in its quote"]
+wall_seconds = 675.0335969924927
+
+    [request_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    model_digest_matches = true
+    only_one_model_loaded = true
+    placement_matches_compared_run = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [request_results.usage]
+    completion_tokens = 1214
+    prompt_tokens = 6040
+    total_tokens = 7254
+
+        [request_results.usage.prompt_tokens_details]
+        cached_tokens = 3316
+[[request_results]]
+arm = "variant"
+attempted = true
+document_id = "f7298eccbfde44039f44c268527ac4128c6fa1aa507110c14b88219f8629293d"
+offline_input_tokens = 3907
+order = 41
+record_count = 3
+size = 13505207991
+size_vram = 12763801845
+status = "structural_or_evidence_issue"
+validation_issues = ["#/records/0/place: missing text value must have null evidence", "#/records/2/place: missing text value must have null evidence"]
+wall_seconds = 358.5888829231262
+
+    [request_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    model_digest_matches = true
+    only_one_model_loaded = true
+    placement_matches_compared_run = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [request_results.usage]
+    completion_tokens = 732
+    prompt_tokens = 3907
+    total_tokens = 4639
+
+        [request_results.usage.prompt_tokens_details]
+        cached_tokens = 3316
+[[request_results]]
+arm = "variant"
+attempted = true
+document_id = "f7b441b08a6e109b7644193a2d1db41b906e125cae1b2e4126fb98e9f9850082"
+offline_input_tokens = 4865
+order = 42
+record_count = 6
+size = 13505207991
+size_vram = 12763801845
+status = "structural_or_evidence_issue"
+validation_issues = ["#/records/1/damage_direct/amount_as_written: as_written span is absent from its supporting quote", "#/records/3/place: as_written text does not occur in its supporting quote", "#/records/3/injuries/value: numeric value is not supported by a recognised literal in its quote", "#/records/3/damage_direct/amount_as_written: as_written span is absent from its supporting quote"]
+wall_seconds = 1033.7409060001373
+
+    [request_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    model_digest_matches = true
+    only_one_model_loaded = true
+    placement_matches_compared_run = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [request_results.usage]
+    completion_tokens = 2070
+    prompt_tokens = 4865
+    total_tokens = 6935
+
+        [request_results.usage.prompt_tokens_details]
+        cached_tokens = 3316
+[[request_results]]
+arm = "variant"
+attempted = true
+document_id = "76e1772fe95ebfecd369e1bb6777d3161aa83e77d4a21ef13050976b5771f972"
+offline_input_tokens = 4174
+order = 43
+record_count = 1
+size = 13505207991
+size_vram = 12763801845
+status = "structurally_admissible"
+validation_issues = []
+wall_seconds = 117.25049185752869
+
+    [request_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    model_digest_matches = true
+    only_one_model_loaded = true
+    placement_matches_compared_run = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [request_results.usage]
+    completion_tokens = 192
+    prompt_tokens = 4174
+    total_tokens = 4366
+
+        [request_results.usage.prompt_tokens_details]
+        cached_tokens = 3316
+[[request_results]]
+arm = "variant"
+attempted = true
+document_id = "98f120d40d424a77d52c0aa5244fafb51029b9a2e50fa7f06eeb7e3b900f32e2"
+offline_input_tokens = 4603
+order = 44
+record_count = 1
+size = 13505207991
+size_vram = 12763801845
+status = "structurally_admissible"
+validation_issues = []
+wall_seconds = 183.17231607437134
+
+    [request_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    model_digest_matches = true
+    only_one_model_loaded = true
+    placement_matches_compared_run = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [request_results.usage]
+    completion_tokens = 306
+    prompt_tokens = 4603
+    total_tokens = 4909
+
+        [request_results.usage.prompt_tokens_details]
+        cached_tokens = 3316
+[[request_results]]
+arm = "variant"
+attempted = true
+document_id = "f0c9637ea361ddbe7fa5f6ebbcaebcf7041c940fbf58609d4d4e289d5597bbb9"
+offline_input_tokens = 3584
+order = 45
+record_count = 1
+size = 13505207991
+size_vram = 12763801845
+status = "structurally_admissible"
+validation_issues = []
+wall_seconds = 119.26877808570862
+
+    [request_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    model_digest_matches = true
+    only_one_model_loaded = true
+    placement_matches_compared_run = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [request_results.usage]
+    completion_tokens = 239
+    prompt_tokens = 3584
+    total_tokens = 3823
+
+        [request_results.usage.prompt_tokens_details]
+        cached_tokens = 3316
+[[request_results]]
+arm = "variant"
+attempted = true
+document_id = "2335eb9d7e4b80768394329285b0d1c6e689662a701f2e534d669b01995702fd"
+offline_input_tokens = 4239
+order = 46
+record_count = 0
+size = 13505207991
+size_vram = 12763801845
+status = "structurally_admissible"
+validation_issues = []
+wall_seconds = 32.93513798713684
+
+    [request_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    model_digest_matches = true
+    only_one_model_loaded = true
+    placement_matches_compared_run = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [request_results.usage]
+    completion_tokens = 6
+    prompt_tokens = 4239
+    total_tokens = 4245
+
+        [request_results.usage.prompt_tokens_details]
+        cached_tokens = 3316
+[[request_results]]
+arm = "variant"
+attempted = true
+document_id = "cc32d015a890669e6f60dd3ff22e8e38e5783e087a64fc5df13ae15205af08fe"
+offline_input_tokens = 4078
+order = 47
+record_count = 3
+size = 13505207991
+size_vram = 12763801845
+status = "structurally_admissible"
+validation_issues = []
+wall_seconds = 424.7253849506378
+
+    [request_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    model_digest_matches = true
+    only_one_model_loaded = true
+    placement_matches_compared_run = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [request_results.usage]
+    completion_tokens = 870
+    prompt_tokens = 4078
+    total_tokens = 4948
+
+        [request_results.usage.prompt_tokens_details]
+        cached_tokens = 3316
+[[request_results]]
+arm = "variant"
+attempted = true
+document_id = "7834b243a5154e00069910776133eff357163a908195ae61a331de0e0cc5e72f"
+offline_input_tokens = 4276
+order = 48
+record_count = 6
+size = 13505207991
+size_vram = 12763801845
+status = "structural_or_evidence_issue"
+validation_issues = ["#/records/2/damage_direct/scope_as_written: as_written span is absent from its supporting quote"]
+wall_seconds = 789.44500207901
+
+    [request_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    model_digest_matches = true
+    only_one_model_loaded = true
+    placement_matches_compared_run = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [request_results.usage]
+    completion_tokens = 1623
+    prompt_tokens = 4276
+    total_tokens = 5899
+
+        [request_results.usage.prompt_tokens_details]
+        cached_tokens = 3316
+[[request_results]]
+arm = "variant"
+attempted = true
+document_id = "0e99954ae06c5e3bcb3dd1283ea6115609cf28f6f5ddb172ed65e37f7f495f7e"
+offline_input_tokens = 3796
+order = 49
+record_count = 1
+size = 13505207991
+size_vram = 12763801845
+status = "structural_or_evidence_issue"
+validation_issues = ["#/records/0/deaths/value: numeric value is not supported by a recognised literal in its quote"]
+wall_seconds = 168.35453987121582
+
+    [request_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    model_digest_matches = true
+    only_one_model_loaded = true
+    placement_matches_compared_run = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [request_results.usage]
+    completion_tokens = 330
+    prompt_tokens = 3796
+    total_tokens = 4126
+
+        [request_results.usage.prompt_tokens_details]
+        cached_tokens = 3316
+[[request_results]]
+arm = "variant"
+attempted = true
+document_id = "ce342bbfeedb5d26e1df7b74821475de7ea1b81e71c1142ae330524fc9c5262e"
+offline_input_tokens = 3837
+order = 50
+record_count = 1
+size = 13505207991
+size_vram = 12763801845
+status = "structurally_admissible"
+validation_issues = []
+wall_seconds = 145.94680404663086
+
+    [request_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    model_digest_matches = true
+    only_one_model_loaded = true
+    placement_matches_compared_run = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [request_results.usage]
+    completion_tokens = 279
+    prompt_tokens = 3837
+    total_tokens = 4116
+
+        [request_results.usage.prompt_tokens_details]
+        cached_tokens = 3316
+[[request_results]]
+arm = "variant"
+attempted = true
+document_id = "ea3d191b6cab0a2cc64de1280e6e83be354396c8c575463520aee7b7a903d0f7"
+offline_input_tokens = 6200
+order = 51
+record_count = 1
+size = 13505207991
+size_vram = 12763801845
+status = "structural_or_evidence_issue"
+validation_issues = ["#/records/0/deaths/value: numeric value is not supported by a recognised literal in its quote"]
+wall_seconds = 197.2461531162262
+
+    [request_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    model_digest_matches = true
+    only_one_model_loaded = true
+    placement_matches_compared_run = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [request_results.usage]
+    completion_tokens = 221
+    prompt_tokens = 6200
+    total_tokens = 6421
+
+        [request_results.usage.prompt_tokens_details]
+        cached_tokens = 3316
+[[request_results]]
+arm = "variant"
+attempted = true
+document_id = "a2d0b074299183406f26bad5722e082e16bcbc91b952aa7b78a40beb598b2efb"
+offline_input_tokens = 4497
+order = 52
+record_count = 1
+size = 13505207991
+size_vram = 12763801845
+status = "structural_or_evidence_issue"
+validation_issues = ["#/records/0/deaths/value: numeric value is not supported by a recognised literal in its quote"]
+wall_seconds = 138.6433801651001
+
+    [request_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    model_digest_matches = true
+    only_one_model_loaded = true
+    placement_matches_compared_run = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [request_results.usage]
+    completion_tokens = 219
+    prompt_tokens = 4497
+    total_tokens = 4716
+
+        [request_results.usage.prompt_tokens_details]
+        cached_tokens = 3316
+[[request_results]]
+arm = "variant"
+attempted = true
+document_id = "f32a78b13aca1f6184564ca16cc5ce00157729994ec46867c11434399067bd89"
+offline_input_tokens = 4797
+order = 53
+record_count = 5
+size = 13505207991
+size_vram = 12763801845
+status = "structural_or_evidence_issue"
+validation_issues = ["#/records/0/place: as_written text does not occur in its supporting quote", "#/records/1/place: missing text value must have null evidence", "#/records/4/place: as_written text does not occur in its supporting quote"]
+wall_seconds = 500.219269990921
+
+    [request_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    model_digest_matches = true
+    only_one_model_loaded = true
+    placement_matches_compared_run = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [request_results.usage]
+    completion_tokens = 964
+    prompt_tokens = 4797
+    total_tokens = 5761
+
+        [request_results.usage.prompt_tokens_details]
+        cached_tokens = 3316
+[[request_results]]
+arm = "variant"
+attempted = true
+document_id = "0cd80fd83d53bf6028608368670341c1bbba1c32923642c97cca1df937fb8951"
+offline_input_tokens = 5080
+order = 54
+record_count = 10
+size = 13505207991
+size_vram = 12763801845
+status = "structural_or_evidence_issue"
+validation_issues = ["#/records/6/place: as_written text does not occur in its supporting quote", "#/records/7/deaths/value: numeric value is not supported by a recognised literal in its quote", "#/records/8/deaths/value: numeric value is not supported by a recognised literal in its quote", "#/records/9/place: as_written text does not occur in its supporting quote"]
+wall_seconds = 1774.2056000232697
+
+    [request_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    model_digest_matches = true
+    only_one_model_loaded = true
+    placement_matches_compared_run = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [request_results.usage]
+    completion_tokens = 3522
+    prompt_tokens = 5080
+    total_tokens = 8602
+
+        [request_results.usage.prompt_tokens_details]
+        cached_tokens = 3316
+[[request_results]]
+arm = "variant"
+attempted = true
+document_id = "3bfb7a218cdbcf352292539ad3f81fdcbd47de00e4cb983f9f9f619f516658b7"
+offline_input_tokens = 4353
+order = 55
+record_count = 1
+size = 13505207991
+size_vram = 12763801845
+status = "structural_or_evidence_issue"
+validation_issues = ["#/records/0/place: missing text value must have null evidence"]
+wall_seconds = 120.02295398712158
+
+    [request_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    model_digest_matches = true
+    only_one_model_loaded = true
+    placement_matches_compared_run = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [request_results.usage]
+    completion_tokens = 187
+    prompt_tokens = 4353
+    total_tokens = 4540
+
+        [request_results.usage.prompt_tokens_details]
+        cached_tokens = 3316
+[[request_results]]
+arm = "variant"
+attempted = true
+document_id = "66157d82134111cf030923422be555d66abcf6c086359949934d2179b8ea634f"
+offline_input_tokens = 3647
+order = 56
+record_count = 0
+size = 13505207991
+size_vram = 12763801845
+status = "structurally_admissible"
+validation_issues = []
+wall_seconds = 14.385164022445679
+
+    [request_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    model_digest_matches = true
+    only_one_model_loaded = true
+    placement_matches_compared_run = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [request_results.usage]
+    completion_tokens = 5
+    prompt_tokens = 3647
+    total_tokens = 3652
+
+        [request_results.usage.prompt_tokens_details]
+        cached_tokens = 3316
+[[request_results]]
+arm = "variant"
+attempted = true
+document_id = "a0952f9ccc31f35dba0b2068238c54f1c4a69b0960fe14799ce5743ad9d7b69b"
+offline_input_tokens = 6368
+order = 57
+record_count = 1
+size = 13505207991
+size_vram = 12763801845
+status = "structurally_admissible"
+validation_issues = []
+wall_seconds = 215.42542481422424
+
+    [request_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    model_digest_matches = true
+    only_one_model_loaded = true
+    placement_matches_compared_run = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [request_results.usage]
+    completion_tokens = 254
+    prompt_tokens = 6368
+    total_tokens = 6622
+
+        [request_results.usage.prompt_tokens_details]
+        cached_tokens = 3406
+[[request_results]]
+arm = "variant"
+attempted = true
+document_id = "382342eaf549a0ec1f20df26727a98c242e6dc5012d79f3ab5e22abc40d71c88"
+offline_input_tokens = 4636
+order = 58
+record_count = 1
+size = 13505207991
+size_vram = 12763801845
+status = "structurally_admissible"
+validation_issues = []
+wall_seconds = 164.20985507965088
+
+    [request_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    model_digest_matches = true
+    only_one_model_loaded = true
+    placement_matches_compared_run = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [request_results.usage]
+    completion_tokens = 260
+    prompt_tokens = 4636
+    total_tokens = 4896
+
+        [request_results.usage.prompt_tokens_details]
+        cached_tokens = 3316
+[[request_results]]
+arm = "variant"
+attempted = true
+document_id = "a313032718edbf4232726ce2be0ef2859679a6f09ae38cafb823ad332434d7e4"
+offline_input_tokens = 4261
+order = 59
+record_count = 1
+size = 13505207991
+size_vram = 12763801845
+status = "structural_or_evidence_issue"
+validation_issues = ["#/records/0/damage_direct/scope_as_written: as_written span is absent from its supporting quote"]
+wall_seconds = 203.6310851573944
+
+    [request_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    model_digest_matches = true
+    only_one_model_loaded = true
+    placement_matches_compared_run = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [request_results.usage]
+    completion_tokens = 372
+    prompt_tokens = 4261
+    total_tokens = 4633
+
+        [request_results.usage.prompt_tokens_details]
+        cached_tokens = 3316
+[[request_results]]
+arm = "variant"
+attempted = true
+document_id = "675ce144a5462ab17036782ac53caf2c8e8ded14081700878b73e9312f9b032c"
+offline_input_tokens = 6199
+order = 60
+record_count = 6
+size = 13505207991
+size_vram = 12763801845
+status = "structural_or_evidence_issue"
+validation_issues = ["#/records/4/place: as_written text does not occur in its supporting quote", "#/records/5/place: as_written text does not occur in its supporting quote", "#/records/5/damage_direct/amount_as_written: as_written span is absent from its supporting quote"]
+wall_seconds = 1103.8522009849548
+
+    [request_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    model_digest_matches = true
+    only_one_model_loaded = true
+    placement_matches_compared_run = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [request_results.usage]
+    completion_tokens = 2061
+    prompt_tokens = 6199
+    total_tokens = 8260
+
+        [request_results.usage.prompt_tokens_details]
+        cached_tokens = 3316
+
+[status_counts.repeat_baseline]
+structural_or_evidence_issue = 1
+structurally_admissible = 9
+
+[status_counts.variant]
+structural_or_evidence_issue = 24
+structurally_admissible = 36

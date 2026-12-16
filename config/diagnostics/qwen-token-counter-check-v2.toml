@@ -1,0 +1,15 @@
+version = "qwen-token-counter-check-v2"
+tokenizer_manifest = "sources/qwen3.8-tokenizer-2026-11-02.toml"
+counter_module = "src/QwenTokenCounter.jl"
+result_manifest = "sources/qwen-token-counter-check-v2.toml"
+supersedes = "qwen-token-counter-check-v1: the counter failed on a text ending in a non-ASCII character (never the case for a rendered request, which ends in ASCII); fixed, and the first passes of development-long-v1 added."
+run_manifests = [
+    "sources/qwen-development-full-v1.toml",
+    "sources/qwen-development-full-v2.toml",
+    "sources/qwen-development-full-v3.toml",
+    "sources/qwen-development-full-v4.toml",
+    "sources/qwen-development-full-v5.toml",
+    "sources/qwen-development-money-v1.toml",
+    "sources/qwen-development-long-v1.toml",
+]
+purpose = "Check the Julia Qwen token counter (no tokenizer library) against Ollama's native prompt-token counts: every saved request of the listed Qwen runs that has a recorded usage (the first pass for development-long-v1) is counted, and the count must equal the native count exactly. Only an exact agreement on every request lets the counter replace a byte bound."

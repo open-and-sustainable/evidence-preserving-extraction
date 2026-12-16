@@ -1,0 +1,376 @@
+config_sha256 = "9eb4afd8cc9239ebee4f497af2dd2e4e81101d1d95c27edb161e5a084e5c1ab6"
+cut_off_again = 0
+documents = 5
+errors = []
+finished_at_utc = "2026-11-24T14:06:29.679"
+last_session_started_at_utc = "2026-11-24T12:41:33.824"
+output_policy_sha256 = "2eb3cb88b21dff2d8759ce4139db2f3339a90f6c3c0eb868248461e911c667e0"
+request_timeout_seconds = 2700
+reserved_input_files_opened = 0
+resumed = false
+run_directory = "experiments/output-cap-check-v1/runs/gemma/20261124T124133"
+runner_sha256 = "4e9257ac67d32e3c8b2a404f64e3cb3b52972a72f7c5bb3973d28bcaffce5373"
+status = "completed"
+token_manifest_sha256 = "62d263355b4869d64398e05288e007a3ffdf2889fd11831b0b50ccd4450b5f88"
+variant_manifest_sha256 = "16c84f2a0ee9ea05605f80496ef6055882e60fc9d89819ce57ec5f262e144f7d"
+version = "gemma-output-cap-check-v1"
+
+[[artifacts]]
+bytes = 187826
+path = "experiments/output-cap-check-v1/runs/gemma/20261124T124133/gpu-telemetry.jsonl"
+sha256 = "eec587815e1a2f923dc363c0fef00326de6c91d09a5159c652f0ece639422667"
+[[artifacts]]
+bytes = 3194
+path = "experiments/output-cap-check-v1/runs/gemma/20261124T124133/installed-models-20261124T124133-response.json"
+sha256 = "7c9e36120cc3be5756b047fb7fa1a318edf12bae0807cdd8e9315855fae7c43c"
+[[artifacts]]
+bytes = 17
+path = "experiments/output-cap-check-v1/runs/gemma/20261124T124133/kernel-gpu.log"
+sha256 = "19c4e28b2f54ea8f217db4e622b0a5c758efa7b77ce2dc0394b6d159568c0b2e"
+[[artifacts]]
+bytes = 341695
+path = "experiments/output-cap-check-v1/runs/gemma/20261124T124133/ollama-runtime.log"
+sha256 = "22527e781f4b87bbfd62dee110b92f20605948fa016303bd1ea094caf2eca7c5"
+[[artifacts]]
+bytes = 21
+path = "experiments/output-cap-check-v1/runs/gemma/20261124T124133/server-version-20261124T124133-response.json"
+sha256 = "63f2fd8d6986831e7655600d9ba0dcba9b39582159cac5a84c6f5ba71c706fea"
+[[artifacts]]
+bytes = 90
+path = "experiments/output-cap-check-v1/runs/gemma/20261124T124133/unload-20261124T124133-request.json"
+sha256 = "53407bf1dd5707a90249d301287150e4c479aa5067826ff11193a8079ba63d75"
+[[artifacts]]
+bytes = 157
+path = "experiments/output-cap-check-v1/runs/gemma/20261124T124133/unload-20261124T124133-response.json"
+sha256 = "d1b6fa77ad3da38280b95d8eb5553d81e5dc084ed2cff67b00b839f2eb532507"
+[[artifacts]]
+bytes = 1501
+path = "experiments/output-cap-check-v1/runs/gemma/20261124T124133/configuration/20261124T124133/config/output-policy-v1.toml"
+sha256 = "2eb3cb88b21dff2d8759ce4139db2f3339a90f6c3c0eb868248461e911c667e0"
+[[artifacts]]
+bytes = 4310
+path = "experiments/output-cap-check-v1/runs/gemma/20261124T124133/configuration/20261124T124133/config/diagnostics/output-cap-check-v1.toml"
+sha256 = "9eb4afd8cc9239ebee4f497af2dd2e4e81101d1d95c27edb161e5a084e5c1ab6"
+[[artifacts]]
+bytes = 7363
+path = "experiments/output-cap-check-v1/runs/gemma/20261124T124133/configuration/20261124T124133/config/prompt-variants/units-clarification-v5-extraction-v2.toml"
+sha256 = "899ddcaa4fbb564824ca94964c8c08e7d9af483200d7373edfc45d8fcdaf448e"
+[[artifacts]]
+bytes = 11910
+path = "experiments/output-cap-check-v1/runs/gemma/20261124T124133/configuration/20261124T124133/scripts/run_output_cap_check_v1.jl"
+sha256 = "4e9257ac67d32e3c8b2a404f64e3cb3b52972a72f7c5bb3973d28bcaffce5373"
+[[artifacts]]
+bytes = 3761
+path = "experiments/output-cap-check-v1/runs/gemma/20261124T124133/configuration/20261124T124133/sources/extraction-v2-frozen.toml"
+sha256 = "dd4819f0cb4a8d0718283ddbaa513e569cb45b035f4e64f595840634e00ed79d"
+[[artifacts]]
+bytes = 2170
+path = "experiments/output-cap-check-v1/runs/gemma/20261124T124133/configuration/20261124T124133/sources/output-cap-check-v1-tokens.toml"
+sha256 = "62d263355b4869d64398e05288e007a3ffdf2889fd11831b0b50ccd4450b5f88"
+[[artifacts]]
+bytes = 1117
+path = "experiments/output-cap-check-v1/runs/gemma/20261124T124133/configuration/20261124T124133/sources/units-clarification-v5-extraction-v2.toml"
+sha256 = "16c84f2a0ee9ea05605f80496ef6055882e60fc9d89819ce57ec5f262e144f7d"
+[[artifacts]]
+bytes = 2571
+path = "experiments/output-cap-check-v1/runs/gemma/20261124T124133/configuration/20261124T124133/src/ExtractionContractV2.jl"
+sha256 = "9c7b126701435938ee4c6f0841a99d44742be05e276db0f04aa38469b0dba0d9"
+[[artifacts]]
+bytes = 2965
+path = "experiments/output-cap-check-v1/runs/gemma/20261124T124133/configuration/20261124T124133/src/LocalModelDiagnostics.jl"
+sha256 = "6cc56eab8f4b37eafd864a3ca50b24cadd4ddaf05b6d3c2b3d19a5b65e66ee0e"
+[[artifacts]]
+bytes = 1824
+path = "experiments/output-cap-check-v1/runs/gemma/20261124T124133/configuration/20261124T124133/src/OutputPolicy.jl"
+sha256 = "cda73070d0ca93b8fc048e6445b0f1b555fffc34d8f8c025591a76b487fdcb41"
+[[artifacts]]
+bytes = 2051
+path = "experiments/output-cap-check-v1/runs/gemma/20261124T124133/configuration/20261124T124133/src/PromptExperiment.jl"
+sha256 = "ffc39da3867a7b98611aaf34780e34494caa459ddf37afd4160363da2f9e02f0"
+[[artifacts]]
+bytes = 5043
+path = "experiments/output-cap-check-v1/runs/gemma/20261124T124133/documents/12061565f530e2f8b6f0778f26e209febfe1765d6ce21c55d4e640ac95bb4e67/diagnostic.json"
+sha256 = "f9319442cd029b2be8c05b682814b3c6c327dc02b44222ebfd2583cb8155daf3"
+[[artifacts]]
+bytes = 42036
+path = "experiments/output-cap-check-v1/runs/gemma/20261124T124133/documents/12061565f530e2f8b6f0778f26e209febfe1765d6ce21c55d4e640ac95bb4e67/provider-request.json"
+sha256 = "f7075613b894e06d45b265f49498946a8bd2174eab6a15435593f981d2f713df"
+[[artifacts]]
+bytes = 30387
+path = "experiments/output-cap-check-v1/runs/gemma/20261124T124133/documents/12061565f530e2f8b6f0778f26e209febfe1765d6ce21c55d4e640ac95bb4e67/provider-response.json"
+sha256 = "f0b279f8ab2d8a39d60d54fe3f3a7c87dc65664a4c68243e2e2985231da1b5f5"
+[[artifacts]]
+bytes = 42036
+path = "experiments/output-cap-check-v1/runs/gemma/20261124T124133/documents/12061565f530e2f8b6f0778f26e209febfe1765d6ce21c55d4e640ac95bb4e67/request.json"
+sha256 = "ee07f3e7ef824447491debf56f5b03c6a1d721e50628406e7edf3e5434f9e27e"
+[[artifacts]]
+bytes = 486
+path = "experiments/output-cap-check-v1/runs/gemma/20261124T124133/documents/12061565f530e2f8b6f0778f26e209febfe1765d6ce21c55d4e640ac95bb4e67/running-response.json"
+sha256 = "5a4ad405647abb972d5905fb4e630def63fd88dac83d4554df92ff9a02ff2547"
+[[artifacts]]
+bytes = 3071
+path = "experiments/output-cap-check-v1/runs/gemma/20261124T124133/documents/3fa1c614a50166e7b80f4f518e49fc9b7c0865a8a5fef0ba502a7e059b024dd3/diagnostic.json"
+sha256 = "f8cfc34d38b6c81ca069e0433d684d5a20c434b1a239449754f5ff34412d5f19"
+[[artifacts]]
+bytes = 41001
+path = "experiments/output-cap-check-v1/runs/gemma/20261124T124133/documents/3fa1c614a50166e7b80f4f518e49fc9b7c0865a8a5fef0ba502a7e059b024dd3/provider-request.json"
+sha256 = "4e1471191fd9a743ae036aa22dca0e6c12569c02a990456dfa816a7311796573"
+[[artifacts]]
+bytes = 24330
+path = "experiments/output-cap-check-v1/runs/gemma/20261124T124133/documents/3fa1c614a50166e7b80f4f518e49fc9b7c0865a8a5fef0ba502a7e059b024dd3/provider-response.json"
+sha256 = "d7d6aa49082f2a3e8c767ca65b1b605b1d01619327f2021db0ff2d167dfe71ca"
+[[artifacts]]
+bytes = 41001
+path = "experiments/output-cap-check-v1/runs/gemma/20261124T124133/documents/3fa1c614a50166e7b80f4f518e49fc9b7c0865a8a5fef0ba502a7e059b024dd3/request.json"
+sha256 = "76f3e32b5ea40099093a163928e319eac90be82be60c13234d5a3386d9fa6e88"
+[[artifacts]]
+bytes = 487
+path = "experiments/output-cap-check-v1/runs/gemma/20261124T124133/documents/3fa1c614a50166e7b80f4f518e49fc9b7c0865a8a5fef0ba502a7e059b024dd3/running-response.json"
+sha256 = "9f47f7ccc01eb7757b7690f850faa67fb898f726483e0d0afbb2db43896b2ded"
+[[artifacts]]
+bytes = 1266
+path = "experiments/output-cap-check-v1/runs/gemma/20261124T124133/documents/500ff773fb5380ddb60427240dc7a84243575c39040f89e839ebe503dfccdd0e/diagnostic.json"
+sha256 = "c9e115478fa5f641cb645372576c43b5c58bb80d5526c715d789c9145446355b"
+[[artifacts]]
+bytes = 44789
+path = "experiments/output-cap-check-v1/runs/gemma/20261124T124133/documents/500ff773fb5380ddb60427240dc7a84243575c39040f89e839ebe503dfccdd0e/provider-request.json"
+sha256 = "bf0163f7e173efdf92f4669c771a3117b70d564561452756d245542c44bab5f5"
+[[artifacts]]
+bytes = 31610
+path = "experiments/output-cap-check-v1/runs/gemma/20261124T124133/documents/500ff773fb5380ddb60427240dc7a84243575c39040f89e839ebe503dfccdd0e/provider-response.json"
+sha256 = "b5c6909efad1b92b0b8309433b2c6b1be66c0b964e1217bebcc66ba36f097e31"
+[[artifacts]]
+bytes = 44789
+path = "experiments/output-cap-check-v1/runs/gemma/20261124T124133/documents/500ff773fb5380ddb60427240dc7a84243575c39040f89e839ebe503dfccdd0e/request.json"
+sha256 = "9a78c61a9aab8ba984508dba2134b7ec47979a006ab88ba9f1e874cf6ffb1d1b"
+[[artifacts]]
+bytes = 487
+path = "experiments/output-cap-check-v1/runs/gemma/20261124T124133/documents/500ff773fb5380ddb60427240dc7a84243575c39040f89e839ebe503dfccdd0e/running-response.json"
+sha256 = "6671497595efb681bc43180cb457861c24595661dcbb9256d6dcfd823f8e78df"
+[[artifacts]]
+bytes = 4080
+path = "experiments/output-cap-check-v1/runs/gemma/20261124T124133/documents/663190f66d05cb924a27bfb3273e542c7fc4a3c90f46f40fd048cd4c3296e79c/diagnostic.json"
+sha256 = "4b9bc880e81283f5e6f6b77e3672e3358490c21eb681ea4e9033eafcb72c4236"
+[[artifacts]]
+bytes = 46350
+path = "experiments/output-cap-check-v1/runs/gemma/20261124T124133/documents/663190f66d05cb924a27bfb3273e542c7fc4a3c90f46f40fd048cd4c3296e79c/provider-request.json"
+sha256 = "a02c8e43cffb432c3f141b5fc22ed8682b28c19c9bea12a6f797cfa4e3a67606"
+[[artifacts]]
+bytes = 45372
+path = "experiments/output-cap-check-v1/runs/gemma/20261124T124133/documents/663190f66d05cb924a27bfb3273e542c7fc4a3c90f46f40fd048cd4c3296e79c/provider-response.json"
+sha256 = "fe15597702251e02e25ebda667c08a2a2ce5013c3c2c18df6170dca962361d30"
+[[artifacts]]
+bytes = 46350
+path = "experiments/output-cap-check-v1/runs/gemma/20261124T124133/documents/663190f66d05cb924a27bfb3273e542c7fc4a3c90f46f40fd048cd4c3296e79c/request.json"
+sha256 = "8356508acbff6bc146bdf51d09e882b80942d83e921f91fc61aefa5eb35f9835"
+[[artifacts]]
+bytes = 487
+path = "experiments/output-cap-check-v1/runs/gemma/20261124T124133/documents/663190f66d05cb924a27bfb3273e542c7fc4a3c90f46f40fd048cd4c3296e79c/running-response.json"
+sha256 = "690fce6d89c8bc3164b404c81705c023d9c73bc727001bb486d59f49e266a021"
+[[artifacts]]
+bytes = 1691
+path = "experiments/output-cap-check-v1/runs/gemma/20261124T124133/documents/ff9ea4e884ab96214a7df48264cd1d573c96c01ee16f6df416dc8de202543fc1/diagnostic.json"
+sha256 = "9ec437e2ee1abec208b6e23c792ace0f7012c8c82751d2101845b13f2625d24e"
+[[artifacts]]
+bytes = 43461
+path = "experiments/output-cap-check-v1/runs/gemma/20261124T124133/documents/ff9ea4e884ab96214a7df48264cd1d573c96c01ee16f6df416dc8de202543fc1/provider-request.json"
+sha256 = "9bc1e0304a157cbb9bfe732f05a60c04ea7e8b559c4c11c5e110beda7d47968a"
+[[artifacts]]
+bytes = 23306
+path = "experiments/output-cap-check-v1/runs/gemma/20261124T124133/documents/ff9ea4e884ab96214a7df48264cd1d573c96c01ee16f6df416dc8de202543fc1/provider-response.json"
+sha256 = "8e777b841c7345dd8587337ecf4fad98eb185fdbdc9bb6731f8b92bfb71fd154"
+[[artifacts]]
+bytes = 43461
+path = "experiments/output-cap-check-v1/runs/gemma/20261124T124133/documents/ff9ea4e884ab96214a7df48264cd1d573c96c01ee16f6df416dc8de202543fc1/request.json"
+sha256 = "c4ba3a96524ccb7f044c157edaee4f2a60264433e3e0388cb8d495114dafa44d"
+[[artifacts]]
+bytes = 487
+path = "experiments/output-cap-check-v1/runs/gemma/20261124T124133/documents/ff9ea4e884ab96214a7df48264cd1d573c96c01ee16f6df416dc8de202543fc1/running-response.json"
+sha256 = "221af37eca16efcdd42c649a9900e5fea0a83ac48c0598fbcaf3d8080b32c16a"
+
+[contract]
+config_sha256 = "a152d5174ddcb1409c5468789d2a0950f12956da653ccbc4153e08f77cc67e39"
+config_version = "extraction-v2-frozen"
+examples_sha256 = "8002ae0e87a6e9f6e962bb937c9f5da8ef5266bc3813b09b6e78f882ab1942af"
+julia_manifest_sha256 = "7749eb9f175d0b66515403070bdc49baa1fa1431eedba7037901eb9a9dc19ea7"
+julia_version = "1.13.3"
+language = "en"
+project_sha256 = "044cfb93df0439d641873ddebc522c89ed3b9127b18f1fd1245336e0de5bd32c"
+prompt_version = "prompt-v3-event-hazard"
+rendered_prompt_sha256 = "ab726abc406949c0388ebecaffff9b3b5633be03c84283ab6b138eeac3e7a77c"
+schema_sha256 = "1ea9eccc7d352c3a16ed368176c53a29312fbc7d6e7218e32eb68a90654bdde6"
+schema_version = "extraction-v2"
+validator_sha256 = "9d8a73515df52f04297c14e1b2d1f76693838a0ece0a0ac53875d412d54fa13c"
+
+[[document_results]]
+attempted = true
+cut_off_completion_tokens = 8192
+document_id = "ff9ea4e884ab96214a7df48264cd1d573c96c01ee16f6df416dc8de202543fc1"
+expected_native_prompt_tokens = 7429
+finish_reason = "stop"
+input_token_bound = 17108
+max_tokens = 16384
+record_count = 18
+source = "development-money-v1"
+source_order = 239
+status = "structural_or_evidence_issue"
+validation_issues = ["#/records/1/place: as_written text does not occur in its supporting quote", "#/records/1/damage_direct/scope_as_written: as_written span is absent from its supporting quote", "#/records/4/damage_direct/scope_as_written: as_written span is absent from its supporting quote", "#/records/10/place: missing text value must have null evidence", "#/records/14/place: as_written text does not occur in its supporting quote", "#/records/2/hazard: hazard type needs the hazard word as written", "#/records/3/hazard: hazard type needs the hazard word as written", "#/records/12/hazard: hazard type needs the hazard word as written", "#/records/16/hazard: hazard type needs the hazard word as written"]
+wall_seconds = 721.2923400402069
+
+    [document_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    fully_gpu_loaded = true
+    model_digest_matches = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [document_results.usage]
+    completion_tokens = 5692
+    prompt_tokens = 7429
+    total_tokens = 13121
+
+        [document_results.usage.prompt_tokens_details]
+        cached_tokens = 0
+[[document_results]]
+attempted = true
+cut_off_completion_tokens = 8192
+document_id = "663190f66d05cb924a27bfb3273e542c7fc4a3c90f46f40fd048cd4c3296e79c"
+expected_native_prompt_tokens = 8637
+finish_reason = "stop"
+input_token_bound = 19925
+max_tokens = 16384
+record_count = 40
+source = "development-money-v1"
+source_order = 283
+status = "structural_or_evidence_issue"
+validation_issues = ["#/records/0/place: as_written text does not occur in its supporting quote", "#/records/4/place: as_written text does not occur in its supporting quote", "#/records/4/date: as_written text does not occur in its supporting quote", "#/records/11/place: missing text value must have null evidence", "#/records/12/place: quote is not an exact substring of input text", "#/records/12/date: quote is not an exact substring of input text", "#/records/14/damage_direct: unquantified money claim must have null amount_as_written", "#/records/17/place: quote is not an exact substring of input text", "#/records/17/date: quote is not an exact substring of input text", "#/records/18/place: quote is not an exact substring of input text", "#/records/18/date: quote is not an exact substring of input text", "#/records/19/place: quote is not an exact substring of input text", "#/records/19/date: quote is not an exact substring of input text", "#/records/25/place: quote is not an exact substring of input text", "#/records/26/place: quote is not an exact substring of input text", "#/records/29/place: quote is not an exact substring of input text", "#/records/29/date: quote is not an exact substring of input text", "#/records/31/place: quote is not an exact substring of input text", "#/records/31/date: quote is not an exact substring of input text", "#/records/31/damage_direct/scope_as_written: as_written span is absent from its supporting quote", "#/records/33/place: quote is not an exact substring of input text", "#/records/33/date: quote is not an exact substring of input text", "#/records/38/place: quote is not an exact substring of input text", "#/records/38/date: quote is not an exact substring of input text", "#/records/4/hazard: quote is not an exact substring of input text", "#/records/12/event: quote is not an exact substring of input text", "#/records/12/hazard: quote is not an exact substring of input text", "#/records/17/hazard: quote is not an exact substring of input text", "#/records/18/event: quote is not an exact substring of input text", "#/records/18/hazard: quote is not an exact substring of input text", "#/records/19/event: quote is not an exact substring of input text", "#/records/19/hazard: quote is not an exact substring of input text", "#/records/26/hazard: quote is not an exact substring of input text", "#/records/29/hazard: quote is not an exact substring of input text", "#/records/31/event: quote is not an exact substring of input text", "#/records/31/hazard: quote is not an exact substring of input text", "#/records/33/event: quote is not an exact substring of input text", "#/records/33/hazard: quote is not an exact substring of input text", "#/records/38/event: quote is not an exact substring of input text", "#/records/38/hazard: quote is not an exact substring of input text"]
+wall_seconds = 1563.1651830673218
+
+    [document_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    fully_gpu_loaded = true
+    model_digest_matches = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [document_results.usage]
+    completion_tokens = 12729
+    prompt_tokens = 8637
+    total_tokens = 21366
+
+        [document_results.usage.prompt_tokens_details]
+        cached_tokens = 0
+[[document_results]]
+attempted = true
+cut_off_completion_tokens = 8192
+document_id = "500ff773fb5380ddb60427240dc7a84243575c39040f89e839ebe503dfccdd0e"
+expected_native_prompt_tokens = 8209
+finish_reason = "stop"
+input_token_bound = 18368
+max_tokens = 16384
+record_count = 27
+source = "development-money-v1"
+source_order = 286
+status = "structural_or_evidence_issue"
+validation_issues = ["#/records/0/place: as_written text does not occur in its supporting quote", "#/records/6/date: as_written text does not occur in its supporting quote", "#/records/9/place: missing text value must have null evidence", "#/records/11/damage_direct: unquantified money claim must have null amount_as_written"]
+wall_seconds = 1094.8857469558716
+
+    [document_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    fully_gpu_loaded = true
+    model_digest_matches = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [document_results.usage]
+    completion_tokens = 8923
+    prompt_tokens = 8209
+    total_tokens = 17132
+
+        [document_results.usage.prompt_tokens_details]
+        cached_tokens = 0
+[[document_results]]
+attempted = true
+cut_off_completion_tokens = 8192
+document_id = "3fa1c614a50166e7b80f4f518e49fc9b7c0865a8a5fef0ba502a7e059b024dd3"
+expected_native_prompt_tokens = 6994
+finish_reason = "stop"
+input_token_bound = 14660
+max_tokens = 16384
+record_count = 21
+source = "development-money-v1"
+source_order = 290
+status = "structural_or_evidence_issue"
+validation_issues = ["#/records/3/date: quote is not an exact substring of input text", "#/records/5/date: as_written text does not occur in its supporting quote", "#/records/5/loss_indirect/scope_as_written: as_written span is absent from its supporting quote", "#/records/6/date: as_written text does not occur in its supporting quote", "#/records/7/date: as_written text does not occur in its supporting quote", "#/records/8/date: as_written text does not occur in its supporting quote", "#/records/9/date: as_written text does not occur in its supporting quote", "#/records/10/date: as_written text does not occur in its supporting quote", "#/records/11/date: as_written text does not occur in its supporting quote", "#/records/12/place: as_written text does not occur in its supporting quote", "#/records/12/date: as_written text does not occur in its supporting quote", "#/records/13/place: quote is not an exact substring of input text", "#/records/13/date: as_written text does not occur in its supporting quote", "#/records/14/place: as_written text does not occur in its supporting quote", "#/records/14/date: as_written text does not occur in its supporting quote", "#/records/15/date: as_written text does not occur in its supporting quote", "#/records/16/place: quote is not an exact substring of input text", "#/records/16/date: as_written text does not occur in its supporting quote", "#/records/17/place: as_written text does not occur in its supporting quote", "#/records/17/date: as_written text does not occur in its supporting quote", "#/records/18/place: as_written text does not occur in its supporting quote", "#/records/19/place: as_written text does not occur in its supporting quote", "#/records/19/injuries/value: numeric value is not supported by a recognised literal in its quote", "#/records/20/place: as_written text does not occur in its supporting quote", "#/records/20/date: as_written text does not occur in its supporting quote"]
+wall_seconds = 683.5267980098724
+
+    [document_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    fully_gpu_loaded = true
+    model_digest_matches = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [document_results.usage]
+    completion_tokens = 5574
+    prompt_tokens = 6994
+    total_tokens = 12568
+
+        [document_results.usage.prompt_tokens_details]
+        cached_tokens = 0
+[[document_results]]
+attempted = true
+cut_off_completion_tokens = 8192
+document_id = "12061565f530e2f8b6f0778f26e209febfe1765d6ce21c55d4e640ac95bb4e67"
+expected_native_prompt_tokens = 7363
+finish_reason = "stop"
+input_token_bound = 15669
+max_tokens = 16384
+record_count = 25
+source = "development-money-v1"
+source_order = 334
+status = "structural_or_evidence_issue"
+validation_issues = ["#/records/5/loss_indirect/scope_as_written: as_written span is absent from its supporting quote", "#/records/11/place: quote is not an exact substring of input text", "#/records/12/place: as_written text does not occur in its supporting quote", "#/records/15/place: as_written text does not occur in its supporting quote", "#/records/16/place: as_written text does not occur in its supporting quote", "#/records/17/place: quote is not an exact substring of input text", "#/records/18/place: quote is not an exact substring of input text", "#/records/19/place: quote is not an exact substring of input text", "#/records/20/place: quote is not an exact substring of input text", "#/records/21/place: quote is not an exact substring of input text", "#/records/22/place: quote is not an exact substring of input text", "#/records/23/place: quote is not an exact substring of input text", "#/records/24/place: as_written text does not occur in its supporting quote", "#/records/0/event: as_written text does not occur in its supporting quote", "#/records/1/event: as_written text does not occur in its supporting quote", "#/records/1/hazard: hazard type needs the hazard word as written", "#/records/2/event: as_written text does not occur in its supporting quote", "#/records/3/event: as_written text does not occur in its supporting quote", "#/records/4/event: as_written text does not occur in its supporting quote", "#/records/5/event: as_written text does not occur in its supporting quote", "#/records/6/event: as_written text does not occur in its supporting quote", "#/records/6/hazard: hazard type needs the hazard word as written", "#/records/7/event: missing text value must have null evidence", "#/records/8/event: as_written text does not occur in its supporting quote", "#/records/8/hazard: hazard type needs the hazard word as written", "#/records/9/event: as_written text does not occur in its supporting quote", "#/records/10/event: as_written text does not occur in its supporting quote", "#/records/11/event: as_written text does not occur in its supporting quote", "#/records/12/event: as_written text does not occur in its supporting quote", "#/records/13/event: as_written text does not occur in its supporting quote", "#/records/14/event: as_written text does not occur in its supporting quote", "#/records/15/event: as_written text does not occur in its supporting quote", "#/records/16/event: as_written text does not occur in its supporting quote", "#/records/16/hazard: hazard type needs the hazard word as written", "#/records/17/event: as_written text does not occur in its supporting quote", "#/records/17/hazard: hazard type needs the hazard word as written", "#/records/18/event: as_written text does not occur in its supporting quote", "#/records/18/hazard: hazard type needs the hazard word as written", "#/records/19/event: as_written text does not occur in its supporting quote", "#/records/19/hazard: hazard type needs the hazard word as written", "#/records/20/event: as_written text does not occur in its supporting quote", "#/records/20/hazard: hazard type needs the hazard word as written", "#/records/21/event: as_written text does not occur in its supporting quote", "#/records/21/hazard: hazard type needs the hazard word as written", "#/records/22/event: as_written text does not occur in its supporting quote", "#/records/22/hazard: hazard type needs the hazard word as written", "#/records/23/event: as_written text does not occur in its supporting quote", "#/records/23/hazard: hazard type needs the hazard word as written", "#/records/24/event: as_written text does not occur in its supporting quote", "#/records/24/hazard: hazard type needs the hazard word as written"]
+wall_seconds = 1026.9079010486603
+
+    [document_results.runtime_checks]
+    context_matches = true
+    finished_normally = true
+    fully_gpu_loaded = true
+    model_digest_matches = true
+    thinking_disabled = true
+    token_counts_consistent = true
+
+    [document_results.usage]
+    completion_tokens = 8390
+    prompt_tokens = 7363
+    total_tokens = 15753
+
+        [document_results.usage.prompt_tokens_details]
+        cached_tokens = 0
+
+[model]
+capabilities = ["completion", "vision", "tools", "thinking"]
+digest = "35103440600c25e4c5c878d412ce41080a6b770d0e467c9d41cc23efe5216720"
+model = "weather-extraction-gemma4-31b-q8-48k-gpu-v2:latest"
+modified_at = "2026-11-02T13:18:25.263017273+01:00"
+name = "weather-extraction-gemma4-31b-q8-48k-gpu-v2:latest"
+size = 33836414903
+
+    [model.details]
+    context_length = 262144
+    embedding_length = 5376
+    families = ["gemma4"]
+    family = "gemma4"
+    format = "gguf"
+    parameter_size = "30.7B"
+    parent_model = "gemma4:31b-it-q8_0"
+    quantization_level = "Q8_0"
+    runner = "llamacpp"
+
+[status_counts]
+structural_or_evidence_issue = 5

@@ -1,0 +1,73 @@
+version = "evaluation-protocol-v1"
+status = "to_freeze"
+freeze_manifest = "sources/evaluation-protocol-v1-frozen.toml"
+frozen_directory = "config/baselines/evaluation-protocol-v1"
+purpose = "The protocol for the reserved evaluation run, fixed before any reserved input is opened: Extraction protocol, models and runtime, input counting and admission, output size, the evaluation cohort rule and the comparison with NOAA. It is the protocol of development-full-v5 and development-long-v1 under output-policy-v2. Freezing it does not open the evaluation: the conditions under [open_before_reserved_inputs] are not decided here."
+change_policy = "Do not edit pinned or copied files after this freeze. A change makes a new version (evaluation-protocol-v2) before any reserved input is opened; after that, it is a new experiment reported apart."
+
+[extraction]
+baseline_manifest = "sources/extraction-v2-frozen.toml"
+variant_manifest = "sources/units-clarification-v5-extraction-v2.toml"
+variant_configuration = "config/prompt-variants/units-clarification-v5-extraction-v2.toml"
+prompt_version = "extraction-v2-units-v5"
+preview_source_text = "In Elmford on Friday, the storm destroyed seven houses."
+rule = "Every request is the frozen extraction-v2 request for the whole document with only the Extraction protocol message replaced by the units-clarification-v5 text (base protocol, a newline, the damage-field and evidence clarifications). One document per request, no history, thinking disabled, temperature and seed from the frozen request policy."
+validation_rule = "Each answer is checked by the frozen v1 validator and then by the validator-v2 snapshot of extraction-v2-frozen (src/ExtractionContractV2.jl must equal it). Evidence status per field comes from evidence-checks-v1 in the comparison."
+
+[runtime]
+output_policy = "config/output-policy-v2.toml"
+required_gpu_count = 2
+telemetry_interval_seconds = 5
+automatic_retries = 0
+request_timeout_rule = "maximum_request_seconds of output-policy-v2 for the first pass and the escalation (the frozen 900 s cannot hold an 8192-token answer after a long prompt)."
+pass_rule = "output-policy-v2: first pass with max_tokens = base_output_tokens for every admitted document, every request saved before the first model call; then one escalation of every first-pass answer that reached its cap, max_tokens = min(context room, time cap), the rate measured on the same run's first-pass answers of the same model that ran to their cap, escalated requests saved before the first escalation call; both answers kept, the escalated one used when it finishes."
+stop_policy = "Stop on transport/API failure, GPU loss, unexpected thinking, context or placement mismatch, or a native prompt-token count different from its exact count. An answer cut off at its cap with every other check passing is recorded and the run continues. No silent retry. --resume continues the same run directory explicitly."
+model_order = ["gemma", "qwen"]
+
+[models.gemma]
+alias = "weather-extraction-gemma4-31b-q8-48k-gpu-v2:latest"
+digest = "35103440600c25e4c5c878d412ce41080a6b770d0e467c9d41cc23efe5216720"
+modelfile = "config/models/gemma4-31b-q8-48k-gpu-v2.Modelfile"
+counter_module = "src/GemmaTokenCounter.jl"
+tokenizer_manifest = "sources/gemma4-tokenizer-2026-11-02.toml"
+counter_check_manifest = "sources/gemma-token-counter-check-v1.toml"
+
+[models.qwen]
+alias = "weather-extraction-qwen3.8-27b-q8-48k-gpu-v1:latest"
+digest = "5d8657a1f48fa1104d23aa586f4f760cd57cd1cbbc809b99153ef7f9c2821073"
+modelfile = "config/models/qwen3.8-27b-q8-48k-gpu-v1.Modelfile"
+counter_module = "src/QwenTokenCounter.jl"
+tokenizer_manifest = "sources/qwen3.8-tokenizer-2026-11-02.toml"
+counter_check_manifest = "sources/qwen-token-counter-check-v2.toml"
+
+[counting]
+rule = "Each rendered request is counted before inference by the model's Julia token counter (no tokenizer library), which must have been exact on every recorded native count of its check (3222 requests per model). The native prompt-token count of every answer must equal that count. Admission is the output-policy-v2 rule on the count: a document whose count plus base_output_tokens plus the safety margin exceeds the served context is never truncated and goes on the resource-request list as input_exceeds_context."
+
+[cohort]
+preparation_manifest = "sources/preparation-v1.1.toml"
+partition = "evaluation"
+genre = "news"
+inputs = "experiments/preparation-v1.1/evaluation/news-inputs.jsonl"
+candidate_links = "experiments/preparation-v1.1/evaluation/news-candidate-links.jsonl"
+order_salt = "evaluation-protocol-v1-document-order"
+rule = "Every news document of the reserved evaluation partition of preparation-v1.1, whole, in salted-hash order, so a run stopped part-way leaves an unbiased subset. No length or relevance filter: only the admission rule, whose exclusions are listed with their reference magnitude buckets. NOAA event narratives (report-inputs.jsonl) are not part of this protocol, as in every development stage."
+size_neutrality_rule = "Admission, resource requests and every comparison outcome are reported per field by the reference magnitude bucket of each document's candidate episodes, with empty cells retained."
+
+[comparison]
+evaluation_configuration = "config/diagnostics/development-full-evaluation-v13.toml"
+link_config = "config/link-proposals-v10.toml"
+ranking_config = "config/link-ranking-v6.toml"
+evidence_checks_config = "config/evidence-checks-v1.toml"
+date_table = "config/date-rules/english-v1.toml"
+region_table = "config/regions/california-v1.toml"
+reference_implementation = "scripts/report_development_full.jl"
+modules = ["src/ReferenceMatchingV2.jl", "src/ReferenceMatchingV3.jl", "src/LinkRanking.jl", "src/ReferenceComparison.jl", "src/NoaaText.jl", "src/DateReader.jl", "src/EvidenceChecks.jl", "src/MoneyScope.jl"]
+data_manifests = ["sources/noaa-storm-events-2026-11-01.toml", "sources/census-place-county-2020-2026-11-03.toml", "sources/nws-zone-county-2026-11-03.toml", "sources/geonames-us-2026-11-04.toml"]
+rule = "The linking, ranking, aggregation, evidence gate and comparison of development-full-evaluation-v13 (link-proposals-v10 with partition evaluation, link-ranking-v6, evidence-checks-v1), applied to the evaluation answers of each model. Reported per field, per model and per region, never pooled: agreement, disagreement by publication lag, claims with no matching record, evidence failures, and outcomes by reference magnitude bucket. Links are deterministic proposals; humans read only the disagreements, to adjudicate them."
+
+[open_before_reserved_inputs]
+acceptance_targets = "Not set. AGENTS.md leaves numerical acceptance targets open, and preparation-v1.1 records the evaluation as reserved_pending_acceptance_targets_and_matching_audit."
+matching_audit = "Not done: an audit of the deterministic links (the matching audit named by preparation-v1.1) before evaluation links are scored."
+leakage_audit = "Not done: before final scoring, check resolved episode links, historical references and near-duplicate stories across partitions (preparation-v1.1 remaining_leakage_audit)."
+near_duplicate_editions = "Not set: development holds the same story in two editions (663190f6 and 500ff773; b8925ced and 5019057e; 47661b82 and d810583a). A rule for reporting such pairs in the evaluation cohort is needed before its results are counted."
+model_selection = "Open: both models run; no model is selected by this protocol."

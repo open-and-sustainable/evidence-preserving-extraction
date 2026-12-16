@@ -1,0 +1,23 @@
+version = "units-clarification-v2"
+status = "prepared_not_run"
+prompt_version = "prompt-v3-units-v2"
+baseline_manifest = "sources/extraction-baseline-v1.toml"
+previous_variant = "config/prompt-variants/units-clarification-v1.toml"
+previous_observations = "config/units-prompt-observations-v1.toml"
+output_directory = "config/prompt-variants/units-clarification-v2"
+manifest_path = "sources/units-clarification-v2.toml"
+change = "Append one damage-field clarification to the unchanged base protocol, replacing units-clarification-v1. Keep its schema, three full examples, Source text, generation parameters and response-format name."
+evidence_for_change = "Gemma's full development run (prompt-v2, 568 news documents): of 92 damage_direct claims, 8 hold a financial amount, 44 hold a count, area or fraction (21 homes, 272 structures, nearly 800 acres), and 7 have a null amount with a count qualification (more_than, exact, at_least). units-clarification-v1 corrected the unit type on 41 cases but was not adopted: null amounts kept count qualifications, burned area or a fire still burning became damage claims, an earthquake collapse became a weather-damage claim, and Qwen dropped a qualitative road-damage claim and an explicit zero."
+hypothesis = "Stating that the clarification only governs representation, that a null amount takes qualification unquantified, and that burned area or a fire in progress is hazard extent, repairs the unit error without the v1 regressions."
+placement = "after_base_protocol"
+instruction = '''
+Damage-field clarification:
+This clarification only governs how damage_direct and loss_indirect are written. It does not change which claims qualify: the weather-connection, actual-damage, evidence and failsafe rules above still decide that, and every claim those rules support is still retained.
+- amount_as_written holds only a financial amount, such as "$2 million" or "about 50,000 dollars", or the explicit zero expression allowed above. Counts of damaged or destroyed assets (seven houses, 272 structures, nine cars), burned or flooded area (400 acres), fractions of a crop, distances, percentages and numbers of people are never monetary amounts.
+- When the document asserts physical damage without a financial valuation, keep the claim with amount_as_written null, currency_as_written null and qualification unquantified. The asset count stays in the evidence quote and the asset in scope_as_written: "the storm destroyed seven houses" gives amount_as_written null, scope_as_written "houses" and qualification unquantified.
+- exact, approximate, at_least, more_than, at_most, less_than and range qualify a financial amount. A retained claim with a null amount has qualification unquantified, never a qualification taken from an asset count; a missing money claim still has every member null.
+- Burned or flooded area alone, a fire still burning, rainfall or wind speed describe the hazard, not damaged assets; they supply a damage claim only where the document says assets were damaged or destroyed.
+- Keep qualitative damage, such as roads closed because of damage, and explicit zeros, such as "no property damage" or "no one was hurt", as before. Do not invent a valuation, infer a currency or convert a physical quantity into money.
+'''
+preview_source_text = "In Elmford on Friday, the storm destroyed seven houses."
+comparison_policy = "Same-case comparison against prompt-v2 under one runtime placement. Inspect financial amounts, unit errors, qualification consistency, retained qualitative damage and zeros, other target fields, new unsupported claims and omissions. Model agreement and fewer checker flags are not accuracy. No inference is performed by preparation."

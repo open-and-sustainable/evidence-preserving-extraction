@@ -1,0 +1,129 @@
+canonical_template_self_check = true
+condapkg_sha256 = "a41700232f813ce49273025a5669fe64afaa55f4355bcf12189eac969a01605b"
+config_sha256 = "24c9285ede7f6258251ca9fecd1f351c6f734f85caa17ffd68f990ef8be608c6"
+context_tokens = 32768
+created_at_utc = "2026-11-02T11:11:09.567"
+gpu_fit_verified = false
+held_out_documents_read = 0
+jinja2_version = "3.1.6"
+limitation = "Offline Hugging Face token counts must be checked against Ollama's actual prompt usage and effective context allocation before the extraction batch; this does not establish GPU fit, speed, output completeness or extraction accuracy."
+model_calls = 0
+model_candidate = "gemma4:31b-it-q8_0"
+ollama_token_counts_verified = false
+output_reserve_tokens = 8192
+partition = "development"
+preparation_manifest_sha256 = "83a06db7901af0c8f00bb6a89672487dec98224bfcab6195bf599a233652d46a"
+python_version = "3.12.14"
+safety_margin_tokens = 256
+script_sha256 = "fe05014ad02587c9b4fb1aa4f48e57b8d55c985f09d12f87ce53571bef61a57b"
+source_manifest_sha256 = "d22272a574f4c6abbf5d277506fbcf3c5b0c871ab45a8676ae097028d19e836f"
+thinking_enabled = false
+tokenizer_model = "google/gemma-4-31B-it"
+tokenizer_revision = "842da3794eaa0b77d5f08bae87a17459d91ff475"
+tokenizers_version = "0.23.3"
+truncated_or_dropped_documents = 0
+version = "context-preflight-v1"
+
+[contract]
+config_sha256 = "eca7f1be99305d8f7b02256769a9e8e1c690d04c7e54606019d029553d9483c7"
+config_version = "extraction-v1"
+examples_sha256 = "83c80a86ac07e095d12bb17b84ad94c2ec18dd4c8be5859066dc5b00700b1289"
+julia_manifest_sha256 = "7749eb9f175d0b66515403070bdc49baa1fa1431eedba7037901eb9a9dc19ea7"
+julia_version = "1.13.3"
+language = "en"
+project_sha256 = "044cfb93df0439d641873ddebc522c89ed3b9127b18f1fd1245336e0de5bd32c"
+prompt_version = "prompt-v1"
+rendered_prompt_sha256 = "10e62e45b36dff7fbadb3ecce2242d7ba171bc825cf6673867647c8a788ebd25"
+schema_sha256 = "c0406021f8c4f4210def1452107be0793adaeb363cbdf91d01561b4267f3fff0"
+validator_sha256 = "f5375ac98e160bd7c0cf7cc28f26f505510175fd0376c1fccb34ca33c68430f0"
+
+[[derived_files]]
+bytes = 303884
+path = "experiments/context-preflight-v1/development-token-counts.jsonl"
+sha256 = "7db798c69d69ea9ba73fbc01e1bdd1262c39fd0ffdeeb6af0c8669fff43efc17"
+
+[[input_files]]
+bytes = 3276473
+path = "experiments/preparation-v1.1/development/news-inputs.jsonl"
+sha256 = "2cce0e3e4a30c022b64e87ef19aa7a63b48b85db6fba019efc9c4af25ee8a955"
+[[input_files]]
+bytes = 31666
+path = "experiments/preparation-v1.1/development/report-inputs.jsonl"
+sha256 = "deb935be923bf6a00749f1802d983e8f859eae701367cdc4be2e1efcac5f90e9"
+
+[[summary]]
+documents = 587
+genre = "news"
+maximum_required_with_reserved_output = 44503
+minimum_output_space_at_32k = -3543
+
+    [summary.article_tokens]
+    maximum = 33335
+    minimum = 27
+    p50 = 971
+    p90 = 2163
+    p95 = 2946
+    p99 = 11851
+
+    [[summary.contexts]]
+    fitting_documents = 586
+    overflow_documents = 1
+    tokens = 32768
+    [[summary.contexts]]
+    fitting_documents = 586
+    overflow_documents = 1
+    tokens = 40960
+    [[summary.contexts]]
+    fitting_documents = 587
+    overflow_documents = 0
+    tokens = 49152
+    [[summary.contexts]]
+    fitting_documents = 587
+    overflow_documents = 0
+    tokens = 65536
+
+    [summary.input_tokens]
+    maximum = 36055
+    minimum = 2747
+    p50 = 3691
+    p90 = 4883
+    p95 = 5666
+    p99 = 14571
+[[summary]]
+documents = 113
+genre = "report"
+maximum_required_with_reserved_output = 11389
+minimum_output_space_at_32k = 29571
+
+    [summary.article_tokens]
+    maximum = 220
+    minimum = 3
+    p50 = 29
+    p90 = 60
+    p95 = 91
+    p99 = 139
+
+    [[summary.contexts]]
+    fitting_documents = 113
+    overflow_documents = 0
+    tokens = 32768
+    [[summary.contexts]]
+    fitting_documents = 113
+    overflow_documents = 0
+    tokens = 40960
+    [[summary.contexts]]
+    fitting_documents = 113
+    overflow_documents = 0
+    tokens = 49152
+    [[summary.contexts]]
+    fitting_documents = 113
+    overflow_documents = 0
+    tokens = 65536
+
+    [summary.input_tokens]
+    maximum = 2941
+    minimum = 2724
+    p50 = 2750
+    p90 = 2781
+    p95 = 2812
+    p99 = 2860

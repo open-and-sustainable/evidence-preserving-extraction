@@ -1,0 +1,22 @@
+base_prompt_sha256 = "ab726abc406949c0388ebecaffff9b3b5633be03c84283ab6b138eeac3e7a77c"
+baseline_manifest_sha256 = "dd4819f0cb4a8d0718283ddbaa513e569cb45b035f4e64f595840634e00ed79d"
+config_sha256 = "899ddcaa4fbb564824ca94964c8c08e7d9af483200d7373edfc45d8fcdaf448e"
+corpus_documents_read = 0
+created_at_utc = "2026-11-22T16:54:51.928"
+model_calls = 0
+only_extraction_protocol_message_changes = true
+preparer_sha256 = "ef1648a762bad3a56d0081b7e990a6b4521b357ddb8f8f7b5c9507b98719ef69"
+prompt_version = "extraction-v2-units-v5"
+reserved_input_files_opened = 0
+status = "prepared_not_run"
+variant_prompt_sha256 = "d1767660f5f39d94cff9cdbf3d700c9f708664d2c3158e708c004193e8470b18"
+version = "units-clarification-v5-extraction-v2"
+
+[[artifacts]]
+bytes = 20863
+path = "config/prompt-variants/units-clarification-v5-extraction-v2/extraction-protocol.txt"
+sha256 = "d1767660f5f39d94cff9cdbf3d700c9f708664d2c3158e708c004193e8470b18"
+[[artifacts]]
+bytes = 32386
+path = "config/prompt-variants/units-clarification-v5-extraction-v2/request-preview.json"
+sha256 = "82725b2ae35de4202e7809768710d518b182f7d91c43ff9b345c88cf94ef4605"

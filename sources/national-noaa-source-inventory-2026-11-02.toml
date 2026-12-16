@@ -1,0 +1,498 @@
+audit_date = "2026-11-02"
+audit_version = "v1"
+first_year = 2015
+julia_version = "1.13.3"
+last_year = 2024
+limitations = ["These are counts of available narratives and literal HTTP URL references, not counts of usable training examples or recovered source documents.", "Named outlets and bare domains without HTTP schemes are not reconstructed by this inventory; distinct raw URL spellings are not deduplicated document identities.", "Reference URLs can point to non-news material; availability and reuse rights have not been verified.", "Episode narratives repeat across event rows. Keep episodes together when splitting any later training and validation sets.", "Official narratives are written within the record-production process; agreement with their structured fields does not establish independent validation on journalism.", "No narratives, hazard measurements or source references from this inventory have been fed to an extraction model or used to filter the news experiment."]
+noaa_manifest_sha256 = "5706f9d2ba889012507f136791776f7fa5219cc0be1d630019e149588b9c9c91"
+scope = "All US Storm Events reporting areas; no state, hazard, severity or source-category filter"
+script_sha256 = "38d796b110185918a652746fb5acb7f02ddb1d9a7916b46133ee6f95226e7795"
+source_snapshot = "2026-11-01"
+
+[[by_year]]
+YEAR = "2015"
+raw_record_headers = 57907
+rows = 57907
+with_episode_narrative = 57907
+with_event_narrative = 43934
+[[by_year]]
+YEAR = "2016"
+raw_record_headers = 56005
+rows = 56005
+with_episode_narrative = 56005
+with_event_narrative = 43023
+[[by_year]]
+YEAR = "2017"
+raw_record_headers = 57041
+rows = 57041
+with_episode_narrative = 57041
+with_event_narrative = 44460
+[[by_year]]
+YEAR = "2018"
+raw_record_headers = 62699
+rows = 62699
+with_episode_narrative = 62699
+with_event_narrative = 49029
+[[by_year]]
+YEAR = "2019"
+raw_record_headers = 67864
+rows = 67864
+with_episode_narrative = 67864
+with_event_narrative = 52996
+[[by_year]]
+YEAR = "2020"
+raw_record_headers = 61281
+rows = 61281
+with_episode_narrative = 61281
+with_event_narrative = 49544
+[[by_year]]
+YEAR = "2021"
+raw_record_headers = 61389
+rows = 61389
+with_episode_narrative = 61389
+with_event_narrative = 50868
+[[by_year]]
+YEAR = "2022"
+raw_record_headers = 69887
+rows = 69887
+with_episode_narrative = 69887
+with_event_narrative = 56148
+[[by_year]]
+YEAR = "2023"
+raw_record_headers = 75593
+rows = 75593
+with_episode_narrative = 75593
+with_event_narrative = 62352
+[[by_year]]
+YEAR = "2024"
+raw_record_headers = 69801
+rows = 69801
+with_episode_narrative = 69801
+with_event_narrative = 57896
+
+[[derived_files]]
+bytes = 162699
+path = "source-assessments/2026-11-02/national-reports/noaa-explicit-references-2015-2024.csv"
+sha256 = "29ba92c3d1b9fa642200af220d80aab78af3225496f55f9c11300ec3d2e2dd5f"
+
+[[reference_hosts]]
+citing_events = 37
+distinct_urls = 30
+hostname = "sanfrancisco.cbslocal.com"
+[[reference_hosts]]
+citing_events = 35
+distinct_urls = 29
+hostname = "www.fire.ca.gov"
+[[reference_hosts]]
+citing_events = 124
+distinct_urls = 25
+hostname = "www.ksbw.com"
+[[reference_hosts]]
+citing_events = 24
+distinct_urls = 21
+hostname = "abc7news.com"
+[[reference_hosts]]
+citing_events = 43
+distinct_urls = 12
+hostname = "www.mshp.dps.missouri.gov"
+[[reference_hosts]]
+citing_events = 13
+distinct_urls = 12
+hostname = "www.sfgate.com"
+[[reference_hosts]]
+citing_events = 10
+distinct_urls = 9
+hostname = "www.kron4.com"
+[[reference_hosts]]
+citing_events = 11
+distinct_urls = 9
+hostname = "www.mercurynews.com"
+[[reference_hosts]]
+citing_events = 9
+distinct_urls = 9
+hostname = "www.pressdemocrat.com"
+[[reference_hosts]]
+citing_events = 10
+distinct_urls = 8
+hostname = "www.nbcbayarea.com"
+[[reference_hosts]]
+citing_events = 328
+distinct_urls = 8
+hostname = "www.weather.gov"
+[[reference_hosts]]
+citing_events = 7
+distinct_urls = 7
+hostname = "www.ktvu.com"
+[[reference_hosts]]
+citing_events = 12
+distinct_urls = 6
+hostname = "inciweb.nwcg.gov"
+[[reference_hosts]]
+citing_events = 9
+distinct_urls = 6
+hostname = "www.latimes.com"
+[[reference_hosts]]
+citing_events = 6
+distinct_urls = 5
+hostname = "kion546.com"
+[[reference_hosts]]
+citing_events = 4
+distinct_urls = 5
+hostname = "twitter.com"
+[[reference_hosts]]
+citing_events = 4
+distinct_urls = 5
+hostname = "www.adn.com"
+[[reference_hosts]]
+citing_events = 5
+distinct_urls = 4
+hostname = "www.eastbaytimes.com"
+[[reference_hosts]]
+citing_events = 4
+distinct_urls = 4
+hostname = "www.kion546.com"
+[[reference_hosts]]
+citing_events = 4
+distinct_urls = 4
+hostname = "www.sfchronicle.com"
+[[reference_hosts]]
+citing_events = 3
+distinct_urls = 3
+hostname = "www.santacruzsentinel.com"
+[[reference_hosts]]
+citing_events = 3
+distinct_urls = 3
+hostname = "www.youtube.com"
+[[reference_hosts]]
+citing_events = 3
+distinct_urls = 2
+hostname = "mesonet.agron.iastate.edu"
+[[reference_hosts]]
+citing_events = 2
+distinct_urls = 2
+hostname = "patch.com"
+[[reference_hosts]]
+citing_events = 5
+distinct_urls = 2
+hostname = "pittsburgh.cbslocal.com"
+[[reference_hosts]]
+citing_events = 2
+distinct_urls = 2
+hostname = "sfist.com"
+[[reference_hosts]]
+citing_events = 28
+distinct_urls = 2
+hostname = "storymaps.arcgis.com"
+[[reference_hosts]]
+citing_events = 2
+distinct_urls = 2
+hostname = "www.alaskasnewssource.com"
+[[reference_hosts]]
+citing_events = 2
+distinct_urls = 2
+hostname = "www.countryjournal2020.com"
+[[reference_hosts]]
+citing_events = 5
+distinct_urls = 2
+hostname = "www.kshb.com"
+[[reference_hosts]]
+citing_events = 35
+distinct_urls = 2
+hostname = "www.missouriruralist.com"
+[[reference_hosts]]
+citing_events = 2
+distinct_urls = 2
+hostname = "www.nbcnews.com"
+[[reference_hosts]]
+citing_events = 2
+distinct_urls = 2
+hostname = "www.wpxi.com"
+[[reference_hosts]]
+citing_events = 2
+distinct_urls = 2
+hostname = "www.wymt.com"
+[[reference_hosts]]
+citing_events = 2
+distinct_urls = 2
+hostname = "www.ydr.com"
+[[reference_hosts]]
+citing_events = 1
+distinct_urls = 1
+hostname = "apps.dat.noaa.gov"
+[[reference_hosts]]
+citing_events = 1
+distinct_urls = 1
+hostname = "arstechnica.com"
+[[reference_hosts]]
+citing_events = 1
+distinct_urls = 1
+hostname = "billingsgazette.com"
+[[reference_hosts]]
+citing_events = 1
+distinct_urls = 1
+hostname = "bit.ly"
+[[reference_hosts]]
+citing_events = 1
+distinct_urls = 1
+hostname = "blog.sfgate.com"
+[[reference_hosts]]
+citing_events = 1
+distinct_urls = 1
+hostname = "docs.google.com"
+[[reference_hosts]]
+citing_events = 29
+distinct_urls = 1
+hostname = "droughtmonitor.unl.edu"
+[[reference_hosts]]
+citing_events = 31
+distinct_urls = 1
+hostname = "droughtmonitor.unl.edu)"
+[[reference_hosts]]
+citing_events = 1
+distinct_urls = 1
+hostname = "eastcountytoday.net"
+[[reference_hosts]]
+citing_events = 2
+distinct_urls = 1
+hostname = "fox40.com"
+[[reference_hosts]]
+citing_events = 1
+distinct_urls = 1
+hostname = "fox4kc.com"
+[[reference_hosts]]
+citing_events = 1
+distinct_urls = 1
+hostname = "inciweb.nwcg.gov."
+[[reference_hosts]]
+citing_events = 2
+distinct_urls = 1
+hostname = "inciweb.wildfire.gov"
+[[reference_hosts]]
+citing_events = 1
+distinct_urls = 1
+hostname = "kron4.com"
+[[reference_hosts]]
+citing_events = 22
+distinct_urls = 1
+hostname = "mesonet.k-state.edu"
+[[reference_hosts]]
+citing_events = 1
+distinct_urls = 1
+hostname = "radiokenai.com"
+[[reference_hosts]]
+citing_events = 1
+distinct_urls = 1
+hostname = "triblive.com"
+[[reference_hosts]]
+citing_events = 1
+distinct_urls = 1
+hostname = "wklw.com"
+[[reference_hosts]]
+citing_events = 1
+distinct_urls = 1
+hostname = "wtov9.com"
+[[reference_hosts]]
+citing_events = 1
+distinct_urls = 1
+hostname = "wvmetronews.com"
+[[reference_hosts]]
+citing_events = 1
+distinct_urls = 1
+hostname = "www.apnews.com"
+[[reference_hosts]]
+citing_events = 1
+distinct_urls = 1
+hostname = "www.audacy.com"
+[[reference_hosts]]
+citing_events = 1
+distinct_urls = 1
+hostname = "www.baaqmd.gov"
+[[reference_hosts]]
+citing_events = 1
+distinct_urls = 1
+hostname = "www.bizjournals.com"
+[[reference_hosts]]
+citing_events = 1
+distinct_urls = 1
+hostname = "www.butlereagle.com"
+[[reference_hosts]]
+citing_events = 1
+distinct_urls = 1
+hostname = "www.centredaily.com"
+[[reference_hosts]]
+citing_events = 1
+distinct_urls = 1
+hostname = "www.dispatch.com"
+[[reference_hosts]]
+citing_events = 1
+distinct_urls = 1
+hostname = "www.fireweatheravalanche.org"
+[[reference_hosts]]
+citing_events = 35
+distinct_urls = 1
+hostname = "www.foxnews.com"
+[[reference_hosts]]
+citing_events = 1
+distinct_urls = 1
+hostname = "www.hmbreview.com"
+[[reference_hosts]]
+citing_events = 1
+distinct_urls = 1
+hostname = "www.kansascity.com"
+[[reference_hosts]]
+citing_events = 1
+distinct_urls = 1
+hostname = "www.kdlg.org"
+[[reference_hosts]]
+citing_events = 1
+distinct_urls = 1
+hostname = "www.kiiitv.com"
+[[reference_hosts]]
+citing_events = 1
+distinct_urls = 1
+hostname = "www.kmbc.com"
+[[reference_hosts]]
+citing_events = 1
+distinct_urls = 1
+hostname = "www.kolotv.com"
+[[reference_hosts]]
+citing_events = 1
+distinct_urls = 1
+hostname = "www.krbd.org"
+[[reference_hosts]]
+citing_events = 1
+distinct_urls = 1
+hostname = "www.ksro.com"
+[[reference_hosts]]
+citing_events = 15
+distinct_urls = 1
+hostname = "www.ktvh.com"
+[[reference_hosts]]
+citing_events = 1
+distinct_urls = 1
+hostname = "www.kwch.com"
+[[reference_hosts]]
+citing_events = 1
+distinct_urls = 1
+hostname = "www.leavenworthtimes.com"
+[[reference_hosts]]
+citing_events = 1
+distinct_urls = 1
+hostname = "www.lmtonline.com"
+[[reference_hosts]]
+citing_events = 1
+distinct_urls = 1
+hostname = "www.marinij.com"
+[[reference_hosts]]
+citing_events = 1
+distinct_urls = 1
+hostname = "www.mcheraldonline.com"
+[[reference_hosts]]
+citing_events = 1
+distinct_urls = 1
+hostname = "www.montereyherald.com"
+[[reference_hosts]]
+citing_events = 2
+distinct_urls = 1
+hostname = "www.mtavalanche.com."
+[[reference_hosts]]
+citing_events = 1
+distinct_urls = 1
+hostname = "www.ncdc.noaa.gov"
+[[reference_hosts]]
+citing_events = 1
+distinct_urls = 1
+hostname = "www.ncnewsonline.com"
+[[reference_hosts]]
+citing_events = 1
+distinct_urls = 1
+hostname = "www.newarkadvocate.com"
+[[reference_hosts]]
+citing_events = 4
+distinct_urls = 1
+hostname = "www.newsweek.com"
+[[reference_hosts]]
+citing_events = 1
+distinct_urls = 1
+hostname = "www.paloaltoonline.com"
+[[reference_hosts]]
+citing_events = 1
+distinct_urls = 1
+hostname = "www.pennlive.com"
+[[reference_hosts]]
+citing_events = 1
+distinct_urls = 1
+hostname = "www.pgecurrents.com"
+[[reference_hosts]]
+citing_events = 2
+distinct_urls = 1
+hostname = "www.pressreader.com"
+[[reference_hosts]]
+citing_events = 1
+distinct_urls = 1
+hostname = "www.radio.com"
+[[reference_hosts]]
+citing_events = 1
+distinct_urls = 1
+hostname = "www.stjosephpost.com"
+[[reference_hosts]]
+citing_events = 35
+distinct_urls = 1
+hostname = "www.stltoday.com"
+[[reference_hosts]]
+citing_events = 1
+distinct_urls = 1
+hostname = "www.surfline.com"
+[[reference_hosts]]
+citing_events = 1
+distinct_urls = 1
+hostname = "www.talanei.com"
+[[reference_hosts]]
+citing_events = 1
+distinct_urls = 1
+hostname = "www.thecalifornian.com"
+[[reference_hosts]]
+citing_events = 1
+distinct_urls = 1
+hostname = "www.thecourierexpress.com"
+[[reference_hosts]]
+citing_events = 1
+distinct_urls = 1
+hostname = "www.thesfnews.com"
+[[reference_hosts]]
+citing_events = 1
+distinct_urls = 1
+hostname = "www.usnews.com"
+[[reference_hosts]]
+citing_events = 2
+distinct_urls = 1
+hostname = "www.wboy.com"
+[[reference_hosts]]
+citing_events = 1
+distinct_urls = 1
+hostname = "www.wearecentralpa.com"
+[[reference_hosts]]
+citing_events = 2
+distinct_urls = 1
+hostname = "www.wrh.noaa.gov"
+[[reference_hosts]]
+citing_events = 1
+distinct_urls = 1
+hostname = "www.wvnews.com"
+
+[references]
+citing_episodes = 201
+citing_events = 833
+distinct_raw_urls = 316
+reference_occurrences = 1112
+
+[summary]
+broadcast_source_rows = 20655
+episodes = 98525
+events = 639467
+missing_source_rows = 0
+newspaper_source_rows = 3366
+rows = 639467
+rows_with_episode_narrative = 639467
+rows_with_event_narrative = 510250
+social_media_source_rows = 16415

@@ -1,0 +1,2093 @@
+baseline_manifest_sha256 = "6b94081b9f3d5096cc13a9a964c74fead4dc3b75b73cf7cc5f3f4ed5d5689438"
+config_sha256 = "454bdc24470505b8b5baf6fc84ab9df3fdc26dc388d00c3dee654bc5056fb8f0"
+created_at_utc = "2026-11-03T13:00:55.705"
+excluded_long_input_documents = 19
+length_policy = "Documents above maximum_input_tokens are excluded from this stage only because a long input previously crashed a GPU. They are listed, never truncated, and audited by reference magnitude bucket; a separate long-input stage must follow."
+maximum_gemma_input_tokens = 6128
+model_calls = 0
+prepared_news_documents = 587
+reserved_input_files_opened = 0
+stage_documents = 568
+status = "fixed_before_inference"
+version = "development-full-v1"
+
+[[artifacts]]
+bytes = 2694993
+path = "experiments/development-full-v1/cohort/inputs.jsonl"
+sha256 = "7f38117df388b9bb429fb596890178c85a03ef8d8f24b29860f2195684510ea7"
+[[artifacts]]
+bytes = 2536
+path = "experiments/development-full-v1/cohort/long-input-exclusions.json"
+sha256 = "e181078e5a3c96829891997ed906fda488b6a8472123a698d1acaf636015b45f"
+[[artifacts]]
+bytes = 10452
+path = "experiments/development-full-v1/cohort/magnitude-funnel.json"
+sha256 = "05b9d12c13d0e0c581f9af287538b1dd06cd80f2974938d51ddf7f6a55bc1a73"
+[[artifacts]]
+bytes = 5751
+path = "experiments/development-full-v1/cohort/prepare_development_full.jl"
+sha256 = "4d2fda7306ee9ded0d28c3cf2db575790303e04fbb97cce48f441fc68ed0c56b"
+[[artifacts]]
+bytes = 2385
+path = "experiments/development-full-v1/cohort/selection-config.toml"
+sha256 = "454bdc24470505b8b5baf6fc84ab9df3fdc26dc388d00c3dee654bc5056fb8f0"
+[[artifacts]]
+bytes = 1109175
+path = "experiments/development-full-v1/cohort/sidecars.jsonl"
+sha256 = "f8fabda9e28c9e0a7b30ee6e12c6827e869e097600576f3a206945a9f0fcd4ed"
+
+[contract]
+config_sha256 = "e3ee5b4e8254344110f867c99c11ba2f8c7924c8704b14d8c643df783de9ffba"
+config_version = "extraction-baseline-v1"
+examples_sha256 = "36744ab7411847258244c3fc13996f3d675a98488a3dc2d886cb164d1d0567d1"
+julia_manifest_sha256 = "7749eb9f175d0b66515403070bdc49baa1fa1431eedba7037901eb9a9dc19ea7"
+julia_version = "1.13.3"
+language = "en"
+project_sha256 = "044cfb93df0439d641873ddebc522c89ed3b9127b18f1fd1245336e0de5bd32c"
+prompt_version = "prompt-v2"
+rendered_prompt_sha256 = "097d51d47096aafd52488207beea24fc3efa194f2279c34f57d20965626f8b34"
+schema_sha256 = "c0406021f8c4f4210def1452107be0793adaeb363cbdf91d01561b4267f3fff0"
+schema_version = "extraction-v1"
+validator_sha256 = "9d8a73515df52f04297c14e1b2d1f76693838a0ece0a0ac53875d412d54fa13c"
+
+[[magnitude_funnel]]
+bucket = "no_reference_candidate"
+excluded_long_input = 1
+field = "damage_crops_usd_cents"
+prepared_documents = 39
+stage_eligible = 38
+[[magnitude_funnel]]
+bucket = "missing"
+excluded_long_input = 10
+field = "damage_crops_usd_cents"
+prepared_documents = 323
+stage_eligible = 313
+[[magnitude_funnel]]
+bucket = "unparsed"
+excluded_long_input = 1
+field = "damage_crops_usd_cents"
+prepared_documents = 10
+stage_eligible = 9
+[[magnitude_funnel]]
+bucket = "zero"
+excluded_long_input = 4
+field = "damage_crops_usd_cents"
+prepared_documents = 110
+stage_eligible = 106
+[[magnitude_funnel]]
+bucket = "positive_decile_01"
+excluded_long_input = 0
+field = "damage_crops_usd_cents"
+prepared_documents = 10
+stage_eligible = 10
+[[magnitude_funnel]]
+bucket = "positive_decile_02"
+excluded_long_input = 0
+field = "damage_crops_usd_cents"
+prepared_documents = 11
+stage_eligible = 11
+[[magnitude_funnel]]
+bucket = "positive_decile_03"
+excluded_long_input = 0
+field = "damage_crops_usd_cents"
+prepared_documents = 6
+stage_eligible = 6
+[[magnitude_funnel]]
+bucket = "positive_decile_04"
+excluded_long_input = 1
+field = "damage_crops_usd_cents"
+prepared_documents = 33
+stage_eligible = 32
+[[magnitude_funnel]]
+bucket = "positive_decile_05"
+excluded_long_input = 1
+field = "damage_crops_usd_cents"
+prepared_documents = 11
+stage_eligible = 10
+[[magnitude_funnel]]
+bucket = "positive_decile_06"
+excluded_long_input = 0
+field = "damage_crops_usd_cents"
+prepared_documents = 8
+stage_eligible = 8
+[[magnitude_funnel]]
+bucket = "positive_decile_07"
+excluded_long_input = 0
+field = "damage_crops_usd_cents"
+prepared_documents = 1
+stage_eligible = 1
+[[magnitude_funnel]]
+bucket = "positive_decile_08"
+excluded_long_input = 0
+field = "damage_crops_usd_cents"
+prepared_documents = 16
+stage_eligible = 16
+[[magnitude_funnel]]
+bucket = "positive_decile_09"
+excluded_long_input = 0
+field = "damage_crops_usd_cents"
+prepared_documents = 14
+stage_eligible = 14
+[[magnitude_funnel]]
+bucket = "positive_decile_10"
+excluded_long_input = 1
+field = "damage_crops_usd_cents"
+prepared_documents = 4
+stage_eligible = 3
+[[magnitude_funnel]]
+bucket = "no_reference_candidate"
+excluded_long_input = 1
+field = "damage_property_usd_cents"
+prepared_documents = 39
+stage_eligible = 38
+[[magnitude_funnel]]
+bucket = "missing"
+excluded_long_input = 7
+field = "damage_property_usd_cents"
+prepared_documents = 197
+stage_eligible = 190
+[[magnitude_funnel]]
+bucket = "unparsed"
+excluded_long_input = 0
+field = "damage_property_usd_cents"
+prepared_documents = 0
+stage_eligible = 0
+[[magnitude_funnel]]
+bucket = "zero"
+excluded_long_input = 4
+field = "damage_property_usd_cents"
+prepared_documents = 110
+stage_eligible = 106
+[[magnitude_funnel]]
+bucket = "positive_decile_01"
+excluded_long_input = 0
+field = "damage_property_usd_cents"
+prepared_documents = 10
+stage_eligible = 10
+[[magnitude_funnel]]
+bucket = "positive_decile_02"
+excluded_long_input = 0
+field = "damage_property_usd_cents"
+prepared_documents = 10
+stage_eligible = 10
+[[magnitude_funnel]]
+bucket = "positive_decile_03"
+excluded_long_input = 1
+field = "damage_property_usd_cents"
+prepared_documents = 25
+stage_eligible = 24
+[[magnitude_funnel]]
+bucket = "positive_decile_04"
+excluded_long_input = 1
+field = "damage_property_usd_cents"
+prepared_documents = 21
+stage_eligible = 20
+[[magnitude_funnel]]
+bucket = "positive_decile_05"
+excluded_long_input = 0
+field = "damage_property_usd_cents"
+prepared_documents = 23
+stage_eligible = 23
+[[magnitude_funnel]]
+bucket = "positive_decile_06"
+excluded_long_input = 3
+field = "damage_property_usd_cents"
+prepared_documents = 43
+stage_eligible = 40
+[[magnitude_funnel]]
+bucket = "positive_decile_07"
+excluded_long_input = 1
+field = "damage_property_usd_cents"
+prepared_documents = 38
+stage_eligible = 37
+[[magnitude_funnel]]
+bucket = "positive_decile_08"
+excluded_long_input = 0
+field = "damage_property_usd_cents"
+prepared_documents = 44
+stage_eligible = 44
+[[magnitude_funnel]]
+bucket = "positive_decile_09"
+excluded_long_input = 0
+field = "damage_property_usd_cents"
+prepared_documents = 34
+stage_eligible = 34
+[[magnitude_funnel]]
+bucket = "positive_decile_10"
+excluded_long_input = 1
+field = "damage_property_usd_cents"
+prepared_documents = 85
+stage_eligible = 84
+[[magnitude_funnel]]
+bucket = "no_reference_candidate"
+excluded_long_input = 1
+field = "deaths_total"
+prepared_documents = 39
+stage_eligible = 38
+[[magnitude_funnel]]
+bucket = "missing"
+excluded_long_input = 0
+field = "deaths_total"
+prepared_documents = 0
+stage_eligible = 0
+[[magnitude_funnel]]
+bucket = "unparsed"
+excluded_long_input = 0
+field = "deaths_total"
+prepared_documents = 0
+stage_eligible = 0
+[[magnitude_funnel]]
+bucket = "zero"
+excluded_long_input = 14
+field = "deaths_total"
+prepared_documents = 478
+stage_eligible = 464
+[[magnitude_funnel]]
+bucket = "positive_decile_01"
+excluded_long_input = 1
+field = "deaths_total"
+prepared_documents = 38
+stage_eligible = 37
+[[magnitude_funnel]]
+bucket = "positive_decile_02"
+excluded_long_input = 0
+field = "deaths_total"
+prepared_documents = 0
+stage_eligible = 0
+[[magnitude_funnel]]
+bucket = "positive_decile_03"
+excluded_long_input = 0
+field = "deaths_total"
+prepared_documents = 0
+stage_eligible = 0
+[[magnitude_funnel]]
+bucket = "positive_decile_04"
+excluded_long_input = 0
+field = "deaths_total"
+prepared_documents = 0
+stage_eligible = 0
+[[magnitude_funnel]]
+bucket = "positive_decile_05"
+excluded_long_input = 0
+field = "deaths_total"
+prepared_documents = 0
+stage_eligible = 0
+[[magnitude_funnel]]
+bucket = "positive_decile_06"
+excluded_long_input = 0
+field = "deaths_total"
+prepared_documents = 0
+stage_eligible = 0
+[[magnitude_funnel]]
+bucket = "positive_decile_07"
+excluded_long_input = 0
+field = "deaths_total"
+prepared_documents = 0
+stage_eligible = 0
+[[magnitude_funnel]]
+bucket = "positive_decile_08"
+excluded_long_input = 1
+field = "deaths_total"
+prepared_documents = 27
+stage_eligible = 26
+[[magnitude_funnel]]
+bucket = "positive_decile_09"
+excluded_long_input = 0
+field = "deaths_total"
+prepared_documents = 19
+stage_eligible = 19
+[[magnitude_funnel]]
+bucket = "positive_decile_10"
+excluded_long_input = 3
+field = "deaths_total"
+prepared_documents = 31
+stage_eligible = 28
+[[magnitude_funnel]]
+bucket = "no_reference_candidate"
+excluded_long_input = 1
+field = "injuries_total"
+prepared_documents = 39
+stage_eligible = 38
+[[magnitude_funnel]]
+bucket = "missing"
+excluded_long_input = 0
+field = "injuries_total"
+prepared_documents = 0
+stage_eligible = 0
+[[magnitude_funnel]]
+bucket = "unparsed"
+excluded_long_input = 0
+field = "injuries_total"
+prepared_documents = 0
+stage_eligible = 0
+[[magnitude_funnel]]
+bucket = "zero"
+excluded_long_input = 15
+field = "injuries_total"
+prepared_documents = 382
+stage_eligible = 367
+[[magnitude_funnel]]
+bucket = "positive_decile_01"
+excluded_long_input = 0
+field = "injuries_total"
+prepared_documents = 28
+stage_eligible = 28
+[[magnitude_funnel]]
+bucket = "positive_decile_02"
+excluded_long_input = 0
+field = "injuries_total"
+prepared_documents = 0
+stage_eligible = 0
+[[magnitude_funnel]]
+bucket = "positive_decile_03"
+excluded_long_input = 0
+field = "injuries_total"
+prepared_documents = 0
+stage_eligible = 0
+[[magnitude_funnel]]
+bucket = "positive_decile_04"
+excluded_long_input = 1
+field = "injuries_total"
+prepared_documents = 31
+stage_eligible = 30
+[[magnitude_funnel]]
+bucket = "positive_decile_05"
+excluded_long_input = 0
+field = "injuries_total"
+prepared_documents = 0
+stage_eligible = 0
+[[magnitude_funnel]]
+bucket = "positive_decile_06"
+excluded_long_input = 0
+field = "injuries_total"
+prepared_documents = 15
+stage_eligible = 15
+[[magnitude_funnel]]
+bucket = "positive_decile_07"
+excluded_long_input = 1
+field = "injuries_total"
+prepared_documents = 8
+stage_eligible = 7
+[[magnitude_funnel]]
+bucket = "positive_decile_08"
+excluded_long_input = 1
+field = "injuries_total"
+prepared_documents = 57
+stage_eligible = 56
+[[magnitude_funnel]]
+bucket = "positive_decile_09"
+excluded_long_input = 0
+field = "injuries_total"
+prepared_documents = 20
+stage_eligible = 20
+[[magnitude_funnel]]
+bucket = "positive_decile_10"
+excluded_long_input = 0
+field = "injuries_total"
+prepared_documents = 38
+stage_eligible = 38
+
+[[selected_documents]]
+document_id = "034e4048d7bb6bd13aa518c322746e9cdace8db04dfcdf3a45ba0ec4fad4a66a"
+order = 1
+[[selected_documents]]
+document_id = "ac5425820abf30ec731cbd0afb47350f28c734578b0306aa262eec5849b0eb53"
+order = 2
+[[selected_documents]]
+document_id = "14cab8affc129c79db0e61eeba2c9404b7769aa78ef70e9db07365c8cdabe296"
+order = 3
+[[selected_documents]]
+document_id = "7df5630a5cedfa49d1c48dbfc5701c24d7e57d82c88532fe3f95bb1568d5fd13"
+order = 4
+[[selected_documents]]
+document_id = "c1242b77636cd19cd22a445a22a7777a7b56b50a0f71952fc6049bed52b06c6e"
+order = 5
+[[selected_documents]]
+document_id = "fadb96d972ffee863626e71acc9a3324c460c450128a5c922f421dd0506669a4"
+order = 6
+[[selected_documents]]
+document_id = "45cdc624edf7f09e0a677597d11ce1d1363c4eb864e24311a16df08ab0ea6a1b"
+order = 7
+[[selected_documents]]
+document_id = "50d8d2cca590ca153cfa9843f57f1963564c4620c153fc939ad437f0b40157d6"
+order = 8
+[[selected_documents]]
+document_id = "b3140d42a37aa3e9ecca82e7f326e30525002e5309305e1c08af7843bafecb76"
+order = 9
+[[selected_documents]]
+document_id = "33eb7feed38f6155d563d4247ba71f9037e1de93740b5a0c2a3a251175c0a937"
+order = 10
+[[selected_documents]]
+document_id = "ee00988270dfb75a1be40a8c87e78ba81442a748121e820340074c4b0d66b6ef"
+order = 11
+[[selected_documents]]
+document_id = "7ebbc1be511d160d2d3e121b44403676943b2a462670b59bc542d0b699572f04"
+order = 12
+[[selected_documents]]
+document_id = "0bd4fe09ef75025b6a90a2b48d0dbe0433647637314d0fbcbcbbf2f6f1069fda"
+order = 13
+[[selected_documents]]
+document_id = "ad601334ec9ba3b3b2c549552e56d42cee31acc31e86d1ac2cc12284e4d48863"
+order = 14
+[[selected_documents]]
+document_id = "98122035f63ee3bdeb9ddcebc32660b6337dd09a2c9c5ebc3eca8ea67f39c9bd"
+order = 15
+[[selected_documents]]
+document_id = "83d94819f397217228b9876fdd90ba265f401dea10f904d92bac82e38eca194e"
+order = 16
+[[selected_documents]]
+document_id = "ca05526f2385cace922f6692f247d1ca2113fb736fe660016251623a3d451ecf"
+order = 17
+[[selected_documents]]
+document_id = "cf7eae31d4087a3e4c558be25c989cfd09130d635049c033d1cdcbb670e5f73c"
+order = 18
+[[selected_documents]]
+document_id = "cf97d8e3315c742f8985210b56899d58aed571b9d7f5a01d7ce8c219c56e1080"
+order = 19
+[[selected_documents]]
+document_id = "0177aca8897041fc0cece8a1460e346aaa6ae52d25ef7cb5edf801d9311d1c3c"
+order = 20
+[[selected_documents]]
+document_id = "93776d5c9e470d0a8c4fb2580d0ed6d46c0732ef429cc2e387786304d22b8b81"
+order = 21
+[[selected_documents]]
+document_id = "57292f2eb13b082dc313dc23f00d879c424f7333eabcc26edb2708e31cbd2318"
+order = 22
+[[selected_documents]]
+document_id = "0d7c059bc9b18cfab1291e76add69aa7657635ca8526c8bc0684ecb33564e80c"
+order = 23
+[[selected_documents]]
+document_id = "40a02d4aaf2fff756dadcac45d46f518354c9474b9b7c5a935fb21acb78d3430"
+order = 24
+[[selected_documents]]
+document_id = "ab40f1a978792a57879eacc66a7bce8465399e85ce6a6a472fb9da4c0c3fe953"
+order = 25
+[[selected_documents]]
+document_id = "0861d8ab48a5ad4c476eeaa9195a4839207d93423a72f94a9b2e92581545eb20"
+order = 26
+[[selected_documents]]
+document_id = "e758318358bb12f43e6c2aaa5a3841ab6ffcffa1fc9d1dd46a7a56bcdba42493"
+order = 27
+[[selected_documents]]
+document_id = "681abfc81df9d10f0f193980b5488964ab3708c1494ca7336d700c5d028f8a21"
+order = 28
+[[selected_documents]]
+document_id = "223d8fb5955e91b805fe3031d5f8c2941d19ed8f5ebc2179a5755224823688d5"
+order = 29
+[[selected_documents]]
+document_id = "d45ebb58e2ed0e8f92452068d1ff64bf4e7dfc793ef568a0002fd2da52149758"
+order = 30
+[[selected_documents]]
+document_id = "3ed67525f06c7b3bdf2680a24e553ecaf1ae1cfb73126b84323a8c02ab0ea400"
+order = 31
+[[selected_documents]]
+document_id = "cdf8b23215aa2ca36d1aab0021a5cddf78df7d357282d1aeb970e07c66b6986f"
+order = 32
+[[selected_documents]]
+document_id = "0d879fcef5af57c32868a76fc38782a5db3f0cf4a1e7c7832e52790d97549573"
+order = 33
+[[selected_documents]]
+document_id = "8b06d37954f5a0f8ef4bb28e2b8f5d556ecc46d6a3850694a6a60099f4974e54"
+order = 34
+[[selected_documents]]
+document_id = "1a66d054a65689dfac85864b3b48e36934487044faffb2b91d46c2b574343769"
+order = 35
+[[selected_documents]]
+document_id = "989669a08f9ffea23205efff00f2c3b8e4e5171921821131e650d40f14a79f9a"
+order = 36
+[[selected_documents]]
+document_id = "e437cc1e6cebbf70b3d9379f9afb8ed8ae9f853f5f4355991c245d89b3234ff3"
+order = 37
+[[selected_documents]]
+document_id = "456eefc4ba721e76755d9a9e80a2e4d40b30b5a1711f11816dfa12fabb36df6f"
+order = 38
+[[selected_documents]]
+document_id = "640520a75b05495b03f813ec405d76052118a022f534d00d5bfcfe04da759695"
+order = 39
+[[selected_documents]]
+document_id = "3c266ee1647bbfe5411b6951430f0d3213495d62b1b8d691806867542230c478"
+order = 40
+[[selected_documents]]
+document_id = "706aca37f5e7828bdb72eccefbd39b4b4af025d5d58bb91d6c7ebb5bb35cbe9a"
+order = 41
+[[selected_documents]]
+document_id = "371e9edaf4852e999cb38afc1b4714b2a8977248d4d4ee107e1e463208fe6d77"
+order = 42
+[[selected_documents]]
+document_id = "451a71031928294cd5d0409c450ffbe369d7e95a9d05c9badaaa88557a62f909"
+order = 43
+[[selected_documents]]
+document_id = "c2eaf50da65cbd08cfda18ac3ba1f590ed3723670062087de7a935b5813d48e6"
+order = 44
+[[selected_documents]]
+document_id = "34e2b03766626e46ce7e9296e6a26145fb1279704d76927574a286c3841fa572"
+order = 45
+[[selected_documents]]
+document_id = "18761a454ab679e7027cb0cc8f74163a959a057d60941b5bb261ec08e8fc6b37"
+order = 46
+[[selected_documents]]
+document_id = "3b33cf76ab8ad1adaab6bc5a696962b5351d7e6b80dd70d32117e1fd9a608cd9"
+order = 47
+[[selected_documents]]
+document_id = "df451d163e51dcffce4ea000c206fb5ae084ede7983fb7e3b7e29aafcd11538f"
+order = 48
+[[selected_documents]]
+document_id = "d93d3a7b747134be7eedfe2d698644d15d058bf007c9f3693a3a9a8fbb6e2002"
+order = 49
+[[selected_documents]]
+document_id = "6c268103d19ed5537af618386f4df2a50de4a6d94c134355b0e4a4f1cf31d965"
+order = 50
+[[selected_documents]]
+document_id = "be1414eb3f63be28c55cbd2436ebc64b21a8705842402ff9cc10501ebdeaa23c"
+order = 51
+[[selected_documents]]
+document_id = "f8cad12d3a24535aa37fa89ee0d509f0b02f6d30d6af8c8a9041ac172eb6a5ad"
+order = 52
+[[selected_documents]]
+document_id = "cfb612f5fb5aa10886306a71f4941baa6b450f7cfcabaa6335866e6cd89ed63a"
+order = 53
+[[selected_documents]]
+document_id = "539e7d6783aedf75c83baa437c2eb710e73c17f2258b59e18765be0a921e9f1e"
+order = 54
+[[selected_documents]]
+document_id = "382342eaf549a0ec1f20df26727a98c242e6dc5012d79f3ab5e22abc40d71c88"
+order = 55
+[[selected_documents]]
+document_id = "1b8ce40af1aeb2bfdd57c35443a34282659440eb2c319d40cdfc843b623d7d0a"
+order = 56
+[[selected_documents]]
+document_id = "abc5c0c9c86cfa833a6feb4460c790391d0b343b8db46df7a4eb038ab91928c9"
+order = 57
+[[selected_documents]]
+document_id = "f1a033a86708fa7731c5b9854316f29776d7292b72c0e2545046f7796fa789e8"
+order = 58
+[[selected_documents]]
+document_id = "26d4c5484cb639e6804e026f4515b41b43e339047101ae14d035596f6f86f73f"
+order = 59
+[[selected_documents]]
+document_id = "4da2f1b0c6bc87b37e1188d834062406810e8214a6e36c8f530042edb305baa5"
+order = 60
+[[selected_documents]]
+document_id = "4986ebf64e4f37928ddd9d3c18b3c0e4346b159e2ef21b27c08178b5c977c451"
+order = 61
+[[selected_documents]]
+document_id = "b620a290e8b31b3881c256c9edd5b28625250b404ed461de2a8f283583fab634"
+order = 62
+[[selected_documents]]
+document_id = "e6232e3e696b5db35187164fee036ef90884d77791f11c390e701341496e5a20"
+order = 63
+[[selected_documents]]
+document_id = "b578835b9c7621e7ec37504eb14e3adc44d1e4810c475cf42f73ac246896b5de"
+order = 64
+[[selected_documents]]
+document_id = "ac4152240a613299571b1cb05e647e4a0fe2d2def0a2f914263e61632ff8d73b"
+order = 65
+[[selected_documents]]
+document_id = "18883fdd44f10d128eb8fef85260204f41792234d3797576edabe92c805c60f0"
+order = 66
+[[selected_documents]]
+document_id = "767a31a14ecad7eaeb14862a0afaa85726a247f429b75eb8e630f8160ef6af5d"
+order = 67
+[[selected_documents]]
+document_id = "2f463ef97fb4ce3925b842d986dd72349c333a3c00cdcec3b0f109d678aa8dd0"
+order = 68
+[[selected_documents]]
+document_id = "aeeb9ea8aaa0eb81242d136daf00ab940200c51cec7943694c3e9735b078a809"
+order = 69
+[[selected_documents]]
+document_id = "705fefa7dfd1c2192056e1555c6622b32d1afdfc337ffb1f589297844108e159"
+order = 70
+[[selected_documents]]
+document_id = "a2fb52f74039481b06fc091f377065c690977a22aacefb9083ab9f29f23410f2"
+order = 71
+[[selected_documents]]
+document_id = "929212b48278ec248adf3951586eaeeb5f3bedeee4cd6c31b12ff86c2933c97e"
+order = 72
+[[selected_documents]]
+document_id = "699b02fd9f136c3790eb288482c30aa43eec657e139182a92d0af2c41b43ad36"
+order = 73
+[[selected_documents]]
+document_id = "3932c19dbea8c7d912bffcd72f067c744ac6653affd71a00d74e672b4e06e947"
+order = 74
+[[selected_documents]]
+document_id = "a8aa0220a8b0679d50f3fcc6d0aabe5e950bbcb8b8d22a88d7f137f9e2fad733"
+order = 75
+[[selected_documents]]
+document_id = "ef58a36375fa5044b99658b715f72a930bfc74c3f39c79b33caf562802eb10a2"
+order = 76
+[[selected_documents]]
+document_id = "55d3b4b7517f41e0e7ae131ad00788bbd0dcbe0e9edd9ce714c1fa31d97b397b"
+order = 77
+[[selected_documents]]
+document_id = "54c3f68c6ebd146cdc0da2a5b189fd510c1dc462f365a85654bd7cb3f19924e4"
+order = 78
+[[selected_documents]]
+document_id = "c42a6bd149e95439bafabdcb41623bad6e3af1348cb6cbbc76175da6205a8d3c"
+order = 79
+[[selected_documents]]
+document_id = "717a74e62e5d5e03017bfef0ee8838de61f38b4281beebc0771e5833569f2c66"
+order = 80
+[[selected_documents]]
+document_id = "8bae932fb96db6c3d43594b9461ef462b3394528f51ac1b1f651745f3f60016d"
+order = 81
+[[selected_documents]]
+document_id = "31810262697eee45be0a2e922fe1d9f4d361612f08714483fa614f5958cc61db"
+order = 82
+[[selected_documents]]
+document_id = "aaab29305d14a37e109c42270f76c0c0b08cfa59bddae72fcaeb303bb117c4ab"
+order = 83
+[[selected_documents]]
+document_id = "fd882314420616be50f2e9471366a5d8564cfcbede774fffb4845d57d845d3c5"
+order = 84
+[[selected_documents]]
+document_id = "d51a5d0fdcf436b45cc117972c137cbd5e9ea88f53896d7b61e0b401e4a6aa90"
+order = 85
+[[selected_documents]]
+document_id = "1468856af0dc08473b70fdc456f565053d072ff338a1941854922b6e23f4f9ed"
+order = 86
+[[selected_documents]]
+document_id = "53bbdcd945ca11f95cf93d7a5683f5fba1eb0f1dad64dd828f114172d9407e0e"
+order = 87
+[[selected_documents]]
+document_id = "0194ae6e942076a1d2b234bf280f0ab9025be04000be7ecf950f5850304ad61d"
+order = 88
+[[selected_documents]]
+document_id = "d7cdde11301c735b53a44c7ec99544ca48ee09b32f82c9cdb275a888b0a72bad"
+order = 89
+[[selected_documents]]
+document_id = "6120bff1e3f74cdbe91b93e10d069c142e509ec665f46c844683eba1152291e2"
+order = 90
+[[selected_documents]]
+document_id = "605f9b1ba492f1c847f0345683ecc4c8f90c3b1b7d97e8d836aa237e3f681a80"
+order = 91
+[[selected_documents]]
+document_id = "d38a67534a21eba3b1875662197facf9f12c7835da59a4da0c70337e1a790665"
+order = 92
+[[selected_documents]]
+document_id = "9fb51b23a618b17fb94744290349d4581a8ab6e0548f627946db9539970c06e6"
+order = 93
+[[selected_documents]]
+document_id = "5bdf5ed9b44fbcb4b385e9b73486a8445f6614bf5194d1205fc849b9651971c4"
+order = 94
+[[selected_documents]]
+document_id = "f00036add13503205994e5707166d2d62f5ac58fdef5e25d30f4b085d85453d3"
+order = 95
+[[selected_documents]]
+document_id = "09774ab7ae0847fd2a25f7af85ba531f25cd99c455f5d835c71bebbf4062f993"
+order = 96
+[[selected_documents]]
+document_id = "d506d396e1d91bf81ee46c0ff6e29dce815344b6646c06e6b5fe8f5e4c0eaf64"
+order = 97
+[[selected_documents]]
+document_id = "f3e63c333184a83c5f388c68a6e27a423de2ff938d85666f3aa3d4a7db9b74e4"
+order = 98
+[[selected_documents]]
+document_id = "d837d531ce8dc2b28c34aa38a078cdcc3b90f61773e52994e32f1c296c5ce9ce"
+order = 99
+[[selected_documents]]
+document_id = "94fd61cdd11a5a7aea3c35ba3d1052b70a9b72346c3a0e24d5c042d98792a5c4"
+order = 100
+[[selected_documents]]
+document_id = "4b5f0e61434c741a1a16a10bba4b2743d0307d45eadfc372c98adb4804b10897"
+order = 101
+[[selected_documents]]
+document_id = "313446598816c68a242e4245b5cbdafb18fd3a6c5009bd62da62364838369704"
+order = 102
+[[selected_documents]]
+document_id = "1790dceef5f192d8f432b190381744e6d8e5e8bd78f7e7f74163683203c870e2"
+order = 103
+[[selected_documents]]
+document_id = "03456573f7f200a006214fe13538eaeb8856d5606c1bfa56e06ed4430a284dc9"
+order = 104
+[[selected_documents]]
+document_id = "93b2ff18df5c2af1db1398dcfe94c6a80578d9199c7ed862f0f497246b3ec79c"
+order = 105
+[[selected_documents]]
+document_id = "82a34217acfbdf54091a05f5f409e6d8c5a6ae54572c9eee1ebbe874ffc6d754"
+order = 106
+[[selected_documents]]
+document_id = "fd1984d2b5572908f8858c465e5c5b2dbeaf4b3424174d8da0711a475d028380"
+order = 107
+[[selected_documents]]
+document_id = "49ef358dafad18897a7cb13068f9af84a666b3a22de8f772e114bb81698a63f7"
+order = 108
+[[selected_documents]]
+document_id = "beba49b54da5014acb80243b6f1e783c0c8db3262f1a0a73fa78cd6f4deb032e"
+order = 109
+[[selected_documents]]
+document_id = "7cbc77921e8f64f8c631895e7c5568886713567d55cdb57993ca55aea604b324"
+order = 110
+[[selected_documents]]
+document_id = "0e99954ae06c5e3bcb3dd1283ea6115609cf28f6f5ddb172ed65e37f7f495f7e"
+order = 111
+[[selected_documents]]
+document_id = "e52344d4b8befd795ccbe14b096ef1d2f4349f6ea6593f16eff9c36297d0cb96"
+order = 112
+[[selected_documents]]
+document_id = "f03bbc92f787d52e3ba20e476d68f7fb02369c48c1c0b653ad2d529e3a039467"
+order = 113
+[[selected_documents]]
+document_id = "b105706fe8f5640f6c610465adbc17c9ab341dfe52ada14c829c9a09786a28c9"
+order = 114
+[[selected_documents]]
+document_id = "610f124ae4bb9e79703a0b0510510dd80921887a7c82cdda7ffd7f1a83eb7791"
+order = 115
+[[selected_documents]]
+document_id = "5b028a9b6e62dec0b9b21240a13f21d2ce270be7793c3c80f23ce286334297db"
+order = 116
+[[selected_documents]]
+document_id = "f3d105e641cc6f7b88571c2206fcc9ad7ee906308f2028d3e136bcb4615fb290"
+order = 117
+[[selected_documents]]
+document_id = "adcdffa549473f76f5ee1546b149a528d2d4a1e4450c903fa559ef6a592cde32"
+order = 118
+[[selected_documents]]
+document_id = "3669adaf4fdecdc309e47f326c4b65741d22de6ac736500080e3efa0ef2a4e32"
+order = 119
+[[selected_documents]]
+document_id = "e8cf4fac7077c5839e877c438bf9c0e64989b054adeab8f013351de496cdf5d7"
+order = 120
+[[selected_documents]]
+document_id = "f7b441b08a6e109b7644193a2d1db41b906e125cae1b2e4126fb98e9f9850082"
+order = 121
+[[selected_documents]]
+document_id = "e8bbf642cbf05679528f70ce70086e71ffa9302fd07d0edbe42fb4ff9ce45bba"
+order = 122
+[[selected_documents]]
+document_id = "07dc1358338e238416c671ba6dbeeca64aabc1c23e2f4a8ea906ecbb488e062c"
+order = 123
+[[selected_documents]]
+document_id = "1a14aec4969e3bc1bdaa4232d9eb295fd6c5ea9cee9c4547aa28803c32d19dde"
+order = 124
+[[selected_documents]]
+document_id = "6b637949d74c7c19b678a1d48acd4d145773856af244eb2ebe8ad972b3f08a43"
+order = 125
+[[selected_documents]]
+document_id = "6f053aeba2bd4b55326b1033058cabef3d7d686696ca0f295e7c97cf7bc5347b"
+order = 126
+[[selected_documents]]
+document_id = "313322ddec1271e1046aa03508892e9620c986f7912f743982253989e60582e2"
+order = 127
+[[selected_documents]]
+document_id = "dc26032a4cc425adc3a70c2849dba98619fe8b9e841dc875650f849f2caffa38"
+order = 128
+[[selected_documents]]
+document_id = "a08f67eb61e2910b2de3c7a25478ff05f453d53523c4646b86fd38a5cd5f0df1"
+order = 129
+[[selected_documents]]
+document_id = "4396b9014308cea5bad5fe905e2946b92b0cb9792903b28c4a454a2442711b65"
+order = 130
+[[selected_documents]]
+document_id = "076a7f1bd1e0d97e6308faecefb9679e6140e5b7fdd49551cc4a1e4e7031ad2d"
+order = 131
+[[selected_documents]]
+document_id = "fcf3673c498a4a33cbf61171571494749b7d97f05473c3f16022f7edc52ee3ea"
+order = 132
+[[selected_documents]]
+document_id = "16bcc8885bd2ccf569eac157337eab43eecbc31543199892f74c664f570070f8"
+order = 133
+[[selected_documents]]
+document_id = "ecec46217401009fb8065a8bd0ebcd9e78b119f47ac56da12ffa514111fa41fc"
+order = 134
+[[selected_documents]]
+document_id = "c4b10718ceafce9bc837da1e09a717f8aa0e93d16d86d4a465d9fecc3895b73b"
+order = 135
+[[selected_documents]]
+document_id = "8ae208e529e63be08c5ebbf306de3ecb09df1e13162a3155076e49a1fcb1ffee"
+order = 136
+[[selected_documents]]
+document_id = "1121c8a1514800c661854e7f44467f67e9278dace53a6cf48fc0398e45b768ed"
+order = 137
+[[selected_documents]]
+document_id = "1c73bb4ae0f4493d0499d8db1da311a8e95dc72ef4ba8718ef51f5f26cd31c1a"
+order = 138
+[[selected_documents]]
+document_id = "9c29d391fe37d83e3f833ffdbb95c3947e42fe92a467c4e6729f0d453d727847"
+order = 139
+[[selected_documents]]
+document_id = "a2d0b074299183406f26bad5722e082e16bcbc91b952aa7b78a40beb598b2efb"
+order = 140
+[[selected_documents]]
+document_id = "b5e8500c0a0a6e54981460dc25df54cc493fd4b77d83600165e2a8a71e50e7f0"
+order = 141
+[[selected_documents]]
+document_id = "739bbc9beffb1ffd1eb0271a3eefcb5711f18124de00cfacc4fb99972d27a3e8"
+order = 142
+[[selected_documents]]
+document_id = "dcd6123f84f56bd7c4bf71710794a48fed2b8076ac2f29a3667a43489b0ae60d"
+order = 143
+[[selected_documents]]
+document_id = "37f93fb7e0035c69bbf79c363bbb16970629334bd3743f7d852a25349a8c60bc"
+order = 144
+[[selected_documents]]
+document_id = "2d81e6a6dc6d5ff9227d5c46b247705e1e4aa21b487ab07d52c0dafb700ea864"
+order = 145
+[[selected_documents]]
+document_id = "aa0cdb92f9181e438fe4dc2e5431bf43506dcb23e03562ccc553eae0e51419b9"
+order = 146
+[[selected_documents]]
+document_id = "510f053ccb952c449c75a270f9dfaef44e71d362680b4a76c70a9535bf17b8fc"
+order = 147
+[[selected_documents]]
+document_id = "0d133aef12aa2e3ad2450c8e7ce05ad3b215c305505e6e34a50c0ccf1446f8f2"
+order = 148
+[[selected_documents]]
+document_id = "ab70d282b63e28f08283394cde3cfe678afdf0144b7d0be12c4788fce776d730"
+order = 149
+[[selected_documents]]
+document_id = "d790a872c0ba92cc431e1ee1363de35de761f009d7046d089c9dc7a541e810f1"
+order = 150
+[[selected_documents]]
+document_id = "529875e08116175ed8972a2a2cd5d8a2690e0303680e5ca51423ffde9a6bad11"
+order = 151
+[[selected_documents]]
+document_id = "9a679f4e518e49c619a80cad9adea50461c533067803e7dd63fbe955f3b4e653"
+order = 152
+[[selected_documents]]
+document_id = "54ab04808178898bb3826a400082b66ba85c470142257d5d6176b6c85b03bce1"
+order = 153
+[[selected_documents]]
+document_id = "f35d14006e606b297f87686cc223caabf85f399eb0b526360060cda3db0f6d1f"
+order = 154
+[[selected_documents]]
+document_id = "76e1772fe95ebfecd369e1bb6777d3161aa83e77d4a21ef13050976b5771f972"
+order = 155
+[[selected_documents]]
+document_id = "55c4d8fa15945815c6d174291d4fd0c8c8c7ef0d4510fbfea4da3b9236178e3f"
+order = 156
+[[selected_documents]]
+document_id = "54437d7b73fc83ab3ec81882662378e1e257388cfb9f34f31b523f67e5a684da"
+order = 157
+[[selected_documents]]
+document_id = "0fae712852d258bf87a40ecd69550d9f99aa7e0607856b5778f6e6ff2cd8c830"
+order = 158
+[[selected_documents]]
+document_id = "66a7107b888c35882ba8c2607ba94dc07b8960653f0362eae5a4d9ed21faa1c3"
+order = 159
+[[selected_documents]]
+document_id = "683284e240d36bd8a3b4a23b2a36738eb4062af8202bd6eb4d9005e89d8133d0"
+order = 160
+[[selected_documents]]
+document_id = "594894c7d8ea53578de57671e5241c40536e7533f93d0cdd00c6624716d1f857"
+order = 161
+[[selected_documents]]
+document_id = "c0aebea07a63b0ae86c3f0355a995b4244dcdcfff9d2605c322cf98f9bd8d10f"
+order = 162
+[[selected_documents]]
+document_id = "da741388fb67abedf0239e88bd6034a9547865746a2444d8e7aa29f0ef6b2a42"
+order = 163
+[[selected_documents]]
+document_id = "f166bebfe9d4d7110e197c0f5fa571737c320910fe88eae9defcfde7feca0e6f"
+order = 164
+[[selected_documents]]
+document_id = "9fa6c5f7660d3ddf8a963fb94781439ec09b424bc3c09cbf6093314163a03368"
+order = 165
+[[selected_documents]]
+document_id = "56d1ca4584287d710da353025fa716f4afdf3ad74a6ae49f5bcc32d4aeb005f6"
+order = 166
+[[selected_documents]]
+document_id = "5e64e18ab8bfc788911aeea7c6ac3efff0b125681fbb559ffafd3275cd2066ce"
+order = 167
+[[selected_documents]]
+document_id = "525d4a0be1f40f30d8b00291264984e372bd097b7847bd3901ea9553f290f0eb"
+order = 168
+[[selected_documents]]
+document_id = "0fc82473cf10089985ab3fc219c8aad3e6fc0eed0e11a584d6f7cd6a1c2a24c7"
+order = 169
+[[selected_documents]]
+document_id = "a7b5f173f1965b6998b80c88a161099c8059bcf95fb878963ea8d5e02e840336"
+order = 170
+[[selected_documents]]
+document_id = "4c8007275d28118dc617c8e0dfd940c399e2574fd2d58b6edc4d332c271676b3"
+order = 171
+[[selected_documents]]
+document_id = "26b3142fffe1e994d5d9c7d223fba05096ff9811bd3f918f2241fc35a4a24d05"
+order = 172
+[[selected_documents]]
+document_id = "66099e0e9340cdbc1b0517e3fd3cd692c6bc551b29f46085893820615da03f04"
+order = 173
+[[selected_documents]]
+document_id = "58dfe658a2727e3387030ecd41fdf00457a6c9ce6efa3777f140bb69cf8ae87a"
+order = 174
+[[selected_documents]]
+document_id = "b0a2dda0a3e094b097ca04b599d6646fb95f7e673afeb3994af71a323e9aa16d"
+order = 175
+[[selected_documents]]
+document_id = "3dc83e66422a3e3c5c15c34a70c6815f20bc0709b66e00fe0a9de97179d9e60c"
+order = 176
+[[selected_documents]]
+document_id = "2ae014c2aac82ea74fe03d74f4203fec37ad321f85a0f6fa2de35d35650374d0"
+order = 177
+[[selected_documents]]
+document_id = "64a7248bdae642f3e0d685c0c786c253585b5b88353573d4bb322d6cb0782fd0"
+order = 178
+[[selected_documents]]
+document_id = "7a0d3ddb8ab14975def725095cafe3d2d237ac83f823eea6944ca1e5ab3a959b"
+order = 179
+[[selected_documents]]
+document_id = "2717e909800ca3848de5dfd602f25f196b10aa27cb33bfde75e838084b20d593"
+order = 180
+[[selected_documents]]
+document_id = "e5d1ce374229f11662ca898b8863f0112fcaae8c1c8d6b9a6647404f2d48c40e"
+order = 181
+[[selected_documents]]
+document_id = "eee7adc1e02b85f3ddfbac858fab87cb3e45889a476308782a526b273ee960ce"
+order = 182
+[[selected_documents]]
+document_id = "1f0514479577d9b299871bce9002223afbefd3d4d57db6a15ebca7690fc20a0b"
+order = 183
+[[selected_documents]]
+document_id = "de351131ce4a1663477d771b893dca11d3879b95f5f0218b25d736cd876c758a"
+order = 184
+[[selected_documents]]
+document_id = "7f04555a6ce4213d5e40edffe8442aaf3476d8ba4eb9879505b7446faa007912"
+order = 185
+[[selected_documents]]
+document_id = "4c881cac04c352a383d7f8dcaa720ea04bab11c6a9d1996a9cb862908073f395"
+order = 186
+[[selected_documents]]
+document_id = "9e630d644c290b17edc6090242d27a253856f500c3a80c968a5119b3c7f5c28a"
+order = 187
+[[selected_documents]]
+document_id = "20edededa3ac20e8ebd5c1dbec043073c4ed554f1c3886b1f10af7487e255344"
+order = 188
+[[selected_documents]]
+document_id = "0cd80fd83d53bf6028608368670341c1bbba1c32923642c97cca1df937fb8951"
+order = 189
+[[selected_documents]]
+document_id = "02a755b7527a884232509766c35452976e9ccf73851966a6e35da2c0f392ba11"
+order = 190
+[[selected_documents]]
+document_id = "4822893af27aad9f87442b43e22620a11e81e8191060abd9222531f5bc68ed05"
+order = 191
+[[selected_documents]]
+document_id = "f4e0693c34dca3fb51e36458429b6df39930dae6ac727c7217cf209d07f238f7"
+order = 192
+[[selected_documents]]
+document_id = "58f1414227c45ce03f2b9ed685274174b18f6ca16a613207dad7c327511b938e"
+order = 193
+[[selected_documents]]
+document_id = "3bfb7a218cdbcf352292539ad3f81fdcbd47de00e4cb983f9f9f619f516658b7"
+order = 194
+[[selected_documents]]
+document_id = "af0fe87ced25fdcbd7c149f3203e3b5585f7289c7e1229c6e61ea4441fd4bc8a"
+order = 195
+[[selected_documents]]
+document_id = "9a099d9300e41d388a796970c9dc08b4ee83c94fac3edeb54cdfdb75cd12eabf"
+order = 196
+[[selected_documents]]
+document_id = "cdb8c48d2b34fdcbf165ebc8ceb74f5e10b29aaf42f2f217ae43add2b728ef8e"
+order = 197
+[[selected_documents]]
+document_id = "f7d61de44b1b409f88745168a1e299ac01b3b8b856b8e97fc73bf219e6b39bf2"
+order = 198
+[[selected_documents]]
+document_id = "34a7972ab59e594e6a6a68a36689b12e08c24fd980e4b2f3311b583da1029c64"
+order = 199
+[[selected_documents]]
+document_id = "1980cfd9c8546569ba763edefb108602aa045fbe337e49322f036ca1bccb8e7c"
+order = 200
+[[selected_documents]]
+document_id = "a0ec63d3def6541e84fcf01476158ab2a62744a9fd556267e26788fec842c4fd"
+order = 201
+[[selected_documents]]
+document_id = "3807816496717bb16584fc6aaa5fc09781dbabad77024cef8447e469252c1aa5"
+order = 202
+[[selected_documents]]
+document_id = "6e43dfb5bd7a5c1b5f467142ffe65a8f53993ed64d9b2c6ea2260b17b2ddfd88"
+order = 203
+[[selected_documents]]
+document_id = "489d5825c36ff4d2141b8f00186c5b71b812d0946bc82ef9619e745bfaf7e150"
+order = 204
+[[selected_documents]]
+document_id = "9642e4cafaf72166ae7370959a4a0f0c86f976f69bdfd9ec0b6464285a7c4a5a"
+order = 205
+[[selected_documents]]
+document_id = "b5e82c78c9c49a7cc0537c76402efc8d42bed27e80d93b7d32e7dea7b221deed"
+order = 206
+[[selected_documents]]
+document_id = "eb39d3fb1f73dcb9fea27f98cca7571e8d60c4839af526026e3a32d07d9e0cc5"
+order = 207
+[[selected_documents]]
+document_id = "c8525836d0e1ac5a51b092610be4612dd5d4e9333d43fbe97c288d55da362a52"
+order = 208
+[[selected_documents]]
+document_id = "c0e3df02399a1c6808fe69fecc23d3e48070d2d8c6cf58244fc92e093e032eee"
+order = 209
+[[selected_documents]]
+document_id = "9923fd5b10e600dccce5106fb68ce95dc697cd63052f218bf82e73bd2e8785fb"
+order = 210
+[[selected_documents]]
+document_id = "8be0844f9fc38e70cee002ab5e916440678c2fa7b61f56400500be09f832b46d"
+order = 211
+[[selected_documents]]
+document_id = "3fb3efed1c1c21db5524f0bf75b56ec0b63dbaf75dd31728809a6ef9d53196e0"
+order = 212
+[[selected_documents]]
+document_id = "b6a0c7d322c77b33faac2297baf2bcd95ad14caa9a4c2d39c11a4532e37f7e82"
+order = 213
+[[selected_documents]]
+document_id = "d7e3db00be5bd1e75d3a8f1991515549cc8418be67e31a0b745e5ea2eb699066"
+order = 214
+[[selected_documents]]
+document_id = "4563bb1f702813ab99453198ad0fa5dc2b7bb6f3217b0846d9c0738412df561a"
+order = 215
+[[selected_documents]]
+document_id = "676d6d5e7c3a80762263f93f4a052c049639f50dd30af8b4a83055d52352c8da"
+order = 216
+[[selected_documents]]
+document_id = "0337718d63118c5140eeab5f351aad3524cac6dcfefe5f45c0abd4b76830397a"
+order = 217
+[[selected_documents]]
+document_id = "27beecf0ee25433567dd1ef7774d966723b5d9c04f73e1dac34dba34d8d51694"
+order = 218
+[[selected_documents]]
+document_id = "b6819a834947b419e25d1fba65170a29011a1151548bdcf5b7fbf42eaa0aa4b4"
+order = 219
+[[selected_documents]]
+document_id = "e9481e29a24137cfc4104f8e1b6e66a80c09a760a80be3fd294852165de2e2d2"
+order = 220
+[[selected_documents]]
+document_id = "89b17ecbd2671d5af209aa3bfdeb88364e85763c4e5ccb5369228f9cd8fd02c0"
+order = 221
+[[selected_documents]]
+document_id = "ca21f7a543b9c3d4644272b574a7a3c43647d713a37f9e278d5a256316c738b3"
+order = 222
+[[selected_documents]]
+document_id = "53a3ca3fa85d6ae929f046e5dd76ed13aa4c7e51be33828013aa798c9e910707"
+order = 223
+[[selected_documents]]
+document_id = "5f90ebf3267c1b844050cfc96e6fcfe2a95d5d977e16bf27715d156050706b00"
+order = 224
+[[selected_documents]]
+document_id = "b01b58bdb0638ccc93dd0d5e69dbae2a6532f62c7293403f3365e503ffda9457"
+order = 225
+[[selected_documents]]
+document_id = "630a8909e04c6f7c0eb4ca9d06816afc802b7f3b1d83299fe2d523a7da85d63b"
+order = 226
+[[selected_documents]]
+document_id = "68dbc08ab90187b57a0dfea79e186943b3a24a96ab9765e8eb579d569a242b3a"
+order = 227
+[[selected_documents]]
+document_id = "5b2842ab89a16307b9ac67c0315756c8d1a1b82096920c087d2ffe94e1add8ee"
+order = 228
+[[selected_documents]]
+document_id = "e4625b7e82e14197b983328ae114d1c44132458a6829bd542978db7fd8f6367c"
+order = 229
+[[selected_documents]]
+document_id = "c1395a5799e16d40435173c9c7cdfc3f1d1341459ee7b0d9a36ed7bcd1307da7"
+order = 230
+[[selected_documents]]
+document_id = "c5c1e56ae3188d9647e4b0b7c175b19d299ff583d3cd39d41190a26b10b10497"
+order = 231
+[[selected_documents]]
+document_id = "d525ead3dbf3c836bbfe68bd83f84734973aedfaff2d8c19abb653439dc37c2c"
+order = 232
+[[selected_documents]]
+document_id = "f3d2149e8647deb0b5f043cf84bfb657969b36bd92674746b764b1c0617d422a"
+order = 233
+[[selected_documents]]
+document_id = "bd707bf5629b8d762761773b2a24c2c6242afd5bf19d9f8c230f477c4ad71252"
+order = 234
+[[selected_documents]]
+document_id = "490b05ce362647d058cb227f3a03dc57bb50b7498b865f14c0380b98e9b5c422"
+order = 235
+[[selected_documents]]
+document_id = "13c73057013e2ae21733a4da90b3cfda12782659848b2e838e1bcbd3b0e226f9"
+order = 236
+[[selected_documents]]
+document_id = "be5f358866c248d56320baeefe4c387e8a1d94104cee943e1dc5449e92dd8276"
+order = 237
+[[selected_documents]]
+document_id = "6d51dfa271a04753fc8949536c94e7244bd9289400034debc02f621f50a53e33"
+order = 238
+[[selected_documents]]
+document_id = "b1ff9057023bfadbdf577845408f5b4bb1a76970b039c2993cfca541587484e4"
+order = 239
+[[selected_documents]]
+document_id = "72b038e67c7c294cb10bb81f1204720ee397e4cf1f7a23237cadb43bdb14a032"
+order = 240
+[[selected_documents]]
+document_id = "cbed47eb0b9a4dbe5129d8d7fb64028d35f4b5de199ab83ca06400ab4960f254"
+order = 241
+[[selected_documents]]
+document_id = "82f21dffaaa62e5039ec96232cfe710b2e768725a562b23cc2f44de2ed64462b"
+order = 242
+[[selected_documents]]
+document_id = "90b0b33172d9764fef5901e95e8784c458e58e31dbbd7f02cc7fe0c1f1ecff46"
+order = 243
+[[selected_documents]]
+document_id = "3c8539dd4accdb17fb355f0a5f1cf605104bee9a0ef1e89d552c66298f586cb2"
+order = 244
+[[selected_documents]]
+document_id = "355366b758fdca760db0f73c1bc7b6ef359a681578b06a0e2ac4911b4b7cd9a4"
+order = 245
+[[selected_documents]]
+document_id = "f1d66714012c49e6744808d27c0858f2c23c271bd7fd2bf5a644724073a41f02"
+order = 246
+[[selected_documents]]
+document_id = "1f83cb750fb89ffb000700dec9f1652f870d7d7ae48bf91fce9cd04ecf21aeea"
+order = 247
+[[selected_documents]]
+document_id = "a5aacdf9ef3d4c716e4e8afb80ab5267fa2149a578dbcfca689ce213091804f0"
+order = 248
+[[selected_documents]]
+document_id = "255a5e8601f9f4230c069906f490891e357063e703651ea7ac130fdd1da68494"
+order = 249
+[[selected_documents]]
+document_id = "66604a9f075b94f9a96a58a85de7eb1659ca890c2f79e57c53a748dc9281b258"
+order = 250
+[[selected_documents]]
+document_id = "6157f3f4188cad73c25d139479d95ae7d66053605ebbe23dde1c4341bcde413b"
+order = 251
+[[selected_documents]]
+document_id = "e37fbf64eaff5dded9d116a8df19109c8bd48f178071b1826ed31c46c59316fb"
+order = 252
+[[selected_documents]]
+document_id = "d589723b7875ed18d54baff8cbb9fc4a3c9995d56307d6c24f259d40999a2868"
+order = 253
+[[selected_documents]]
+document_id = "f937e5b7520a8cbc8d5c65c553a034ff4c91f0aa1014aa2a15c5c398d99af5d0"
+order = 254
+[[selected_documents]]
+document_id = "1a14e98089143df6833ef518e99f8b2955b71469985407da5e60de651aa7a667"
+order = 255
+[[selected_documents]]
+document_id = "6c6c822a2f7a4af73e4deca821d90bf5186e6788194745323f7c5f5f7e8e8826"
+order = 256
+[[selected_documents]]
+document_id = "25c9b25b2857f29e46d3daf51117ed8dc0d532a1e3f3b07f109f592da1c73a51"
+order = 257
+[[selected_documents]]
+document_id = "fb016f4197b9d9e45277f52f617860f1dac0b0a83574936734f6b1248e51a820"
+order = 258
+[[selected_documents]]
+document_id = "3e7f7e90856a471045d6478b039044a4d3f490cb5c5753a8bb7d54ebf7851018"
+order = 259
+[[selected_documents]]
+document_id = "00408cf462c92cb7d4bedcb2e2563e85ba640856e26da619da63e5abc9fe1b4c"
+order = 260
+[[selected_documents]]
+document_id = "436dccc417d4ffd2fbbceca1cd7cb2d8ec8e4aa436d870da247d7569a35705d0"
+order = 261
+[[selected_documents]]
+document_id = "4bd431e7ffb083898570f156d670c901077a2a910980937c6b5feb7506ffa13c"
+order = 262
+[[selected_documents]]
+document_id = "675ce144a5462ab17036782ac53caf2c8e8ded14081700878b73e9312f9b032c"
+order = 263
+[[selected_documents]]
+document_id = "9e9d16b174a902edb70e969f19657ab0b5909a32de4c9a7bc7ead09b60f078c5"
+order = 264
+[[selected_documents]]
+document_id = "2589e32d89f94c574eeb7664723150e497f53638255683af9ed24385a64c64b9"
+order = 265
+[[selected_documents]]
+document_id = "aea8a786adad6b61d20f429406606c8c8188d68cb1565b2e6c7b64f8d2d2a8b2"
+order = 266
+[[selected_documents]]
+document_id = "7b1a8d4c7e070c012a47339ccd221597182cc98e4cdaff217959283989311205"
+order = 267
+[[selected_documents]]
+document_id = "e882fce3a8dd02353b031cbf78fb58740a0862a12c8287acb32b2cddbc2c9801"
+order = 268
+[[selected_documents]]
+document_id = "1d0acff4069208aa4493bf71d16be634dd629690819d95e48a4266717bb946f4"
+order = 269
+[[selected_documents]]
+document_id = "a871eddae289b28f38771e7f302501a1fa605fe5c67b4fc576f219fd1267d40b"
+order = 270
+[[selected_documents]]
+document_id = "2f3c4de79a70a22f0c9d57bf799f4859640f973866ffece05ba0ee5cfa6bcf00"
+order = 271
+[[selected_documents]]
+document_id = "4bf795a23956e05303f1c266497929a7f2a086aa146927a5a70d6e7cbe983ee4"
+order = 272
+[[selected_documents]]
+document_id = "1a2cbda8e915fe9f31af1256a9b597128751a162ef696c29ec8f8621dfc8702a"
+order = 273
+[[selected_documents]]
+document_id = "7a0624891b79bf7e1a229139718d21b8a5edc24e21bef6f49918d64de07db9b8"
+order = 274
+[[selected_documents]]
+document_id = "04d954e770cae08d3926124e383f56ef1b318040d468d0e10de4c7e99d5f2033"
+order = 275
+[[selected_documents]]
+document_id = "1df19d72e1cae4556f21ba30074ca05a35a28e3fcc98e9384553ff61a13956d8"
+order = 276
+[[selected_documents]]
+document_id = "565977c14131fd48da6b7647c971107ccd2e82a2a8efeb3b8a886916b001277a"
+order = 277
+[[selected_documents]]
+document_id = "4f4c719fe568fd36741f6062b70f57c0d5dbb1fb7a03b44c14075ec2bb1778dc"
+order = 278
+[[selected_documents]]
+document_id = "6a0f9be0d1f04cac0255be3d5290ec8290e4277325e8e47cf6423d7cec9524bd"
+order = 279
+[[selected_documents]]
+document_id = "73c7910f4ef1f332c1de5636bce17258c71709c20611b4e646e8832fdb9fccb7"
+order = 280
+[[selected_documents]]
+document_id = "43b3b3dd44e04b99e6b2c1c6f88b800cf1dcdb74b734a56d9d7f47fa9b310641"
+order = 281
+[[selected_documents]]
+document_id = "c586908a225aaa990ee14fa3722cd7a5a2ad2b271765d50515e77296f264e271"
+order = 282
+[[selected_documents]]
+document_id = "33fdc5401b06f68c1aa87eb79ba704e470423d4b22d050abd4e308e1b5b1e815"
+order = 283
+[[selected_documents]]
+document_id = "80235b0acd0a117991f8d081d5e22ffed145c0b21bc79478c0e8707d8d5dc329"
+order = 284
+[[selected_documents]]
+document_id = "65224c38754c0ab58fb7fe5aa81ca0cfaec1fffba193d1c9e8c0676271c45842"
+order = 285
+[[selected_documents]]
+document_id = "57e3ea5420aed2ff74836bd636f0a4e458e32973355a57180334f7428555c667"
+order = 286
+[[selected_documents]]
+document_id = "f678e827ac545d1066bdd87f38d2e347bb62457237b5f9c903befae5bbeb20d9"
+order = 287
+[[selected_documents]]
+document_id = "c8d1ef3e6e8a10804de02918c01137ec734180e441f083b793973ffeeed3ed1f"
+order = 288
+[[selected_documents]]
+document_id = "ab2c43baea11e64f48b2cdaeaa93e780038d2f07b1a029cbf26b2c4f2046bf7b"
+order = 289
+[[selected_documents]]
+document_id = "ac26684806b77abe789ca307d57c70fc77e61eaa10de95704ffb6d7bea3034cc"
+order = 290
+[[selected_documents]]
+document_id = "c6cec4ded1e1227572746c63b82fae9da3887b112371c08ec60a1eb7d327b299"
+order = 291
+[[selected_documents]]
+document_id = "f459c56155854a70990e942363619ed3a16c5ae932b5eede42002390d1f3c9b6"
+order = 292
+[[selected_documents]]
+document_id = "0b13fd11d849314ae77cc4c4d5a58919979fe12cbdb7cab5148521e1b9253880"
+order = 293
+[[selected_documents]]
+document_id = "0d7dbad0a5ec33ae1442f2ae9296f198549b6626d8c061c73c98761485805728"
+order = 294
+[[selected_documents]]
+document_id = "7c9a08715b6c15f0ed4eb98015ad0f60f9cb60d50954533b3cee505736e32713"
+order = 295
+[[selected_documents]]
+document_id = "9b598691c8af3dbf0d414a20d3ebf7604ba38393798bd56e326ec771225399a0"
+order = 296
+[[selected_documents]]
+document_id = "5b0f1cd3cfe985849d31c589dea62cda560f7eacf7a42f59bec0f2c1bd679a6f"
+order = 297
+[[selected_documents]]
+document_id = "d20b2a631ad0a0aaca8ba4524884220367f34d6442a5926340676e3997ab4625"
+order = 298
+[[selected_documents]]
+document_id = "b7810d5c4b432ea25e84e6a9ffdc95851068c6336f736c2ddfca9434d09c7ef4"
+order = 299
+[[selected_documents]]
+document_id = "6b070f4139cedde83d4f394110eba346e5b0da9bd416bd6841f0f1543538d00a"
+order = 300
+[[selected_documents]]
+document_id = "0eb01242e2f1a0e88febfbe6469399dbfd1ed5b6a826747045c394b3c8f0e03b"
+order = 301
+[[selected_documents]]
+document_id = "04d97c12818840b5dbee3bdc3980b2b4e2bfa22ce17549d846fc36546500b039"
+order = 302
+[[selected_documents]]
+document_id = "f6bde2804718897dfc28b22d9ff2badd783ec85656a54cb693033283bdc5b3de"
+order = 303
+[[selected_documents]]
+document_id = "8038811a1934bb1d1954b7e5b88792a1144192b377df9572e4c1fbd90d2eef18"
+order = 304
+[[selected_documents]]
+document_id = "adaa5cd0187ddef4e47724419c32edc277ccff1b72f5f7a4d63a986c2832f1f7"
+order = 305
+[[selected_documents]]
+document_id = "2fde58b9fc4a9bba868c2745e33dcfd777ea593ce797b51abdbd5177c459aa44"
+order = 306
+[[selected_documents]]
+document_id = "56b63b3587356dba0e812551d18745a5c08de7675d2fdc65fca06682b6cdba14"
+order = 307
+[[selected_documents]]
+document_id = "52b8676eb2fd07f19b137cbd3b88370d0d5668615ceb943ebfc43c78ac7767d5"
+order = 308
+[[selected_documents]]
+document_id = "f00af79509643ff5663174ee3f9b985141758d88143685c6344e9f194c9d4c56"
+order = 309
+[[selected_documents]]
+document_id = "18c31b2d1a1030287374721b232dd79347468d5ed25a808c6867088e8e93122b"
+order = 310
+[[selected_documents]]
+document_id = "4c04375c00bac8998446d0020a208ce83c9fa8c80e47197621a872b9be87b4cd"
+order = 311
+[[selected_documents]]
+document_id = "e1d44d51e5a14a87b24babb5ed7edec8866809b0e7ff3df67839ec522da33812"
+order = 312
+[[selected_documents]]
+document_id = "bad84001d6eddf3de9d399cc80ad69655f9489129d7a9048224f340f4dd12db5"
+order = 313
+[[selected_documents]]
+document_id = "26f50e0fc50e9e27b530f28daccea671792c47670f0953164d8fe7c3e8cab7e3"
+order = 314
+[[selected_documents]]
+document_id = "965ed3c6e4d6f0535c41ec3d8b1f1227bfaabac074af9921abf2ab2de764dedc"
+order = 315
+[[selected_documents]]
+document_id = "9f610c35b5d259331266c1e1d65574bd98ef96dd8b628f466d9d8f6ec09a536d"
+order = 316
+[[selected_documents]]
+document_id = "f4c9c7ba8d01baac431b200e4accf1e5cc307dfe7e44f78fcff8714437c200b2"
+order = 317
+[[selected_documents]]
+document_id = "fce8dc67e72beedceed83451a97bfdf7063c26c6b760a3bd64ee44fe3142398a"
+order = 318
+[[selected_documents]]
+document_id = "abdc868aff5b0e9b472affc3f7dec9e68b8fdb741414c459ff407671032a911f"
+order = 319
+[[selected_documents]]
+document_id = "74ac20f461bb50df820ef2f4c48751d77e48ae4e42e6fe70c5e1703c87ed0411"
+order = 320
+[[selected_documents]]
+document_id = "09960885a11cf24a98333d0f27133bcd53aba9b2458b846899d5a8b5c30bbeae"
+order = 321
+[[selected_documents]]
+document_id = "4b27d36babb7ec16406ae955e892f98d821e0a2d5ae88713a6301e8d967af19b"
+order = 322
+[[selected_documents]]
+document_id = "544b5707d3fe879921cb9b461d82fc37293bbd654ae012212d444b6e5369581a"
+order = 323
+[[selected_documents]]
+document_id = "c0b199b618b556cb72fcbad65166ec8804b1900ae7085dcb630b6c90f588d308"
+order = 324
+[[selected_documents]]
+document_id = "fd4bf0e2140a73ed3a2a62d37d5745d8181954444bc644994ac3e66c5a357f36"
+order = 325
+[[selected_documents]]
+document_id = "2338051cb4781f369fe8f734e1f05be3b83fe0f8334bd28b902b0a67e86c7541"
+order = 326
+[[selected_documents]]
+document_id = "2ef2de4f87d75ed8e2d44eb7983437d80ca8730200eb4cebdbc8afdc8017b31d"
+order = 327
+[[selected_documents]]
+document_id = "ec5c6354ca00f0bb18ccc51d4a4409c81ae7bb502a30f4622f8a9c7108621049"
+order = 328
+[[selected_documents]]
+document_id = "0cfcdbc3a0c59b364cd2bc407a9d5a0538729ae412b71c13f5a46250abe2a4de"
+order = 329
+[[selected_documents]]
+document_id = "4d56aa2bf4a5aaa31b0dbf39e1a654b47d81b98c671faebe4cd5a864246fa3fb"
+order = 330
+[[selected_documents]]
+document_id = "810ab860c889bdb00b71921fc695836cee988804e2b26290851b94bbc05ee22a"
+order = 331
+[[selected_documents]]
+document_id = "4651e1bbe86468215e18ab0a7ec0f69f37959fe718ec6e3b8bd70c94db9d2adf"
+order = 332
+[[selected_documents]]
+document_id = "00c4a70f5310890d857f14a27165c21389d86d718491cd23dd39832b58d872bf"
+order = 333
+[[selected_documents]]
+document_id = "265f7d5d7fa7397a3ba86de559081af1a2bc2657dc385bf8c742102637e663bd"
+order = 334
+[[selected_documents]]
+document_id = "1b5845b1655832f3174f68bb12633241d966f8efc1e4723a6b14f64a8bed2d45"
+order = 335
+[[selected_documents]]
+document_id = "ff217c7d590fdabc4763052db9779079697efc79ea566fe2fe1045323e1d5a48"
+order = 336
+[[selected_documents]]
+document_id = "0f765df364b9ff64ff661545e5d7edcc517a3c4cfbc9b6f9d4adafae53987813"
+order = 337
+[[selected_documents]]
+document_id = "2e3039cdd313fd2e998040858352a92c7b31f8d780ddffd3b6cad25049622142"
+order = 338
+[[selected_documents]]
+document_id = "014cc25764b8e0a2f07c955903fb2b39c135d13da1ec27b0c535fc318d1efcad"
+order = 339
+[[selected_documents]]
+document_id = "c465959bf84dfe1e31b5a2181961e4c5ab33244b6b72f705f25ae6266864851b"
+order = 340
+[[selected_documents]]
+document_id = "5a151e81c8e3d8b0e2b889d7984f4050c93e664e4406560b6e89188ba6ac2edc"
+order = 341
+[[selected_documents]]
+document_id = "e4b782dea2bce6abbb2300aa7a6339bb4b1617c370b55dad0a7ddb8dc67377c2"
+order = 342
+[[selected_documents]]
+document_id = "79afb581883b707c7f18b2034a3b43ce4026332757663e9180df8c30be2427c9"
+order = 343
+[[selected_documents]]
+document_id = "d55b4c0bbcd93be04f97237a8fde69faf7e13f96fad67fdbcd034038f0ecd8d9"
+order = 344
+[[selected_documents]]
+document_id = "ea3d191b6cab0a2cc64de1280e6e83be354396c8c575463520aee7b7a903d0f7"
+order = 345
+[[selected_documents]]
+document_id = "4db02c1e1543bef07d4b18333e59c304c292f5a7ba6634bb958fd096521127f4"
+order = 346
+[[selected_documents]]
+document_id = "1cfe21b974b33ba20301cf3ce2f3fd4de3fe003a68c0c925bdccf2d3741673e6"
+order = 347
+[[selected_documents]]
+document_id = "8ccbf27482a9519aa5c231e586163c63457b280502adf3978f7b8e900f6fc7c9"
+order = 348
+[[selected_documents]]
+document_id = "8f45a73e95ff4d6b460e2789afe121d8e52d6a28005734737592efd979e02f43"
+order = 349
+[[selected_documents]]
+document_id = "2fda889ee04de212ca3f5ef963734c2209f46ccd7443afcdf38473db1ac51e33"
+order = 350
+[[selected_documents]]
+document_id = "98f120d40d424a77d52c0aa5244fafb51029b9a2e50fa7f06eeb7e3b900f32e2"
+order = 351
+[[selected_documents]]
+document_id = "fca42dc874dc9a2f787c1a92a021df127b07a1439a731d7f2186245ecf5a89af"
+order = 352
+[[selected_documents]]
+document_id = "69471d1a7db4d1c078690a0ebb0536310c189ca1855335329ac6ca321dcc3ed3"
+order = 353
+[[selected_documents]]
+document_id = "fd348fa19ab556b876844bacae435dca178c113d0743481ff47d8a3ff7e8b24d"
+order = 354
+[[selected_documents]]
+document_id = "762903c7727a6e21e3f5043e34b2ddb3c1cbc121befbdb7da485d86a33fddfbd"
+order = 355
+[[selected_documents]]
+document_id = "bb37a5bb7d3ea0a71201381bba8c867a26751e381ad4f257b55d4ef564d1e27f"
+order = 356
+[[selected_documents]]
+document_id = "dddd3e7e6f092b4dfacd1f6e785f771f83d76049eb59f276fdeddc227518b82a"
+order = 357
+[[selected_documents]]
+document_id = "43f46c8758835f40525e183cb3410adbb6846405f04dbadc1c59144fca3a5c80"
+order = 358
+[[selected_documents]]
+document_id = "eea41c6daf4faef35dbfdc83fa92f1f26102e0a377fb5656529ff0cde3b58019"
+order = 359
+[[selected_documents]]
+document_id = "be075295ec89e59223dc41d9fd25213c275713f38a9b930990bef3a800d0abf7"
+order = 360
+[[selected_documents]]
+document_id = "1e0beb1c67ae5ccc10004882d175bd47e3fdb52183e64db05882039c2ef6efd3"
+order = 361
+[[selected_documents]]
+document_id = "b8d0b256bddc78ac7bac4514602a09c9433a3d645f7c2cbe13f36eff4dba4ad8"
+order = 362
+[[selected_documents]]
+document_id = "7ccc4e0296ffe71f3bb1918cd62c633ee22622de0a690a81e21c735983110fcd"
+order = 363
+[[selected_documents]]
+document_id = "1b7d665c5cd071fea70db6e05f98c2d2f4bc18a6ec6673758aeef052410d0b02"
+order = 364
+[[selected_documents]]
+document_id = "371d7ab1af99d587f51d9a05ad456b7cfb4605ad34b30e9355cd5353ce99dd89"
+order = 365
+[[selected_documents]]
+document_id = "6311e557177b8d73cc6d98cf13e9aeb7320f1d42575cacc71a4f101b9f33aa09"
+order = 366
+[[selected_documents]]
+document_id = "88eca3000eec54e9f8fe02e5d72d1f468504c07cc992df22e0e4856dbaeb3105"
+order = 367
+[[selected_documents]]
+document_id = "de869179915b6d187e50f5690050e848c65fd13050951dded4a5a2afb6b38ec7"
+order = 368
+[[selected_documents]]
+document_id = "daa6b5ae3e6b6a88b18735bf7e22cbe4c0e364197c4c4ebd2bddbd0b930178e0"
+order = 369
+[[selected_documents]]
+document_id = "d7362f17a7a93c7171229487b38c68824b3b6132eb0ff8f8d0fb2d229daf1618"
+order = 370
+[[selected_documents]]
+document_id = "9b02918531adf03ece20c40ba76bea52be8db9dae2c7afdcda7d64b70f0380ef"
+order = 371
+[[selected_documents]]
+document_id = "f0c9637ea361ddbe7fa5f6ebbcaebcf7041c940fbf58609d4d4e289d5597bbb9"
+order = 372
+[[selected_documents]]
+document_id = "4e6b9b0232ebac1330c93a6805fcb82ebbc16ccf18cf6ac78196a07e72b9d11c"
+order = 373
+[[selected_documents]]
+document_id = "3f2eece22b4ff8f6f937e699395cdeb05a2a30374dfed17d187216e268090185"
+order = 374
+[[selected_documents]]
+document_id = "afd222d3100fdaad29b45577681ba56739a78b75ccf1ec49b220ab0a706590f7"
+order = 375
+[[selected_documents]]
+document_id = "f327ae5ea908620c1e99b6f37d68ef55eaee44d53ffbf22e8eb64d4543933c66"
+order = 376
+[[selected_documents]]
+document_id = "5dde972fb9c7a20576f769d370dbddd124a677390c6514a95f6bda2a30b5ae19"
+order = 377
+[[selected_documents]]
+document_id = "ce342bbfeedb5d26e1df7b74821475de7ea1b81e71c1142ae330524fc9c5262e"
+order = 378
+[[selected_documents]]
+document_id = "87fd9d60483f77ae48fcf9b1a2de47c93d4dbf5eeeb5823f9bd296c15a2c1c65"
+order = 379
+[[selected_documents]]
+document_id = "60a42bf064732389c4f8d7b01b2828e0280d010d25fcc0e97496e0a3f0589c1c"
+order = 380
+[[selected_documents]]
+document_id = "77b209c92428435dbe5445eec47ebbf77620a416e55a40dff283255ace5614ce"
+order = 381
+[[selected_documents]]
+document_id = "99bec62b7e07cbd205a1a123345cc9bd71088738e67a3ef1576ec32a141a6e15"
+order = 382
+[[selected_documents]]
+document_id = "cf5c4ca9802e680f9cef9dc55d66180303d3e4307d87bbc170021b42cb1274ab"
+order = 383
+[[selected_documents]]
+document_id = "957863bdd12bfe9f4ad0850f64b95679138e3977e4bcdcfe8752af5806c85b43"
+order = 384
+[[selected_documents]]
+document_id = "5b3b38bcc9bb94911b664262a0fa377741c027ad78828b33ab8fac28f9e669a2"
+order = 385
+[[selected_documents]]
+document_id = "749b03d001071415615f982003db263e79b04f2daef06f7fdc6aea0f015b623c"
+order = 386
+[[selected_documents]]
+document_id = "a6b84577b50d3960315d56f6f38ae32861e43ac141428657b0a5a4a63fc2abfe"
+order = 387
+[[selected_documents]]
+document_id = "9961cc835eecbcaceab8b1f7eb7907a9b1023084a9249638612d2af74de56906"
+order = 388
+[[selected_documents]]
+document_id = "2335eb9d7e4b80768394329285b0d1c6e689662a701f2e534d669b01995702fd"
+order = 389
+[[selected_documents]]
+document_id = "d4031590c4525670e74d75091d877437acc54035d5390a38dd6432d052ea71b2"
+order = 390
+[[selected_documents]]
+document_id = "1bdfa33909ac3e99d6afdbf27c75488afdf3331842da922454a9dcdd7072a207"
+order = 391
+[[selected_documents]]
+document_id = "f9c22517e2a1f1f9f3e4043674ce267c2ccb98f45dc0e8472aa66b2fdfb61b45"
+order = 392
+[[selected_documents]]
+document_id = "0a318ccf2e6bd59fbec0ceee8c7c1343a5e3447ff0493b53513832b28a93843f"
+order = 393
+[[selected_documents]]
+document_id = "d0780c058a070f53764f0e041d3b1f2fd4621b26b2ceb9b6193ab0b802db5119"
+order = 394
+[[selected_documents]]
+document_id = "78bb5bd24b78fe9e9120ac2661452dba754ca7987e665e9125303336170ed48a"
+order = 395
+[[selected_documents]]
+document_id = "cf04d1ec6afa65b2ad274506e981e9de45dca49096622ed810184264af0e15fd"
+order = 396
+[[selected_documents]]
+document_id = "62d91610e9422ba4e74577993dfd73d926b07dfbb1ecce9ddd2907776bc24415"
+order = 397
+[[selected_documents]]
+document_id = "2adabc185db277c8016ea74d0c315e1e63ee4a74796450d5b8fe2a221f142158"
+order = 398
+[[selected_documents]]
+document_id = "791823a823cd7eca7f57dbfb76322d8bc30fa06755be5da1e1916fc982f39e57"
+order = 399
+[[selected_documents]]
+document_id = "305f2f1e593be596c50c9df87f8b7506e7dc057a29c324ba70b4e712e7323ea7"
+order = 400
+[[selected_documents]]
+document_id = "ae088950bedf8f92de782453f70630672b9eb4ad35674e9f4b7eb132d8b5e95a"
+order = 401
+[[selected_documents]]
+document_id = "018426aec01495db951fa4794ce620bb07fc597faa40ff3aa529178c0d5fb7ab"
+order = 402
+[[selected_documents]]
+document_id = "b0f1ae066cac7db3379c4469402d61930662798176fdd7767d493df55daa21bb"
+order = 403
+[[selected_documents]]
+document_id = "2013c27576a081103958a386e77e21f1edf460474071c288526ba1fe021fd113"
+order = 404
+[[selected_documents]]
+document_id = "2aee1d1886d787103e9bc1330f6b7dfd95ca35e0a3e84e049aeecd63dcd31e59"
+order = 405
+[[selected_documents]]
+document_id = "3ce1f2b501786ffa61e32b950b96c4f2fc1c0b44da31dd11cd3622866815bbb9"
+order = 406
+[[selected_documents]]
+document_id = "eabccaa7be47e3940c4e5dee387ed5ae80377e8d953e78a2435f039edc1153a6"
+order = 407
+[[selected_documents]]
+document_id = "0f729917ce0caec1d1a6bc61ab8e99ca1c81ed8f11c6434d52e95d537db669cc"
+order = 408
+[[selected_documents]]
+document_id = "ad6b7e8f896441cd50f180333a8467c995b5b8ae9c00e071111a636e65f7d959"
+order = 409
+[[selected_documents]]
+document_id = "79bacc105d023ce490a7e03a43ff25a02463027061b3cbd05f22514862eda56b"
+order = 410
+[[selected_documents]]
+document_id = "55fc60d95e81124c571e978295dc6965fb4ac5a295ca68d4116279824d6eb090"
+order = 411
+[[selected_documents]]
+document_id = "85b6ecc61c63bf5af5d056eee92999303edddc926c5f158b2c0eb9115d4c9aba"
+order = 412
+[[selected_documents]]
+document_id = "491aa72704ff53e1119b3b2f04c3e624149465447e5439ecc7fb7633520ebd1e"
+order = 413
+[[selected_documents]]
+document_id = "361157a6ccbadd03558c1e11261c964479a863d058ba3eb100d4f5faea586b65"
+order = 414
+[[selected_documents]]
+document_id = "1f509754280df7142f51fe290b1316be39e8b81263c66e181eeafc7e26761b65"
+order = 415
+[[selected_documents]]
+document_id = "7bf32b31e790c9b45001e9c02d6b1e480dc41fe07b2e68c44e5993d4bd26232e"
+order = 416
+[[selected_documents]]
+document_id = "84cbdb9b899b7d295f633b93413c6bc70c656bcc48552291469127604a87c23a"
+order = 417
+[[selected_documents]]
+document_id = "083d336228440d8f380461bd38eba0fcb9e9fc1e4206ada7d02331b97b849c4f"
+order = 418
+[[selected_documents]]
+document_id = "9a9d816a83f5a3a446290fe2fe66efee402d967612d531fd304852f00c99c9f7"
+order = 419
+[[selected_documents]]
+document_id = "0077ec4875dc60e5745a7a35a30d9b194ab0034d43a11d273c0a5f7446a49b3e"
+order = 420
+[[selected_documents]]
+document_id = "23a428ebb324ff8e1f973e2a62e159f9fdd6a6a5115b77bea8688a8ddd4b45bc"
+order = 421
+[[selected_documents]]
+document_id = "bccab092bb76eacb8aa0c89f09dd39222622b4519ecb71847021a47987a7b1ff"
+order = 422
+[[selected_documents]]
+document_id = "15fcd1bab5c693106444a3a2c438f20632edd1ca2383aefbdb0979ab1ef440d0"
+order = 423
+[[selected_documents]]
+document_id = "344827125db918442fd2b05af2d721cf883a2a5329305cdd3b903c58fd06b5df"
+order = 424
+[[selected_documents]]
+document_id = "9913dceb62978d0e54a7b442fd035c5f655ffeca87e37d40bf9bd504869c68a9"
+order = 425
+[[selected_documents]]
+document_id = "c9ce793b310406e9a6d92d3110c342c8d59dd906019a9980e9c1d0d9c7e65ced"
+order = 426
+[[selected_documents]]
+document_id = "7889410cf7de848fa1748beb4ad5424c1396ce7c645d03164b9e6537ad470db4"
+order = 427
+[[selected_documents]]
+document_id = "cc32d015a890669e6f60dd3ff22e8e38e5783e087a64fc5df13ae15205af08fe"
+order = 428
+[[selected_documents]]
+document_id = "3a2df6defeb1757da3bac8e489bc2e8800ccf0a90934ad511a46ac5c5c2dd854"
+order = 429
+[[selected_documents]]
+document_id = "aa14e7033bce1e015fec3b028d532f214a0df40611a61aa8270a29907780969b"
+order = 430
+[[selected_documents]]
+document_id = "6fae5da80b7217f56e1600ea5b8c1e42715a5b048f7ea1fe2726e6d4473cf034"
+order = 431
+[[selected_documents]]
+document_id = "b8e2abb477341b19fa8327b3d8928ea21c50c1fe164a0be66f733c855c280326"
+order = 432
+[[selected_documents]]
+document_id = "4c5507f1eac5347b712eb8e60d631156e32eef57f3b7439c8cb0a4dd647b675e"
+order = 433
+[[selected_documents]]
+document_id = "cb21f67ce86cb093d36aa8c012a7cd1d0102c1f0fd6bfdc8a16cc19e2ad653b3"
+order = 434
+[[selected_documents]]
+document_id = "3f8cab60021885ec073154e2d31d0b4aaed4c97be5d47bdab3d4e127aa8fa0cf"
+order = 435
+[[selected_documents]]
+document_id = "71454d7dc108229c3d62f462a4e7b40105f7d727c25815c68eddabdfe5a536cc"
+order = 436
+[[selected_documents]]
+document_id = "a0952f9ccc31f35dba0b2068238c54f1c4a69b0960fe14799ce5743ad9d7b69b"
+order = 437
+[[selected_documents]]
+document_id = "bcd46f344614832e0fea28aff5656e23adfef3ef2e11100f4ccf2b08d545b96d"
+order = 438
+[[selected_documents]]
+document_id = "a32be3dbaaeecf2b36a521af91947d311b9e8a554337da01ec38e3ca93cef1b1"
+order = 439
+[[selected_documents]]
+document_id = "5b7c581bda18a1fcd2f0c8a2504ffe4c3a929f7681b048fb7854f1b788b0f51c"
+order = 440
+[[selected_documents]]
+document_id = "9e4617324b975f65c41bb6f69bdc021db3b88fa9f10b77927127c0c0c3725c64"
+order = 441
+[[selected_documents]]
+document_id = "168e6951406f3dde4a87de5d99c66cd7b30b70d14d984d7ed21361e34ce8523f"
+order = 442
+[[selected_documents]]
+document_id = "aac19117b59d4334f58371e73d052a9d8963a0d5b823e9d434a68fea3dfd6774"
+order = 443
+[[selected_documents]]
+document_id = "a4f2a537ad7a67949df9b32da8e4f926273266cce377d236c46bb25880690981"
+order = 444
+[[selected_documents]]
+document_id = "e40318169d04d997f56264fd4d927f8a781580f8bd8b9d4eab4fd41a43d98eaf"
+order = 445
+[[selected_documents]]
+document_id = "38594555dd564174f0f274d0b1dc58f0945d326ff8d5176cdb24e53ba32fc3b4"
+order = 446
+[[selected_documents]]
+document_id = "73967c459f7e0e8b4b5cdd32dcda909bd85575b8c2c74c2a66821c281ce05895"
+order = 447
+[[selected_documents]]
+document_id = "848dac1f82bc9d8bd2854708d9102efd7dd44ea32d13a265de0ecc9b5f025634"
+order = 448
+[[selected_documents]]
+document_id = "59315eaffd89bf026ab236bdf1723ca89936c19d138dc8ae9becc80245de2bcd"
+order = 449
+[[selected_documents]]
+document_id = "943759c4144cd571df2f011332c8e5f229dc2971820d77a3095f70090619640e"
+order = 450
+[[selected_documents]]
+document_id = "a1f55e65d0d972f4d1c74d13d1be452d2820c5742f55e13f86462ded891d252b"
+order = 451
+[[selected_documents]]
+document_id = "8fea8937e00fe83f0be991abe69a6b860bd4cafe8e2d377a222f883d4abd04c0"
+order = 452
+[[selected_documents]]
+document_id = "fdc0eac9225d7688c18589fb52ec39a6bfdecb1a6e6e395a370d8dd1ab0d83b4"
+order = 453
+[[selected_documents]]
+document_id = "be807e8c38e807577fe4d66d0f9336110673e79e2e96bb274e37e5b4c1ef9265"
+order = 454
+[[selected_documents]]
+document_id = "01da0e39ddce80bde2cae36132d7e6ea6f1127663132b693dabfcd12effdbd3d"
+order = 455
+[[selected_documents]]
+document_id = "04e0205ccdf89f0f2fb63febefecf0834ffdbd286e9b7521367a6fe39a6ba261"
+order = 456
+[[selected_documents]]
+document_id = "4196657d2d4777c2a25927241733106f196303b58658f103cb2eb8390bee9410"
+order = 457
+[[selected_documents]]
+document_id = "4e42a0e4f313db571b2208313f611be0e3bf294a2bdfa8c62d315bafb4763602"
+order = 458
+[[selected_documents]]
+document_id = "701e881d5d2f9b38cfb9c63aabe286a39961a921abe18c8a70022381fa6a56ab"
+order = 459
+[[selected_documents]]
+document_id = "5109ca3e010a27962aeee4894331b6144bd759f57b1fd8ea1b69cff9d8716d20"
+order = 460
+[[selected_documents]]
+document_id = "4157076634f1b80c1b4545c0c2ff593bf8d61856cc18652becd9aedb5cd9ca95"
+order = 461
+[[selected_documents]]
+document_id = "7fc9743ee156b32fc7d0bc36f73d84ae7ac2c6c1243f4d53a66c495aae9315d8"
+order = 462
+[[selected_documents]]
+document_id = "d9b4672bef0a5eb3505780500178510149d889fe50a785f1d4748489e15bd900"
+order = 463
+[[selected_documents]]
+document_id = "28d85d26631821bc8c34eda3deed82bde6231f8615a72d27bba6da5472458ed5"
+order = 464
+[[selected_documents]]
+document_id = "637fb93def27b327196388e9c3d70feaac92d75220c917640b1563cdd2d6b4a7"
+order = 465
+[[selected_documents]]
+document_id = "376fedf16da1ab668c87b9634adb69c32ad2dc83b7b4d2243346931f18cc5199"
+order = 466
+[[selected_documents]]
+document_id = "25a1dcb5cba203411cc9abe056866bf52d786e3788c053abacb791dc1314c603"
+order = 467
+[[selected_documents]]
+document_id = "9976dd286f49cc666e73ef24e73d3c2d588cafafd6a114f4c932be9e8c019eb6"
+order = 468
+[[selected_documents]]
+document_id = "63a69d301c9f7405b6626baddf91536134b997e4e849736625d18c15327b4d9a"
+order = 469
+[[selected_documents]]
+document_id = "9258c37ca15582d74b04cd20670708c0740c27ea9c217073998427e6297a1ab6"
+order = 470
+[[selected_documents]]
+document_id = "8e61964cc7784e9c1f9dedc38454f63958ee268ecb0b390e9e147e9679c4fb08"
+order = 471
+[[selected_documents]]
+document_id = "cbf59e28ed61bcb85d7673e7c53b829ae6eeca4f34b7f9256199413e9acf64c9"
+order = 472
+[[selected_documents]]
+document_id = "e67791b940475f503999d55dd2a099f5cad0943c8b12a343b0561ddaa53f900d"
+order = 473
+[[selected_documents]]
+document_id = "b7d08638ae516fef2454c167d3ebb15a955be5b97750cb70c71b134c3723eca2"
+order = 474
+[[selected_documents]]
+document_id = "2363a605704328fdd23b57363e22ba39a375d6c8db540641657d016832b616ca"
+order = 475
+[[selected_documents]]
+document_id = "5d7ca5d4395e1c30a58fba85096c63623d2f89cfd9f65df0f7b964c94dff8dee"
+order = 476
+[[selected_documents]]
+document_id = "6e96cc21d6052c620401d1b53a6344fac7fb9038a3c7bdf922fda30ba94c3a28"
+order = 477
+[[selected_documents]]
+document_id = "f635acc2b35f3af3fb51a5d7e990b9d1540aa085006bd344c127107adfd07e0b"
+order = 478
+[[selected_documents]]
+document_id = "7cab60178a6459ab0499127a0dcb215ff675211a07740bd2578992bb88be4286"
+order = 479
+[[selected_documents]]
+document_id = "3124ba6be57cbba583feaaa016db2cc0d2a30f84d1d8d00e6ae4cdd211692488"
+order = 480
+[[selected_documents]]
+document_id = "f4dc53cd41996aa8b14c74744ec5d90eaf6acee9f8065c5f6d0978a5b4e5830e"
+order = 481
+[[selected_documents]]
+document_id = "e75263a0ed357fb3b87368a21c0d954a23334fdde25a8550e7c1145efad9044d"
+order = 482
+[[selected_documents]]
+document_id = "b0ceb12072bf5e4a82e2f86c7768b96ae115f411b83b1b61dab36f624ff20feb"
+order = 483
+[[selected_documents]]
+document_id = "1e47806055d821a21c624ab35d5d5890b1ada302839f7e9b3bd772f60cb95e18"
+order = 484
+[[selected_documents]]
+document_id = "66157d82134111cf030923422be555d66abcf6c086359949934d2179b8ea634f"
+order = 485
+[[selected_documents]]
+document_id = "d4794e6c2b6f0be46ba957f194d30e790a6ac8208dcc180818ee637ce61e5565"
+order = 486
+[[selected_documents]]
+document_id = "27972b581af6bbdf66f785cec881a80b3dc3b76693ea862ff7434b51c55bfebe"
+order = 487
+[[selected_documents]]
+document_id = "25063363781edff7886556901d2e58c9e6c19daff5326bf4ab21c2c3aee10c76"
+order = 488
+[[selected_documents]]
+document_id = "f03752d7823310b4918fc6257ec86a2d46df653f3e75b9b29daa40244483bf02"
+order = 489
+[[selected_documents]]
+document_id = "f946b903926bf6b70503dc968f4e7c0f05816ebd613a1e1beb91b1c1b6e60c54"
+order = 490
+[[selected_documents]]
+document_id = "615acac4603a880644657045a3546efc563a721a1ba35f16fe8fb7e294e147de"
+order = 491
+[[selected_documents]]
+document_id = "16ba41a0a70d209ce58d240733529598a96b081b454e5ffb75938d19142a9563"
+order = 492
+[[selected_documents]]
+document_id = "552285cc5e4b573ba65bf2e38cf09f1a0ff36b82e9d36c49f1a241c3aae61193"
+order = 493
+[[selected_documents]]
+document_id = "5b8671cff233deddd621f0baaa272bc2dc11d773f823f55f759363ca8d09206d"
+order = 494
+[[selected_documents]]
+document_id = "7787794f70415ec94b867ea833799d173226a0e3f9b9b0f146b87a23efa20811"
+order = 495
+[[selected_documents]]
+document_id = "54bc3f2ca6ea9c9ee47b875576c989f03a60a9ccd157e87cf0e26c4be5200d1a"
+order = 496
+[[selected_documents]]
+document_id = "6264044fe710c0308494974d2c9a3da6799d12c86f20a3117481d851e5ec0f8b"
+order = 497
+[[selected_documents]]
+document_id = "051ae3c3ae047a3dc4f24909b03c57921e3a67f22dc3142bd02b3a470f82fa68"
+order = 498
+[[selected_documents]]
+document_id = "6ac2d3277b73a479da91453873ed263220ac60cc60764202dc444e7f67b51925"
+order = 499
+[[selected_documents]]
+document_id = "03069c41db0cbb936e70737b9b0c24944f66d78c89c14ec27c855d6f503020a5"
+order = 500
+[[selected_documents]]
+document_id = "f7298eccbfde44039f44c268527ac4128c6fa1aa507110c14b88219f8629293d"
+order = 501
+[[selected_documents]]
+document_id = "1960b04ec40e4bae9182c245454aed5ecf5635a792b64b714f40056b8d112e8f"
+order = 502
+[[selected_documents]]
+document_id = "aed9abc3d91fec8aadadc7612d7d8889616a4ed20d28fee9502e1485d6a86c0b"
+order = 503
+[[selected_documents]]
+document_id = "6113a4ac22533aa3e5994769d835e86a1b29084490a199c0ee481311744010f7"
+order = 504
+[[selected_documents]]
+document_id = "dd0d4d1279fd0be0542adfb03860a7e5252f72109b4bd069cf8450a34f9dd01a"
+order = 505
+[[selected_documents]]
+document_id = "bc3fd45ddde4d6919ae186df2eec84d2135029bf76c80854415e3557a63fb8c2"
+order = 506
+[[selected_documents]]
+document_id = "0d9f51c394386fe3a933691e4803f339bcb58f03960fe38ae0319d224c3ce98c"
+order = 507
+[[selected_documents]]
+document_id = "4d272831306569609c1a66b960a3d8ab1113df9570a27d11e7c6a346284ef178"
+order = 508
+[[selected_documents]]
+document_id = "3fc27774f4ef34efb9cc973552423861fe9f20089efd1076db9aebdab22ceea1"
+order = 509
+[[selected_documents]]
+document_id = "a24a59c42a755565f46a0567b15f3bdd2933d18205351ac60a0f134d66985c14"
+order = 510
+[[selected_documents]]
+document_id = "96d8c8514210fc4c38909bf50f785cb108f663eea64184ccfe683932badb25a5"
+order = 511
+[[selected_documents]]
+document_id = "72616cd2b2cf0949cfc4ae56d523d92f3c6dece3725583315da24eeb34769a4e"
+order = 512
+[[selected_documents]]
+document_id = "70719f1832ecdccf11292d04cd0e9136abab842a0c9ef1bc7e540628b6e8ebbf"
+order = 513
+[[selected_documents]]
+document_id = "7c7ddca763176ae79a458c3d9249b975671022e412185c1169109502017c2e9b"
+order = 514
+[[selected_documents]]
+document_id = "d2d5b5276f94157827d1b9a571ea138fca5056c76d8c6ce342fe2d7313fac4ee"
+order = 515
+[[selected_documents]]
+document_id = "d7275e5593fb65138c068efd1368a8287b5bf06607d7132ce73fbb30e9cd5ad5"
+order = 516
+[[selected_documents]]
+document_id = "3175010089c465e8be32eaf97c20bd4a33c31179ab2a60e05887abc28f364426"
+order = 517
+[[selected_documents]]
+document_id = "091b421d5855eb70cb024a515f11915070f8557ac0441530a621dddcd02d15e6"
+order = 518
+[[selected_documents]]
+document_id = "e9252c19e12943efa9d86556e38971f8130cbf5b0f17c10c217bc23c0c766ac5"
+order = 519
+[[selected_documents]]
+document_id = "7fd3faf6653474dcac51ab11c03870f7d55b883996aa0fb4a3104b75f06f28c3"
+order = 520
+[[selected_documents]]
+document_id = "4178925ef2b412a5bfefce649bb26a968121b93d9591439fa069664fc24209e6"
+order = 521
+[[selected_documents]]
+document_id = "fd7df43caec608de6cf0f29003c59ca9a9e60a476374d34d6120b66e76e0d710"
+order = 522
+[[selected_documents]]
+document_id = "64de1dc77e04300f027ed7e8da926744d3c602bd49947296b32b7c07f86fbd28"
+order = 523
+[[selected_documents]]
+document_id = "bd34fb55269cc45f311927a858bdad54b538dd53dea548918ed8f9a0b4e91f10"
+order = 524
+[[selected_documents]]
+document_id = "abf6c6b8bc90161f7eb9e8cb21399122d89b5e361ee32083bed0a8db26935f89"
+order = 525
+[[selected_documents]]
+document_id = "c99e4e7e3b7a6d3c03a201d8f8956d6b188bdc00c0d5c101f2ae7cc05c4bdf44"
+order = 526
+[[selected_documents]]
+document_id = "14d56d09ebc03fd520df78751d8f1ea950efd6d07d5d720d4c5cec33bc24ee1d"
+order = 527
+[[selected_documents]]
+document_id = "6349cc8c8b28b05c338b8478059c687300c7b9efa113d6eb4ee5b234e5255850"
+order = 528
+[[selected_documents]]
+document_id = "71eae9cfc1273dd8400de4e9941aae852b56f7aedf7dafda2c81a1cbc1faebda"
+order = 529
+[[selected_documents]]
+document_id = "f6f702c7ead3a8ed0dfd53f278c3199ee44ea02056bf4e34684e0e2e03b6f944"
+order = 530
+[[selected_documents]]
+document_id = "14fbfd6924bceea9067d3e703546ae5de36d78741b2de015d338d2501b8f7a57"
+order = 531
+[[selected_documents]]
+document_id = "06254ff19048265ee82cf51c23194ee3710cda22db6e632d0b5f3f86353123a2"
+order = 532
+[[selected_documents]]
+document_id = "472f9170ddac767c711343c6e1640074b098b6ae9f5d7ccee516ea09a71e0ac2"
+order = 533
+[[selected_documents]]
+document_id = "f19dbf2eff48a57bcd09a2212c225318a752e635b24dd5a544d3f7e4aa2456ef"
+order = 534
+[[selected_documents]]
+document_id = "f32a78b13aca1f6184564ca16cc5ce00157729994ec46867c11434399067bd89"
+order = 535
+[[selected_documents]]
+document_id = "09f0f1b4f0a9674405210d284da0f882f91332c5374f93468a987dd224dbf1f3"
+order = 536
+[[selected_documents]]
+document_id = "eeca2b211dbc44c54fad22cddfd9d3459aedcb7352dcf7167ad639390fa5e60a"
+order = 537
+[[selected_documents]]
+document_id = "f39f079f75c708f1d26f83b775c06d13538d320574b5025a093f54e9a85bc98e"
+order = 538
+[[selected_documents]]
+document_id = "c17c08e73a398750b1e576bf65c2f0e7e5562ef217177a21359e9b263613f581"
+order = 539
+[[selected_documents]]
+document_id = "aeefb3d79e613c5ecd2990f9fa4fbb464654860d27ffe074fa52205bafec0af4"
+order = 540
+[[selected_documents]]
+document_id = "c32468d54d873e0db6e786c1a3463f3ebd63c068884f622eb946680f9b843c1b"
+order = 541
+[[selected_documents]]
+document_id = "7834b243a5154e00069910776133eff357163a908195ae61a331de0e0cc5e72f"
+order = 542
+[[selected_documents]]
+document_id = "a313032718edbf4232726ce2be0ef2859679a6f09ae38cafb823ad332434d7e4"
+order = 543
+[[selected_documents]]
+document_id = "d7395cad164f77bfde82ee7d5d619c007770f9338c9cc49481356fae3bd0d6d0"
+order = 544
+[[selected_documents]]
+document_id = "edb43851eef86a9c3fb300dd032ebcc4a52a9e9d20b91742677238c64cb9c8b1"
+order = 545
+[[selected_documents]]
+document_id = "46174eb3d6c1e8fb99bd2dc794774f1ea9af37f4c34a196e4450d1f2639f1dd0"
+order = 546
+[[selected_documents]]
+document_id = "963dabebc167b338aaa80966a897c3e88c15f5715cd4717a1aab74950ebdba4e"
+order = 547
+[[selected_documents]]
+document_id = "ce8b232b73aad8940f6b95dba52997e7055a5836ab28ea9c59410316560ca7ea"
+order = 548
+[[selected_documents]]
+document_id = "63b9bc23cda1976214746364a09926daec4a436628e1c8e1fcab3db95ce54ad3"
+order = 549
+[[selected_documents]]
+document_id = "368362094c43d7e70fff4990e402e1ab70d087104a2d688c2c7f44f001be4cfc"
+order = 550
+[[selected_documents]]
+document_id = "18cd9553d84adcc8cd17bb7f0b188f09c48c7be46297f44ecec605417f125617"
+order = 551
+[[selected_documents]]
+document_id = "5933520de78514b9647a07615ffa5ddf72995a0de2e382d6bd7f146d7e1ac390"
+order = 552
+[[selected_documents]]
+document_id = "6629b37dc234170b0156cc8f09de85cb541be02c85ea4e929fa016a8ddfb531c"
+order = 553
+[[selected_documents]]
+document_id = "f8a5c491d568a36dcf62200494937e85ac7868faf24f00d58ea9fa391fb50533"
+order = 554
+[[selected_documents]]
+document_id = "503d332ba2212284f7c8596e7bd6c11ada9cb30b1b0ae12b8b6c56191f9be59a"
+order = 555
+[[selected_documents]]
+document_id = "afaa7b8717b9ff33ba575e98429048f055afb3525490733eb3b7456a93e1e104"
+order = 556
+[[selected_documents]]
+document_id = "fcedece81efa2b54ed8ece5efd3a590b00a51cf0e1bc2366760e305beb4ca9e3"
+order = 557
+[[selected_documents]]
+document_id = "cbd387b3aae2b7516939b31212112ed204f9c4b11347c727c0bf9e4c31a941f6"
+order = 558
+[[selected_documents]]
+document_id = "23cda17a91dff8ef1413badc4837773b21453640d1e5aee9a2b91f5eaaf5dd7d"
+order = 559
+[[selected_documents]]
+document_id = "edd24dd234732c91c20f8cb9ba5abbf0788625374c85d00d5b02fcc90b542591"
+order = 560
+[[selected_documents]]
+document_id = "1d7eed72e0cd43423b81925a8ab334f88ccd561f33e0d837d52432cd16bc242b"
+order = 561
+[[selected_documents]]
+document_id = "a87dbdccf91aa5fceacd276f6216badcd1088bebbb80dd683380b3bee91239d7"
+order = 562
+[[selected_documents]]
+document_id = "150e6a8da310dedd66a403da611b478f6f2e4914fd9115f6b93154903e52a990"
+order = 563
+[[selected_documents]]
+document_id = "843d51a24f71eb02d9bc54be12d203f8eb1d9e20a744dbb3e0554f634413a865"
+order = 564
+[[selected_documents]]
+document_id = "aebced5c763672583feb7093741a34be190b6450a6222c4493514830b38b5300"
+order = 565
+[[selected_documents]]
+document_id = "708e4f4a24426fd3fbadb28113b93b4a0d5a7a26a8a77a130614219620d54df1"
+order = 566
+[[selected_documents]]
+document_id = "5fc1606a5a21f698b1d0ce01847950d0be7761d3a1773be90e7d2723ba2f338a"
+order = 567
+[[selected_documents]]
+document_id = "ffd96e6a946689d9fc08074d7447b85a0bc4ec14e57eb92bd915c68f8c488820"
+order = 568

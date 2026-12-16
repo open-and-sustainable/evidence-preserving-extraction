@@ -1,0 +1,101 @@
+config_sha256 = "ce3b2805d5bcc31e6ca4a4398fcb1b3d136d98d1a2fc1b9c844647b82e033841"
+confirmed_by_human = 0
+created_at_utc = "2026-11-22T16:58:31.605"
+date_parser = "DateReader, date-rules-english-v1, sha256 94e9963562851ccc80f4ea8f4caf15d9b44ace21c57073d1a8d03634114a5e1f"
+evidence_checks = "evidence-checks-v1, sha256 dc6931e82675a85643640f1335af028c20768b2ac971c8fd19f4b17372a0ab42"
+interpretation = "Development material only. Links are deterministic proposals, not human-confirmed; agreement is conditional on linking and is not article-level recall. The development-full-v4 runs of development-full-evaluation-v12 with the evidence gate added: the difference from v12 is only claims moved to evidence_failed. Baseline for development-full-evaluation-v13 (prompt v5)."
+model_calls = 0
+version = "development-full-evaluation-v14"
+
+[[artifacts]]
+bytes = 129657
+path = "experiments/development-full-v4/evaluation/20261122T165824/claims.csv"
+sha256 = "119e2d68f6f5bec39cd4ee2802fa29f90fd26c397a538908f6fc53f5785d9dbd"
+[[artifacts]]
+bytes = 12457
+path = "experiments/development-full-v4/evaluation/20261122T165824/field-outcomes.csv"
+sha256 = "2a11005ca8019227a0b3538fb795c1b8789901eb453a9ade00530b249f214bc0"
+[[artifacts]]
+bytes = 8829
+path = "experiments/development-full-v4/evaluation/20261122T165824/link-resolution-by-magnitude.csv"
+sha256 = "2d5428a556f28a0dd359d184b3b99254e127a5efdcc7a1dbbcc6cab7c0990e35"
+[[artifacts]]
+bytes = 35
+path = "experiments/development-full-v4/evaluation/20261122T165824/repeatability.csv"
+sha256 = "f6a7d1bd60a7160426031fc954207de46e314a9145e92c4717e38ce054b95ec0"
+[[artifacts]]
+bytes = 10378
+path = "experiments/development-full-v4/evaluation/20261122T165824/configuration/DateReader.jl"
+sha256 = "7e7cf57913272ee046d7f223891e2cc6d081feb35ffbf9763416770f9ae4dcd0"
+[[artifacts]]
+bytes = 2355
+path = "experiments/development-full-v4/evaluation/20261122T165824/configuration/EvidenceChecks.jl"
+sha256 = "a46ed68e845f5bab1b2ef57eb40d1fa5b899d21b065cfd919c657322fd737c53"
+[[artifacts]]
+bytes = 8453
+path = "experiments/development-full-v4/evaluation/20261122T165824/configuration/LinkRanking.jl"
+sha256 = "4961ee8983c4076ceabc645e5e6865362ff81cac4a018f64164b6bbf471a7b1d"
+[[artifacts]]
+bytes = 1229
+path = "experiments/development-full-v4/evaluation/20261122T165824/configuration/NoaaText.jl"
+sha256 = "ea2e14babd6ae4b233d4fbad6032f415705b1c74880d921f178a5cac5a2313fb"
+[[artifacts]]
+bytes = 3134
+path = "experiments/development-full-v4/evaluation/20261122T165824/configuration/ReferenceComparison.jl"
+sha256 = "846caff2f0df4c5f6c68ce0e21b45341adef4dac9655175f897362c4a57fd385"
+[[artifacts]]
+bytes = 20219
+path = "experiments/development-full-v4/evaluation/20261122T165824/configuration/ReferenceMatchingV3.jl"
+sha256 = "ce3bcb5c902aee6950220026cf9de2d4d4f18d6b7ca1cfb8862e387c4b3db605"
+[[artifacts]]
+bytes = 2512
+path = "experiments/development-full-v4/evaluation/20261122T165824/configuration/california-v1.toml"
+sha256 = "05c3a58e5f95ca2b0fb4576086440dc6e1c43c5634af3c13bbb01b51a07b0443"
+[[artifacts]]
+bytes = 2929
+path = "experiments/development-full-v4/evaluation/20261122T165824/configuration/development-full-evaluation-v14.toml"
+sha256 = "ce3b2805d5bcc31e6ca4a4398fcb1b3d136d98d1a2fc1b9c844647b82e033841"
+[[artifacts]]
+bytes = 2421
+path = "experiments/development-full-v4/evaluation/20261122T165824/configuration/english-v1.toml"
+sha256 = "94e9963562851ccc80f4ea8f4caf15d9b44ace21c57073d1a8d03634114a5e1f"
+[[artifacts]]
+bytes = 2647
+path = "experiments/development-full-v4/evaluation/20261122T165824/configuration/evidence-checks-v1.toml"
+sha256 = "dc6931e82675a85643640f1335af028c20768b2ac971c8fd19f4b17372a0ab42"
+[[artifacts]]
+bytes = 7873
+path = "experiments/development-full-v4/evaluation/20261122T165824/configuration/link-proposals-v10.toml"
+sha256 = "2364feddf852c7f2779aa03daaa7b81b266622527c67ae527bb7fabfbc3a22ad"
+[[artifacts]]
+bytes = 7786
+path = "experiments/development-full-v4/evaluation/20261122T165824/configuration/link-ranking-v6.toml"
+sha256 = "5f5f534ea9ea592c9c6507d5745700d76d2e836a5b2df43625c1889b28913c0c"
+[[artifacts]]
+bytes = 26643
+path = "experiments/development-full-v4/evaluation/20261122T165824/configuration/report_development_full.jl"
+sha256 = "d33b85ebe691560052fbcf4b11bba9617d629926df5d5b1fc86f25140145ca9f"
+
+[overview.gemma]
+claims = 155
+claims_aggregate_comparable = 56
+claims_single_row_comparable = 34
+claims_uniquely_linked = 46
+claims_uniquely_linked_within_grace = 1
+documents = 568
+documents_with_claims = 45
+repeat_documents = 0
+repeat_identical = 0
+run_status = "completed"
+
+[overview.qwen]
+claims = 124
+claims_aggregate_comparable = 41
+claims_single_row_comparable = 36
+claims_uniquely_linked = 40
+claims_uniquely_linked_within_grace = 1
+documents = 568
+documents_with_claims = 37
+repeat_documents = 0
+repeat_identical = 0
+run_status = "completed"

@@ -1,0 +1,88 @@
+version = "scoring-v1.1"
+status = "development_rules_acceptance_targets_unset"
+language = "en"
+extraction_contract = "config/extraction-v1.toml"
+preparation_config = "config/preparation-v1.toml"
+
+[eligibility]
+reference_role = "Existing damage records are the comparison reference; shared-source provenance must be reported separately from independent corroboration."
+news_candidates = "Date/place retrieval is not a confirmed link. Confirm using extracted place/date and compatible administrative and claim scope; never choose a link because the numeric values agree."
+paired_reports = "Provenance identifies the source row, but a narrative can mention broader or historical totals. Check the scope of each extracted claim before numeric comparison."
+cross_partition_links = "Quarantine claims linked to an episode assigned to the other partition before final scoring; report the exclusion and its magnitude strata."
+shared_exclusions = "If any configuration or adjudication identifies cross-partition episode leakage, apply the resulting document exclusion to every configuration. Do not improve a model's score by giving it a different evaluation cohort."
+missing_place_or_date = "Retain the extraction. Mark unresolved matching instead of inventing metadata or calling the value incorrect."
+administrative_scope = "County and NWS forecast-zone codes are distinct. No automatic county/zone equivalence or summing of overlapping event rows."
+region_scope = "Retain genuine claims outside California as out_of_region, not extraction failures. After resolving an in-region claim, distinguish no matching damage record from a failed or ambiguous link."
+empty_model_response = "Record as a run failure. An explicit records=[] response is a substantive model output, not a successful extraction by default."
+evidence_support = "Numeric equality and quote occurrence alone do not prove field attribution. Accept a comparison only when the quote supports that field, place/date and claim scope; unresolved or contradictory support is an evidence issue for adjudication, including numerically matching cases."
+
+[fields.deaths]
+comparison = "Exact integer agreement only for compatible place/date/count scope. Compare explicitly direct/indirect counts with that component; unspecified counts require a compatible total scope."
+zero = "Explicit supported zero is comparable. Null, unquantified and missing-reference values are separate outcomes."
+
+[fields.injuries]
+comparison = "As for deaths, with injury-definition differences retained for adjudication. Evacuated, displaced or exposed people are not automatically injured."
+zero = "Explicit supported zero is comparable. Null is never recoded as zero."
+
+[fields.damage_direct]
+comparison = "Normalise only supported monetary expressions downstream. Compare nominal USD property/crop values only when currency, asset scope and valuation basis are compatible."
+money_tolerance_status = "unset_requires_development_calibration"
+combined_losses = "An unallocated economic/insured/relief/reconstruction total is not automatically property or crop damage."
+
+[fields.loss_indirect]
+comparison = "Qualitative assessment only; NOAA has no corresponding numeric reference target."
+
+[qualifications]
+exact = "Exact agreement and disagreement are numeric outcomes on eligible, comparable cases."
+bounds_and_ranges = "Report compatible/incompatible bounds or intervals separately from exact agreement, even when a bound equals the reference."
+approximate = "Retain for review until field-specific tolerances are declared on development material."
+unquantified = "Retain the asserted impact and quote; do not score as numeric zero or fabricate a target value."
+
+[publication_lag]
+buckets = ["before_event", "days_0_1", "days_2_7", "days_8_30", "days_31_plus", "unresolved"]
+policy = "Report disagreements by lag. A later official toll does not alone establish an extraction error; lag does not automatically excuse a wrong extraction either."
+timezone_policy = "Preserve NOAA local time and source publication timestamps. Flag unresolved timezone and one-day date ambiguity; do not silently label source timestamps UTC."
+
+[outcomes]
+categories = ["exact_agreement", "numeric_disagreement", "bound_or_range_compatible", "bound_or_range_incompatible", "unquantified_claim", "article_silent_or_potential_omission", "reference_missing", "unrecorded_in_region_claim", "out_of_region", "unresolved_link", "incompatible_scope", "cross_partition_episode", "schema_or_evidence_issue", "run_failure", "qualitative_only"]
+adjudication = "Humans inspect disagreements, suspect omissions and evidence/scope/linkage issues. Record whether the cause is extraction, article silence, lag, scope, preprocessing, linkage or reference quality. No separately hand-annotated article gold set."
+
+[reporting]
+groups = ["field", "genre", "region", "administrative_type", "publication_lag", "reference_magnitude_bucket", "source_relationship"]
+metrics = ["eligible_comparisons", "exact_agreement", "numeric_disagreement", "bound_range_outcomes", "null_and_unquantified_rates", "invalid_outputs", "run_failures", "unresolved_links", "adjudicated_causes"]
+uncertainty_unit = "episode"
+filter_audit = "Per field and magnitude bucket, retain reference counts, text availability, partition exclusions, sampled episodes, retrieval candidates and selected documents. Empty cells remain visible."
+denominators = "Publish every exclusion and failure. Do not describe conditional record agreement as article-level extraction recall or overall accuracy."
+common_cases = "Compare models on the same prepared documents and common confirmed comparison cases. Retain each model's omissions, invalid outputs and unresolved links; a smaller set of non-null outputs is not evidence of better extraction."
+
+[acceptance]
+status = "unset"
+targets = []
+policy = "Set per-field usefulness and unsupported-claim/omission tolerances on development material, then freeze before evaluating candidate models on the reserved set."
+
+[decision]
+objective = "Choose the next justified intervention from diagnosed failures, rather than reducing the outcome to prompting versus fine-tuning."
+candidate_outcomes = ["retain_baseline", "improve_prompt", "change_model", "embedding_assistance", "ensemble", "targeted_fine_tuning_trial", "pipeline_fix", "combination", "insufficient_evidence"]
+retain_baseline = "Retain a tested baseline if it meets the declared field-specific targets and operational requirements."
+prompt_engineering = "Test revised instructions, definitions, failsafes or examples when these explain observed errors; record each version and isolate changes where practicable."
+model_change = "Compare another capable model on the same cases with a common protocol first; declare model-specific prompt adaptations as separate configurations."
+embedding_assistance = "Test embeddings for example/passage retrieval, evidence location or link proposals where the diagnosis identifies that component as a bottleneck. Embeddings are an explicit component with its own coverage and error measurements."
+ensemble = "Compare a declared combination or verification/routing rule against its individual members. Preserve member outputs, disagreements and minority claims; assess whether robustness improves without hiding unsupported claims, omissions or magnitude bias. Consensus is not validation."
+pipeline = "Fix input, parsing, evidence verification or matching problems where those explain failure."
+fine_tuning = "Consider a targeted trial only for persistent, adjudicated extraction failures after prompt/model comparisons, using text-supported labels and a fresh held-out comparison."
+combination = "Evaluate combinations as separate versioned arms; do not attribute their aggregate gain to a single component without an isolating comparison."
+inconclusive = "Record insufficient evidence or unmet targets when no tested intervention is justified; do not force a training or architecture decision."
+
+[intervention_comparison]
+status = "design_only_no_additional_approaches_implemented"
+selection = "Use development error analysis to choose the next controlled experiment. This is not a requirement to build every candidate approach."
+comparison_unit = "The same prepared documents and common confirmed comparison cases, with field definitions and acceptance criteria fixed across arms."
+development_policy = "Select prompts, examples, retrieval settings, model-specific adaptations, fine-tuning settings and ensemble rules on development material only; freeze before reserved evaluation."
+quality_reporting = "Report field-specific agreement, evidence issues, null/unquantified outcomes, suspect omissions and adjudicated causes. Conditional reference agreement is not article-level recall."
+robustness_reporting = "Report repeatability, disagreement between members/configurations, performance by document length and source genre, and the field-specific magnitude funnel."
+runtime_reporting = "Record token usage, latency, hardware/memory requirements and failed requests. Runtime faults are distinct from extraction errors."
+retrieval_input_policy = "No official damage answers or evaluation documents/labels enter extraction input or the example index. Retain the full-document baseline."
+passage_selection_policy = "Any passage-selection arm must be explicit, preserve the original whole document and evidence provenance, and account for missed claims and magnitude-dependent filtering. No silent truncation or exclusion."
+link_proposal_policy = "Embedding similarity may propose candidates; confirmation still requires compatible place, date and claim scope, without choosing links by damage-number agreement."
+ensemble_policy = "Save each member's output and the combination decision for every claim. Agreement is not ground truth. Audit vote/abstention thresholds by field and magnitude; do not average conflicting counts or sum overlapping claims."
+selection_criteria = "Use declared field-specific quality and coverage targets, robustness, reproducibility, latency, resource use and implementation complexity. The selected outcome may be a combination or no change."

@@ -1,0 +1,13 @@
+version = "gemma-synthetic-v1"
+baseline_manifest = "sources/extraction-baseline-v1.toml"
+native_base_url = "http://127.0.0.1:11434"
+output_directory = "experiments/gemma-synthetic-v1"
+manifest_path = "sources/gemma-synthetic-v1.toml"
+required_gpu_count = 2
+telemetry_interval_seconds = 5
+case_order = "frozen_casebook_order"
+automatic_retries = 0
+scope = "Step 2: run the frozen Extraction protocol on its 15 synthetic cases only, with a fresh request per case. No corpus or reserved evaluation documents are read."
+comparison_policy = "Compare non-evidence claim representations separately from evidence strings. Record order is irrelevant; repeated claims remain visible. Different wording of an evidence quote or scope is a review item, not proof of an extraction error."
+stop_policy = "Stop after a transport/API failure, CUDA error, loss of a GPU or runtime-configuration mismatch. Retain all unattempted cases in the report. Do not change the frozen protocol or retry failed cases silently."
+

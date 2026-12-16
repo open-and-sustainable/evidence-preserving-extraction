@@ -1,0 +1,15 @@
+data_root_env = "WEATHER_EXTREMES_DATA"
+definitions = "current zones at download (file dated 16 Apr 2026); historical zone versions are not published"
+fetch_script_sha256 = "ca041924e4c42956fc9c474ad0ae237bf2876553be58129c92f09a993ab95f0d"
+julia_version = "1.13.3"
+role = "County to forecast-zone relation for reference link proposals; never extraction input"
+snapshot_date = "2026-11-03"
+source = "NWS public forecast zone-county correlation file"
+source_url = "https://www.weather.gov/source/gis/Shapefiles/County/bp16ap26.dbx"
+verified_at_utc = "2026-11-03T12:45:47.909Z"
+
+[[files]]
+bytes = 350723
+path = "gazetteer/nws-zone-county/2026-11-03/bp16ap26.dbx"
+sha256 = "69d3472d4d576b8a4924efb7a43108f7c64111f503e15efd650f43dc617a6f12"
+url = "https://www.weather.gov/source/gis/Shapefiles/County/bp16ap26.dbx"

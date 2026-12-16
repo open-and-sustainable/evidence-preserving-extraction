@@ -1,0 +1,100 @@
+audit_status = "passed"
+cohort_manifest_sha256 = "3b5282b56ffec9b7fe7b69ca0fd1b3e02c4a192b038a48ecbf1949c2e94d6c6e"
+confirmed_comparisons = 0
+created_at_utc = "2026-11-02T14:51:47.746"
+human_adjudication = "not_performed"
+limitation = "Claim/source provenance and numerical coincidence cannot confirm reference links or semantic support. No automatic article accuracy estimate is reported. Use this queue to diagnose disagreements, silence, relevance and scope before scoring."
+request_verification = "Every request equals the frozen protocol and whole selected source document; reference sidecars excluded."
+reserved_input_files_opened = 0
+run_manifest_sha256 = "d24bf79dabcf3a7986baaf5a2dcb68d50d38060701a20f5b9465b28b4b80250c"
+version = "gemma-development-news-pilot-v1-review"
+
+[[artifacts]]
+bytes = 3645
+path = "experiments/development-news-pilot-v1/runs/20261102T143610/diagnostic-review/DevelopmentPilot.jl"
+sha256 = "655d64e99659329f5d80e7b625232b86cf5d34d812636c8bd75ccc4911e1cb2b"
+[[artifacts]]
+bytes = 2751
+path = "experiments/development-news-pilot-v1/runs/20261102T143610/diagnostic-review/ReferenceFrames.jl"
+sha256 = "1862c0d8a6c2aa5440a22c0d5bc93727cc5b9f8649b6da96c0d9fcadb632f67e"
+[[artifacts]]
+bytes = 1857
+path = "experiments/development-news-pilot-v1/runs/20261102T143610/diagnostic-review/case-table.csv"
+sha256 = "e520bcf718ba7154328cfade302b01c3ecc63cc60e42d2c4f8f9d227e5ab43a8"
+[[artifacts]]
+bytes = 11358
+path = "experiments/development-news-pilot-v1/runs/20261102T143610/diagnostic-review/report_development_pilot.jl"
+sha256 = "f7505f24814a0f61318497cdfd96196a47983ba5fba5b48791f2b0b1bf058a53"
+[[artifacts]]
+bytes = 864626
+path = "experiments/development-news-pilot-v1/runs/20261102T143610/diagnostic-review/review-items.json"
+sha256 = "f08057a11e96c91cdd2cb5ccaacfd8e6f1a7f5546dd28f4cac096a4443e43f39"
+
+[[groups]]
+agreement_estimate_available = false
+confirmed_comparisons = 0
+documents = 6
+documents_with_validation_issues = 4
+explicit_empty_output_documents = 1
+explicit_zeros = 1
+field = "deaths"
+genre = "news"
+language = "en"
+quantified_claims = 12
+records_with_evidence = 12
+reference_region = "California"
+silent_records = 13
+source_relationship = "independence_unverified"
+unparseable_or_malformed_output_documents = 0
+unquantified_claims = 0
+[[groups]]
+agreement_estimate_available = false
+confirmed_comparisons = 0
+documents = 6
+documents_with_validation_issues = 4
+explicit_empty_output_documents = 1
+explicit_zeros = 3
+field = "injuries"
+genre = "news"
+language = "en"
+quantified_claims = 4
+records_with_evidence = 5
+reference_region = "California"
+silent_records = 20
+source_relationship = "independence_unverified"
+unparseable_or_malformed_output_documents = 0
+unquantified_claims = 1
+[[groups]]
+agreement_estimate_available = false
+confirmed_comparisons = 0
+documents = 6
+documents_with_validation_issues = 4
+explicit_empty_output_documents = 1
+explicit_zeros = 0
+field = "damage_direct"
+genre = "news"
+language = "en"
+quantified_claims = 11
+records_with_evidence = 13
+reference_region = "California"
+silent_records = 12
+source_relationship = "independence_unverified"
+unparseable_or_malformed_output_documents = 0
+unquantified_claims = 2
+[[groups]]
+agreement_estimate_available = false
+confirmed_comparisons = 0
+documents = 6
+documents_with_validation_issues = 4
+explicit_empty_output_documents = 1
+explicit_zeros = 0
+field = "loss_indirect"
+genre = "news"
+language = "en"
+quantified_claims = 0
+records_with_evidence = 0
+reference_region = "California"
+silent_records = 25
+source_relationship = "independence_unverified"
+unparseable_or_malformed_output_documents = 0
+unquantified_claims = 0

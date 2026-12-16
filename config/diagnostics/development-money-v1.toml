@@ -1,0 +1,50 @@
+version = "development-money-v1"
+status = "prepared_not_run"
+baseline_manifest = "sources/extraction-v2-frozen.toml"
+variant_manifest = "sources/units-clarification-v4-extraction-v2.toml"
+variant_configuration = "config/prompt-variants/units-clarification-v4-extraction-v2.toml"
+preparation_manifest = "sources/preparation-v1.1.toml"
+prepared_directory = "experiments/preparation-v1.1"
+news_shards = "news/latimes/2026-11-01/raw"
+selection_configuration = "config/diagnostics/development-money-v1.toml"
+selection_manifest = "sources/development-money-v1-cohort.toml"
+cohort_directory = "experiments/development-money-v1/cohort"
+excluded_cohort_directory = "experiments/development-full-v1/cohort"
+token_manifest = "sources/development-money-v1-tokens.toml"
+token_directory = "experiments/development-money-v1/tokens"
+output_directory = "experiments/development-money-v1/runs"
+partition = "development"
+genre = "news"
+order_salt = "development-money-v1-document-order"
+native_base_url = "http://127.0.0.1:11434"
+required_gpu_count = 2
+telemetry_interval_seconds = 5
+boundary_margin_tokens = 16
+automatic_retries = 0
+
+purpose = "development-full-v1..v4 contain one California dollar valuation of physical damage, so the damage_direct money comparison with NOAA cannot be measured there. This cohort adds development news articles that state a dollar amount of damage or losses near a weather term, to measure that comparison. It is an enriched cohort: it is reported on its own and never pooled with the development-full cohort."
+pool = "Every news document that preparation-v1.1 retrieved as a candidate for at least one development episode (literal place hint plus publication date) and whose own partition is development, minus every document of the development-full-v1 cohort and its long-input exclusions. No evaluation, guard-band, quarantined or inspection-only document is read."
+dollar_damage_pattern = '(?i)(\$\s?[0-9][0-9.,]*(\s?-?(million|billion|thousand))?\s+(in|of|worth of)\s+(property |crop |storm |fire |flood )?(damage|losses))|((damage|losses)\s+((was|were|is|are|has been|have been)\s+)?(estimated|put|pegged|assessed|calculated|tallied|totaled|totaling|reached|topped|exceeded|could reach|could top)\s+(at\s+)?((more than|about|nearly|over|at least|almost|roughly)\s+)?\$)'
+weather_pattern = '(?i)\b(storms?|flood(s|ing|ed)?|rainstorms?|heavy rain|winds?|mudslides?|landslides?|wildfires?|brush ?fires?|heat ?waves?|freeze|frost|hail|tornado(es)?|high surf|drought|el ni.o)\b'
+weather_window_bytes_before = 400
+weather_window_bytes_after = 500
+selection = "A document is selected when its model input text (title, blank line, body: title_blank_line_body_v1) has a match of dollar_damage_pattern and a match of weather_pattern that starts within weather_window_bytes_before bytes before, or weather_window_bytes_after bytes after, the start of that dollar match. Patterns are English and act only on the article text; no NOAA value, hazard type or hazard measurement is used to select. The weather term only screens for weather reporting; the models still decide what qualifies."
+size_neutrality = "Both patterns are filters, so the cohort records, per field and bucket (reference magnitude of the candidate episodes), how many documents the candidate pool, the dollar-pattern documents, the selected documents and any long-input exclusions hold."
+length_policy = "No tokenizer. Each model's input is bounded by the smallest native prompt-token count development-full-v4 recorded for that model (same protocol; every such request holds at least one document token, so the count bounds the fixed part), plus boundary_margin_tokens, plus the UTF-8 byte length of the document text (a token covers at least one byte). A document whose bound plus the output reserve and safety margin exceeds the planned context is listed and audited, never truncated."
+order_policy = "Documents run in salted-hash order, so a run stopped part-way still leaves an unbiased subset."
+stop_policy = "Stop on transport/API failure, GPU loss, incomplete response, unexpected thinking, context or placement mismatch, or a native prompt-token count above its bound. No silent retry. --resume continues the same run directory explicitly, skipping documents with a saved non-failure diagnostic."
+comparison_policy = "Compare with NOAA through development-money-evaluation-v1 (same linking, ranking and summing as development-full-evaluation-v12). The money comparison is the purpose; counts and every other field are reported too. No reference value enters extraction input."
+
+[models.gemma]
+alias = "weather-extraction-gemma4-31b-q8-48k-gpu-v2:latest"
+digest = "35103440600c25e4c5c878d412ce41080a6b770d0e467c9d41cc23efe5216720"
+fixed_part_manifest = "sources/gemma-development-full-v4.toml"
+token_field = "gemma_input_tokens_bound"
+manifest_path = "sources/gemma-development-money-v1.toml"
+
+[models.qwen]
+alias = "weather-extraction-qwen3.8-27b-q8-48k-gpu-v1:latest"
+digest = "5d8657a1f48fa1104d23aa586f4f760cd57cd1cbbc809b99153ef7f9c2821073"
+fixed_part_manifest = "sources/qwen-development-full-v4.toml"
+token_field = "qwen_input_tokens_bound"
+manifest_path = "sources/qwen-development-money-v1.toml"

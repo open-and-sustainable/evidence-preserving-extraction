@@ -1,0 +1,27 @@
+country_code = "US"
+data_root_env = "WEATHER_EXTREMES_DATA"
+fetch_script_sha256 = "e9a577f930f80f903ac9dea1f27b78657b8fca8bd09abd573ae802f97d820b8d"
+julia_version = "1.13.3"
+licence = "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)"
+role = "Deterministic place-name to second-order administrative unit resolution for link proposals; never extraction input"
+rows = 2241411
+snapshot_date = "2026-11-04"
+source = "GeoNames geographical database"
+source_url = "https://download.geonames.org/export/dump/"
+verified_at_utc = "2026-11-04T12:35:27.683Z"
+
+[[files]]
+bytes = 71108582
+path = "gazetteer/geonames/2026-11-04/US.zip"
+sha256 = "e00d5b20c415b6db8a244b217866bff8da2f0f6336611a54028ad1b70d13a090"
+url = "https://download.geonames.org/export/dump/US.zip"
+[[files]]
+bytes = 2371816
+path = "gazetteer/geonames/2026-11-04/admin2Codes.txt"
+sha256 = "75fa6b0b6d9bd1f01b21369987ebf04fcc34d6c8986b4773e85fce9afbfd5e14"
+url = "https://download.geonames.org/export/dump/admin2Codes.txt"
+[[files]]
+bytes = 307241787
+path = "gazetteer/geonames/2026-11-04/US/US.txt"
+sha256 = "fbfad08826a2aa5dd49189052c894cde58919c8322c37c9cd499450138b35a86"
+url = "extracted from US.zip"

@@ -1,0 +1,16 @@
+california_rows = 1615
+data_root_env = "WEATHER_EXTREMES_DATA"
+fetch_script_sha256 = "bbea8aa572660ddd7ce7f1bac2074d35c49d7a9ca932b18ec7fe45dfeed9d09f"
+julia_version = "1.13.3"
+role = "Deterministic place-name to county resolution for reference link proposals; never extraction input"
+rows = 33618
+snapshot_date = "2026-11-03"
+source = "US Census Bureau, 2020 Census national places by county"
+source_url = "https://www2.census.gov/geo/docs/reference/codes2020/national_place_by_county2020.txt"
+verified_at_utc = "2026-11-03T12:30:53.393Z"
+
+[[files]]
+bytes = 2736928
+path = "gazetteer/census-place-county-2020/2026-11-03/national_place_by_county2020.txt"
+sha256 = "9996494d33cf6ee4527491508aa1b8dae85dcff3a979886e19b0b375e5d06ec6"
+url = "https://www2.census.gov/geo/docs/reference/codes2020/national_place_by_county2020.txt"

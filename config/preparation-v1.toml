@@ -1,0 +1,66 @@
+version = "preparation-v1.1"
+language = "en"
+source_config = "config/sources.toml"
+source_snapshot = "2026-11-01"
+output_directory = "experiments/preparation-v1.1"
+manifest_path = "sources/preparation-v1.1.toml"
+scope = "California source window; county and forecast-zone records retain their original administrative scope. News retrieval produces candidates, not confirmed article-to-record matches."
+
+[history]
+supersedes_manifest = "sources/preparation-v1.toml"
+reason = "Recognise legacy leading-decimal damage codes before any model run; superseded files are retained only as a verified news-index cache."
+
+[split]
+method = "chronological_episode_split_with_guard_band"
+cutoff = "2009-01-01"
+guard_days = 31
+previously_inspected_episode_ids = ["119712", "120449"]
+previously_inspected_article_urls = [
+  "https://www.latimes.com/local/lanow/la-me-ln-six-deaths-heat-wave-bay-area-20170908-story.html",
+  "https://www.latimes.com/local/lanow/la-me-ln-fires-20171018-story.html"
+]
+inspection_policy = "Keep source-qualification examples outside the development/evaluation comparison, together with their whole episodes."
+duplicate_policy = "Quarantine exact or ASCII-whitespace/case-normalised narrative/body copies crossing partitions, including cross-genre copies; also quarantine news URL families crossing partitions. Preserve original text."
+evaluation_status = "reserved_pending_acceptance_targets_and_matching_audit"
+remaining_leakage_audit = "Before final scoring, check resolved episode links, historical references and near-duplicate stories across partitions. Temporal separation and exact-copy checks alone cannot prove absence of all shared-event information."
+
+[sampling]
+unit = "episode_id"
+salt = "weather-extraction-preparation-v1"
+development_episodes_per_field_bucket = 2
+evaluation_episodes_per_field_bucket = 4
+fields = ["deaths_total", "injuries_total", "damage_property_usd_cents", "damage_crops_usd_cents"]
+positive_buckets = 10
+bucket_method = "Nearest-rank positive-value deciles over the reference population, preserving ties; zero, missing and unparsed are separate buckets."
+selection = "For each partition, field and bucket, rank episodes by a salted SHA-256 and take the declared quota; union the selections and retain every reference row in a selected episode."
+purpose = "Initial diagnostic sample, not a powered final benchmark. Report occupied/empty strata and realised sizes before deciding whether expansion is needed."
+
+[paired_reports]
+text_field = "EVENT_NARRATIVE"
+text_policy = "Whole event narrative verbatim. Do not append episode narratives, official locations, dates or values to model input."
+empty_text = "Retain the reference row and mark the document unavailable; never create an empty document or count its absence as extraction error."
+
+[news]
+text_adapter = "title_blank_line_body_v1"
+text_policy = "If a title is present, concatenate its exact text, two newlines and the exact body; otherwise use the exact body. No cleaning or truncation."
+publication_timezone = "unspecified_in_source"
+retrieval_fields = ["CZ_NAME", "BEGIN_LOCATION", "END_LOCATION"]
+retrieval_policy = "Literal place hints plus publication date only. No hazard types, hazard measurements, damage numbers, relevance scores or confidence cutoffs. A hint is not an administrative resolution."
+first_publication_lag_days = -1
+last_publication_lag_days = 30
+lag_buckets = ["minus_one", "days_0_1", "days_2_7", "days_8_30", "days_31_plus"]
+articles_per_episode_per_lag_bucket = 2
+unscreened_articles_per_year = 3
+control_policy = "Unscreened articles are not assumed negatives. They can contain genuine damage claims."
+minimum_place_hint_characters = 3
+ignored_place_hints = ["ALL", "NONE", "UNKNOWN", "COUNTYWIDE", "STATEWIDE", "N/A", "NA"]
+
+[news.county_aliases]
+"LOS ANGELES" = ["Los Angeles", "L.A.", "LA County"]
+"RIVERSIDE" = ["Riverside", "Inland Empire"]
+"SAN BERNARDINO" = ["San Bernardino", "Inland Empire"]
+
+[integrity]
+verify_source_sha256 = true
+keep_reference_values_out_of_model_inputs = true
+keep_failures_in_funnel_denominators = true

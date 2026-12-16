@@ -1,0 +1,85 @@
+candidates_removed = 0
+config_sha256 = "caa5cb77ccb2b4b8d38f6558eeeaa7e25b6a963ad477c051bb5742d31fda411b"
+confirmed_reference_comparisons = 0
+created_at_utc = "2026-11-03T12:48:15.586"
+damage_values_used_for_ranking = false
+human_adjudication = "not_performed"
+model_calls = 0
+noaa_details_files = ["noaa-storm-events/2026-11-01/raw/StormEvents_details-ftp_v1.0_d1996_c20260323.csv.gz", "noaa-storm-events/2026-11-01/raw/StormEvents_details-ftp_v1.0_d1997_c20260323.csv.gz", "noaa-storm-events/2026-11-01/raw/StormEvents_details-ftp_v1.0_d2003_c20260323.csv.gz", "noaa-storm-events/2026-11-01/raw/StormEvents_details-ftp_v1.0_d2006_c20260323.csv.gz"]
+version = "link-ranking-v2"
+
+[[artifacts]]
+bytes = 14119
+path = "experiments/link-ranking-v2/20261103T124814/claim-ranking.csv"
+sha256 = "583fa8da2be92bfc1ae95299da1f7cd83c186a5182b25400ceec9d627cf8e153"
+[[artifacts]]
+bytes = 141941
+path = "experiments/link-ranking-v2/20261103T124814/link-ranking.json"
+sha256 = "b849f1fbf1a6fba179ca0b171157ad5d1d1eb497275be95ac294a030dffb3155"
+[[artifacts]]
+bytes = 5816
+path = "experiments/link-ranking-v2/20261103T124814/magnitude-audit.csv"
+sha256 = "7953ab09a08880b88ab9643bfcd4bdf0c120412b4cd22652edc75b94a10f8740"
+[[artifacts]]
+bytes = 467
+path = "experiments/link-ranking-v2/20261103T124814/status-counts.csv"
+sha256 = "8c202b5f4b755efe3612e48a24d0877d6f24ca23984263b4470809c2bd61280d"
+[[artifacts]]
+bytes = 5325
+path = "experiments/link-ranking-v2/20261103T124814/configuration/LinkRanking.jl"
+sha256 = "dcc2148be55acdbd4f3ef6d91ab731f8f6c07acef7b219d4640f1768d4a9497c"
+[[artifacts]]
+bytes = 4171
+path = "experiments/link-ranking-v2/20261103T124814/configuration/link-ranking-v2.toml"
+sha256 = "caa5cb77ccb2b4b8d38f6558eeeaa7e25b6a963ad477c051bb5742d31fda411b"
+[[artifacts]]
+bytes = 7982
+path = "experiments/link-ranking-v2/20261103T124814/configuration/report_link_ranking.jl"
+sha256 = "dcbd4039842f9faf088b8830fa945c21a63026ad75adc231869df9add8dd4e8c"
+
+[claims_with_candidates]
+gemma = 11
+qwen = 19
+
+[input_case_review]
+bytes = 1967821
+path = "experiments/diagnostic-review-v2/20261102T154521/case-review.json"
+sha256 = "2e8ad391fd7486619569ec1cdb697bc697f8e7d5d9be85939b484fdcc776ad07"
+
+[input_link_proposals]
+bytes = 812386
+path = "experiments/link-proposals-v4/20261103T124801/link-proposals.json"
+sha256 = "fcb0bfbe0b0eaf272ccf639a2e20547e69e14bcc8028c861ddc61ec9edda2c10"
+
+[[status_counts]]
+claims = 1
+model = "gemma"
+status = "no_hazard_compatible_candidate_not_confirmed"
+[[status_counts]]
+claims = 3
+model = "gemma"
+status = "tied_top_candidates_not_confirmed"
+[[status_counts]]
+claims = 0
+model = "gemma"
+status = "unique_top_candidate_after_reference_end_not_confirmed"
+[[status_counts]]
+claims = 7
+model = "gemma"
+status = "unique_top_candidate_not_confirmed"
+[[status_counts]]
+claims = 0
+model = "qwen"
+status = "no_hazard_compatible_candidate_not_confirmed"
+[[status_counts]]
+claims = 1
+model = "qwen"
+status = "tied_top_candidates_not_confirmed"
+[[status_counts]]
+claims = 7
+model = "qwen"
+status = "unique_top_candidate_after_reference_end_not_confirmed"
+[[status_counts]]
+claims = 11
+model = "qwen"
+status = "unique_top_candidate_not_confirmed"

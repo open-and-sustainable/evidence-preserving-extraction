@@ -1,0 +1,33 @@
+version = "units-prompt-experiment-v2"
+status = "prepared_not_run"
+baseline_manifest = "sources/extraction-baseline-v1.toml"
+variant_manifest = "sources/units-clarification-v2.toml"
+variant_configuration = "config/prompt-variants/units-clarification-v2.toml"
+source_run_configuration = "config/diagnostics/development-full-v1.toml"
+source_run_manifest = "sources/gemma-development-full-v1.toml"
+output_directory = "experiments/units-prompt-experiment-v2"
+prepared_manifest = "sources/units-prompt-experiment-v2-inputs.toml"
+manifest_path = "sources/units-prompt-experiment-v2.toml"
+native_base_url = "http://127.0.0.1:11434"
+required_gpu_count = 1
+telemetry_interval_seconds = 30
+token_count_tolerance = 32
+timeout_seconds = 7200
+automatic_retries = 0
+arms = ["baseline", "variant"]
+order_salt = "units-prompt-experiment-v2-order"
+documents_without_records = 15
+
+scope = "Gemma only, on the one 16 GB GPU with the remaining layers on the CPU, while the second GPU is unavailable. Two arms on the same documents: baseline (frozen prompt-v2) and variant (prompt-v2 plus the damage-field clarification v2). Only the Extraction protocol message differs between arms; Source text, schema, examples and generation parameters are unchanged."
+selection_policy = "Every development news document for which Gemma's full run (prompt-v2, two GPUs) returned at least one record, plus documents_without_records documents for which it returned none, chosen by salted hash. Selection uses only Gemma's own outputs and never reference values, so it carries no magnitude filter; the no-record documents detect new unsupported claims."
+order_policy = "Documents run in salted-hash order; for each document the baseline arm runs first, then the variant arm, so a run stopped part-way leaves complete pairs on an unbiased subset."
+placement_policy = "Ollama decides how many layers fit on the GPU. The placement (size_vram of size) is recorded per request and must stay identical for the whole run; both arms therefore share one placement. The baseline arm under this placement is also compared with the two-GPU full run to measure the effect of placement alone."
+stop_policy = "Stop on transport/API failure, GPU loss, incomplete response, unexpected thinking, context, placement or model-digest change, or token-count inconsistency. No silent retry. --resume continues the same run directory explicitly, skipping requests with a saved non-failure diagnostic."
+comparison_policy = "Compare arms within each document: financial amounts, nonmonetary amounts, null amounts with count qualifications, retained qualitative damage and zeros, deaths and injuries, record counts, validation issues and new claims on no-record documents. Fewer checker flags and agreement are not accuracy; reference comparison follows only through the existing link pipeline."
+
+[model]
+alias = "weather-extraction-gemma4-31b-q8-48k-offload-v1:latest"
+modelfile = "config/models/gemma4-31b-q8-48k-offload-v1.Modelfile"
+reference_alias = "weather-extraction-gemma4-31b-q8-48k-gpu-v2:latest"
+reference_alias_digest = "35103440600c25e4c5c878d412ce41080a6b770d0e467c9d41cc23efe5216720"
+tokenizer_manifest = "sources/gemma4-tokenizer-2026-11-02.toml"

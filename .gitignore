@@ -1,0 +1,20 @@
+.CondaPkg/
+/article/
+/notes/
+/data/*
+!/data/README.md
+!/data/sources.toml
+!/data/corpora.toml
+/results/
+/runs/
+/logs/
+/site/
+# Historical review configurations embed third-party source passages.
+/config/diagnostics/development-pilot-v1-observations.toml
+/config/units-prompt-observations-v1.toml
+/config/units-prompt-observations-v2.toml
+/.env
+/.env.*
+*.log
+*.partial
+*.part

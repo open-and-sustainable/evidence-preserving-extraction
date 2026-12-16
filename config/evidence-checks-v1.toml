@@ -1,0 +1,16 @@
+version = "evidence-checks-v1"
+language = "en"
+purpose = "Decide in the evaluation whether a compared claim's numeric quote supports its value, so that agreement with NOAA is counted only for claims with evidence (rule 4). The frozen literal check (src/ExtractionContract.jl, literal_counts) stays byte-identical and runs first; this layer only adds counts that a quote states without a numeral: a wider set of explicit zeros, and one person (or several listed persons) named with an indefinite article next to a death or injury word. Nothing here reads NOAA."
+rule = "A deaths or injuries claim with a numeric value passes when its quote is an exact substring of the document and the value (and upper_value) is a frozen literal of the quote or an implied count below. A damage_direct claim with an amount passes when its quote is an exact substring and contains amount_as_written. Unquantified claims and missing claims are not checked here. A failing claim is reported as evidence_failed instead of a comparison outcome."
+implied_one_rule = "A quote with at least one indefinite person phrase (a, an or one, up to four words, then a person noun) and a death word (deaths) or injury word (injuries) supports 1, and the number of such phrases (\"a UCI soccer player and a boy ... died\" supports 1 and 2)."
+
+person_nouns = ["man", "woman", "boy", "girl", "child", "baby", "infant", "toddler", "teen", "teenager", "youth", "person", "resident", "driver", "motorist", "passenger", "pedestrian", "bicyclist", "cyclist", "worker", "farmworker", "picker", "laborer", "player", "student", "hiker", "camper", "climber", "surfer", "swimmer", "fisherman", "boater", "firefighter", "officer", "deputy", "pilot", "homeowner", "tenant", "transient", "retiree", "rancher", "farmer", "mother", "father", "son", "daughter", "husband", "wife", "grandmother", "grandfather", "victim", "inmate", "volunteer", "soldier", "marine", "sailor", "tourist", "visitor", "employee"]
+
+[zero_patterns]
+deaths = ['\bno (?:[\w-]+ ){0,2}(?:deaths|fatalities)\b', '\bno reports? of (?:[\w-]+ ){0,2}(?:deaths|fatalities)\b', '\b(?:no one|nobody) (?:was |were )?(?:killed|died)\b', '\bno (?:[\w-]+ ){0,2}(?:one|people) (?:was |were )?killed\b']
+injuries = ['\bno (?:[\w-]+ ){0,2}injur(?:y|ies)\b', '\bno reports? of (?:[\w-]+ ){0,2}injur(?:y|ies)\b', '\b(?:no one|nobody) (?:was |were )?(?:seriously |critically )?(?:hurt|injured)\b', '\bwithout (?:any )?injur(?:y|ies)\b']
+
+[field_words]
+deaths = '\b(?:died|dies|dead|death|deaths|killed|kills|body|bodies|drowned|perished|fatally|fatal)\b'
+injuries = '\b(?:injur\w*|hurt|burned|burns|hospitali[sz]ed|wounded|suffered|treated)\b'
+

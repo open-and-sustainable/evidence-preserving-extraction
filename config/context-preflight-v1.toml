@@ -1,0 +1,37 @@
+version = "context-preflight-v1"
+status = "development_capacity_check"
+extraction_config = "config/extraction-v1.toml"
+preparation_config = "config/preparation-v1.toml"
+source_manifest = "sources/gemma4-tokenizer-2026-11-02.toml"
+result_manifest = "sources/context-preflight-v1.toml"
+output_directory = "experiments/context-preflight-v1"
+partition = "development"
+genres = ["news", "report"]
+model_candidate = "gemma4:31b-it-q8_0"
+provider = "local_ollama_openai_compatible"
+model_status = "selected_for_first_runtime_preflight_weights_not_downloaded"
+context_tokens = 32768
+candidate_context_tokens = [32768, 40960, 49152, 65536]
+output_reserve_tokens = 8192
+safety_margin_tokens = 256
+enable_thinking = false
+add_generation_prompt = true
+add_special_tokens = false
+documents_per_request = 1
+conversation_history = "none"
+parallel_requests = 1
+tokenizers_version = "0.23.3"
+jinja2_version = "3.1.6"
+count_policy = "Tokenize the full official chat-template rendering of the extraction protocol and one whole document; no truncation, padding, prior articles, metadata sidecars or reference values."
+output_policy = "The 8192-token response allowance is an initial capacity reservation, not evidence that every extraction will finish within it. Runtime length stops or incomplete JSON must remain explicit failures. Thinking is disabled for this capacity check."
+runtime_policy = "Offline Hugging Face token counts must be checked against Ollama's actual prompt usage and effective context allocation before the extraction batch; this does not establish GPU fit, speed, output completeness or extraction accuracy."
+
+[source_genres]
+news = "news"
+report = "noaa_event_narrative"
+
+[tokenizer]
+model = "google/gemma-4-31B-it"
+revision = "842da3794eaa0b77d5f08bae87a17459d91ff475"
+files = ["tokenizer.json", "tokenizer_config.json", "chat_template.jinja", "config.json"]
+snapshot_date = "2026-11-02"

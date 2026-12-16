@@ -1,0 +1,31 @@
+config_sha256 = "28e7e3fb82ce4eec7715f1d6ad9e91d23d85e524ac47db14962424fe5aac19e6"
+downloaded_at_utc = "2026-11-02T15:01:38.629"
+fetcher_sha256 = "e15b7eb1ec8b8a0b0c784573a754ad8f48ecf6371798c864b449f368e1b1cf23"
+model = "Qwen/Qwen3.8-27B"
+model_calls = 0
+revision = "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0"
+
+[[files]]
+bytes = 12809320
+name = "tokenizer.json"
+path = "models/Qwen3.8-27B/tokenizer/1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0/tokenizer.json"
+sha256 = "0997f410c57a1f4e53b09e4be8f4a172d90edd9564368fb0847030937229b9f3"
+url = "https://huggingface.co/Qwen/Qwen3.8-27B/resolve/1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0/tokenizer.json"
+[[files]]
+bytes = 17928
+name = "tokenizer_config.json"
+path = "models/Qwen3.8-27B/tokenizer/1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0/tokenizer_config.json"
+sha256 = "b11349aafa7cdc6a320767cf7ceb29ed82f7eda5d65e8e0819e76f0ce947bf27"
+url = "https://huggingface.co/Qwen/Qwen3.8-27B/resolve/1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0/tokenizer_config.json"
+[[files]]
+bytes = 8952
+name = "chat_template.jinja"
+path = "models/Qwen3.8-27B/tokenizer/1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0/chat_template.jinja"
+sha256 = "c3cf9e34abf4f9e36c2d72165aa9c132d3e2a725b6c2586aaa3a8af9d7a81041"
+url = "https://huggingface.co/Qwen/Qwen3.8-27B/resolve/1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0/chat_template.jinja"
+[[files]]
+bytes = 4312
+name = "config.json"
+path = "models/Qwen3.8-27B/tokenizer/1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0/config.json"
+sha256 = "191e0af232104ed8b65258cf3fb2b842e288008baca7633c11b82a1ac7203aab"
+url = "https://huggingface.co/Qwen/Qwen3.8-27B/resolve/1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0/config.json"

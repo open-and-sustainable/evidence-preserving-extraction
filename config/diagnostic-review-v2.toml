@@ -1,0 +1,15 @@
+version = "diagnostic-review-v2"
+baseline_manifest = "sources/extraction-baseline-v1.toml"
+comparison_manifest = "sources/qwen-comparison-v1.toml"
+output_directory = "experiments/diagnostic-review-v2"
+manifest_path = "sources/diagnostic-review-v2.toml"
+prepared_reference_manifest = "sources/preparation-v1.1.toml"
+reference_path = "experiments/preparation-v1.1/references.jsonl"
+partition = "development"
+extra_zero_modifiers = ["heat-related", "storm-related", "flood-related", "weather-related"]
+nonmonetary_units = ["acre", "acres", "square mile", "square miles", "home", "homes", "house", "houses", "structure", "structures", "building", "buildings", "trailer", "trailers", "car", "cars", "vehicle", "vehicles"]
+checker_policy = "Keep every original validator issue and output. Report recognised extra count expressions separately from remaining issues; quote, schema, field/scope and semantic checks remain required. New unit/assertion flags request review and do not delete, correct or regrade claims."
+matching_policy = "Propose episode links from the full development reference population using only source place/date and reference place/date. Never use extracted/reference damage values or hazard data to select a link. Distinguish county names, locations and forecast zones. No automatic zone/county equivalence, aggregation, confidence or severity cutoff."
+date_policy = "Resolve complete dates and past weekdays with optional time-of-day words. Weekdays must be stable across source publication date plus/minus one day. Missing dates, vague intervals and unsupported expressions remain unresolved; full years can reject conflicting candidates without inventing a day."
+publication_lag_policy = "Keep lag from the extracted claim date separate from lag from each proposed reference row's beginning. Preserve source timestamps/timezones without conversion and show lag-bucket ambiguity under the source publication-date one-day flag. Candidate lags are not confirmed event lags."
+eligibility_policy = "Date/place proposals do not establish comparable claim scope or semantic support. No proposal becomes a confirmed scoring link automatically. Retain every original case, omission, unlocated claim, zero and failure; audit review flags and link proposals by each field's reference magnitude bucket."

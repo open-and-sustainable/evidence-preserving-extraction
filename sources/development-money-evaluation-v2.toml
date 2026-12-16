@@ -1,0 +1,92 @@
+config_sha256 = "f53717643cefa323c3a10a821c72831b6740abf08cfba9c517ceb211c1134306"
+confirmed_by_human = 0
+created_at_utc = "2026-11-22T16:35:59.535"
+date_parser = "DateReader, date-rules-english-v1, sha256 94e9963562851ccc80f4ea8f4caf15d9b44ace21c57073d1a8d03634114a5e1f"
+interpretation = "Development material only, from an enriched cohort (development-money-v1: articles stating a dollar amount of damage or losses near a weather term). Never pool with development-full results. Same linking, ranking, summing and extraction protocol as development-full-evaluation-v12; the purpose is the damage_direct money comparison with NOAA property plus crop damage. Links are deterministic proposals, not human-confirmed; agreement is conditional on linking and is not article-level recall."
+model_calls = 0
+version = "development-money-evaluation-v2"
+
+[[artifacts]]
+bytes = 1138632
+path = "experiments/development-money-v1/evaluation/20261122T163520/claims.csv"
+sha256 = "9c906f0c82ada3ca48a1196cca5ac0b42723100e960215e322a91fa0ab43e18b"
+[[artifacts]]
+bytes = 29601
+path = "experiments/development-money-v1/evaluation/20261122T163520/field-outcomes.csv"
+sha256 = "2887469b536dbd296c30e21925ab2c726baf5e27907ba018965be9efcda061f4"
+[[artifacts]]
+bytes = 9311
+path = "experiments/development-money-v1/evaluation/20261122T163520/link-resolution-by-magnitude.csv"
+sha256 = "cfeb87085f3852e54c2780d050658af2f89f8234b315318f62e3b0cf707f67f0"
+[[artifacts]]
+bytes = 35
+path = "experiments/development-money-v1/evaluation/20261122T163520/repeatability.csv"
+sha256 = "f6a7d1bd60a7160426031fc954207de46e314a9145e92c4717e38ce054b95ec0"
+[[artifacts]]
+bytes = 10378
+path = "experiments/development-money-v1/evaluation/20261122T163520/configuration/DateReader.jl"
+sha256 = "7e7cf57913272ee046d7f223891e2cc6d081feb35ffbf9763416770f9ae4dcd0"
+[[artifacts]]
+bytes = 8453
+path = "experiments/development-money-v1/evaluation/20261122T163520/configuration/LinkRanking.jl"
+sha256 = "4961ee8983c4076ceabc645e5e6865362ff81cac4a018f64164b6bbf471a7b1d"
+[[artifacts]]
+bytes = 1229
+path = "experiments/development-money-v1/evaluation/20261122T163520/configuration/NoaaText.jl"
+sha256 = "ea2e14babd6ae4b233d4fbad6032f415705b1c74880d921f178a5cac5a2313fb"
+[[artifacts]]
+bytes = 3134
+path = "experiments/development-money-v1/evaluation/20261122T163520/configuration/ReferenceComparison.jl"
+sha256 = "846caff2f0df4c5f6c68ce0e21b45341adef4dac9655175f897362c4a57fd385"
+[[artifacts]]
+bytes = 20219
+path = "experiments/development-money-v1/evaluation/20261122T163520/configuration/ReferenceMatchingV3.jl"
+sha256 = "ce3bcb5c902aee6950220026cf9de2d4d4f18d6b7ca1cfb8862e387c4b3db605"
+[[artifacts]]
+bytes = 2512
+path = "experiments/development-money-v1/evaluation/20261122T163520/configuration/california-v1.toml"
+sha256 = "05c3a58e5f95ca2b0fb4576086440dc6e1c43c5634af3c13bbb01b51a07b0443"
+[[artifacts]]
+bytes = 2849
+path = "experiments/development-money-v1/evaluation/20261122T163520/configuration/development-money-evaluation-v2.toml"
+sha256 = "f53717643cefa323c3a10a821c72831b6740abf08cfba9c517ceb211c1134306"
+[[artifacts]]
+bytes = 2421
+path = "experiments/development-money-v1/evaluation/20261122T163520/configuration/english-v1.toml"
+sha256 = "94e9963562851ccc80f4ea8f4caf15d9b44ace21c57073d1a8d03634114a5e1f"
+[[artifacts]]
+bytes = 7873
+path = "experiments/development-money-v1/evaluation/20261122T163520/configuration/link-proposals-v10.toml"
+sha256 = "2364feddf852c7f2779aa03daaa7b81b266622527c67ae527bb7fabfbc3a22ad"
+[[artifacts]]
+bytes = 7786
+path = "experiments/development-money-v1/evaluation/20261122T163520/configuration/link-ranking-v6.toml"
+sha256 = "5f5f534ea9ea592c9c6507d5745700d76d2e836a5b2df43625c1889b28913c0c"
+[[artifacts]]
+bytes = 18941
+path = "experiments/development-money-v1/evaluation/20261122T163520/configuration/report_development_full.jl"
+sha256 = "d5e9d26fc514d982a8c75569105e7ab74a347cb8640d2dccc86d39c758fdd15a"
+
+[overview.gemma]
+claims = 1560
+claims_aggregate_comparable = 381
+claims_single_row_comparable = 178
+claims_uniquely_linked = 308
+claims_uniquely_linked_within_grace = 23
+documents = 363
+documents_with_claims = 306
+repeat_documents = 0
+repeat_identical = 0
+run_status = "completed"
+
+[overview.qwen]
+claims = 1099
+claims_aggregate_comparable = 263
+claims_single_row_comparable = 141
+claims_uniquely_linked = 217
+claims_uniquely_linked_within_grace = 21
+documents = 363
+documents_with_claims = 302
+repeat_documents = 0
+repeat_identical = 0
+run_status = "completed"
