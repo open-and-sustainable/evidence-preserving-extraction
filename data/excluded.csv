@@ -1,0 +1,10 @@
+source_id,reason,source_url
+"latimes","No article-text research-use licence supplied by this mirror","https://huggingface.co/datasets/Astris/LA-Times"
+"newsroom_dev","Original research-use agreement not obtained; supplied dates are archive captures","https://lil.nlp.cornell.edu/newsroom/download/index.html"
+"all_the_news_shard_00","No research-use licence verified for the downloaded mirror","https://huggingface.co/datasets/rjac/all-the-news-2-1-Component-one"
+"ia_southwester_text","No research-use grant verified; issue OCR lacks article boundaries","https://archive.org/details/Southwester"
+"ia_agawam_text","No research-use grant verified; issue OCR lacks article boundaries","https://archive.org/details/AG_IND_1961_1972"
+"ia_issue_samples","Individual issue samples without a verified research-use grant or article boundaries","https://archive.org/details/newspapers"
+"texas_dallas_voice_sample","One issue with copyright notice; no project research-use grant verified; word-level OCR","https://texashistory.unt.edu/ark:/67531/metapth616245/"
+"florida_la_gaceta_sample","Library digitisation/display permission does not establish a research-use grant; one mixed-language issue","https://ufdc.ufl.edu/UF00028296/01193"
+"3dlnews2","Repository MIT licence covers software; no article-text research-use grant verified","https://github.com/wm-newslab/3DLNews2"

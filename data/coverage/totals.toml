@@ -1,0 +1,18 @@
+distinct_exact_texts = 778770
+exact_text_overlap_between_corpora = 0
+first_publication_date = "1950-01-01"
+generated_at_utc = "2026-12-17T13:23:54.970Z"
+last_publication_date = "1950-12-31"
+newspaper_ids = 739
+nonempty_text_records = 787174
+observed_publication_days = 365
+paired_city_days = 3473
+paired_coverage_corpus = "american_stories_1950"
+paired_source_days = 4054
+paired_state_days = 2225
+text_records = 787174
+
+[source_manifest_sha256]
+american_stories_1950 = "c6edbf7e6b39477b5ae01d223d525de19e9d21b5fd1fdf2e5dab24a6fb4a194d"
+newswire_1950 = "0f960d1656bf0b5226efc9440ca3f679a04878e0cf570f47b2085c98d969b07e"
+noaa = "9c72c6ec3742829b7beda94cd320c151e20cac0f047283376317088107adc1d9"

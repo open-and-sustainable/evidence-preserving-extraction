@@ -2,7 +2,11 @@
 /data/*
 !/data/README.md
 !/data/sources.toml
-!/data/corpora.toml
+!/data/excluded.csv
+!/data/coverage/
+/data/coverage/*
+!/data/coverage/*.csv
+!/data/coverage/*.toml
 !/data/manifests/
 /data/manifests/*
 !/data/manifests/*.toml

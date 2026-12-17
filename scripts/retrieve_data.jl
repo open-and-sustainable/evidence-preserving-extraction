@@ -8,13 +8,13 @@ function retrieve_data(args)
     length(args) == 4 || error("Usage: julia scripts/retrieve_data.jl plan|verify|fetch COLLECTION_ID|all DATA_ROOT NEW_REPORT.toml")
     action, selection, raw_root, raw_report = args
     action in ("plan", "verify", "fetch") || error("Unknown retrieval action: $action")
-    repo = normpath(joinpath(@__DIR__, ".."))
+    repo = dirname(@__DIR__)
     root, report_path = abspath(raw_root), abspath(raw_report)
-    (root == repo || startswith(root, repo * "/")) && error("Source data must live outside the repository")
-    if ispath(root)
-        actual = realpath(root)
-        (actual == realpath(repo) || startswith(actual, realpath(repo) * "/")) && error("Source data must live outside the repository")
-    end
+    allowed_root = joinpath(repo, "data", "raw")
+    (root == allowed_root || startswith(root, allowed_root * "/")) || error("Source data must stay inside data/raw")
+    startswith(report_path, repo * "/") || error("Reports must stay inside the repository")
+    destination(repo, relpath(root, repo))
+    destination(repo, relpath(report_path, repo))
     (ispath(report_path) || islink(report_path)) && error("Report exists; choose a new path")
     collections = source_collections(repo, selection)
     for collection in collections, file in collection["files"]
@@ -44,7 +44,7 @@ function retrieve_data(args)
         all(file["status"] in ("verified", "downloaded_and_verified") for collection in findings for file in collection["files"]))
     report = Dict("version" => "source-retrieval-v1", "action" => action,
         "checked_at_utc" => string(now(UTC)) * "Z", "collections" => findings,
-        "data_root_env" => "WEATHER_EXTREMES_DATA", "passed" => passed,
+        "data_directory" => relpath(root, repo), "passed" => passed,
         "network_requested" => action == "fetch", "articles_parsed" => 0, "model_calls" => 0,
         "missing_bytes" => sum((file["expected_bytes"] for collection in findings for file in collection["files"]
             if file["status"] == "missing"); init=0), "errors" => errors)

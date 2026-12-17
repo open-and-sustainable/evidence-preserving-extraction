@@ -1,99 +1,75 @@
-# Data organization and retrieval
+# Data inputs and coverage
 
-This directory contains metadata only. `sources.toml` identifies acquired
-collections and downloaded partitions, `manifests/` holds acquisition records,
-and `corpora.toml` lists candidate news sources and their access checks. Source
-datasets remain outside Git.
+Raw inputs are stored in `data/raw/`. Local caches and logs are in `data/local/`. Both directories are ignored by Git. Published files contain source references, checksums and aggregate counts.
 
-The relative external layout is:
+## Research-use permissions
 
-```text
-$WEATHER_EXTREMES_DATA/
-  noaa-storm-events/2026-11-01/raw/   nationwide annual CSV.gz files
-  noaa-storm-events/2026-11-01/       source format documents and listing
-  news/latimes/2026-11-01/raw/        eight original Parquet shards
-  news/latimes/2026-11-01/            pinned source card and file listing
-  news/3dlnews2/2026-12-17/raw/       complete original 3DLNews2 ZIP
-  news/newsroom/2026-12-17/raw/       complete development split
-  news/newswire/2026-12-17/raw/       complete 1950 partition
-  news/american_stories/2026-12-17/raw/ complete 1950 scan archive
-  news/all_the_news/2026-12-17/raw/   one original Parquet shard
-  news/ia_southwester/2026-12-17/raw/ 279 OCR text files and transport ZIP
-  news/ia_agawam/2026-12-17/raw/      417 OCR text files and transport ZIP
-  news/ia_issue_samples/2026-12-17/raw/ issue text and layout XML
-  news/texas_sample/2026-12-17/raw/   one complete issue as IIIF/OCR JSON
-  news/florida_sample/2026-12-17/raw/ one complete issue as PDF/text
-  gazetteer/                         supporting geography
-  models/                            tokenizer assets; serving runtime owns weights
-```
+| Input | Basis for research use | Source |
+|---|---|---|
+| NOAA Storm Events | US federal public-domain data | [NCEI](https://www.ncei.noaa.gov/access/storm-events-database/) |
+| American Stories | CC BY 4.0 dataset licence | [Dataset terms](https://huggingface.co/datasets/dell-research-harvard/AmericanStories#licensing-information) |
+| Newswire | CC BY 4.0 dataset licence | [Dataset terms](https://huggingface.co/datasets/dell-research-harvard/newswire#licensing-information) |
 
-Set `WEATHER_EXTREMES_DATA` to an external directory containing this layout.
+American Stories uses public-domain newspaper scans from Chronicling America; Newswire describes its source wire articles as public domain. Credit the corpus authors under their linked CC BY 4.0 terms. [Excluded inputs](excluded.csv) have no verified research-use basis for the acquired copy or lack the required article structure.
 
-## Inspect or verify existing files
+## Measured local news coverage
 
-The retrieval script uses Julia standard libraries. `plan` checks existence and
-size; `verify` also checks SHA-256. Neither accesses the network, interprets article
-bodies or contacts a model.
+The downloaded news inputs cover **1950**. Counts below use every record in the retained files.
 
-```bash
-export WEATHER_EXTREMES_DATA=/path/to/external/data
-julia scripts/retrieve_data.jl plan all "$WEATHER_EXTREMES_DATA" /tmp/data-plan.toml > data-plan.log 2>&1
-julia scripts/retrieve_data.jl verify all "$WEATHER_EXTREMES_DATA" /tmp/data-check.toml > data-check.log 2>&1
-```
+| Corpus | Article/text records | Newspaper IDs | Publication dates | Observed days | State-days | City-days |
+|---|---:|---:|---|---:|---:|---:|
+| American Stories | 745,085 | 66 | 1950-01-01–1950-12-31 | 364 | 2,225 | 3,473 |
+| Newswire | 42,089 | 675 | 1950-01-01–1950-12-31 | 365 | — | — |
 
-Use a new report path for each invocation. Use a collection ID from
-[`sources.toml`](sources.toml); `all` selects every registered collection or partition.
-A plan can succeed with missing files, while
-successful verification requires every file to match its manifest.
+**Totals:** 787,174 nonempty article/text records; 778,770 distinct exact texts; 739 newspaper identifiers; 365 distinct publication dates. Known paired coverage contains 4,054 newspaper-days, 2,225 state-days and 3,473 city-days.
 
-## Retrieve pinned source files
+American Stories counts associated article units supplied by the corpus; Newswire counts wire-story records. Distinct exact texts use SHA-256 of the unchanged text. Differently transcribed or rewritten copies remain distinct, so their total does not establish the number of independent stories.
 
-`fetch` explicitly downloads missing files from the recorded URLs. Byte size and
-SHA-256 must match before installation. Matching existing files are kept; changed
-existing files prevent acquisition and are never overwritten.
+A **source-day** is one newspaper identifier and publication date with retained text. A **state-day** or **city-day** is one publication place and date with retained text, counted once across newspapers. Places come from bibliographic metadata. Newswire supplies separate outlet and date lists, so its joint place/day counts remain blank.
 
-```bash
-julia scripts/retrieve_data.jl fetch noaa "$WEATHER_EXTREMES_DATA" /tmp/noaa-fetch.toml > noaa-fetch.log 2>&1
-julia scripts/retrieve_data.jl fetch latimes "$WEATHER_EXTREMES_DATA" /tmp/news-fetch.toml > news-fetch.log 2>&1
-julia scripts/retrieve_data.jl fetch newsroom_dev "$WEATHER_EXTREMES_DATA" /tmp/newsroom-fetch.toml > newsroom-fetch.log 2>&1
-julia scripts/retrieve_data.jl fetch ia_southwester_text "$WEATHER_EXTREMES_DATA" /tmp/southwester-fetch.toml > southwester-fetch.log 2>&1
-julia scripts/retrieve_data.jl fetch 3dlnews2 "$WEATHER_EXTREMES_DATA" /tmp/3dlnews2-fetch.toml > 3dlnews2-fetch.log 2>&1
-```
+## Paired state coverage
 
-The LA Times revision is `67b0901083f16a8b74d5f9640b32cb8742febe2c`.
-Applicable access rights remain the user's responsibility; see [DATA.md](../DATA.md).
+| State | Year | Article records | Newspaper IDs | Observed publication days |
+|---|---:|---:|---:|---:|
+| Unresolved | 1950 | 7,943 | 2 | 282 |
+| AK | 1950 | 78,849 | 10 | 308 |
+| AR | 1950 | 7,024 | 1 | 52 |
+| AZ | 1950 | 8,399 | 3 | 61 |
+| DC | 1950 | 333,460 | 1 | 363 |
+| DE | 1950 | 27,076 | 2 | 103 |
+| FL | 1950 | 23,845 | 3 | 172 |
+| IL | 1950 | 2,612 | 2 | 41 |
+| MA | 1950 | 4,990 | 1 | 52 |
+| MD | 1950 | 31,901 | 4 | 94 |
+| MI | 1950 | 9,255 | 1 | 49 |
+| MN | 1950 | 12,330 | 2 | 52 |
+| MS | 1950 | 24,758 | 6 | 141 |
+| MT | 1950 | 33,575 | 7 | 168 |
+| NC | 1950 | 9,075 | 3 | 94 |
+| OH | 1950 | 112,711 | 12 | 293 |
+| VA | 1950 | 2,729 | 1 | 42 |
+| WA | 1950 | 14,553 | 5 | 140 |
 
-The other acquired news IDs are `newswire_1950`, `american_stories_1950`,
-`all_the_news_shard_00`, `ia_agawam_text`, `ia_issue_samples`,
-`texas_dallas_voice_sample` and `florida_la_gaceta_sample`. Each selects exactly
-the files in its acquisition manifest. For the two Internet Archive title bundles,
-retrieval uses individual text-file URLs and checksums.
+American Stories has 7,943 records with unresolved state and 17,792 with unresolved city. These remain in text totals.
 
-The 3DLNews2 manifest uses the collection's direct HTTPS archive URL. The archive
-contains its original directory structure and compressed JSONL partitions; the
-[format inventory](../docs/news-corpora.md#3dlnews2-text-and-date-checks) describes
-the inspected fields and file-year labels.
+## Tables and retrieval
 
-An upstream historic file may be unavailable or changed, especially mutable NOAA
-listings and supporting documents. The script reports this instead of relabelling
-a current file as the old snapshot. Exact restoration requires a retained copy
-when the original URL no longer supplies matching bytes. Derived local subsets
-are separate from the raw acquisition manifests.
+- [Per-corpus totals](coverage/corpora.csv) and [combined totals](coverage/totals.toml)
+- [Newspaper/source inventory](coverage/sources.csv)
+- [State/year coverage](coverage/states.csv)
+- [City/year coverage](coverage/cities.csv)
+- [Active source registry](sources.toml) and [acquisition manifests](manifests)
 
-## Acquire a fresh snapshot
+The NOAA copy contains 234 files: 231 annual CSV archives for 1950–2026 and three format documents; the latest year is partial. Its event-type coverage changes over time.
+
+Run from the repository root. All outputs stay inside this directory tree.
 
 ```bash
-julia --project=. scripts/fetch_storm_events.jl "$WEATHER_EXTREMES_DATA" YYYY-MM-DD 1950 2026 > noaa-download.log 2>&1
-julia --project=. scripts/fetch_latimes.jl "$WEATHER_EXTREMES_DATA" YYYY-MM-DD > news-download.log 2>&1
+mkdir -p data/raw data/local/tmp data/local/julia-depot
+export TMPDIR="$PWD/data/local/tmp"
+export JULIA_DEPOT_PATH="$PWD/data/local/julia-depot"
+julia scripts/retrieve_data.jl fetch all data/raw data/local/fetch.toml > data/local/fetch.log 2>&1
+julia --project=. scripts/summarize_data.jl data/raw > data/local/coverage.log 2>&1
 ```
 
-Replace the placeholder with the actual retrieval date. Existing manifests are
-not overwritten. New manifests are written to `data/manifests/`; update the source
-registry explicitly when adopting a different snapshot. NOAA follows the current
-server listing. News acquisition follows the revision/shards in
-[`config/sources.toml`](../config/sources.toml), including any boundary years.
-The scripts also use the system `gzip` and `curl` utilities respectively.
-
-Supporting acquisition manifests record geography and tokenizer assets separately.
-The [corpus assessment](../docs/news-corpora.md) documents additional news sources
-and their access routes.
+Use a new retrieval-report filename for each invocation.

@@ -3,3 +3,4 @@ using Test, TOML
 include("source_retrieval_tests.jl")
 include("gemma_token_counter_tests.jl")
 include("qwen_token_counter_tests.jl")
+include("source_coverage_tests.jl")

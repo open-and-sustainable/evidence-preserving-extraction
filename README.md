@@ -10,10 +10,8 @@ Events as an imperfect external benchmark.
 
 The repository contains metadata and retrieval code, not source datasets.
 
-- [Source holdings and rights](DATA.md)
-- [NOAA and news retrieval instructions](data/README.md)
+- [Data summary, coverage and research-use permissions](data/README.md)
 - [Acquisition manifests](data/manifests) and [source registry](data/sources.toml)
-- [Historical US news-corpus map](docs/news-corpora.md) and [source/access catalogue](data/corpora.toml)
 
 ## Julia tools
 
@@ -22,9 +20,11 @@ retrieval functions. `scripts/` contains acquisition and verification commands.
 Serving recipes are in `config/models/`.
 
 ```bash
-julia --project=. -e 'using Pkg; Pkg.instantiate()' > setup.log 2>&1
-export WEATHER_EXTREMES_DATA=/path/to/external/data
-julia scripts/retrieve_data.jl verify all "$WEATHER_EXTREMES_DATA" /tmp/source-check.toml > source-check.log 2>&1
+mkdir -p data/raw data/local/tmp data/local/julia-depot
+export TMPDIR="$PWD/data/local/tmp"
+export JULIA_DEPOT_PATH="$PWD/data/local/julia-depot"
+julia --project=. -e 'using Pkg; Pkg.instantiate()' > data/local/setup.log 2>&1
+julia scripts/retrieve_data.jl verify all data/raw data/local/source-check.toml > data/local/source-check.log 2>&1
 ```
 
 The separate `environments/jacquard/` environment pins Jacquard for source-evidence
@@ -33,13 +33,13 @@ checks.
 Software unit checks use synthetic inputs and do not run models or acquire data:
 
 ```bash
-julia --project=. test/runtests.jl > tests.log 2>&1
+julia --project=. test/runtests.jl > data/local/tests.log 2>&1
 ```
 
 ## Licensing and citation
 
 Software and documentation use [Apache-2.0](LICENSE). Data and model assets retain
-their source-specific terms; see [DATA.md](DATA.md).
+their source-specific terms; see [the data inventory](data/README.md).
 
 Cite the exact commit or archived release and the underlying data/software sources;
 [CITATION.cff](CITATION.cff) provides metadata.

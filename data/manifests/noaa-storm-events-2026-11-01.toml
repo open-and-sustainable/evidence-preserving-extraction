@@ -1,10 +1,10 @@
 config_sha256 = "a70754a4d5265bf98613db5d911d19d53ed1509147131318ce124d993a83d52d"
 config_version = "v1"
-data_root_env = "WEATHER_EXTREMES_DATA"
 fetch_script_sha256 = "fca366c147739b4f9c357484976ac8f9e969374a0e06b1c0e5b3ef2f57a268fe"
 first_year = 1950
 julia_version = "1.13.3"
 last_year = 2026
+local_data_directory = "data/raw"
 scope = "Nationwide original annual exports, all rows, no severity filter; latest year may be partial"
 snapshot_date = "2026-11-01"
 source = "NOAA NCEI Storm Events"
@@ -2105,8 +2105,3 @@ bytes = 150527
 path = "noaa-storm-events/2026-11-01/Storm-Data-Export-Format.pdf"
 sha256 = "b0168139621beb5b4453085825dc3901c29e7730e4584e5f621b67657054987c"
 url = "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/Storm-Data-Export-Format.pdf"
-[[files]]
-bytes = 53139
-path = "noaa-storm-events/2026-11-01/index.html"
-sha256 = "0b2494a0377f6a8780a66f96eb632507309c1892148fde61b8cf152ef1d1c7c5"
-url = "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/"

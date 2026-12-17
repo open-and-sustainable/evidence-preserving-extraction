@@ -1,10 +1,4 @@
-version = "source-acquisition-v3"
-
-[news]
-dataset = "Astris/LA-Times"
-reuse_licence = "Not declared in the dataset card; article-text redistribution rights unverified."
-revision = "67b0901083f16a8b74d5f9640b32cb8742febe2c"
-shards = [0, 1, 2, 3, 4, 5, 6, 7]
+version = "source-acquisition-v4"
 
 [noaa]
 base_url = "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/"

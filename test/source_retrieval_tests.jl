@@ -3,7 +3,9 @@ include(joinpath(@__DIR__, "..", "src", "SourceRetrieval.jl"))
 using .SourceRetrieval
 
 @testset "Exact source retrieval preserves snapshots and rejects changed files" begin
-    mktempdir() do root
+    temporary_root = joinpath(@__DIR__, "..", "data", "local", "tmp")
+    mkpath(temporary_root)
+    mktempdir(temporary_root) do root
         file = Dict("path" => "news/example/snapshot/article.bin", "url" => "https://example.test/article",
             "bytes" => 7, "sha256" => bytes2hex(sha256("example")))
         @test inspect_file(root, file)["status"] == "missing"
@@ -25,13 +27,13 @@ using .SourceRetrieval
         @test readdir(dirname(destination(root, other["path"]))) == ["article.bin"]
         @test_throws ErrorException destination(root, "../escape")
         @test_throws ErrorException destination(root, "/absolute/path")
-        mktempdir() do outside
+        mktempdir(temporary_root) do outside
             symlink(outside, joinpath(root, "linked"))
             @test_throws ErrorException destination(root, "linked/escape")
         end
     end
     collections = source_collections(normpath(joinpath(@__DIR__, "..")), "all")
-    @test Set(collection["id"] for collection in collections) == Set(["noaa", "latimes"])
-    @test sum(length(collection["files"]) for collection in collections) == 245
+    @test Set(collection["id"] for collection in collections) == Set(["noaa", "american_stories_1950", "newswire_1950"])
+    @test sum(length(collection["files"]) for collection in collections) == 236
     @test_throws ErrorException source_collections(normpath(joinpath(@__DIR__, "..")), "unknown")
 end
