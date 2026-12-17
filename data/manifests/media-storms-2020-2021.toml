@@ -1,0 +1,17 @@
+rights = "Public research dataset; underlying publisher copyright retained; no article-text redistribution"
+scope = "Full storyClusterData TSV; article publication dates filtered in analyses"
+source = "Media Storms/NELA derivative"
+source_revision = "b4ac8bab3bb80222a3ed7332589112d7e1e64280"
+source_url = "https://huggingface.co/datasets/Blablablab/mediaStorms/tree/b4ac8bab3bb80222a3ed7332589112d7e1e64280"
+year_labels = [2020, 2021]
+
+[[files]]
+bytes = 1854
+path = "news/media-storms/README.md"
+sha256 = "7a7d31031009f239d75189b34cd070d54f99a77edfd07e1e47fa1299f7dc54d7"
+url = "https://huggingface.co/datasets/Blablablab/mediaStorms/resolve/b4ac8bab3bb80222a3ed7332589112d7e1e64280/README.md"
+[[files]]
+bytes = 6129555873
+path = "news/media-storms/storyClusterData.tsv.gz"
+sha256 = "191c413f23e9eeb290d4e676d0906ae1756d61a44827c987bf68b7b8896b5b10"
+url = "https://huggingface.co/datasets/Blablablab/mediaStorms/resolve/b4ac8bab3bb80222a3ed7332589112d7e1e64280/storyClusterData.tsv.gz"

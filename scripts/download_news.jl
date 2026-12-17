@@ -15,9 +15,9 @@ function download_news(args)
     entries = [(collection["id"], file) for collection in source_collections(repo, "all")
         if collection["id"] in ids for file in collection["files"]]
     isempty(entries) && error("No news input is enabled; select a period aligned with the NOAA reference before downloading")
-    # Start with the small annual partitions; every listed year remains in the queue.
+    # Transfer smaller files first; source files need not be annual partitions.
     sort!(entries; by=entry -> entry[2]["bytes"])
-    findings = [Dict{String,Any}("corpus" => id, "year" => file["year"],
+    findings = [Dict{String,Any}("corpus" => id, "year" => get(file, "year", "mixed"),
         "path" => file["path"], "bytes" => file["bytes"], "status" => "pending") for (id,file) in entries]
     started = string(now(UTC)) * "Z"
     report_lock = ReentrantLock()
@@ -61,7 +61,6 @@ function download_news(args)
             try
                 transfer(file)
                 findings[index]["status"] = "verified"
-                println(now(UTC), " verified ", id, " ", file["year"], " (", file["bytes"], " bytes)")
             catch exception
                 exception isa InterruptException && rethrow()
                 findings[index]["status"] = "failed"

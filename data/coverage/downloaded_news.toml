@@ -1,0 +1,20 @@
+target_first_year = 2005
+target_last_year = 2025
+
+[commonswire]
+in_period_sources = 62
+all_article_records = 297287
+geography = "not geocoded; no state assignment"
+snapshot = "v0.3.0"
+in_period_article_records = 291703
+
+[media_storms]
+outlet_states = 46
+distinct_outlet_state_source_days = 305775
+records_with_outlet_state = 1356927
+in_period_full_text_records = 4567322
+distinct_outlet_city_days = 121839
+all_article_records = 4567468
+file = "storyClusterData.tsv.gz"
+distinct_outlet_state_days = 26757
+geography = "outlet location, not article event location"

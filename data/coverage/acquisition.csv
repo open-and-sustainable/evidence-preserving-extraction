@@ -1,3 +1,3 @@
 corpus,first_archive_year,last_archive_year,available_years,expected_files,expected_bytes,verified_files,verified_bytes,download_enabled
-american_stories,1770,1964,180,180,340384546734,0,0,false
-newswire,1878,1977,100,100,35141709550,0,0,false
+commonswire,2001,2026,25,14,721020431,14,721020431,true
+media_storms,2020,2021,2,2,6129557727,2,6129557727,true

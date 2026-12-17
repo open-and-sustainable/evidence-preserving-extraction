@@ -33,8 +33,8 @@ using .SourceRetrieval
         end
     end
     collections = source_collections(normpath(joinpath(@__DIR__, "..")), "all")
-    @test Set(collection["id"] for collection in collections) == Set(["noaa"])
-    @test sum(length(collection["files"]) for collection in collections) == 234
+    @test Set(collection["id"] for collection in collections) == Set(["noaa", "commonswire", "media_storms"])
+    @test sum(length(collection["files"]) for collection in collections) == 250
     @test_throws ErrorException source_collections(normpath(joinpath(@__DIR__, "..")), "american_stories")
     @test_throws ErrorException source_collections(normpath(joinpath(@__DIR__, "..")), "newswire")
     @test_throws ErrorException source_collections(normpath(joinpath(@__DIR__, "..")), "unknown")

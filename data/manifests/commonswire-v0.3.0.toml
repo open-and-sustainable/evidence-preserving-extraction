@@ -1,0 +1,77 @@
+rights = "Publisher-specific open license on every article; see LICENSES.md"
+scope = "Full v0.3.0 snapshot; analysis includes only articles dated 2005–2025"
+source = "CommonsWire"
+source_revision = "72b0a1c665b0e9fbc4a7b44367143b5f5d10d4a9"
+source_url = "https://huggingface.co/datasets/obadakr/commonswire/tree/72b0a1c665b0e9fbc4a7b44367143b5f5d10d4a9"
+year_labels = [2001, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]
+
+[[files]]
+bytes = 2416
+path = "news/commonswire/v0.3.0/LICENSES.md"
+sha256 = "f85c379fe463c053dcd03df188fca2acc369746896dc28bd82dabd058db8bbb4"
+url = "https://huggingface.co/datasets/obadakr/commonswire/resolve/72b0a1c665b0e9fbc4a7b44367143b5f5d10d4a9/LICENSES.md"
+[[files]]
+bytes = 33670
+path = "news/commonswire/v0.3.0/README.md"
+sha256 = "5c7652f733a3d05d1bc247817c74b217a6c6d941dcf44d85a3c4b2562190f9a9"
+url = "https://huggingface.co/datasets/obadakr/commonswire/resolve/72b0a1c665b0e9fbc4a7b44367143b5f5d10d4a9/README.md"
+[[files]]
+bytes = 19132963
+path = "news/commonswire/v0.3.0/changes.csv"
+sha256 = "05343af0c5f1d2749a470afc8031094a6e76a4def0b3f1293735d94cbf1f1e18"
+url = "https://huggingface.co/datasets/obadakr/commonswire/resolve/72b0a1c665b0e9fbc4a7b44367143b5f5d10d4a9/changes.csv"
+[[files]]
+bytes = 3880628
+path = "news/commonswire/v0.3.0/data/by-sa/train-00000-of-00001.parquet"
+sha256 = "226e777fe7ddbb3a4225e62c500ffb89063e078dab2504ae6ce77dfec41a841e"
+url = "https://huggingface.co/datasets/obadakr/commonswire/resolve/72b0a1c665b0e9fbc4a7b44367143b5f5d10d4a9/data/by-sa/train-00000-of-00001.parquet"
+[[files]]
+bytes = 42949291
+path = "news/commonswire/v0.3.0/data/by/train-00000-of-00006.parquet"
+sha256 = "c78ecee0f1ca63d512c8fe10feab8fae0ee3eb5ef880ef1eca34082ac7495968"
+url = "https://huggingface.co/datasets/obadakr/commonswire/resolve/72b0a1c665b0e9fbc4a7b44367143b5f5d10d4a9/data/by/train-00000-of-00006.parquet"
+[[files]]
+bytes = 71031420
+path = "news/commonswire/v0.3.0/data/by/train-00001-of-00006.parquet"
+sha256 = "4c02215ae0396a56f4b2f1e5a5d8dba3dc1f399ab71163360b8f59af794233cc"
+url = "https://huggingface.co/datasets/obadakr/commonswire/resolve/72b0a1c665b0e9fbc4a7b44367143b5f5d10d4a9/data/by/train-00001-of-00006.parquet"
+[[files]]
+bytes = 96552246
+path = "news/commonswire/v0.3.0/data/by/train-00002-of-00006.parquet"
+sha256 = "11afee753095c673a0f010e8748271111be2e8a1fc3b9b623a44348a1f731df9"
+url = "https://huggingface.co/datasets/obadakr/commonswire/resolve/72b0a1c665b0e9fbc4a7b44367143b5f5d10d4a9/data/by/train-00002-of-00006.parquet"
+[[files]]
+bytes = 119349185
+path = "news/commonswire/v0.3.0/data/by/train-00003-of-00006.parquet"
+sha256 = "e78d2836894893559bb8f292f3b5a5dad4c5cad2b236d8bc8b8ad4906b16d1b1"
+url = "https://huggingface.co/datasets/obadakr/commonswire/resolve/72b0a1c665b0e9fbc4a7b44367143b5f5d10d4a9/data/by/train-00003-of-00006.parquet"
+[[files]]
+bytes = 151401415
+path = "news/commonswire/v0.3.0/data/by/train-00004-of-00006.parquet"
+sha256 = "3b416dc1a2a03104c50392fe68a97e9caba4aa6d93d2cd064dc17dbf384259d3"
+url = "https://huggingface.co/datasets/obadakr/commonswire/resolve/72b0a1c665b0e9fbc4a7b44367143b5f5d10d4a9/data/by/train-00004-of-00006.parquet"
+[[files]]
+bytes = 140639147
+path = "news/commonswire/v0.3.0/data/by/train-00005-of-00006.parquet"
+sha256 = "ceaf1e13f423fefbe35061c4eb790f08e19a6c4a2a656ed7bfd62dc3c761261c"
+url = "https://huggingface.co/datasets/obadakr/commonswire/resolve/72b0a1c665b0e9fbc4a7b44367143b5f5d10d4a9/data/by/train-00005-of-00006.parquet"
+[[files]]
+bytes = 2233402
+path = "news/commonswire/v0.3.0/data/pd/train-00000-of-00001.parquet"
+sha256 = "bfaed460fe1b2308d82e9e17aa49d7169962b7ee239700d2d6dadfb9544620d7"
+url = "https://huggingface.co/datasets/obadakr/commonswire/resolve/72b0a1c665b0e9fbc4a7b44367143b5f5d10d4a9/data/pd/train-00000-of-00001.parquet"
+[[files]]
+bytes = 65487398
+path = "news/commonswire/v0.3.0/index.csv"
+sha256 = "7380464c2054e0a34ce1328e0a033d4a3f2390963a3fb85bacec6070014ddae2"
+url = "https://huggingface.co/datasets/obadakr/commonswire/resolve/72b0a1c665b0e9fbc4a7b44367143b5f5d10d4a9/index.csv"
+[[files]]
+bytes = 188809
+path = "news/commonswire/v0.3.0/sources.csv"
+sha256 = "7da79624b5af3172a3a05c1810e02439b2e2cb405fd812e941de31711e169bab"
+url = "https://huggingface.co/datasets/obadakr/commonswire/resolve/72b0a1c665b0e9fbc4a7b44367143b5f5d10d4a9/sources.csv"
+[[files]]
+bytes = 8138441
+path = "news/commonswire/v0.3.0/manifest.json"
+sha256 = "ec6ea5838079becac7349485cef440a4e8d2f22c2a154053871857c7e8369082"
+url = "https://huggingface.co/datasets/obadakr/commonswire/resolve/72b0a1c665b0e9fbc4a7b44367143b5f5d10d4a9/manifest.json"

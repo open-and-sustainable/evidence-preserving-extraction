@@ -1,6 +1,6 @@
 data_directory = "data/raw"
 distribution = "Metadata and retrieval code only; no source datasets are distributed."
-version = "source-registry-v6"
+version = "source-registry-v7"
 
 [[collections]]
 analysis_permission = "US federal public-domain data"
@@ -59,6 +59,40 @@ role = "source_text"
 scope = "Every annual source file listed at the pinned revision, without a year filter"
 snapshot = "2026-12-17"
 source_url = "https://huggingface.co/datasets/dell-research-harvard/newswire"
+[[collections]]
+analysis_permission = "Open licence recorded on each article; retain each article's attribution requirements"
+bytes = 721020431
+directory = "news/commonswire/v0.3.0"
+enabled = true
+files = 14
+id = "commonswire"
+manifest = "data/manifests/commonswire-v0.3.0.toml"
+manifest_sha256 = "85639dc4181a2c581caca391b8feb5cf0ee614672cf849a9a27f07af7033b64c"
+name = "CommonsWire v0.3.0"
+period = "2001–2026 snapshot; select article publication dates in 2005–2025"
+permission_url = "https://huggingface.co/datasets/obadakr/commonswire/blob/v0.3.0/LICENSES.md"
+rights = "Publisher-specific open licence per article; source text is not redistributed in this repository."
+role = "source_text"
+scope = "Full pinned snapshot; article-date filter applied in analyses"
+snapshot = "v0.3.0"
+source_url = "https://huggingface.co/datasets/obadakr/commonswire/tree/v0.3.0"
+[[collections]]
+analysis_permission = "Public research dataset; underlying article copyright remains with news publishers"
+bytes = 6129557727
+directory = "news/media-storms"
+enabled = true
+files = 2
+id = "media_storms"
+manifest = "data/manifests/media-storms-2020-2021.toml"
+manifest_sha256 = "803c0641dd2e329cf9d7d322bf0c127a6a85c80641ecadfc949be93b854ee962"
+name = "Media Storms/NELA full article corpus"
+period = "2020–2021; full file includes a small number of records with other or invalid dates"
+permission_url = "https://huggingface.co/datasets/Blablablab/mediaStorms"
+rights = "Offered publicly for research; do not redistribute news article text."
+role = "source_text"
+scope = "Full storyClusterData article file, not the storm-cluster subset"
+snapshot = "b4ac8bab3bb80222a3ed7332589112d7e1e64280"
+source_url = "https://huggingface.co/datasets/Blablablab/mediaStorms"
 
 [[supporting_assets]]
 manifest = "data/manifests/census-place-county-2020-2026-11-03.toml"
