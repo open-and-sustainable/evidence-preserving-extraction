@@ -1,0 +1,27 @@
+data_root_env = "WEATHER_EXTREMES_DATA"
+julia_version = "1.13.4"
+rights = "Publisher copyright. Library metadata permits nonprofit research/educational display; reuse beyond applicable copyright exceptions requires the holder's permission."
+scope = "Complete listed PDF and extracted text for one issue"
+snapshot_date = "2026-12-17"
+source = "La Gaceta 2016-05-27 — Florida Digital Newspaper Library"
+source_url = "https://ufdc.ufl.edu/UF00028296/01193"
+verified_at_utc = "2026-12-17T11:25:39.274Z"
+
+[[files]]
+bytes = 370388
+path = "news/florida_sample/2026-12-17/raw/05-27-2016_pdf.txt"
+sha256 = "c2aec6323e67a2cc44a281d964cebc329258e93cea812a999a022dc0cf2b10c3"
+url = "https://ufdcimages.uflib.ufl.edu/UF/00/02/82/96/01193/05-27-2016_pdf.txt"
+[[files]]
+bytes = 89668203
+path = "news/florida_sample/2026-12-17/raw/05-27-2016.pdf"
+sha256 = "7cc059552d406ff7771d5438eff0c100a5e14a62f0114bc752228592ec3e7f76"
+url = "https://ufdcimages.uflib.ufl.edu/UF/00/02/82/96/01193/05-27-2016.pdf"
+
+[format_inspection]
+issues = 1
+language_note = "Repository metadata says Spanish; downloaded text includes English and Spanish"
+page_markers = 32
+rights_metadata_url = "https://api.patron.uflib.ufl.edu/UF00028296/01193/citation"
+source_unit = "Issue PDF and extracted issue text"
+text_characters = 363492

@@ -1,0 +1,280 @@
+data_root_env = "WEATHER_EXTREMES_DATA"
+julia_version = "1.13.4"
+rights = "Issue metadata identifies copyright; publisher and repository terms apply"
+scope = "Complete IIIF manifest and all 52 page OCR annotation files for one issue"
+snapshot_date = "2026-12-17"
+source = "Dallas Voice 1996-05-03 — Portal to Texas History"
+source_url = "https://texashistory.unt.edu/ark:/67531/metapth616245/"
+verified_at_utc = "2026-12-17T11:25:39.274Z"
+
+[[files]]
+bytes = 211554
+path = "news/texas_sample/2026-12-17/raw/metapth616245-page-01-ocr.json"
+sha256 = "247ce2528f0f02b7df52be048868cdee37b22a4042bff46d7139ae3a02c6c3fd"
+url = "https://texashistory.unt.edu/ark:/67531/metapth616245/m1/1/annotations/ocr/"
+[[files]]
+bytes = 17454
+path = "news/texas_sample/2026-12-17/raw/metapth616245-page-02-ocr.json"
+sha256 = "08a049372b697f7a8d08e1d984865a1e663c8ffd3bc52203fdd67deccc66c927"
+url = "https://texashistory.unt.edu/ark:/67531/metapth616245/m1/2/annotations/ocr/"
+[[files]]
+bytes = 331991
+path = "news/texas_sample/2026-12-17/raw/metapth616245-page-03-ocr.json"
+sha256 = "2868fc0e626cd8e6e04d85ea7df25aab4bfb7dfaed6ffa931087df1051cf3265"
+url = "https://texashistory.unt.edu/ark:/67531/metapth616245/m1/3/annotations/ocr/"
+[[files]]
+bytes = 2284
+path = "news/texas_sample/2026-12-17/raw/metapth616245-page-04-ocr.json"
+sha256 = "22d5302e402b72f3ba63935d479d45bbaf2247ade5345e78cbe45e3076d9ebff"
+url = "https://texashistory.unt.edu/ark:/67531/metapth616245/m1/4/annotations/ocr/"
+[[files]]
+bytes = 316377
+path = "news/texas_sample/2026-12-17/raw/metapth616245-page-05-ocr.json"
+sha256 = "d689964e9e7a0a3b9285eadaf4b4732c6e6f230a73fad4dc1aec010b495564ac"
+url = "https://texashistory.unt.edu/ark:/67531/metapth616245/m1/5/annotations/ocr/"
+[[files]]
+bytes = 25939
+path = "news/texas_sample/2026-12-17/raw/metapth616245-page-06-ocr.json"
+sha256 = "4785111caddbf07d3257c63da92df6f621ba7bcb658a867cbae403c90c559cb0"
+url = "https://texashistory.unt.edu/ark:/67531/metapth616245/m1/6/annotations/ocr/"
+[[files]]
+bytes = 316056
+path = "news/texas_sample/2026-12-17/raw/metapth616245-page-07-ocr.json"
+sha256 = "5188d15857bd7aff1d01174d0c860f42155715739e2a5ba14dc2b0a869ec269c"
+url = "https://texashistory.unt.edu/ark:/67531/metapth616245/m1/7/annotations/ocr/"
+[[files]]
+bytes = 225446
+path = "news/texas_sample/2026-12-17/raw/metapth616245-page-08-ocr.json"
+sha256 = "963c5f5f2e91939aafb24058ff37f943f69dacbf79f86875a6e8d5265a1f36b4"
+url = "https://texashistory.unt.edu/ark:/67531/metapth616245/m1/8/annotations/ocr/"
+[[files]]
+bytes = 431355
+path = "news/texas_sample/2026-12-17/raw/metapth616245-page-09-ocr.json"
+sha256 = "350f85b92d1d0e4e77265648655e81b3f3c4e73693548303c0047f0966c7ae17"
+url = "https://texashistory.unt.edu/ark:/67531/metapth616245/m1/9/annotations/ocr/"
+[[files]]
+bytes = 349923
+path = "news/texas_sample/2026-12-17/raw/metapth616245-page-10-ocr.json"
+sha256 = "4ebfe9c2806bf1f2daac9b153efae1f46a4a12d64da7a7109b2bed412b0527a6"
+url = "https://texashistory.unt.edu/ark:/67531/metapth616245/m1/10/annotations/ocr/"
+[[files]]
+bytes = 302957
+path = "news/texas_sample/2026-12-17/raw/metapth616245-page-11-ocr.json"
+sha256 = "ce002b0ae37bb49e678ecb1598534ad296c5e127afe3e30116494201954899c2"
+url = "https://texashistory.unt.edu/ark:/67531/metapth616245/m1/11/annotations/ocr/"
+[[files]]
+bytes = 355825
+path = "news/texas_sample/2026-12-17/raw/metapth616245-page-12-ocr.json"
+sha256 = "8509f73d6a5182fe787206101efd61cc30404c1bb644a57601d004c0dbe2b67f"
+url = "https://texashistory.unt.edu/ark:/67531/metapth616245/m1/12/annotations/ocr/"
+[[files]]
+bytes = 371653
+path = "news/texas_sample/2026-12-17/raw/metapth616245-page-13-ocr.json"
+sha256 = "59f6696fa57742e077b1fcea2f80810ed3b27c15058fa5d06aa250f3dbfc89ac"
+url = "https://texashistory.unt.edu/ark:/67531/metapth616245/m1/13/annotations/ocr/"
+[[files]]
+bytes = 367373
+path = "news/texas_sample/2026-12-17/raw/metapth616245-page-14-ocr.json"
+sha256 = "7672f34a41cf21e7ab4654b82f4bf714cb38112679b161613cbeb3da9ffb487b"
+url = "https://texashistory.unt.edu/ark:/67531/metapth616245/m1/14/annotations/ocr/"
+[[files]]
+bytes = 380827
+path = "news/texas_sample/2026-12-17/raw/metapth616245-page-15-ocr.json"
+sha256 = "13a0ac93d648e8501c0ee36d846508d7998de28dbdb081a45fce7e9d96229d6a"
+url = "https://texashistory.unt.edu/ark:/67531/metapth616245/m1/15/annotations/ocr/"
+[[files]]
+bytes = 314894
+path = "news/texas_sample/2026-12-17/raw/metapth616245-page-16-ocr.json"
+sha256 = "6df07627fe8dad2ecc39e0bdbedd0b4923c311c6fcda7f43cca8e9c02d649a8c"
+url = "https://texashistory.unt.edu/ark:/67531/metapth616245/m1/16/annotations/ocr/"
+[[files]]
+bytes = 289252
+path = "news/texas_sample/2026-12-17/raw/metapth616245-page-17-ocr.json"
+sha256 = "7c0bdf8a0062858f30d5a0b949fa8116b41ebc2f629eb39f2000edc51f3270bc"
+url = "https://texashistory.unt.edu/ark:/67531/metapth616245/m1/17/annotations/ocr/"
+[[files]]
+bytes = 273193
+path = "news/texas_sample/2026-12-17/raw/metapth616245-page-18-ocr.json"
+sha256 = "f41d778996c75b974f5b02b006207434cf30f68b4618579c506f7a6a36dcd5fa"
+url = "https://texashistory.unt.edu/ark:/67531/metapth616245/m1/18/annotations/ocr/"
+[[files]]
+bytes = 375708
+path = "news/texas_sample/2026-12-17/raw/metapth616245-page-19-ocr.json"
+sha256 = "95ce7145ece7428069666f29b9bcabe6d15531c4e586c3b869f596e953a327db"
+url = "https://texashistory.unt.edu/ark:/67531/metapth616245/m1/19/annotations/ocr/"
+[[files]]
+bytes = 137514
+path = "news/texas_sample/2026-12-17/raw/metapth616245-page-20-ocr.json"
+sha256 = "1b66813c45969c7c58263450ebf59830943b8e976f7720e0f9606ba1581f0d33"
+url = "https://texashistory.unt.edu/ark:/67531/metapth616245/m1/20/annotations/ocr/"
+[[files]]
+bytes = 218571
+path = "news/texas_sample/2026-12-17/raw/metapth616245-page-21-ocr.json"
+sha256 = "6bb841a7d465c13fc50600d8011f916073cc796fbed839035a9f548e91a47eae"
+url = "https://texashistory.unt.edu/ark:/67531/metapth616245/m1/21/annotations/ocr/"
+[[files]]
+bytes = 192692
+path = "news/texas_sample/2026-12-17/raw/metapth616245-page-22-ocr.json"
+sha256 = "b339e4ca30b9e8ff0713bf12fe0dffeb1adb5d9b937950ca509632ec94e992da"
+url = "https://texashistory.unt.edu/ark:/67531/metapth616245/m1/22/annotations/ocr/"
+[[files]]
+bytes = 316414
+path = "news/texas_sample/2026-12-17/raw/metapth616245-page-23-ocr.json"
+sha256 = "14f95da8a2fab21c827186dd862d005819b364fe6725fffcb2c0c18f0d43bf78"
+url = "https://texashistory.unt.edu/ark:/67531/metapth616245/m1/23/annotations/ocr/"
+[[files]]
+bytes = 262287
+path = "news/texas_sample/2026-12-17/raw/metapth616245-page-24-ocr.json"
+sha256 = "ea5700dff5036eccb695781bc71e93befe6794bb9ee0fa1eb51dca618b7b57c0"
+url = "https://texashistory.unt.edu/ark:/67531/metapth616245/m1/24/annotations/ocr/"
+[[files]]
+bytes = 274316
+path = "news/texas_sample/2026-12-17/raw/metapth616245-page-25-ocr.json"
+sha256 = "4b841520f5c6b8bcbd9af03b2c586a61edcc143bfbd1a2a50f007b2a2d5e86ac"
+url = "https://texashistory.unt.edu/ark:/67531/metapth616245/m1/25/annotations/ocr/"
+[[files]]
+bytes = 231952
+path = "news/texas_sample/2026-12-17/raw/metapth616245-page-26-ocr.json"
+sha256 = "331d748cc5870590550fcea1e62568d5423184e46b1bae38ffa51a8a7caa4715"
+url = "https://texashistory.unt.edu/ark:/67531/metapth616245/m1/26/annotations/ocr/"
+[[files]]
+bytes = 301948
+path = "news/texas_sample/2026-12-17/raw/metapth616245-page-27-ocr.json"
+sha256 = "74919a66118a533de1cca98e15fe318f33a6b8e3bfae5ef806332aac42709d96"
+url = "https://texashistory.unt.edu/ark:/67531/metapth616245/m1/27/annotations/ocr/"
+[[files]]
+bytes = 27762
+path = "news/texas_sample/2026-12-17/raw/metapth616245-page-28-ocr.json"
+sha256 = "9376cf6377a0ed8321e2fcf2ba4cc8c2a7a31284323635dabbda19b11e08305b"
+url = "https://texashistory.unt.edu/ark:/67531/metapth616245/m1/28/annotations/ocr/"
+[[files]]
+bytes = 193249
+path = "news/texas_sample/2026-12-17/raw/metapth616245-page-29-ocr.json"
+sha256 = "2588ea087ed4147ff5a80e95f8eaf5faddffb762f256b77fa60bbaa9c6fdbeb1"
+url = "https://texashistory.unt.edu/ark:/67531/metapth616245/m1/29/annotations/ocr/"
+[[files]]
+bytes = 216001
+path = "news/texas_sample/2026-12-17/raw/metapth616245-page-30-ocr.json"
+sha256 = "0df47cbcd5af2b7e03cb8604a2bf506697ab87105bd24aa453a8645bc2dce4c0"
+url = "https://texashistory.unt.edu/ark:/67531/metapth616245/m1/30/annotations/ocr/"
+[[files]]
+bytes = 371208
+path = "news/texas_sample/2026-12-17/raw/metapth616245-page-31-ocr.json"
+sha256 = "cffd52ebeb7ab78225c2a1c4cdc382ea4f27cba222ec85abd25c9dcc1e65cf34"
+url = "https://texashistory.unt.edu/ark:/67531/metapth616245/m1/31/annotations/ocr/"
+[[files]]
+bytes = 50997
+path = "news/texas_sample/2026-12-17/raw/metapth616245-page-32-ocr.json"
+sha256 = "7e15778cf0533b6700a87f0405ee89dbf42f705e1af33fdc4f9e9402dbec07d0"
+url = "https://texashistory.unt.edu/ark:/67531/metapth616245/m1/32/annotations/ocr/"
+[[files]]
+bytes = 274288
+path = "news/texas_sample/2026-12-17/raw/metapth616245-page-33-ocr.json"
+sha256 = "3f88f28a327afceb4f3d5aa295c7c1a7cece1c938d68399f0b8a80673c3cab94"
+url = "https://texashistory.unt.edu/ark:/67531/metapth616245/m1/33/annotations/ocr/"
+[[files]]
+bytes = 479667
+path = "news/texas_sample/2026-12-17/raw/metapth616245-page-34-ocr.json"
+sha256 = "4ea67e0156151eaf39ce20912dbe2dbba82047a3f3eb64d7e14bc9f6fa4ce9fa"
+url = "https://texashistory.unt.edu/ark:/67531/metapth616245/m1/34/annotations/ocr/"
+[[files]]
+bytes = 213167
+path = "news/texas_sample/2026-12-17/raw/metapth616245-page-35-ocr.json"
+sha256 = "5040138c3ed6a2939a4c7ef27888999b96b801b358698cbdd86da5d4870cde4f"
+url = "https://texashistory.unt.edu/ark:/67531/metapth616245/m1/35/annotations/ocr/"
+[[files]]
+bytes = 23198
+path = "news/texas_sample/2026-12-17/raw/metapth616245-page-36-ocr.json"
+sha256 = "cc2555766651181980d9ec8db8cce6c75a540b18653bff8d91def864622195ce"
+url = "https://texashistory.unt.edu/ark:/67531/metapth616245/m1/36/annotations/ocr/"
+[[files]]
+bytes = 249503
+path = "news/texas_sample/2026-12-17/raw/metapth616245-page-37-ocr.json"
+sha256 = "f6214fc8a2b7a5f90f0592b216b8b7ed82571bc818f901c9696d512ae5363bcd"
+url = "https://texashistory.unt.edu/ark:/67531/metapth616245/m1/37/annotations/ocr/"
+[[files]]
+bytes = 192592
+path = "news/texas_sample/2026-12-17/raw/metapth616245-page-38-ocr.json"
+sha256 = "db1f4f485dec7c08f29da7f262e87b8d69f8165296e02c7cca7993e9bbaf4e4d"
+url = "https://texashistory.unt.edu/ark:/67531/metapth616245/m1/38/annotations/ocr/"
+[[files]]
+bytes = 60117
+path = "news/texas_sample/2026-12-17/raw/metapth616245-page-39-ocr.json"
+sha256 = "5fea8763d163b612a2377e92c226a09ec47abf51021a5922337edba453a5c4a1"
+url = "https://texashistory.unt.edu/ark:/67531/metapth616245/m1/39/annotations/ocr/"
+[[files]]
+bytes = 495943
+path = "news/texas_sample/2026-12-17/raw/metapth616245-page-40-ocr.json"
+sha256 = "7f0838b9e268adfed0ffb813d8b6b5f4173e94a22fa0bd101aa40c8c8475175b"
+url = "https://texashistory.unt.edu/ark:/67531/metapth616245/m1/40/annotations/ocr/"
+[[files]]
+bytes = 435785
+path = "news/texas_sample/2026-12-17/raw/metapth616245-page-41-ocr.json"
+sha256 = "d848c330dc26572602306a3df7fc4944eec728d04ddf05bf729a6e1bf5d3763c"
+url = "https://texashistory.unt.edu/ark:/67531/metapth616245/m1/41/annotations/ocr/"
+[[files]]
+bytes = 339054
+path = "news/texas_sample/2026-12-17/raw/metapth616245-page-42-ocr.json"
+sha256 = "ebe8a92c21f958232697068c39f1358f1bd6e768c6d0cc731da3bc437a5f44ad"
+url = "https://texashistory.unt.edu/ark:/67531/metapth616245/m1/42/annotations/ocr/"
+[[files]]
+bytes = 282181
+path = "news/texas_sample/2026-12-17/raw/metapth616245-page-43-ocr.json"
+sha256 = "2efe94aa1a118567a6a6ae69c2e5dfb06ffea1d91901a34b02dfc4d148a9d32c"
+url = "https://texashistory.unt.edu/ark:/67531/metapth616245/m1/43/annotations/ocr/"
+[[files]]
+bytes = 765574
+path = "news/texas_sample/2026-12-17/raw/metapth616245-page-44-ocr.json"
+sha256 = "31c16fe07a1568b41d2334ca33564ef5d59087459095d76fa745107f21c3c02b"
+url = "https://texashistory.unt.edu/ark:/67531/metapth616245/m1/44/annotations/ocr/"
+[[files]]
+bytes = 733886
+path = "news/texas_sample/2026-12-17/raw/metapth616245-page-45-ocr.json"
+sha256 = "9ab1302903364ea72407588e843f7c98917d7d242945b9001c4604221645e32b"
+url = "https://texashistory.unt.edu/ark:/67531/metapth616245/m1/45/annotations/ocr/"
+[[files]]
+bytes = 787934
+path = "news/texas_sample/2026-12-17/raw/metapth616245-page-46-ocr.json"
+sha256 = "c0e891be0d037a5ff3fc4f51c4bce54e97cb42aba270afdd491b4e97d2b2d41c"
+url = "https://texashistory.unt.edu/ark:/67531/metapth616245/m1/46/annotations/ocr/"
+[[files]]
+bytes = 760709
+path = "news/texas_sample/2026-12-17/raw/metapth616245-page-47-ocr.json"
+sha256 = "d20dd0067aeefc224d30133590da663fd426eeb2b38519ba2d9a3abbcb5763d5"
+url = "https://texashistory.unt.edu/ark:/67531/metapth616245/m1/47/annotations/ocr/"
+[[files]]
+bytes = 989270
+path = "news/texas_sample/2026-12-17/raw/metapth616245-page-48-ocr.json"
+sha256 = "94fa0a949f9667af8170688b8b81ab3492dfa1cbb3b2c24c9baa1ac7480a0636"
+url = "https://texashistory.unt.edu/ark:/67531/metapth616245/m1/48/annotations/ocr/"
+[[files]]
+bytes = 721081
+path = "news/texas_sample/2026-12-17/raw/metapth616245-page-49-ocr.json"
+sha256 = "c1a60ae43490a12f81e4ccc69a43e25eb98b0be2439d422fafc232371a4ceb09"
+url = "https://texashistory.unt.edu/ark:/67531/metapth616245/m1/49/annotations/ocr/"
+[[files]]
+bytes = 505947
+path = "news/texas_sample/2026-12-17/raw/metapth616245-page-50-ocr.json"
+sha256 = "3eb99fa3959965ba42c7edcf38d5b2951c1a3b4cb36341f2bc6794c7a27bf402"
+url = "https://texashistory.unt.edu/ark:/67531/metapth616245/m1/50/annotations/ocr/"
+[[files]]
+bytes = 62776
+path = "news/texas_sample/2026-12-17/raw/metapth616245-page-51-ocr.json"
+sha256 = "f072b66ab9f61056a4dcb025424f63e81c5e807abd0378703c5a965f3b4e8667"
+url = "https://texashistory.unt.edu/ark:/67531/metapth616245/m1/51/annotations/ocr/"
+[[files]]
+bytes = 29075
+path = "news/texas_sample/2026-12-17/raw/metapth616245-page-52-ocr.json"
+sha256 = "0c6ed5cabded4f25f4b8998047c53b9b559aed2e394bf998a6e12bd838b88880"
+url = "https://texashistory.unt.edu/ark:/67531/metapth616245/m1/52/annotations/ocr/"
+[[files]]
+bytes = 66040
+path = "news/texas_sample/2026-12-17/raw/metapth616245-manifest.json"
+sha256 = "9f5bbfde675974517fef7262735b0739fc0090f1550c3caa76a795da5517b12f"
+url = "https://texashistory.unt.edu/ark:/67531/metapth616245/manifest/"
+
+[format_inspection]
+issues = 1
+pages = 52
+source_unit = "Word OCR with page coordinates; article segmentation required"
+word_annotations = 48712

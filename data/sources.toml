@@ -1,6 +1,6 @@
 data_root_env = "WEATHER_EXTREMES_DATA"
 distribution = "Metadata and retrieval code only; no source datasets are distributed."
-version = "source-registry-v1"
+version = "source-registry-v2"
 
 [[collections]]
 bytes = 360753215
@@ -23,7 +23,6 @@ source_url = "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/"
     files = 235
     passed = true
     sha256_verified = true
-
 [[collections]]
 bytes = 4898665526
 directory = "news/latimes/2026-11-01"
@@ -40,6 +39,132 @@ rights = "No redistribution permission verified. Users must obtain access under 
 role = "source_text"
 snapshot = "2026-11-01"
 source_url = "https://huggingface.co/datasets/Astris/LA-Times"
+[[collections]]
+bytes = 235258225
+directory = "news/newsroom/2026-12-17"
+files = 1
+id = "newsroom_dev"
+manifest = "data/manifests/newsroom_dev-2026-12-17.toml"
+manifest_sha256 = "52a85cce0eb8ac68f222dfbd754e3b27731a3d9a52f715c8afdb3415e4f929d9"
+name = "NEWSROOM development split"
+period = "1998–2016 archive captures in the downloaded split"
+rights = "Original terms require acceptance; mirror's Apache file does not establish publisher article rights"
+role = "source_text"
+scope = "Complete development split from the pinned public mirror; original publication dates require separate assessment"
+snapshot = "2026-12-17"
+source_url = "https://lil.nlp.cornell.edu/newsroom/download/index.html"
+[[collections]]
+bytes = 564087023
+directory = "news/newswire/2026-12-17"
+files = 1
+id = "newswire_1950"
+manifest = "data/manifests/newswire_1950-2026-12-17.toml"
+manifest_sha256 = "0f960d1656bf0b5226efc9440ca3f679a04878e0cf570f47b2085c98d969b07e"
+name = "Newswire 1950 partition"
+period = "1950"
+rights = "Dataset declares CC BY 4.0 and public-domain wire source texts"
+role = "source_text"
+scope = "Complete 1950 JSON file from the pinned release"
+snapshot = "2026-12-17"
+source_url = "https://huggingface.co/datasets/dell-research-harvard/newswire"
+[[collections]]
+bytes = 585498532
+directory = "news/american_stories/2026-12-17"
+files = 1
+id = "american_stories_1950"
+manifest = "data/manifests/american_stories_1950-2026-12-17.toml"
+manifest_sha256 = "c6edbf7e6b39477b5ae01d223d525de19e9d21b5fd1fdf2e5dab24a6fb4a194d"
+name = "American Stories 1950 partition"
+period = "1950"
+rights = "Dataset declares CC BY 4.0 and public-domain source scans"
+role = "source_text"
+scope = "Complete 1950 scan archive from the pinned release"
+snapshot = "2026-12-17"
+source_url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories"
+[[collections]]
+bytes = 193041056
+directory = "news/all_the_news/2026-12-17"
+files = 1
+id = "all_the_news_shard_00"
+manifest = "data/manifests/all_the_news_shard_00-2026-12-17.toml"
+manifest_sha256 = "620eee5a232ceeb11e163acdfb33ea313302ba56c862d0c4ae505d9a69464836"
+name = "All the News mirror, shard 0"
+period = "2016-01-01–2019-07-13 in this shard"
+rights = "Mirror availability does not establish publisher-text rights"
+role = "source_text"
+scope = "One of 36 mirror shards, retained without article filtering"
+snapshot = "2026-12-17"
+source_url = "https://huggingface.co/datasets/rjac/all-the-news-2-1-Component-one"
+[[collections]]
+bytes = 18638650
+directory = "news/ia_southwester/2026-12-17"
+files = 279
+id = "ia_southwester_text"
+manifest = "data/manifests/ia_southwester_text-2026-12-17.toml"
+manifest_sha256 = "0cada17309c89023c97b7428528adf683b823d882ac1353ae9c796db3e573b43"
+name = "The Southwester — Internet Archive OCR text"
+period = "Archive labelled 1964–2014; file holdings include gaps and multi-issue bundles"
+rights = "Item/publisher terms; no general redistribution permission verified"
+role = "source_text"
+scope = "All currently listed DjVu text files for this Archive item; issue/article boundaries are not supplied as article records"
+snapshot = "2026-12-17"
+source_url = "https://archive.org/details/Southwester"
+[[collections]]
+bytes = 28594833
+directory = "news/ia_agawam/2026-12-17"
+files = 417
+id = "ia_agawam_text"
+manifest = "data/manifests/ia_agawam_text-2026-12-17.toml"
+manifest_sha256 = "8280a374702c6e16fd922b3bca6e12d6a6cf14146c54d76e684aa64a509aa823"
+name = "Agawam Independent — Internet Archive OCR text"
+period = "1961-11-30–1972-05-18; incomplete issue run"
+rights = "Item/publisher terms; no general redistribution permission verified"
+role = "source_text"
+scope = "All currently listed DjVu text files for this Archive item; issue/article boundaries are not supplied as article records"
+snapshot = "2026-12-17"
+source_url = "https://archive.org/details/AG_IND_1961_1972"
+[[collections]]
+bytes = 28170591
+directory = "news/ia_issue_samples/2026-12-17"
+files = 6
+id = "ia_issue_samples"
+manifest = "data/manifests/ia_issue_samples-2026-12-17.toml"
+manifest_sha256 = "3a7b99b34d5277bdfe25d72db576fd5edb3b038b738bcb76bc57d89353a3d1ba"
+name = "Internet Archive newspaper issue samples"
+period = "1950-01-01 Washington Post; 1970-01-01 Pomona Progress Bulletin; 2012-03-25 News Enterprise"
+rights = "Item/publisher terms; News Enterprise metadata retains publisher copyright"
+role = "source_text"
+scope = "Full OCR text and DjVu XML for three individual issues"
+snapshot = "2026-12-17"
+source_url = "https://archive.org/details/newspapers"
+[[collections]]
+bytes = 16522759
+directory = "news/texas_sample/2026-12-17"
+files = 53
+id = "texas_dallas_voice_sample"
+manifest = "data/manifests/texas_dallas_voice_sample-2026-12-17.toml"
+manifest_sha256 = "ae73120ad72c2334ace99419d14a0211274084d058f64786a332f4007fe014f4"
+name = "Dallas Voice 1996-05-03 — Portal to Texas History"
+period = "1996-05-03"
+rights = "Issue metadata identifies copyright; publisher and repository terms apply"
+role = "source_text"
+scope = "Complete IIIF manifest and all 52 page OCR annotation files for one issue"
+snapshot = "2026-12-17"
+source_url = "https://texashistory.unt.edu/ark:/67531/metapth616245/"
+[[collections]]
+bytes = 90038591
+directory = "news/florida_sample/2026-12-17"
+files = 2
+id = "florida_la_gaceta_sample"
+manifest = "data/manifests/florida_la_gaceta_sample-2026-12-17.toml"
+manifest_sha256 = "40609b7fb8235f61ade70153ab794c2903229fa58dd2faea14acf4dc3bc275e6"
+name = "La Gaceta 2016-05-27 — Florida Digital Newspaper Library"
+period = "2016-05-27"
+rights = "Publisher copyright. Library metadata permits nonprofit research/educational display; reuse beyond applicable copyright exceptions requires the holder's permission."
+role = "source_text"
+scope = "Complete listed PDF and extracted text for one issue"
+snapshot = "2026-12-17"
+source_url = "https://ufdc.ufl.edu/UF00028296/01193"
 
 [[supporting_assets]]
 manifest = "data/manifests/census-place-county-2020-2026-11-03.toml"

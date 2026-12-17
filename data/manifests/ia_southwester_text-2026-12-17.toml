@@ -1,0 +1,1694 @@
+data_root_env = "WEATHER_EXTREMES_DATA"
+julia_version = "1.13.4"
+rights = "Item/publisher terms; no general redistribution permission verified"
+scope = "All currently listed DjVu text files for this Archive item; issue/article boundaries are not supplied as article records"
+snapshot_date = "2026-12-17"
+source = "The Southwester — Internet Archive OCR text"
+source_url = "https://archive.org/details/Southwester"
+verified_at_utc = "2026-12-17T11:25:39.274Z"
+
+[[files]]
+bytes = 80396
+path = "news/ia_southwester/2026-12-17/raw/1964_1968 Southwester_djvu.txt"
+provider_sha1 = "56c4549a74df31284aafcc21a94e3219f8a70001"
+sha256 = "1b56770e011b331923c17b8ae7a5bfa69e0185e72335dc31511dc7fb80c26581"
+url = "https://archive.org/download/Southwester/1964_1968%20Southwester_djvu.txt"
+[[files]]
+bytes = 30896
+path = "news/ia_southwester/2026-12-17/raw/1972_1973 Southwester_djvu.txt"
+provider_sha1 = "451e4399387584767fe507f656b204e4072988f9"
+sha256 = "c24c41ccc91dcdcc968b147e8b79d959ed523cb9a8bf0e12d8ba9d623a0866ef"
+url = "https://archive.org/download/Southwester/1972_1973%20Southwester_djvu.txt"
+[[files]]
+bytes = 152943
+path = "news/ia_southwester/2026-12-17/raw/1974 Southwesters_djvu.txt"
+provider_sha1 = "ae92636da16154a39e1abf0d0ab020ef98285c5b"
+sha256 = "8561914b24a2ec699ce67e75b0ab9c4236a473a0651b179d4b34a778877f141e"
+url = "https://archive.org/download/Southwester/1974%20Southwesters_djvu.txt"
+[[files]]
+bytes = 177476
+path = "news/ia_southwester/2026-12-17/raw/1975 Southwesters_djvu.txt"
+provider_sha1 = "330fdf7ea4e83df858db4467ccda20794386185d"
+sha256 = "a8e2b5b0743b2f379f6d69851d8cb7d458a9293f892a9ba3aad78e0465470fbc"
+url = "https://archive.org/download/Southwester/1975%20Southwesters_djvu.txt"
+[[files]]
+bytes = 255456
+path = "news/ia_southwester/2026-12-17/raw/1976 Southwesters_djvu.txt"
+provider_sha1 = "d9de331963b2c98f713420d7fb15cc27d009fed6"
+sha256 = "4a037438cceb2760946a8697b107c824dada7f146805172dcc9ae163d19fab8d"
+url = "https://archive.org/download/Southwester/1976%20Southwesters_djvu.txt"
+[[files]]
+bytes = 205272
+path = "news/ia_southwester/2026-12-17/raw/1977 Southwesters_djvu.txt"
+provider_sha1 = "ac622d8508c95625da935cbc30b706150368f887"
+sha256 = "ef809f651ea38a0dc51b37167f89f3effb89e2079c51b5da8973ddeb161393f6"
+url = "https://archive.org/download/Southwester/1977%20Southwesters_djvu.txt"
+[[files]]
+bytes = 278881
+path = "news/ia_southwester/2026-12-17/raw/1978 Southwesters_djvu.txt"
+provider_sha1 = "a67fba752aa70541abe705c4363442254efb6e09"
+sha256 = "33d8de1ce97d6a5ea741ac77c4fa60426b5f6eba636225a72cb16b1e3e7c076d"
+url = "https://archive.org/download/Southwester/1978%20Southwesters_djvu.txt"
+[[files]]
+bytes = 258009
+path = "news/ia_southwester/2026-12-17/raw/1979 Southwesters_djvu.txt"
+provider_sha1 = "38e6182607e428cd63314a8a57532bed6ec82047"
+sha256 = "3f3e5e1da552c821181a49f996298a9a4f0f38102aa688c526c3fe0cd04fee7d"
+url = "https://archive.org/download/Southwester/1979%20Southwesters_djvu.txt"
+[[files]]
+bytes = 302780
+path = "news/ia_southwester/2026-12-17/raw/1980 Southwesters_djvu.txt"
+provider_sha1 = "d329c0423809a19f297605566e6546ddbe90018a"
+sha256 = "f080bded63250421457f0ed9218cf0d1503920b03e81cb8f1ff4f0d4c0873b1f"
+url = "https://archive.org/download/Southwester/1980%20Southwesters_djvu.txt"
+[[files]]
+bytes = 407862
+path = "news/ia_southwester/2026-12-17/raw/1981 Southwesters_djvu.txt"
+provider_sha1 = "dfaab6f8373e6ca454a53db2ad5fe24810d9310e"
+sha256 = "9952d54121cae52ebb73908b31891a9aa5ded92c16d794d95787a9e1159cb3f3"
+url = "https://archive.org/download/Southwester/1981%20Southwesters_djvu.txt"
+[[files]]
+bytes = 441595
+path = "news/ia_southwester/2026-12-17/raw/1982 Southwesters_djvu.txt"
+provider_sha1 = "395a4d4e7e6739e51af3078ded07058714c61c49"
+sha256 = "3ff862636257157f654944868df9e0589d330b1a13ba5d27b75a2dc5766e9032"
+url = "https://archive.org/download/Southwester/1982%20Southwesters_djvu.txt"
+[[files]]
+bytes = 467408
+path = "news/ia_southwester/2026-12-17/raw/1983 Southwesters_djvu.txt"
+provider_sha1 = "2dfece801a3f31abc09f41e648844f488ea3c274"
+sha256 = "8d41a773b8875ce751aabf9e1a37dfe334ef1d43b3f2551379352006ba968d45"
+url = "https://archive.org/download/Southwester/1983%20Southwesters_djvu.txt"
+[[files]]
+bytes = 467244
+path = "news/ia_southwester/2026-12-17/raw/1984 Southwesters_djvu.txt"
+provider_sha1 = "c545f5b63fc4bdbed878d35f0d38782630dba002"
+sha256 = "0dfd1685aa523ce46349e76b61f43c4f090471c16b50c97b5d519bcf744f27f9"
+url = "https://archive.org/download/Southwester/1984%20Southwesters_djvu.txt"
+[[files]]
+bytes = 434179
+path = "news/ia_southwester/2026-12-17/raw/1985 Southwesters_djvu.txt"
+provider_sha1 = "d022fa2ba8a8250b673d9177ebf45ab1100c33e6"
+sha256 = "ec6a12ba28448a52568f81308f9ed4c3db1d44b920741ef7bae98ce00d3eec42"
+url = "https://archive.org/download/Southwester/1985%20Southwesters_djvu.txt"
+[[files]]
+bytes = 353420
+path = "news/ia_southwester/2026-12-17/raw/1986 Southwesters_djvu.txt"
+provider_sha1 = "52cefcd3b1fd526a945b5ea904e1cc80e5117bc1"
+sha256 = "ce8b66b0b398b1e79a983a7ec36e9f644f3eb2ed5a67b1be770d2f53b38f7cb2"
+url = "https://archive.org/download/Southwester/1986%20Southwesters_djvu.txt"
+[[files]]
+bytes = 377676
+path = "news/ia_southwester/2026-12-17/raw/1987 Southwesters_djvu.txt"
+provider_sha1 = "1ceb7bda83b13bfce77313efa86c624815bef7d5"
+sha256 = "a4e08c199a049844ffeb133a61aa54a7bba775e664813d65b3618bb7b77e8536"
+url = "https://archive.org/download/Southwester/1987%20Southwesters_djvu.txt"
+[[files]]
+bytes = 412694
+path = "news/ia_southwester/2026-12-17/raw/1988 Southwesters_djvu.txt"
+provider_sha1 = "9d64a6d2341e9a4eaa2adf867066ad373f199753"
+sha256 = "36a9b868f5d9d69743af0550c31c3d0138d58b14e3d68d5624daa7a0d0c0fde9"
+url = "https://archive.org/download/Southwester/1988%20Southwesters_djvu.txt"
+[[files]]
+bytes = 427993
+path = "news/ia_southwester/2026-12-17/raw/1989 Southwesters_djvu.txt"
+provider_sha1 = "1eca4bcdc247b80bf321d8ee2a6f3eb18d45b397"
+sha256 = "31e67a2515ec5e81ccaaadf9edf8efa25f44e5cd1420f2c4783b5d7b23f891ce"
+url = "https://archive.org/download/Southwester/1989%20Southwesters_djvu.txt"
+[[files]]
+bytes = 63834
+path = "news/ia_southwester/2026-12-17/raw/April1990Southwester_djvu.txt"
+provider_sha1 = "ad474cf716f2f0722f867b946bf900b553a1241d"
+sha256 = "37388ade2e0daa77ae04f7174c1fed07d83aaeaf086a35800a3267dc1e9eed04"
+url = "https://archive.org/download/Southwester/April1990Southwester_djvu.txt"
+[[files]]
+bytes = 52900
+path = "news/ia_southwester/2026-12-17/raw/April1991Southwester_djvu.txt"
+provider_sha1 = "83b46bcac0bc80303f191da49b5c30dd791aca59"
+sha256 = "0673d5d500963447b4a995f253aa9c24b3aa95f2ed4902dc91525922473d7f88"
+url = "https://archive.org/download/Southwester/April1991Southwester_djvu.txt"
+[[files]]
+bytes = 50076
+path = "news/ia_southwester/2026-12-17/raw/April1992Southwester_djvu.txt"
+provider_sha1 = "6d62f6155e4ea0947b0949a13fcd3a01f3d3df46"
+sha256 = "972cb179cfcff8b0651871ae2af8d706f5000574530371464608461db68600e0"
+url = "https://archive.org/download/Southwester/April1992Southwester_djvu.txt"
+[[files]]
+bytes = 38054
+path = "news/ia_southwester/2026-12-17/raw/April1993Southwester_djvu.txt"
+provider_sha1 = "9bc79eb0fcd6781b781d8ce3ed63d1415f680e47"
+sha256 = "ecafb73bcdbba5777ebff073be9085acb88c54b575f1d8861a344cb04f85b55d"
+url = "https://archive.org/download/Southwester/April1993Southwester_djvu.txt"
+[[files]]
+bytes = 40900
+path = "news/ia_southwester/2026-12-17/raw/April1994Southwester_djvu.txt"
+provider_sha1 = "b7a1e9eaf2d2177034cfaf3996985b82386e1380"
+sha256 = "52dfaece879937e113f10530f5b2c09a01b0c9cc11c58823e1bcb5cb1f6e3250"
+url = "https://archive.org/download/Southwester/April1994Southwester_djvu.txt"
+[[files]]
+bytes = 54397
+path = "news/ia_southwester/2026-12-17/raw/April1995Southwester_djvu.txt"
+provider_sha1 = "8973fb0a90c51e8dcdd499a49291b68724b43f79"
+sha256 = "cea2be25a622644c494832151c0d6bfb5c17bec4b3d551dfe6f002b059ecb753"
+url = "https://archive.org/download/Southwester/April1995Southwester_djvu.txt"
+[[files]]
+bytes = 45712
+path = "news/ia_southwester/2026-12-17/raw/April1996Southwester_djvu.txt"
+provider_sha1 = "a3583413f955ee8bb1f2b49f21e68e1a700ec7b7"
+sha256 = "51272489d5980a1afeac4ec64c8dfe2cf45bbfc1f8d3aca991ead8698e667ed1"
+url = "https://archive.org/download/Southwester/April1996Southwester_djvu.txt"
+[[files]]
+bytes = 59859
+path = "news/ia_southwester/2026-12-17/raw/April1997Southwester_djvu.txt"
+provider_sha1 = "749467d3d60825a08f31dee230b3b5114b4d729b"
+sha256 = "440db14e16dbb7fae491f6133df63a1d12ef9ca728f2c05010a21371840b8248"
+url = "https://archive.org/download/Southwester/April1997Southwester_djvu.txt"
+[[files]]
+bytes = 54037
+path = "news/ia_southwester/2026-12-17/raw/April1998Southwester_djvu.txt"
+provider_sha1 = "af224cb2f4c3050f4829ae7fab570fb1c5a7b822"
+sha256 = "8a957cf6de68e0d4374e5588df8728f54bce9fe6b1831f6f276f29bc17031849"
+url = "https://archive.org/download/Southwester/April1998Southwester_djvu.txt"
+[[files]]
+bytes = 53535
+path = "news/ia_southwester/2026-12-17/raw/April1999Southwester_djvu.txt"
+provider_sha1 = "301623b321cea50f870d82cd1c7a92d7fd4b1104"
+sha256 = "bd537a3a86c3929f5d3165d0fc901262ee61726622409294e3e11fed07069f82"
+url = "https://archive.org/download/Southwester/April1999Southwester_djvu.txt"
+[[files]]
+bytes = 146
+path = "news/ia_southwester/2026-12-17/raw/April2000Southwester_djvu.txt"
+provider_sha1 = "31fc2614bf0523f45a0cfbed23bc011856bde11e"
+sha256 = "756230915f54bee7abf4964c7c8cd5bda6af07130ea9e2fac393f588fa93c8fc"
+url = "https://archive.org/download/Southwester/April2000Southwester_djvu.txt"
+[[files]]
+bytes = 44059
+path = "news/ia_southwester/2026-12-17/raw/April2001Southwester_djvu.txt"
+provider_sha1 = "0034d56785aae75a9ff49d42943321dfefb1ccf9"
+sha256 = "0a0ff829965a67ec1b78f2a4f00bd0c184701336796c9983cb69f29fc90c3ff7"
+url = "https://archive.org/download/Southwester/April2001Southwester_djvu.txt"
+[[files]]
+bytes = 31018
+path = "news/ia_southwester/2026-12-17/raw/April2002Southwester_djvu.txt"
+provider_sha1 = "06d54b5a7476fbe572231e46a9bf81836c4f6aee"
+sha256 = "582f35bf6a770c57bfdeefc8ff0990f54065cbcd99121fe65a6f8edccd1cc8ba"
+url = "https://archive.org/download/Southwester/April2002Southwester_djvu.txt"
+[[files]]
+bytes = 36666
+path = "news/ia_southwester/2026-12-17/raw/April2003Southwester_djvu.txt"
+provider_sha1 = "311a426e1efde6325b5a52513a58761d0740fb09"
+sha256 = "c8d50a6e7e71a4b27edf7df95c482b0e233e31344e533f769581e66accd62b47"
+url = "https://archive.org/download/Southwester/April2003Southwester_djvu.txt"
+[[files]]
+bytes = 38096
+path = "news/ia_southwester/2026-12-17/raw/April2004Southwester_djvu.txt"
+provider_sha1 = "7f3fb13e93e91777d9ae5b95d243336127c36b50"
+sha256 = "d40c31647b367dbf1aef09feb303d2ab1704ef23db3e9bfc628a85b877b10b76"
+url = "https://archive.org/download/Southwester/April2004Southwester_djvu.txt"
+[[files]]
+bytes = 50745
+path = "news/ia_southwester/2026-12-17/raw/April2005Southwester_djvu.txt"
+provider_sha1 = "55092da64f03471ae094f37b9090d50bbf2fcd6e"
+sha256 = "241927b9fc4b73c90df989f971e16f765ea06b222e67ca6b5a903041bda26082"
+url = "https://archive.org/download/Southwester/April2005Southwester_djvu.txt"
+[[files]]
+bytes = 49234
+path = "news/ia_southwester/2026-12-17/raw/April2006Southwester_djvu.txt"
+provider_sha1 = "2cd8d2dde4d8c491dbd55da50c36eafdd3bfa409"
+sha256 = "85ee7a7581045dd37f06dbf0a39d7f0cab59e0c98b0ba147098427ff1982c3e1"
+url = "https://archive.org/download/Southwester/April2006Southwester_djvu.txt"
+[[files]]
+bytes = 64218
+path = "news/ia_southwester/2026-12-17/raw/April2007Southwester_djvu.txt"
+provider_sha1 = "f64aceb85db496635d070306c6244bce546843c8"
+sha256 = "01078200f7800387d4b5c56b87ac0f14cc5c15cc57499308b1ca122cab6b9958"
+url = "https://archive.org/download/Southwester/April2007Southwester_djvu.txt"
+[[files]]
+bytes = 37274
+path = "news/ia_southwester/2026-12-17/raw/April2008Southwester_djvu.txt"
+provider_sha1 = "ab2b9305973deacff5f8db70ff7e0188dedb256d"
+sha256 = "2aefd9f243a656b87771b1777b761f90394bbf61d22d1a878fec9abda01373db"
+url = "https://archive.org/download/Southwester/April2008Southwester_djvu.txt"
+[[files]]
+bytes = 44851
+path = "news/ia_southwester/2026-12-17/raw/April2009Southwester_djvu.txt"
+provider_sha1 = "d818aaddc7fdcfa41ad8e4d74055c3488043987b"
+sha256 = "978d2263e5a2e309a596e8fb1d47d85018f9af4321f3513e3d6c2c74e30825f4"
+url = "https://archive.org/download/Southwester/April2009Southwester_djvu.txt"
+[[files]]
+bytes = 94559
+path = "news/ia_southwester/2026-12-17/raw/April2011Southwester_djvu.txt"
+provider_sha1 = "b26fac22b2f4b6a02f56725450d7493f2e14c957"
+sha256 = "b1cdd233af27e8453fc20583ec4401160b4327492a1ff0cb2c5dc9b3ab266d34"
+url = "https://archive.org/download/Southwester/April2011Southwester_djvu.txt"
+[[files]]
+bytes = 88244
+path = "news/ia_southwester/2026-12-17/raw/April2012Southwester_djvu.txt"
+provider_sha1 = "8d0d74385b7929f0c85fb35b9c2cdd0d29c50021"
+sha256 = "3da01a81cd0421cef79c52fa1b5f6560082cc6196af6f1222d6fd50c42a45a4f"
+url = "https://archive.org/download/Southwester/April2012Southwester_djvu.txt"
+[[files]]
+bytes = 57399
+path = "news/ia_southwester/2026-12-17/raw/April2013Southwester_djvu.txt"
+provider_sha1 = "ba41f53d0a7f4a98d915f521f3564d5a2e76a91a"
+sha256 = "e780fd04d1aa1c9e5481e0b71e6e4e8bd4da061b0418b25c8903c15fb4378542"
+url = "https://archive.org/download/Southwester/April2013Southwester_djvu.txt"
+[[files]]
+bytes = 76255
+path = "news/ia_southwester/2026-12-17/raw/April2014Southwester_djvu.txt"
+provider_sha1 = "0564e4b4c914b5e147245bb3afb52f3a4b5514ec"
+sha256 = "9ed857b8e63a9f6710f64a9b612fcafc11a19eb0750caabd3e9ecf5e59f3448d"
+url = "https://archive.org/download/Southwester/April2014Southwester_djvu.txt"
+[[files]]
+bytes = 72566
+path = "news/ia_southwester/2026-12-17/raw/April_may2010Southwester_djvu.txt"
+provider_sha1 = "b800dcd75234fdf97c3816c70b876517a810b9e4"
+sha256 = "57c9ea395c460a5bd3b8d4a22cf4bb2aee5d1fc5846d310448a04406bb01e699"
+url = "https://archive.org/download/Southwester/April_may2010Southwester_djvu.txt"
+[[files]]
+bytes = 46187
+path = "news/ia_southwester/2026-12-17/raw/Aug1993Southwester_djvu.txt"
+provider_sha1 = "c5089389a08f13ce1692252758e26180dfca38d7"
+sha256 = "3b1893214f86503de6fc0ed87d3ef4fa256230b791446cdfb564fe7cc4e24237"
+url = "https://archive.org/download/Southwester/Aug1993Southwester_djvu.txt"
+[[files]]
+bytes = 49427
+path = "news/ia_southwester/2026-12-17/raw/Aug1994Southwester_djvu.txt"
+provider_sha1 = "40e76538e30ff36ee84007b62a6e0881a36fa4de"
+sha256 = "2f1dbd4ad56de5f57586875d95a650f35ac10119161e219256759aafad8ee726"
+url = "https://archive.org/download/Southwester/Aug1994Southwester_djvu.txt"
+[[files]]
+bytes = 60048
+path = "news/ia_southwester/2026-12-17/raw/Aug2013Southwester_djvu.txt"
+provider_sha1 = "bfa7ead6c837bfc338872e977fe4444d5e232121"
+sha256 = "fc4a0d1f1f8a0099da876c2f7f96a5de443fe5ac92edd0d50bc9f542db23208d"
+url = "https://archive.org/download/Southwester/Aug2013Southwester_djvu.txt"
+[[files]]
+bytes = 57701
+path = "news/ia_southwester/2026-12-17/raw/Aug2014Southwester_djvu.txt"
+provider_sha1 = "c29784f007b82243c123f03d04cc6968a7ecca96"
+sha256 = "570c2e5864640f4924f2185f7454dc0414ecf8f11e22b1674e27c1fa028cfd96"
+url = "https://archive.org/download/Southwester/Aug2014Southwester_djvu.txt"
+[[files]]
+bytes = 10996
+path = "news/ia_southwester/2026-12-17/raw/August2000Southwester_djvu.txt"
+provider_sha1 = "b2cf7c5413e8b18d292606282aadc27484b94b06"
+sha256 = "7a5f0667086498ccc265e333ecffc7c6db70eaf8f78cc8180c3c146eac7dcbe5"
+url = "https://archive.org/download/Southwester/August2000Southwester_djvu.txt"
+[[files]]
+bytes = 28876
+path = "news/ia_southwester/2026-12-17/raw/August2001Southwester_djvu.txt"
+provider_sha1 = "8b682a4757a675f3da9fd7bf349ffc374966e508"
+sha256 = "de365a0b3ade30e8e9e9f7216e077fd0d3ec49434287915058246ce795dc24fc"
+url = "https://archive.org/download/Southwester/August2001Southwester_djvu.txt"
+[[files]]
+bytes = 28491
+path = "news/ia_southwester/2026-12-17/raw/August2002Southwester_djvu.txt"
+provider_sha1 = "554f57fc1bd1e68a619ec5508915fb1e3ea637e6"
+sha256 = "9ad26c1e71321e31e95b7447c370f4559d3a4f5ea96738b0a6967c2dfbd3b140"
+url = "https://archive.org/download/Southwester/August2002Southwester_djvu.txt"
+[[files]]
+bytes = 25069
+path = "news/ia_southwester/2026-12-17/raw/August2003Southwester_djvu.txt"
+provider_sha1 = "44924044fd37f366582d7d6e04d737c294269654"
+sha256 = "1c8738f659bd902870d4476097d880b71ca1be1624a7b1c556b14aaf3ec187a9"
+url = "https://archive.org/download/Southwester/August2003Southwester_djvu.txt"
+[[files]]
+bytes = 45939
+path = "news/ia_southwester/2026-12-17/raw/August2006Southwester_djvu.txt"
+provider_sha1 = "b119981962c41dc21b6523ca4d794be45d8fbacc"
+sha256 = "196931f5442ed4ec67c15a4290a511f535b37e5002aca052fd6440c6d9f09b62"
+url = "https://archive.org/download/Southwester/August2006Southwester_djvu.txt"
+[[files]]
+bytes = 33687
+path = "news/ia_southwester/2026-12-17/raw/August2007Southwester_djvu.txt"
+provider_sha1 = "5ec2d48953054a22bf4e1c7df646fd003c05ec77"
+sha256 = "e5c46b635ebc2d37352716e7ccbe693e4ea25a4014b0ea9a3c55fde49f802afb"
+url = "https://archive.org/download/Southwester/August2007Southwester_djvu.txt"
+[[files]]
+bytes = 71187
+path = "news/ia_southwester/2026-12-17/raw/August2009Southwester_djvu.txt"
+provider_sha1 = "07f4684b99a2792855433ec55f52c824d2bec4e2"
+sha256 = "1ea71b913257d0545cc9c1d727aba835bc8b501ccaaa864196bd93b1674bfbfb"
+url = "https://archive.org/download/Southwester/August2009Southwester_djvu.txt"
+[[files]]
+bytes = 73995
+path = "news/ia_southwester/2026-12-17/raw/August2010Southwester_djvu.txt"
+provider_sha1 = "9f652f814e200a5310badb16964775045c12bb77"
+sha256 = "f21c2add5c2e5363d36cb1978d3688a3d3502b7292b139cd7f3db42ede2379c7"
+url = "https://archive.org/download/Southwester/August2010Southwester_djvu.txt"
+[[files]]
+bytes = 103424
+path = "news/ia_southwester/2026-12-17/raw/August2011Southwester_djvu.txt"
+provider_sha1 = "91d6cd7e921be3d8712831d91cab4aade076508a"
+sha256 = "ce90864dc13c56afadcdb53dbbf9d5fcceb49e4a21f246a93e804deeb287ad59"
+url = "https://archive.org/download/Southwester/August2011Southwester_djvu.txt"
+[[files]]
+bytes = 45924
+path = "news/ia_southwester/2026-12-17/raw/August2012Southwester_djvu.txt"
+provider_sha1 = "eeb0f23e6abd7c6b8752294cd4f375b21962d2ad"
+sha256 = "5711270fc335488ba29e1db60df9364ce89de662bc4142ea57ca55693cf2c0bb"
+url = "https://archive.org/download/Southwester/August2012Southwester_djvu.txt"
+[[files]]
+bytes = 50234
+path = "news/ia_southwester/2026-12-17/raw/Dec1990Southwester_djvu.txt"
+provider_sha1 = "ddb213c7931db9d4b6ee14b0bfa95af717aeaaed"
+sha256 = "0801e400632ac2e164c509f7f8a728cb363e7820969d1e2ca08953fb738aa3fd"
+url = "https://archive.org/download/Southwester/Dec1990Southwester_djvu.txt"
+[[files]]
+bytes = 47782
+path = "news/ia_southwester/2026-12-17/raw/Dec1991Southwester_djvu.txt"
+provider_sha1 = "c1d25301cafaf51d8e512345653256264cd35567"
+sha256 = "7914d7a51295b2b833f08552fa432049cde655ada0e4f7f5513aabfc4473476e"
+url = "https://archive.org/download/Southwester/Dec1991Southwester_djvu.txt"
+[[files]]
+bytes = 48041
+path = "news/ia_southwester/2026-12-17/raw/Dec1992Southwester_djvu.txt"
+provider_sha1 = "cbf10afbb32fa7d9612eab3892e1eb28695d1129"
+sha256 = "d395494838e919c958879836fed99ffb3d1909de3617250a718f443021e70d64"
+url = "https://archive.org/download/Southwester/Dec1992Southwester_djvu.txt"
+[[files]]
+bytes = 77654
+path = "news/ia_southwester/2026-12-17/raw/Dec1993Southwester_djvu.txt"
+provider_sha1 = "601fd8905c8fd3a296900a4d28796b6e845e5021"
+sha256 = "56914a142b5e0bfa51aa04bcc254cd58f2ee759972edd584339fe3ef6ad54985"
+url = "https://archive.org/download/Southwester/Dec1993Southwester_djvu.txt"
+[[files]]
+bytes = 37362
+path = "news/ia_southwester/2026-12-17/raw/Dec1995Southwester_djvu.txt"
+provider_sha1 = "4cf564e8ab9cf83c5290406147cd367af8866868"
+sha256 = "da23c57b870069fbfd3172b5ea9802f9035e8aa17c5812b769d86ab7119b86d3"
+url = "https://archive.org/download/Southwester/Dec1995Southwester_djvu.txt"
+[[files]]
+bytes = 52723
+path = "news/ia_southwester/2026-12-17/raw/Dec1996Southwester_djvu.txt"
+provider_sha1 = "b689790543c720b3ab23ef4a70bab3c0e4429555"
+sha256 = "baf999a8b41c10c4f58372c8a637d9b248460e92bbfc119b5de3f1a9dcaee93e"
+url = "https://archive.org/download/Southwester/Dec1996Southwester_djvu.txt"
+[[files]]
+bytes = 52777
+path = "news/ia_southwester/2026-12-17/raw/Dec1997Southwester_djvu.txt"
+provider_sha1 = "236e58b5482a37489e9092de79b796fba03593b1"
+sha256 = "fa1e447d63034f9963276a371c346c1279921ebafbf217ae76a8cec1c8c27885"
+url = "https://archive.org/download/Southwester/Dec1997Southwester_djvu.txt"
+[[files]]
+bytes = 55097
+path = "news/ia_southwester/2026-12-17/raw/Dec1998Southwester_djvu.txt"
+provider_sha1 = "eaf9a87d994bdb033f71a5bce58a4e78f7aab9c1"
+sha256 = "37afb02ad58e194e3daa8cc52b8aef5a88d5d806df2c00ffbe7e4be74155b9e0"
+url = "https://archive.org/download/Southwester/Dec1998Southwester_djvu.txt"
+[[files]]
+bytes = 27350
+path = "news/ia_southwester/2026-12-17/raw/Dec1999Southwester_djvu.txt"
+provider_sha1 = "5a471244b54ddb024fe87cfe16b01753152fd624"
+sha256 = "208587354d0e2afefe53a0d339c9d123155708eb312d7c5a4c622911d37ce3ee"
+url = "https://archive.org/download/Southwester/Dec1999Southwester_djvu.txt"
+[[files]]
+bytes = 18810
+path = "news/ia_southwester/2026-12-17/raw/Dec2000Southwester_djvu.txt"
+provider_sha1 = "a5b27547dd4b8cbe58bb942e77706602c6c1f2ba"
+sha256 = "4583103acb87485dcd415c56072c594fbda8117071ed19e0577b0b7bede9d7c9"
+url = "https://archive.org/download/Southwester/Dec2000Southwester_djvu.txt"
+[[files]]
+bytes = 31438
+path = "news/ia_southwester/2026-12-17/raw/Dec2002Southwester_djvu.txt"
+provider_sha1 = "0480f1a0daca6baf05ba4d7678a997cdc7b3300f"
+sha256 = "27abc7a0fc3630d28b4415480d886dc4b8de1c65a83266e46fa75d4dbe673d1d"
+url = "https://archive.org/download/Southwester/Dec2002Southwester_djvu.txt"
+[[files]]
+bytes = 23152
+path = "news/ia_southwester/2026-12-17/raw/Dec2003Southwester_djvu.txt"
+provider_sha1 = "8be1eb1528502eab12330eb815a96e96f8986f4a"
+sha256 = "86092387b31cfb0b187eab6e3cbc46cf21086ce2211d93d1c0c0eeedbea74614"
+url = "https://archive.org/download/Southwester/Dec2003Southwester_djvu.txt"
+[[files]]
+bytes = 35796
+path = "news/ia_southwester/2026-12-17/raw/Dec2004Southwester_djvu.txt"
+provider_sha1 = "35cc8f6e0fac3c675e30ed169c7eb823da7468b3"
+sha256 = "05398c1f7a31c6672044ec9148b7080a2471d2eeb17a7ba81b15859d0ed3b30a"
+url = "https://archive.org/download/Southwester/Dec2004Southwester_djvu.txt"
+[[files]]
+bytes = 47455
+path = "news/ia_southwester/2026-12-17/raw/Dec2005Southwester_djvu.txt"
+provider_sha1 = "3c47edf11a7514880f868e8afbd68f6e947a541b"
+sha256 = "45b84506dffe9223c8005a9032a6079fb8306e115467a3d44f110193ad58a29a"
+url = "https://archive.org/download/Southwester/Dec2005Southwester_djvu.txt"
+[[files]]
+bytes = 36972
+path = "news/ia_southwester/2026-12-17/raw/Dec2006Southwester_djvu.txt"
+provider_sha1 = "7f8138225a3803212d4ce5baab59f18e8fd74ace"
+sha256 = "8e972fc87b68f9902ef5b36de29c63b313e1c26560515479f323a7fd467dfbd2"
+url = "https://archive.org/download/Southwester/Dec2006Southwester_djvu.txt"
+[[files]]
+bytes = 49847
+path = "news/ia_southwester/2026-12-17/raw/Dec2007Southwester_djvu.txt"
+provider_sha1 = "3681fee2d4a3c4b13669d9cbe2d9957a208bf983"
+sha256 = "d461b56876d566d834290a4cc41738934e03990dcb595c85c4bd006c4332e666"
+url = "https://archive.org/download/Southwester/Dec2007Southwester_djvu.txt"
+[[files]]
+bytes = 40548
+path = "news/ia_southwester/2026-12-17/raw/Dec2008Southwester_djvu.txt"
+provider_sha1 = "befb3bdb3f3ed8991f362a7e5d628583cedaf1b4"
+sha256 = "afae0f2b44c5cda10bb4e7a7286a9cd9d679bbb65e811db02bd0417e75b87547"
+url = "https://archive.org/download/Southwester/Dec2008Southwester_djvu.txt"
+[[files]]
+bytes = 43404
+path = "news/ia_southwester/2026-12-17/raw/Dec2013Southwester_djvu.txt"
+provider_sha1 = "0b9bfec575b5e922d61dfdbd3d8f839c96084b12"
+sha256 = "d27d737ed3f0f4580ac6a87fc895aa6bd12dd0d2b8cc99c8aed62982fe6e0d76"
+url = "https://archive.org/download/Southwester/Dec2013Southwester_djvu.txt"
+[[files]]
+bytes = 63684
+path = "news/ia_southwester/2026-12-17/raw/Dec2014Southwester_djvu.txt"
+provider_sha1 = "0549e49527ed3e1a4829b762e1abc92f378947a9"
+sha256 = "448f1024b1fcf0e221d3ad6d331d1937422dead248ddd241bd3f4e62bfdb682f"
+url = "https://archive.org/download/Southwester/Dec2014Southwester_djvu.txt"
+[[files]]
+bytes = 85704
+path = "news/ia_southwester/2026-12-17/raw/December2010Southwester_djvu.txt"
+provider_sha1 = "bc78705f08b442623eca8ab3d9d3a0b082dabcc0"
+sha256 = "ae2809621c4bc1997544a34b40dc33b5b43b0fd62314e61e9f214335eff02460"
+url = "https://archive.org/download/Southwester/December2010Southwester_djvu.txt"
+[[files]]
+bytes = 53246
+path = "news/ia_southwester/2026-12-17/raw/December2011Southwester_djvu.txt"
+provider_sha1 = "a9000b20f737249df8a57e4272f87e71ee4be972"
+sha256 = "9b65ba6207d37761047b35cc43b18d7deb9038a7e4c4a4d53bd763af4733fe5d"
+url = "https://archive.org/download/Southwester/December2011Southwester_djvu.txt"
+[[files]]
+bytes = 67000
+path = "news/ia_southwester/2026-12-17/raw/December2012Southwester_djvu.txt"
+provider_sha1 = "aae4415ed7fce19be5592da187a0dbdd718ef474"
+sha256 = "3105665688e6d59c201ad582385935267516cee09e8f66fd2b41688299178ed7"
+url = "https://archive.org/download/Southwester/December2012Southwester_djvu.txt"
+[[files]]
+bytes = 34908
+path = "news/ia_southwester/2026-12-17/raw/Feb1990Southwester_djvu.txt"
+provider_sha1 = "1d24495ff90b3c39e36166ea0fc20b7f88f3e768"
+sha256 = "a3d0de8df02b6d0b01bebbcc10620c42197d9cf25fefc34a62f9f87144645fc5"
+url = "https://archive.org/download/Southwester/Feb1990Southwester_djvu.txt"
+[[files]]
+bytes = 74075
+path = "news/ia_southwester/2026-12-17/raw/Feb1993Southwester_djvu.txt"
+provider_sha1 = "505f69171528b3c0e774c1ad88e9c42c06f5b25b"
+sha256 = "328799da3f68c6ddb7ec0fb19deaa5f0524059d5f6a256710f814ce2a5260dc8"
+url = "https://archive.org/download/Southwester/Feb1993Southwester_djvu.txt"
+[[files]]
+bytes = 59395
+path = "news/ia_southwester/2026-12-17/raw/Feb1994Southwester_djvu.txt"
+provider_sha1 = "970d2ac270478b2ad2836fac9ceb546a1eeecc89"
+sha256 = "87fb9e22336a2c09a694ab09fe43927c3aa3d3b438f93b8501ed09cf872c4fe4"
+url = "https://archive.org/download/Southwester/Feb1994Southwester_djvu.txt"
+[[files]]
+bytes = 67897
+path = "news/ia_southwester/2026-12-17/raw/Feb1995Southwester_djvu.txt"
+provider_sha1 = "d30e3a4acf2848ea8f52ee21d27df2a1d33dbeb1"
+sha256 = "38debb0a66c418d7f42c361913403df2ee759e76de1161c5416210e29c0f3662"
+url = "https://archive.org/download/Southwester/Feb1995Southwester_djvu.txt"
+[[files]]
+bytes = 46861
+path = "news/ia_southwester/2026-12-17/raw/Feb1996Southwester_djvu.txt"
+provider_sha1 = "c5b9fa4bf1e9417f90cbc4ed58f958e4abded44f"
+sha256 = "e3e811b932409a40c2d0981bcbf6957f4df07d7d50109be3b7a3a6941a9a07fd"
+url = "https://archive.org/download/Southwester/Feb1996Southwester_djvu.txt"
+[[files]]
+bytes = 52697
+path = "news/ia_southwester/2026-12-17/raw/Feb1997Southwester_djvu.txt"
+provider_sha1 = "fea6d8f5786648deebcaa661d82962d794d87e2b"
+sha256 = "2b80a386d48e7b1235094bbfe944c0332321096f27c3a13d52fef5a4d007aa13"
+url = "https://archive.org/download/Southwester/Feb1997Southwester_djvu.txt"
+[[files]]
+bytes = 57252
+path = "news/ia_southwester/2026-12-17/raw/Feb1998Southwester_djvu.txt"
+provider_sha1 = "20abc79f75ca661688b0696472b3d2512b4ef549"
+sha256 = "272aa59854f3cfa64d95f7ebd12bd47a6f31a3d120f08c5494a4d0e2229cf00d"
+url = "https://archive.org/download/Southwester/Feb1998Southwester_djvu.txt"
+[[files]]
+bytes = 36759
+path = "news/ia_southwester/2026-12-17/raw/Feb2000Southwester_djvu.txt"
+provider_sha1 = "97552722f49cdecdd4d15fab8f5d6994fb9017cf"
+sha256 = "fe571de88459359a08b00ea550eec0da3f8ee55f3a2a0f13ecb065da805c0b9e"
+url = "https://archive.org/download/Southwester/Feb2000Southwester_djvu.txt"
+[[files]]
+bytes = 28047
+path = "news/ia_southwester/2026-12-17/raw/Feb2001Southwester_djvu.txt"
+provider_sha1 = "eb87d8e866e664079e4cfd2dd70229d29e003bbd"
+sha256 = "ca24c230f44d2d8acb62ff3f3c6b06a65a77d8dd5b50421a90435efd997dd6f8"
+url = "https://archive.org/download/Southwester/Feb2001Southwester_djvu.txt"
+[[files]]
+bytes = 42324
+path = "news/ia_southwester/2026-12-17/raw/Feb2002Southwester_djvu.txt"
+provider_sha1 = "d5474dbbf28616d425a54f2460797d9acfa00585"
+sha256 = "ca7bfeec64eccde677ca7bc6218d96f5db61b81bfbaa29e3c95fec7c1bdb9cac"
+url = "https://archive.org/download/Southwester/Feb2002Southwester_djvu.txt"
+[[files]]
+bytes = 39520
+path = "news/ia_southwester/2026-12-17/raw/Feb2003Southwester_djvu.txt"
+provider_sha1 = "85c70590df4d72ca3b89be808568a16f6d174e37"
+sha256 = "7a916802f40878fd493973eb9a4026f56ba8902b6dfb4afe2c38a8c9ba506098"
+url = "https://archive.org/download/Southwester/Feb2003Southwester_djvu.txt"
+[[files]]
+bytes = 40340
+path = "news/ia_southwester/2026-12-17/raw/Feb2004Southwester_djvu.txt"
+provider_sha1 = "18dca447c6ae773f25f71cbd6ac405b80bde0e2d"
+sha256 = "42c3d4ed2feb483b0259dcf51efe80bcc9f802dbb748ba81f1bb94367073f6b7"
+url = "https://archive.org/download/Southwester/Feb2004Southwester_djvu.txt"
+[[files]]
+bytes = 33749
+path = "news/ia_southwester/2026-12-17/raw/Feb2005Southwester_djvu.txt"
+provider_sha1 = "029b1b010dec355d7799731f489860db879951fc"
+sha256 = "a6fe00da02e7fd1d384cb4f8e314a2f6eec831f28f36f425dd4c015d3079b500"
+url = "https://archive.org/download/Southwester/Feb2005Southwester_djvu.txt"
+[[files]]
+bytes = 40266
+path = "news/ia_southwester/2026-12-17/raw/Feb2006Southwester_djvu.txt"
+provider_sha1 = "2d21a7f1eef60422b2c38de51ec13f8cbbde502f"
+sha256 = "078ba6345b980e01a9a7f0fe4e9c4677c6449f499b5e39db7f6d67ab5a18e7c4"
+url = "https://archive.org/download/Southwester/Feb2006Southwester_djvu.txt"
+[[files]]
+bytes = 45414
+path = "news/ia_southwester/2026-12-17/raw/Feb2007Southwester_djvu.txt"
+provider_sha1 = "03c82d011a55f0685bd998ff927cc2e657f35578"
+sha256 = "d150e9716c9eff9090501e8a8ca5ffb0a6899852ac3d3458fbb1c6b2365eae95"
+url = "https://archive.org/download/Southwester/Feb2007Southwester_djvu.txt"
+[[files]]
+bytes = 32786
+path = "news/ia_southwester/2026-12-17/raw/Feb2008Southwester_djvu.txt"
+provider_sha1 = "7606991080a9cde8dbf269fb5bee4b138d545bed"
+sha256 = "811f793b76637274a29f90d96ba7f20de1b735ff0e73b5d4449ab1aff9bad6a6"
+url = "https://archive.org/download/Southwester/Feb2008Southwester_djvu.txt"
+[[files]]
+bytes = 36235
+path = "news/ia_southwester/2026-12-17/raw/Feb2009Southwester_djvu.txt"
+provider_sha1 = "a7190ece4037a958e94097fac4c1ba5618d1a380"
+sha256 = "be8e15f8aba7f341b5857c1f357c8ab5ad0ea2574fc1fc9714c8bff981110ba6"
+url = "https://archive.org/download/Southwester/Feb2009Southwester_djvu.txt"
+[[files]]
+bytes = 97346
+path = "news/ia_southwester/2026-12-17/raw/Feb2010Southwester_djvu.txt"
+provider_sha1 = "cbf41e1a8d1704918a36661c9d44fad7ac706edf"
+sha256 = "9942b16bd0b9a995c7eb92c4678dc5c2359d110f4ba6f7daedb596183010659b"
+url = "https://archive.org/download/Southwester/Feb2010Southwester_djvu.txt"
+[[files]]
+bytes = 68629
+path = "news/ia_southwester/2026-12-17/raw/Feb2012Southwester_djvu.txt"
+provider_sha1 = "602dade316f8342fb7b21d938783ef9e230f3744"
+sha256 = "e25d173d6338bd78faa4031bd21b0cc271dbb2d616ffde16d1484788bd933d6a"
+url = "https://archive.org/download/Southwester/Feb2012Southwester_djvu.txt"
+[[files]]
+bytes = 86829
+path = "news/ia_southwester/2026-12-17/raw/Feb2013Southwester_djvu.txt"
+provider_sha1 = "82a1e56c1fd483f465ca600d4ff6398a4527e96f"
+sha256 = "fa7955e27c91eb59f6e8d4fc1b393b08173ddc98ed64283f1bdd7829f7b7fc40"
+url = "https://archive.org/download/Southwester/Feb2013Southwester_djvu.txt"
+[[files]]
+bytes = 51106
+path = "news/ia_southwester/2026-12-17/raw/Feb2014Southwester_djvu.txt"
+provider_sha1 = "31acb3eeae859724fa250dac086a43c010635e99"
+sha256 = "de7a000da107b033eeeb5be04e0a04268279f15e0dac04aa168547ae544a4623"
+url = "https://archive.org/download/Southwester/Feb2014Southwester_djvu.txt"
+[[files]]
+bytes = 56310
+path = "news/ia_southwester/2026-12-17/raw/Jan1990Southwester_djvu.txt"
+provider_sha1 = "527aac3d75b6e5b33dbb7e1cb50dfb752cc3e69b"
+sha256 = "13160c22b9934d65d8e86d3685626a8a7a6c9d74bfd10b2660a04a54ca0a8f53"
+url = "https://archive.org/download/Southwester/Jan1990Southwester_djvu.txt"
+[[files]]
+bytes = 40422
+path = "news/ia_southwester/2026-12-17/raw/Jan1994Southwester_djvu.txt"
+provider_sha1 = "051b13411b69e39f6e71ee846583ae8df146fc71"
+sha256 = "cb953a573aac2c13fbf65256c2d8d6a7921a2d7068c183153716b4024ddf3a47"
+url = "https://archive.org/download/Southwester/Jan1994Southwester_djvu.txt"
+[[files]]
+bytes = 37608
+path = "news/ia_southwester/2026-12-17/raw/Jan1995Southwester_djvu.txt"
+provider_sha1 = "4edebd765b9a493847314dd1137e4c971c7d753e"
+sha256 = "6833bb7144c32e94631028f564ca1432dc5d3af61866a484bf7baca0f8e3c10f"
+url = "https://archive.org/download/Southwester/Jan1995Southwester_djvu.txt"
+[[files]]
+bytes = 26613
+path = "news/ia_southwester/2026-12-17/raw/Jan2000Southwester_djvu.txt"
+provider_sha1 = "e82a2e9d4f94348775fcb5dbc2652e5aba64af61"
+sha256 = "f31f32d159c6888304723651cc8ace57f3ab335915b13531ed6b81c52ce82ece"
+url = "https://archive.org/download/Southwester/Jan2000Southwester_djvu.txt"
+[[files]]
+bytes = 12899
+path = "news/ia_southwester/2026-12-17/raw/Jan2001Southwester_djvu.txt"
+provider_sha1 = "7466534074399124b3ada4bd5e8a4c525384c506"
+sha256 = "2e30b90a6cff5af45b525a585b12d0db9028cb0d1c381465136aa19541d89b0c"
+url = "https://archive.org/download/Southwester/Jan2001Southwester_djvu.txt"
+[[files]]
+bytes = 20392
+path = "news/ia_southwester/2026-12-17/raw/Jan2002Southwester_djvu.txt"
+provider_sha1 = "2bb7e7d8b83a447aea5657cd55a845f950f76d63"
+sha256 = "5d8a20c95aaa4ed47651251f511f903fe6ef917c96ca57416df606ba9fd92613"
+url = "https://archive.org/download/Southwester/Jan2002Southwester_djvu.txt"
+[[files]]
+bytes = 20166
+path = "news/ia_southwester/2026-12-17/raw/Jan2003Southwester_djvu.txt"
+provider_sha1 = "1127b82efb521ecc400fc508ee58eb8347227550"
+sha256 = "0f9a1d5f736fa3ce636856b8aecebb87a346c1f628166e8f8158c3175531dac1"
+url = "https://archive.org/download/Southwester/Jan2003Southwester_djvu.txt"
+[[files]]
+bytes = 20432
+path = "news/ia_southwester/2026-12-17/raw/Jan2004Southwester_djvu.txt"
+provider_sha1 = "533a2a5f156da6797ca1c99c8615b77be595c65a"
+sha256 = "37c377f9d6fe23fc4fb30f9a365d36be683add94733db6770e3403e59e33a009"
+url = "https://archive.org/download/Southwester/Jan2004Southwester_djvu.txt"
+[[files]]
+bytes = 31600
+path = "news/ia_southwester/2026-12-17/raw/Jan2005Southwester_djvu.txt"
+provider_sha1 = "87602632fa6620984d77a150943d2285a7aff24e"
+sha256 = "d19fd374014d320dac1e3a81f11cf8fc6cb1cdc29d4da2604b86b034fa9e324f"
+url = "https://archive.org/download/Southwester/Jan2005Southwester_djvu.txt"
+[[files]]
+bytes = 31950
+path = "news/ia_southwester/2026-12-17/raw/Jan2006Southwester_djvu.txt"
+provider_sha1 = "d77eef81b1f84390222a95da28a153fdc4492c3a"
+sha256 = "ead421cd587008ebb7f6d390b720c20cd2788973e12d00f86ece4121289d2a16"
+url = "https://archive.org/download/Southwester/Jan2006Southwester_djvu.txt"
+[[files]]
+bytes = 28865
+path = "news/ia_southwester/2026-12-17/raw/Jan2007Southwester_djvu.txt"
+provider_sha1 = "1c986975099a5dc5b175efb12f02a606b40c875f"
+sha256 = "9a0a71ba830758026fda6c60a1f156651a28f0fc9ff0a11ade119b89ab6cfd37"
+url = "https://archive.org/download/Southwester/Jan2007Southwester_djvu.txt"
+[[files]]
+bytes = 33847
+path = "news/ia_southwester/2026-12-17/raw/Jan2008Southwester_djvu.txt"
+provider_sha1 = "8c74ebf004114baf6377837b42b5b5c0b0cf230e"
+sha256 = "89ccf2a13f27ea728325c275a0d0b13e9eade7f0304dc895c76cad32c590e1a2"
+url = "https://archive.org/download/Southwester/Jan2008Southwester_djvu.txt"
+[[files]]
+bytes = 36555
+path = "news/ia_southwester/2026-12-17/raw/Jan2009Southwester_djvu.txt"
+provider_sha1 = "c10aaae389880fa8af5c2e3729d1f3318bb51b4a"
+sha256 = "bb9e2abee057a11404b93ae9785b0eeeb72706a1adc6dc4f1e5b5a1bd33b09dc"
+url = "https://archive.org/download/Southwester/Jan2009Southwester_djvu.txt"
+[[files]]
+bytes = 55101
+path = "news/ia_southwester/2026-12-17/raw/Jan2013Southwester_djvu.txt"
+provider_sha1 = "0c96320c3cf277bf4001483e0b3a8b54888a92af"
+sha256 = "64b938b57b60cd84ec8d5be07e08baf180e6551b77f1690e862c753b3748c4fe"
+url = "https://archive.org/download/Southwester/Jan2013Southwester_djvu.txt"
+[[files]]
+bytes = 48637
+path = "news/ia_southwester/2026-12-17/raw/Jan2014Southwester_djvu.txt"
+provider_sha1 = "8105c6b791f49745345a9c908eb15b883e18bd2a"
+sha256 = "7388986d185b1c341a0417ab09fddf723016668d7f5e59d1b7d4546254b6ba30"
+url = "https://archive.org/download/Southwester/Jan2014Southwester_djvu.txt"
+[[files]]
+bytes = 45849
+path = "news/ia_southwester/2026-12-17/raw/Jan_feb1991Southwester_djvu.txt"
+provider_sha1 = "ce2a5ebd693238b2e762fa3917c024840ae9196d"
+sha256 = "8317896bab33ec5d1ec0f3a861c5d8ab8fe9019baeeb66cc4cd5ce8b14dff526"
+url = "https://archive.org/download/Southwester/Jan_feb1991Southwester_djvu.txt"
+[[files]]
+bytes = 50398
+path = "news/ia_southwester/2026-12-17/raw/Jan_feb1992Southwester_djvu.txt"
+provider_sha1 = "8f796ca3ab993dfb52a263fbcd145a6dbe1a37ff"
+sha256 = "48d32d82ef241ad04b651f68246d29c4dd85888db62d5cc8116da5225d2ba540"
+url = "https://archive.org/download/Southwester/Jan_feb1992Southwester_djvu.txt"
+[[files]]
+bytes = 68613
+path = "news/ia_southwester/2026-12-17/raw/Jan_feb1993Southwester_djvu.txt"
+provider_sha1 = "7ba5a247add80b500aea072181ae0b399482e6c8"
+sha256 = "5b129b9f217def79a5a2dbf77925519e2214c691200539e63b048c37e3243ac3"
+url = "https://archive.org/download/Southwester/Jan_feb1993Southwester_djvu.txt"
+[[files]]
+bytes = 46698
+path = "news/ia_southwester/2026-12-17/raw/Jan_feb2011Southwester_djvu.txt"
+provider_sha1 = "cc2e41505f4fa600c4e93398b488ca4455a5a447"
+sha256 = "71021c0088a1b57cbcff58128234e9d26d244880259855c13e4e48f26cd405b9"
+url = "https://archive.org/download/Southwester/Jan_feb2011Southwester_djvu.txt"
+[[files]]
+bytes = 72944
+path = "news/ia_southwester/2026-12-17/raw/January2010Southwester_djvu.txt"
+provider_sha1 = "be35be1756126574c214313018ece33bdacefd23"
+sha256 = "f716c077158ae1f2d86fe48bd386c62df78e98ec26b0d826775c18950065bd9d"
+url = "https://archive.org/download/Southwester/January2010Southwester_djvu.txt"
+[[files]]
+bytes = 47064
+path = "news/ia_southwester/2026-12-17/raw/January2012Southwester_djvu.txt"
+provider_sha1 = "91c5b62817f4505f1eb6c0531226e0767aadeb79"
+sha256 = "826494719911b013262f8b1d0e028c0db0dca20b79a185bf2c805bb577f28063"
+url = "https://archive.org/download/Southwester/January2012Southwester_djvu.txt"
+[[files]]
+bytes = 50993
+path = "news/ia_southwester/2026-12-17/raw/July1990Southwester_djvu.txt"
+provider_sha1 = "4b64690f82ff5a26006192991cffe07cdc250e29"
+sha256 = "4af44a3c87445c147292ec0f29f6b85b000a2430c48da7971f5e257ed86d40b4"
+url = "https://archive.org/download/Southwester/July1990Southwester_djvu.txt"
+[[files]]
+bytes = 45629
+path = "news/ia_southwester/2026-12-17/raw/July1991Southwester_djvu.txt"
+provider_sha1 = "c1eeadfb60992435585b46a66aa26a896c55f377"
+sha256 = "2ad8966366d503fd0f003a5933229a98dc4a1d79f7ec8fc3864dbb7f41adc243"
+url = "https://archive.org/download/Southwester/July1991Southwester_djvu.txt"
+[[files]]
+bytes = 46584
+path = "news/ia_southwester/2026-12-17/raw/July1992Southwester_djvu.txt"
+provider_sha1 = "0ede532d6e9c8a253284b521da785695ffc71a63"
+sha256 = "2e57186d271498f30919b77272d257a59c8c3cbcf477f649ce1167a6726f169b"
+url = "https://archive.org/download/Southwester/July1992Southwester_djvu.txt"
+[[files]]
+bytes = 67471
+path = "news/ia_southwester/2026-12-17/raw/July1993Southwester_djvu.txt"
+provider_sha1 = "dd05b9846198263c6c4ca742e9be68e1c475324a"
+sha256 = "cc2df892be5352dc1fd8028eea192ff8f62bb86404b152c8e8cc81f19c9fcb48"
+url = "https://archive.org/download/Southwester/July1993Southwester_djvu.txt"
+[[files]]
+bytes = 54294
+path = "news/ia_southwester/2026-12-17/raw/July1994Southwester_djvu.txt"
+provider_sha1 = "ba6a71e1fd2dbdd21b08f25430b380496e14832f"
+sha256 = "3e45d28952cd6f07ca62318d4055baead4c2b526fd4ee64bc5bb37e05b4751f9"
+url = "https://archive.org/download/Southwester/July1994Southwester_djvu.txt"
+[[files]]
+bytes = 43960
+path = "news/ia_southwester/2026-12-17/raw/July1995Southwester_djvu.txt"
+provider_sha1 = "f70d1cc81e716cbb52b37e243aa9e0603819837f"
+sha256 = "461368abd2d442adfc3c4bf336a901e88b2fff12e796af8d84c6f031cec3127e"
+url = "https://archive.org/download/Southwester/July1995Southwester_djvu.txt"
+[[files]]
+bytes = 38620
+path = "news/ia_southwester/2026-12-17/raw/July1996Southwester_djvu.txt"
+provider_sha1 = "4194b47d51c3670838228919a169258c41c48922"
+sha256 = "cf4415c4528e098605117eda3e606984e3a2c0494729bc6841c1f571d974b5e7"
+url = "https://archive.org/download/Southwester/July1996Southwester_djvu.txt"
+[[files]]
+bytes = 86275
+path = "news/ia_southwester/2026-12-17/raw/July1997Southwester_djvu.txt"
+provider_sha1 = "28a8cd55da5ed7db1b33cabce55b599c94abfba0"
+sha256 = "d65220a2172999176106807cfb9b560aa8c159acd1cc8d1e170f7ad0a485f12c"
+url = "https://archive.org/download/Southwester/July1997Southwester_djvu.txt"
+[[files]]
+bytes = 47215
+path = "news/ia_southwester/2026-12-17/raw/July1999Southwester_djvu.txt"
+provider_sha1 = "c700ead846647d152a4aab71faa7bae93f1bee1b"
+sha256 = "60c0b1cd78fdc1f724401e28e6815cc909c6caf5b7d5afa8a7ed1b90c5e99a29"
+url = "https://archive.org/download/Southwester/July1999Southwester_djvu.txt"
+[[files]]
+bytes = 18122
+path = "news/ia_southwester/2026-12-17/raw/July2000Sw_djvu.txt"
+provider_sha1 = "9510c10c2961ea7c53014f520f159531e4e7c2ff"
+sha256 = "c91208a7b3cb97b1c0705e767d71db1d90faede070aa322ccb1a9c744017fd7c"
+url = "https://archive.org/download/Southwester/July2000Sw_djvu.txt"
+[[files]]
+bytes = 22637
+path = "news/ia_southwester/2026-12-17/raw/July2001Southwester_djvu.txt"
+provider_sha1 = "cc50bad096ae4fcb82dcc5b29b080b03f7d63ef4"
+sha256 = "12420311f616e4ee4ae0482e5e2b6db7002c24a7f8a72645557f8a0b26dbef99"
+url = "https://archive.org/download/Southwester/July2001Southwester_djvu.txt"
+[[files]]
+bytes = 37657
+path = "news/ia_southwester/2026-12-17/raw/July2002Swster_djvu.txt"
+provider_sha1 = "411b5228e2a5c68e31fcc3887c8cd453f7a6b6bc"
+sha256 = "92029489e2e89c0355cb173b96fd154810ec5d82bdc3362ba8186a22ec855e5b"
+url = "https://archive.org/download/Southwester/July2002Swster_djvu.txt"
+[[files]]
+bytes = 27293
+path = "news/ia_southwester/2026-12-17/raw/July2003Swster_djvu.txt"
+provider_sha1 = "8298e5b47f7337ec6be1172c04593eadfa9a3d2b"
+sha256 = "91cf030034bdf1d4cafbe8abe0db8d4d1e44b944ded496ee5ca89d699bf08e1e"
+url = "https://archive.org/download/Southwester/July2003Swster_djvu.txt"
+[[files]]
+bytes = 24049
+path = "news/ia_southwester/2026-12-17/raw/July2004Southwester_djvu.txt"
+provider_sha1 = "7ea5a1f27807b1d32867506914099a1832653f27"
+sha256 = "fa7c28def2461f0ec96083d549e623b972f89a31022b5ebcff322abbf1cbc56c"
+url = "https://archive.org/download/Southwester/July2004Southwester_djvu.txt"
+[[files]]
+bytes = 35609
+path = "news/ia_southwester/2026-12-17/raw/July2005Southwester_djvu.txt"
+provider_sha1 = "4abf2979e5c2bc4dcb34cf18d14d1ca40d7159c3"
+sha256 = "74d161c4dfc3bfac801f4b4edf983b98931a37c8da59bf957545f61a599b00d5"
+url = "https://archive.org/download/Southwester/July2005Southwester_djvu.txt"
+[[files]]
+bytes = 37609
+path = "news/ia_southwester/2026-12-17/raw/July2006Southwester_djvu.txt"
+provider_sha1 = "d5a900e2f99b90946808b43774ed40a2c2b90f33"
+sha256 = "286525bc23e3ac64c9fc4b1f8c0638f27b7819e769a9d04a9714990e44089341"
+url = "https://archive.org/download/Southwester/July2006Southwester_djvu.txt"
+[[files]]
+bytes = 49811
+path = "news/ia_southwester/2026-12-17/raw/July2007Southwester_djvu.txt"
+provider_sha1 = "c70d730f2277096d3500be41bd17c42a6e1ad516"
+sha256 = "20cbc2fdac3d07c87daec1a23a00d09b3a4eaaf1721330c939d79eb5b53e4832"
+url = "https://archive.org/download/Southwester/July2007Southwester_djvu.txt"
+[[files]]
+bytes = 46796
+path = "news/ia_southwester/2026-12-17/raw/July2008Southwester_djvu.txt"
+provider_sha1 = "130653725d3991e01fecc43b46c872a4c8034e38"
+sha256 = "df3058652794b8b324e9df9e235f4647777d96ef63a89e678ae7ae72c2a11c57"
+url = "https://archive.org/download/Southwester/July2008Southwester_djvu.txt"
+[[files]]
+bytes = 64360
+path = "news/ia_southwester/2026-12-17/raw/July2009Southwester_djvu.txt"
+provider_sha1 = "962042cca13a4f409260b2bb43d76e878348ea56"
+sha256 = "bc53399db2e13a295873900b4b3c8d357736ebc565e987daa51023ca82a060fe"
+url = "https://archive.org/download/Southwester/July2009Southwester_djvu.txt"
+[[files]]
+bytes = 61258
+path = "news/ia_southwester/2026-12-17/raw/July2010Southwester_djvu.txt"
+provider_sha1 = "c0211b8cab5f802919234bc5939b9dc9e3b4b88b"
+sha256 = "6fd9dcccfe2dad27faeee924529ecfac8e906fde48d0bd138fbe7a9116dc2801"
+url = "https://archive.org/download/Southwester/July2010Southwester_djvu.txt"
+[[files]]
+bytes = 106085
+path = "news/ia_southwester/2026-12-17/raw/July2011Southwester_djvu.txt"
+provider_sha1 = "a0ff645be940cb3379b41179aea8454fd261697b"
+sha256 = "4e89c4dcc136e84390342e62fb8afbc9ae9634d6779a0c60b5d45bd07015b2e1"
+url = "https://archive.org/download/Southwester/July2011Southwester_djvu.txt"
+[[files]]
+bytes = 84671
+path = "news/ia_southwester/2026-12-17/raw/July2012Southwester_djvu.txt"
+provider_sha1 = "e948c719fb4b612d997563c5b93c7e78d6c8339e"
+sha256 = "369703e4a57157791278b33fa668c5347ec782f1c0029a86dbc7ee4a20a7675d"
+url = "https://archive.org/download/Southwester/July2012Southwester_djvu.txt"
+[[files]]
+bytes = 81909
+path = "news/ia_southwester/2026-12-17/raw/July2013Southwester_djvu.txt"
+provider_sha1 = "b64b938c4631058cfa8a3a0f1affc35380a5999d"
+sha256 = "e918c6e02fa20b4b5d944f5befaefcd6670f7353842aeee6e8a9189e1a672c5f"
+url = "https://archive.org/download/Southwester/July2013Southwester_djvu.txt"
+[[files]]
+bytes = 58974
+path = "news/ia_southwester/2026-12-17/raw/July2014Southwester_djvu.txt"
+provider_sha1 = "226198862058dd4e120b308af60007496c356308"
+sha256 = "1ab740b5069b466b45efb25356aeeb2494761b4b5e84f1ee314050243efce408"
+url = "https://archive.org/download/Southwester/July2014Southwester_djvu.txt"
+[[files]]
+bytes = 54994
+path = "news/ia_southwester/2026-12-17/raw/June1990Southwester_djvu.txt"
+provider_sha1 = "0df9a206e4298f920e22bd687ae1a8bd25a25c34"
+sha256 = "6e5df0855d2471f0c083ee3f049cbe9f123330d14049b9b019d5434427775b26"
+url = "https://archive.org/download/Southwester/June1990Southwester_djvu.txt"
+[[files]]
+bytes = 42847
+path = "news/ia_southwester/2026-12-17/raw/June1991Southwester_djvu.txt"
+provider_sha1 = "0835acc8d9b5167b7d96faa04373f5ce7cc78671"
+sha256 = "7526c399a14d835442e810761972bff5bf3d6cfab814af5a76c20ac1c35384ff"
+url = "https://archive.org/download/Southwester/June1991Southwester_djvu.txt"
+[[files]]
+bytes = 66459
+path = "news/ia_southwester/2026-12-17/raw/June1992Southwester_djvu.txt"
+provider_sha1 = "f8349423e75449274bbcc40ba8566d6438dffd06"
+sha256 = "471153c6ec93ed39ff41fc1f2ad17d89341460853ebbcdd5f2d6ececcf538e15"
+url = "https://archive.org/download/Southwester/June1992Southwester_djvu.txt"
+[[files]]
+bytes = 67195
+path = "news/ia_southwester/2026-12-17/raw/June1994Southwester_djvu.txt"
+provider_sha1 = "5ba4438a7d9b7d190a0b2aaebe50fc02731b5acb"
+sha256 = "aeee429c685fc4560247f555997edabc1f3184fd5a1bbb1952e47971590375d8"
+url = "https://archive.org/download/Southwester/June1994Southwester_djvu.txt"
+[[files]]
+bytes = 36307
+path = "news/ia_southwester/2026-12-17/raw/June1995Southwester_djvu.txt"
+provider_sha1 = "16a91a71db45f559bbeda2acb33d249f57100a3c"
+sha256 = "2b3003ad2f03110e0b15da721225740b257564a939af58ec96cbb3b66145d986"
+url = "https://archive.org/download/Southwester/June1995Southwester_djvu.txt"
+[[files]]
+bytes = 33800
+path = "news/ia_southwester/2026-12-17/raw/June1996Southwester_djvu.txt"
+provider_sha1 = "f7dff10f47507154a13c1e62d95e872b7ce1e7e7"
+sha256 = "52406621ae3d75c55474fe35cc9cd93b0c1f28aceb3064b98b9f4ab3ca63b23e"
+url = "https://archive.org/download/Southwester/June1996Southwester_djvu.txt"
+[[files]]
+bytes = 41208
+path = "news/ia_southwester/2026-12-17/raw/June1997Southwester_djvu.txt"
+provider_sha1 = "f9dbff18c81af413fea0d3e9896beb5ad6432866"
+sha256 = "ca62c3eda2e5c32dc854522945cff73c770cc0aca274117e80580dbc8899daae"
+url = "https://archive.org/download/Southwester/June1997Southwester_djvu.txt"
+[[files]]
+bytes = 45752
+path = "news/ia_southwester/2026-12-17/raw/June1998Southwester_djvu.txt"
+provider_sha1 = "f154d3415c2a9172b2c52c32a93920024faa5313"
+sha256 = "ed8fae7e977eaf386ad638a35f0b6bcfcc09758f437bf1a9e94c266aaab09819"
+url = "https://archive.org/download/Southwester/June1998Southwester_djvu.txt"
+[[files]]
+bytes = 47452
+path = "news/ia_southwester/2026-12-17/raw/June1999Southwester_djvu.txt"
+provider_sha1 = "4b49cecd6a3a75b832be5215f0e95f933ac8a887"
+sha256 = "e9ed4430bd0cf384adad91aa05ab9514ffaff2a545513d7bd4c7df17abcb78be"
+url = "https://archive.org/download/Southwester/June1999Southwester_djvu.txt"
+[[files]]
+bytes = 24881
+path = "news/ia_southwester/2026-12-17/raw/June2000Southwester_djvu.txt"
+provider_sha1 = "6ce757f8de7daa7e2f3f53311ef4a1fbeb0ceaff"
+sha256 = "0a3a5b72c8c616fac68ac3013988c63bde330dc6fe93188c051d272faf105735"
+url = "https://archive.org/download/Southwester/June2000Southwester_djvu.txt"
+[[files]]
+bytes = 38956
+path = "news/ia_southwester/2026-12-17/raw/June2001Southwester_djvu.txt"
+provider_sha1 = "65b0128bb144b065b4b4e692f5a88c8876baff60"
+sha256 = "2f0584a8fb5c0375150527deebddca9c322d57a5213605faacc90b016973417e"
+url = "https://archive.org/download/Southwester/June2001Southwester_djvu.txt"
+[[files]]
+bytes = 28166
+path = "news/ia_southwester/2026-12-17/raw/June2002Southwester_djvu.txt"
+provider_sha1 = "5b8710a465b13870d0a765d90c6dd43cbac7b8ec"
+sha256 = "ed2c30b3ca4ad000aba37160083c84b72c63e9a9f7cfbbe6b7992b8e8f896c97"
+url = "https://archive.org/download/Southwester/June2002Southwester_djvu.txt"
+[[files]]
+bytes = 30313
+path = "news/ia_southwester/2026-12-17/raw/June2003Southwester_djvu.txt"
+provider_sha1 = "de09eaa7e657ea57ba73ece0f4a70f762e1d557e"
+sha256 = "995091b49be77394c7476ca2d56ced011dc989603d55fb75265c80e5945278f7"
+url = "https://archive.org/download/Southwester/June2003Southwester_djvu.txt"
+[[files]]
+bytes = 27411
+path = "news/ia_southwester/2026-12-17/raw/June2004Southwester_djvu.txt"
+provider_sha1 = "e869612408008cdaff87f829a9f702426f624da5"
+sha256 = "48a4e9d705e48169dd00b522fd8e4211f176d89ab34ff78491d2c476b03e9d03"
+url = "https://archive.org/download/Southwester/June2004Southwester_djvu.txt"
+[[files]]
+bytes = 43894
+path = "news/ia_southwester/2026-12-17/raw/June2005Southwester_djvu.txt"
+provider_sha1 = "a72f5ef120c639e0be17dcadd05b81b80309598d"
+sha256 = "c88828559268fd97f1eeb3f642382e0a4273466b3c3299ac5d7cd2d9a4d50a9d"
+url = "https://archive.org/download/Southwester/June2005Southwester_djvu.txt"
+[[files]]
+bytes = 27628
+path = "news/ia_southwester/2026-12-17/raw/June2006Southwester_djvu.txt"
+provider_sha1 = "45d41e6c0ec0718cbd684677fb5ca73549e6d3f0"
+sha256 = "e8426469664477d82a390d701dc3c198645bba51f452add8e3641e8ca07d2dc7"
+url = "https://archive.org/download/Southwester/June2006Southwester_djvu.txt"
+[[files]]
+bytes = 27998
+path = "news/ia_southwester/2026-12-17/raw/June2007Southwester_djvu.txt"
+provider_sha1 = "2ab01ff706693502a93d44a7aa51cb61b9eef703"
+sha256 = "c535081eeca1f79aa1c461f5e214b6c0898dae9532f58b564e244ad7944a5db2"
+url = "https://archive.org/download/Southwester/June2007Southwester_djvu.txt"
+[[files]]
+bytes = 58723
+path = "news/ia_southwester/2026-12-17/raw/June2008Southwester_djvu.txt"
+provider_sha1 = "c0221229cb0b248bf7a8a52114fc07319cdb7712"
+sha256 = "9a4658c6d64d3ecb22f8882d4eade2f690e6b1bf28d457d111713af129712b08"
+url = "https://archive.org/download/Southwester/June2008Southwester_djvu.txt"
+[[files]]
+bytes = 73942
+path = "news/ia_southwester/2026-12-17/raw/June2009Southwester_djvu.txt"
+provider_sha1 = "10b10ba76cc5379a80bab69cfa5ec17dfe6e6c6a"
+sha256 = "5e6a31b9b4e569bf603a53c95202543c8fbf4fb163bcc09925c653c268d628a4"
+url = "https://archive.org/download/Southwester/June2009Southwester_djvu.txt"
+[[files]]
+bytes = 86803
+path = "news/ia_southwester/2026-12-17/raw/June2010Southwester_djvu.txt"
+provider_sha1 = "18b3eef800e43bfb70ff6825cc7ae636da0bb7c9"
+sha256 = "f11fa2f7676852f725c8b214636cc54ed9406b61eae9c7a8eb098259d60802e3"
+url = "https://archive.org/download/Southwester/June2010Southwester_djvu.txt"
+[[files]]
+bytes = 90853
+path = "news/ia_southwester/2026-12-17/raw/June2011Southwester_djvu.txt"
+provider_sha1 = "0866606ee529fe64a74dadd3eb6760e8f4a2703d"
+sha256 = "ee3b8e5186edcda559206d01344ddfa2614ecd8ff38836eac0e3d9bdae0af2cf"
+url = "https://archive.org/download/Southwester/June2011Southwester_djvu.txt"
+[[files]]
+bytes = 63411
+path = "news/ia_southwester/2026-12-17/raw/June2012Southwester_djvu.txt"
+provider_sha1 = "b0850d2bf1378573c0f1ff16a3e35cebad228e09"
+sha256 = "6be641d8c96ea2f752c1a116d11a2c10eede915fc63d13ff8deb4e1539c194b2"
+url = "https://archive.org/download/Southwester/June2012Southwester_djvu.txt"
+[[files]]
+bytes = 84102
+path = "news/ia_southwester/2026-12-17/raw/June2013Southwester_djvu.txt"
+provider_sha1 = "53abd1ec39a4d3e643ed2e5a25493449ebba929b"
+sha256 = "67ec23e79d33fd589b4250aedb06c2cfb830868a9337822ed787fb281a6f005c"
+url = "https://archive.org/download/Southwester/June2013Southwester_djvu.txt"
+[[files]]
+bytes = 62054
+path = "news/ia_southwester/2026-12-17/raw/June2014Southwester_djvu.txt"
+provider_sha1 = "25dfcf451397d8acbdfa8f986ce105c82c8217b8"
+sha256 = "f1999410368a3a1cee27122c4539dc10e9bd79602402fe340c4f5f8cf49c01d9"
+url = "https://archive.org/download/Southwester/June2014Southwester_djvu.txt"
+[[files]]
+bytes = 50414
+path = "news/ia_southwester/2026-12-17/raw/March04Southwester_djvu.txt"
+provider_sha1 = "9667eb0b2bb6afe7a18daa220801c28da8b1c9d7"
+sha256 = "e40e5350bbd1e1d4fdb359883c7b343ef2b953cf51e0002aed7f34bc3117af27"
+url = "https://archive.org/download/Southwester/March04Southwester_djvu.txt"
+[[files]]
+bytes = 64347
+path = "news/ia_southwester/2026-12-17/raw/March1990Southwester_djvu.txt"
+provider_sha1 = "63aeafc8bdda2c9f22257fe08660ccb3ef6e589a"
+sha256 = "4f830e497473daafb680c942b2a32e30fa83cbf0eb9fb9dbf72e8599383283b6"
+url = "https://archive.org/download/Southwester/March1990Southwester_djvu.txt"
+[[files]]
+bytes = 50408
+path = "news/ia_southwester/2026-12-17/raw/March1991Southwester_djvu.txt"
+provider_sha1 = "f944272fd3b47336f80c373f788c84e895ccfd71"
+sha256 = "3e6686ce4c70d8f5fa4e6689d12316f898dd7808a02c9d063fc91a2e52d08d26"
+url = "https://archive.org/download/Southwester/March1991Southwester_djvu.txt"
+[[files]]
+bytes = 42075
+path = "news/ia_southwester/2026-12-17/raw/March1992Southwester_djvu.txt"
+provider_sha1 = "a8974f669d5f64f08b6249778dcd360f2ee9215d"
+sha256 = "b17351d9a63d1bb6a9f7f99c452225472a7e1cdb21dfdf1b753a0517aabb841c"
+url = "https://archive.org/download/Southwester/March1992Southwester_djvu.txt"
+[[files]]
+bytes = 42719
+path = "news/ia_southwester/2026-12-17/raw/March1993Southwester_djvu.txt"
+provider_sha1 = "201b59612fa01b56374f33d2f953337cbcce4332"
+sha256 = "13b39bb912c32124569a6c6b6ff6ab229142cb474e04d2df7d6e0c32c08b1a65"
+url = "https://archive.org/download/Southwester/March1993Southwester_djvu.txt"
+[[files]]
+bytes = 66647
+path = "news/ia_southwester/2026-12-17/raw/March1994Southwester_djvu.txt"
+provider_sha1 = "bf68c5f0706839dd53fbe15b2fa45984034a4b95"
+sha256 = "2c9beb7727d40753ad719a8b08ab7f7591f4f001912b780395c2286b14d14a96"
+url = "https://archive.org/download/Southwester/March1994Southwester_djvu.txt"
+[[files]]
+bytes = 60735
+path = "news/ia_southwester/2026-12-17/raw/March1995Southwester_djvu.txt"
+provider_sha1 = "bcf1c97bafddcd881b6ad5984b5b4eb4fe51c12e"
+sha256 = "6f49608db7d032d981a0f231990a961f43485284a7eca0c0a65f69a4b10a1ef8"
+url = "https://archive.org/download/Southwester/March1995Southwester_djvu.txt"
+[[files]]
+bytes = 48390
+path = "news/ia_southwester/2026-12-17/raw/March1997Southwester_djvu.txt"
+provider_sha1 = "64d38d8447da5d0cabb2d1316661948f79fb12aa"
+sha256 = "5db19033d480dbaff6adafa56b4105c7535203ad07e7bf6c6e1142856f8ea22b"
+url = "https://archive.org/download/Southwester/March1997Southwester_djvu.txt"
+[[files]]
+bytes = 33647
+path = "news/ia_southwester/2026-12-17/raw/March1998Southwester_djvu.txt"
+provider_sha1 = "71b51126d375093e7ba1ab47434e2f0188e576f5"
+sha256 = "65565da459740e13cb92597aef09ae76f9f12f39f9c3e4084a0088bdff21540c"
+url = "https://archive.org/download/Southwester/March1998Southwester_djvu.txt"
+[[files]]
+bytes = 36977
+path = "news/ia_southwester/2026-12-17/raw/March1999Southwester_djvu.txt"
+provider_sha1 = "57ac3d6723fd85a6906efce0744ff67a4639a134"
+sha256 = "7306323139337b8bc1216b21c98418db687ab358e25c661f071f8006a8429abb"
+url = "https://archive.org/download/Southwester/March1999Southwester_djvu.txt"
+[[files]]
+bytes = 6883
+path = "news/ia_southwester/2026-12-17/raw/March2000Southwester_djvu.txt"
+provider_sha1 = "02154f3517be5d9e1db02f2a8089cdd53280b225"
+sha256 = "9389bc7c88de5f6d9505a7b8995d15466d855baff8d999535fe09db1c85e4cf1"
+url = "https://archive.org/download/Southwester/March2000Southwester_djvu.txt"
+[[files]]
+bytes = 22488
+path = "news/ia_southwester/2026-12-17/raw/March2001Southwester_djvu.txt"
+provider_sha1 = "5c0e7b76f6be6edfbcbf40def229e265def073d4"
+sha256 = "3524645ac662bdd45fc058d8b6647d0f13ef1106ec023847e4b4ef4ac0357880"
+url = "https://archive.org/download/Southwester/March2001Southwester_djvu.txt"
+[[files]]
+bytes = 26487
+path = "news/ia_southwester/2026-12-17/raw/March2002Southwester_djvu.txt"
+provider_sha1 = "f04ccd9d9dac208a2af0a75b2eaba56c53acf842"
+sha256 = "f11c34bcdd2de5ea33e759c9f958bd13ec5f0f775245ff3b7457590fc22a5e0c"
+url = "https://archive.org/download/Southwester/March2002Southwester_djvu.txt"
+[[files]]
+bytes = 41111
+path = "news/ia_southwester/2026-12-17/raw/March2003Southwester_djvu.txt"
+provider_sha1 = "573b01930a5e45f3e40802c5c5e23aa8754bf960"
+sha256 = "f866174d84ba2c94a4dd62ef9aa4d92966182e50b2e3d05f468646a86460d696"
+url = "https://archive.org/download/Southwester/March2003Southwester_djvu.txt"
+[[files]]
+bytes = 59197
+path = "news/ia_southwester/2026-12-17/raw/March2005Southwester_djvu.txt"
+provider_sha1 = "b5b467a0be616303131ffb3eefd4fe974b7d7be0"
+sha256 = "92a439d9457f9e6c0a411cc6cadc6d1888e92f997ea10e646e00c21063047b93"
+url = "https://archive.org/download/Southwester/March2005Southwester_djvu.txt"
+[[files]]
+bytes = 75319
+path = "news/ia_southwester/2026-12-17/raw/March2006Southwester_djvu.txt"
+provider_sha1 = "9a3dcacecd79a840f9fe9f71063425dd9fb64adc"
+sha256 = "d79a68ad9a39ba3a00f444174d8cf21570a6cf69a62f7ece35f3c725937023e5"
+url = "https://archive.org/download/Southwester/March2006Southwester_djvu.txt"
+[[files]]
+bytes = 60930
+path = "news/ia_southwester/2026-12-17/raw/March2007Southwester_djvu.txt"
+provider_sha1 = "d9c2f91b8baf6d2b8057b8326877b763221d20e0"
+sha256 = "3c05078639f66ab5ca448947b4fb2e98583e033c971046e7fed6074e3a862c7e"
+url = "https://archive.org/download/Southwester/March2007Southwester_djvu.txt"
+[[files]]
+bytes = 39156
+path = "news/ia_southwester/2026-12-17/raw/March2008Southwester_djvu.txt"
+provider_sha1 = "5506e814d20e42bac5840ceb5a69ca0c01510988"
+sha256 = "ad9630e32a4dd6361ecee29e82f8ca561ecb7b855368c88f5547ac06dd25894f"
+url = "https://archive.org/download/Southwester/March2008Southwester_djvu.txt"
+[[files]]
+bytes = 44558
+path = "news/ia_southwester/2026-12-17/raw/March2009Southwester_djvu.txt"
+provider_sha1 = "312d8723b8d431c812477b4c9cd165508b65f2ed"
+sha256 = "2c1c6d430395a606dfefdaad25230c3843916a3659700a05cfec7f3ba193b1db"
+url = "https://archive.org/download/Southwester/March2009Southwester_djvu.txt"
+[[files]]
+bytes = 92100
+path = "news/ia_southwester/2026-12-17/raw/March2010Southwester_djvu.txt"
+provider_sha1 = "74161958201c793ce0e393371ecb3d2fce6f103f"
+sha256 = "4ac509b9a5793f497e48a717ea6a598bc3e2b3fb5565c3fc0554faf5fc13012c"
+url = "https://archive.org/download/Southwester/March2010Southwester_djvu.txt"
+[[files]]
+bytes = 89005
+path = "news/ia_southwester/2026-12-17/raw/March2011Southwester_djvu.txt"
+provider_sha1 = "5ee1ddf9d9054621739c36528b70771bfff6a875"
+sha256 = "2b964657acbe1c80697cd5acc9e2ba654d246e7426aec05750c001e5e027aec8"
+url = "https://archive.org/download/Southwester/March2011Southwester_djvu.txt"
+[[files]]
+bytes = 68012
+path = "news/ia_southwester/2026-12-17/raw/March2012Southwester_djvu.txt"
+provider_sha1 = "82d58a5004aafe1c2a7a86104112b923528cd759"
+sha256 = "5fc54753c19b4959531b66d89a7ded23c7e5394a32f4684f6afb6592565647f4"
+url = "https://archive.org/download/Southwester/March2012Southwester_djvu.txt"
+[[files]]
+bytes = 61189
+path = "news/ia_southwester/2026-12-17/raw/March2013Southwester_djvu.txt"
+provider_sha1 = "024167518def75f662afd8bf0dcae3e7c2a977ad"
+sha256 = "6e9d0e65f93998015d0914084158a8350bc4dfe269c5316c1e5a766f91bb71ba"
+url = "https://archive.org/download/Southwester/March2013Southwester_djvu.txt"
+[[files]]
+bytes = 45516
+path = "news/ia_southwester/2026-12-17/raw/March2014Southwester_djvu.txt"
+provider_sha1 = "7fc02f2a6fb9deb232803fc9f05dfb4975f158ed"
+sha256 = "c69d38dadab3d0a9bf6d1d76cab4e01a6f2324a5614a8a74826eb04ac36ccd9e"
+url = "https://archive.org/download/Southwester/March2014Southwester_djvu.txt"
+[[files]]
+bytes = 71532
+path = "news/ia_southwester/2026-12-17/raw/May1990Southwester_djvu.txt"
+provider_sha1 = "36c5180f60150f4861ebf6eb368a9c889ac029ca"
+sha256 = "07d749a521f6934ad9049f7a489df37c34d39b94036596bde82e3599b631f8a5"
+url = "https://archive.org/download/Southwester/May1990Southwester_djvu.txt"
+[[files]]
+bytes = 52652
+path = "news/ia_southwester/2026-12-17/raw/May1991Southwester_djvu.txt"
+provider_sha1 = "22765ee067407a7ac76d32e6722136387c6ce401"
+sha256 = "ebb925b50d503f9763899272412b279bf8f3eec4e07aeb8dab07c3399f37523d"
+url = "https://archive.org/download/Southwester/May1991Southwester_djvu.txt"
+[[files]]
+bytes = 48167
+path = "news/ia_southwester/2026-12-17/raw/May1992Southwester_djvu.txt"
+provider_sha1 = "161156a14c07cf3cae41e86f666dc64db2235462"
+sha256 = "197d218a5ccbf437af21de3b453bbb0f75985edfe7269b066e724392a0cd0168"
+url = "https://archive.org/download/Southwester/May1992Southwester_djvu.txt"
+[[files]]
+bytes = 52734
+path = "news/ia_southwester/2026-12-17/raw/May1993Southwester_djvu.txt"
+provider_sha1 = "5626e042afde1810a885a5a05dd964c7d34f6fdf"
+sha256 = "8c19525d143b82b8d68064c957ea8a421856035eb572c109c3528dc40ab8ab33"
+url = "https://archive.org/download/Southwester/May1993Southwester_djvu.txt"
+[[files]]
+bytes = 58209
+path = "news/ia_southwester/2026-12-17/raw/May1995Southwester_djvu.txt"
+provider_sha1 = "563ffb97c0afc00e5a2ffbfa85995199af7a3f13"
+sha256 = "e9d0a3412e1633868613b607aeee32c1e50f274638c7490907a89f91ab93a8e2"
+url = "https://archive.org/download/Southwester/May1995Southwester_djvu.txt"
+[[files]]
+bytes = 35596
+path = "news/ia_southwester/2026-12-17/raw/May1996Southwester_djvu.txt"
+provider_sha1 = "542b3898dc7991d08c590a4321410e2d52343a4c"
+sha256 = "c57d037f579beaf8e1a4cd0b8bd51e7e47561c44b753fd50bc232e32b54a651a"
+url = "https://archive.org/download/Southwester/May1996Southwester_djvu.txt"
+[[files]]
+bytes = 59728
+path = "news/ia_southwester/2026-12-17/raw/May1997Southwester_djvu.txt"
+provider_sha1 = "2bb336ba14c3da1d61e6f072dc18ecfb27638fb7"
+sha256 = "7a8aab533cbb5b2a22e2397832148d8f111f34f8c5aeee2058d2d849c0d41805"
+url = "https://archive.org/download/Southwester/May1997Southwester_djvu.txt"
+[[files]]
+bytes = 56934
+path = "news/ia_southwester/2026-12-17/raw/May1998Southwester_djvu.txt"
+provider_sha1 = "c3d929d365d1815be30aaf1fc15b6a8cbbd40b3c"
+sha256 = "21d9edbdb2ff5b0a04b952be549afe04f9bdf6487c882a5a1a27f0afb52ff19c"
+url = "https://archive.org/download/Southwester/May1998Southwester_djvu.txt"
+[[files]]
+bytes = 41761
+path = "news/ia_southwester/2026-12-17/raw/May1999Southwester_djvu.txt"
+provider_sha1 = "865d4e0b09195de097460af6f8b2e8f3d7ce7560"
+sha256 = "c8197d231db3e28dccb79c76aa7184fdc1ee53b2c4c99525aa40cf9a7569aa3d"
+url = "https://archive.org/download/Southwester/May1999Southwester_djvu.txt"
+[[files]]
+bytes = 11699
+path = "news/ia_southwester/2026-12-17/raw/May2000Southwester_djvu.txt"
+provider_sha1 = "774e58684ceccf6db5d2d94142a60bfb624ddf20"
+sha256 = "16536d96a6dcb5891a6d7be46fe11b200f577d3d58ca80bd3e7d6951e443eb4d"
+url = "https://archive.org/download/Southwester/May2000Southwester_djvu.txt"
+[[files]]
+bytes = 25144
+path = "news/ia_southwester/2026-12-17/raw/May2001Southwester_djvu.txt"
+provider_sha1 = "e8cd106242e3224ca28049cb5c74fb89302b5365"
+sha256 = "0a58bba636b588e60addbc22e84b749b22acfc82a7ebf8c79f44c2ef71a489a1"
+url = "https://archive.org/download/Southwester/May2001Southwester_djvu.txt"
+[[files]]
+bytes = 35675
+path = "news/ia_southwester/2026-12-17/raw/May2002Southwester_djvu.txt"
+provider_sha1 = "b992c5205498797e6afd6f28c24aede987480d1f"
+sha256 = "440af46b7888042543286169eea1b5146834c87e0a413261360987452975e247"
+url = "https://archive.org/download/Southwester/May2002Southwester_djvu.txt"
+[[files]]
+bytes = 48035
+path = "news/ia_southwester/2026-12-17/raw/May2003Southwester_djvu.txt"
+provider_sha1 = "a82e8a2837dbc3a639fd68fcf0f39a79d5b07d97"
+sha256 = "90df0b74155ef202e72251a83ba4ab4c1f564d24384758a7342e33f6b16b4bc5"
+url = "https://archive.org/download/Southwester/May2003Southwester_djvu.txt"
+[[files]]
+bytes = 31129
+path = "news/ia_southwester/2026-12-17/raw/May2004Southwester_djvu.txt"
+provider_sha1 = "0ef1ff642af42ab64028f2f09dae212363048de3"
+sha256 = "d666d134da5218f3f2b47229d9b79cadfaa99a566c1bacb01d2a956af684f3ed"
+url = "https://archive.org/download/Southwester/May2004Southwester_djvu.txt"
+[[files]]
+bytes = 28573
+path = "news/ia_southwester/2026-12-17/raw/May2005Southwester_djvu.txt"
+provider_sha1 = "37f399c74bea5a200bc30131d2f7f4afd3b5365c"
+sha256 = "506c892abd736a8bf6906abc562422f51a7e222bc74c954f7388cd3ea0646755"
+url = "https://archive.org/download/Southwester/May2005Southwester_djvu.txt"
+[[files]]
+bytes = 28443
+path = "news/ia_southwester/2026-12-17/raw/May2006Southwester_djvu.txt"
+provider_sha1 = "d9e92e13f5e6f3009156b9fd8ea51440d0f299c4"
+sha256 = "1b8d485c89fa22d254b5f67cc8714347ab5819e211dd252d3734c7ff0c77f9f2"
+url = "https://archive.org/download/Southwester/May2006Southwester_djvu.txt"
+[[files]]
+bytes = 46235
+path = "news/ia_southwester/2026-12-17/raw/May2007Southwester_djvu.txt"
+provider_sha1 = "7c8bb3a921370093e95d52a060ffd13446bcde49"
+sha256 = "5ae1c3a950fe7e37a37cbefe1ced418ead7a5b3f4c7986a905c84ffbd83a1e95"
+url = "https://archive.org/download/Southwester/May2007Southwester_djvu.txt"
+[[files]]
+bytes = 65816
+path = "news/ia_southwester/2026-12-17/raw/May2008Southwester_djvu.txt"
+provider_sha1 = "9eb220d0527922f29ce6b54473a564074d83110f"
+sha256 = "c301dc2d9757822e6b6f11fc79581074f50bd9f69c69681a580e5900face0a79"
+url = "https://archive.org/download/Southwester/May2008Southwester_djvu.txt"
+[[files]]
+bytes = 63044
+path = "news/ia_southwester/2026-12-17/raw/May2009Southwester_djvu.txt"
+provider_sha1 = "c77d5c57722ccd7ba3777825055cefe5b468c51b"
+sha256 = "2c1abacb2afb6218af0eafb0f3fd3e4fca2f7a19608900aac5cd0a84d8f0f3d2"
+url = "https://archive.org/download/Southwester/May2009Southwester_djvu.txt"
+[[files]]
+bytes = 84645
+path = "news/ia_southwester/2026-12-17/raw/May2011Southwester_djvu.txt"
+provider_sha1 = "88c822f44c32e595f2d3361643a3327b85203e87"
+sha256 = "954f9fae667e35193a817c0f37f9bff10d7077b3cf34b03efd2f6bb6cf8bad51"
+url = "https://archive.org/download/Southwester/May2011Southwester_djvu.txt"
+[[files]]
+bytes = 75842
+path = "news/ia_southwester/2026-12-17/raw/May2012Southwester_djvu.txt"
+provider_sha1 = "904cbe04092c50a205c4e5a994664c9372db3c8d"
+sha256 = "7aa8efc90784f30227f4b3710c7732532b4af34a7ff04db9d97189f37cac703d"
+url = "https://archive.org/download/Southwester/May2012Southwester_djvu.txt"
+[[files]]
+bytes = 59280
+path = "news/ia_southwester/2026-12-17/raw/May2013Southwester_djvu.txt"
+provider_sha1 = "34b8f69cd844ec56ff7003f62d981d6ce006e4cf"
+sha256 = "b131d83a5ffe6a969dc88324737739090ecb84f83bf4f9c12dea3564586706fb"
+url = "https://archive.org/download/Southwester/May2013Southwester_djvu.txt"
+[[files]]
+bytes = 82330
+path = "news/ia_southwester/2026-12-17/raw/May2014Southwester_djvu.txt"
+provider_sha1 = "bba02efa3c5b385aef735fc0c2492c6fc8b62b4f"
+sha256 = "4091e3b9f0e4ab0bb0e0e1485da888453b5aa04d499bf1b3be7f2738ec1980bc"
+url = "https://archive.org/download/Southwester/May2014Southwester_djvu.txt"
+[[files]]
+bytes = 47515
+path = "news/ia_southwester/2026-12-17/raw/Nov1990Southwester_djvu.txt"
+provider_sha1 = "ca15c1189f796cee8edc45d1156a9e3215000515"
+sha256 = "26a2217bc2f3605d608e7acae2b769ed0337ca9b45fe62c55d157c214b166dbd"
+url = "https://archive.org/download/Southwester/Nov1990Southwester_djvu.txt"
+[[files]]
+bytes = 43469
+path = "news/ia_southwester/2026-12-17/raw/Nov1991Southwester_djvu.txt"
+provider_sha1 = "2a3a236437c41a1a8520f38638298ef76d555e4f"
+sha256 = "1c582c23883db76ae08db4d2caa37dbe3fd6e8216672aeca4162a8dc1a62a54f"
+url = "https://archive.org/download/Southwester/Nov1991Southwester_djvu.txt"
+[[files]]
+bytes = 52371
+path = "news/ia_southwester/2026-12-17/raw/Nov1992Southwester_djvu.txt"
+provider_sha1 = "a0d4011e3e34ee2b70a0b3e60ed43a00cc9a99dc"
+sha256 = "1eea02cf9d54c2ef9232f0f98eb3c387539423e9c082bba7d4340a3ea5862ee7"
+url = "https://archive.org/download/Southwester/Nov1992Southwester_djvu.txt"
+[[files]]
+bytes = 46615
+path = "news/ia_southwester/2026-12-17/raw/Nov1993Southwester_djvu.txt"
+provider_sha1 = "335a9fe8b183a8a320d17756b5b69e22e3e32e2d"
+sha256 = "80d2055c645b65a4944b08b98b3a037e4a6d07a802e2d2eae1c4d83a7d408078"
+url = "https://archive.org/download/Southwester/Nov1993Southwester_djvu.txt"
+[[files]]
+bytes = 53329
+path = "news/ia_southwester/2026-12-17/raw/Nov1994Southwester_djvu.txt"
+provider_sha1 = "1551e61713993689052cfaabcdeda1a059829df8"
+sha256 = "bd9f431f951fac9dab0d1f9b8dc3c2abafdf80be3f78b0fb301c645001c0f2ce"
+url = "https://archive.org/download/Southwester/Nov1994Southwester_djvu.txt"
+[[files]]
+bytes = 46567
+path = "news/ia_southwester/2026-12-17/raw/Nov1995Southwester_djvu.txt"
+provider_sha1 = "9deae993de3da475f5580b0f60378ec56367ae91"
+sha256 = "a26c013dae749485baf59ac6ed4d148f7008fef6bee0ce29187b92610f9adb9f"
+url = "https://archive.org/download/Southwester/Nov1995Southwester_djvu.txt"
+[[files]]
+bytes = 60567
+path = "news/ia_southwester/2026-12-17/raw/Nov1996Southwester_djvu.txt"
+provider_sha1 = "d96a67a2683d28c4ae3078e8ebde3b359ca88d62"
+sha256 = "f98992015f4016dbcff54a8c8ebab8ef5069a121a00b980198ae7dacc73692f9"
+url = "https://archive.org/download/Southwester/Nov1996Southwester_djvu.txt"
+[[files]]
+bytes = 59968
+path = "news/ia_southwester/2026-12-17/raw/Nov1997Southwester_djvu.txt"
+provider_sha1 = "6ecfa783591f512cfc575ef9ef4dc74f7d03f6b6"
+sha256 = "ebb1b453a89469f812afef118330fa1ec28344e4151fb26f1754f97176ca6f89"
+url = "https://archive.org/download/Southwester/Nov1997Southwester_djvu.txt"
+[[files]]
+bytes = 39056
+path = "news/ia_southwester/2026-12-17/raw/Nov1998Southwester_djvu.txt"
+provider_sha1 = "e13e39547d7e43c367780b85dea0e04c630e1c58"
+sha256 = "ac9406ad4744abb75baa00fc31b576a460f28bbf302d276df7771ff4b1e562a1"
+url = "https://archive.org/download/Southwester/Nov1998Southwester_djvu.txt"
+[[files]]
+bytes = 34269
+path = "news/ia_southwester/2026-12-17/raw/Nov1999Southwester_djvu.txt"
+provider_sha1 = "ecf0d50a8ddcd4361a3cfea69e2e53e27174a7de"
+sha256 = "09e3b02164d3877ffe7db4a7eef5ec450f909697db7e4f820d4bc8a57906daa2"
+url = "https://archive.org/download/Southwester/Nov1999Southwester_djvu.txt"
+[[files]]
+bytes = 22507
+path = "news/ia_southwester/2026-12-17/raw/Nov2000Southwester_djvu.txt"
+provider_sha1 = "2a3db34a39912e9ce2a525748a4bf17b01a4ee08"
+sha256 = "c00ede0f78dfc6a00c8ba150ff745892e162645ca5fac8e33b882db376dc1184"
+url = "https://archive.org/download/Southwester/Nov2000Southwester_djvu.txt"
+[[files]]
+bytes = 29787
+path = "news/ia_southwester/2026-12-17/raw/Nov2002Southwester_djvu.txt"
+provider_sha1 = "c8ae2b64fde9e5d5264ed00182a2775453f13253"
+sha256 = "080c561b1039eb16a835945b5a80e8e44808554d88b2b0c5f842bcfdf254f4c2"
+url = "https://archive.org/download/Southwester/Nov2002Southwester_djvu.txt"
+[[files]]
+bytes = 26209
+path = "news/ia_southwester/2026-12-17/raw/Nov2003Southwester_djvu.txt"
+provider_sha1 = "c195d500fcf31a3c7b36f4051da4ce5aca1b2e32"
+sha256 = "ab666ce36d997885e69f5a8b9bd0bd7a9e7cbc0d9dea4056c081c5b26955f73e"
+url = "https://archive.org/download/Southwester/Nov2003Southwester_djvu.txt"
+[[files]]
+bytes = 37527
+path = "news/ia_southwester/2026-12-17/raw/Nov2004Southwester_djvu.txt"
+provider_sha1 = "0ae66ea520628198a25d5f1a8227fb77bc2d4bec"
+sha256 = "e35d486d91b38f1307b7d6c440d4563fcb3fea6e8c7e312e9723dcf87280aa8b"
+url = "https://archive.org/download/Southwester/Nov2004Southwester_djvu.txt"
+[[files]]
+bytes = 48183
+path = "news/ia_southwester/2026-12-17/raw/Nov2005Southwester_djvu.txt"
+provider_sha1 = "b59f2ed5da2c2c116e28cc2310059fd668509da4"
+sha256 = "872e81258dc0896f91b26ceb9a2a9e64451e898b08d7c8218739147773320fdb"
+url = "https://archive.org/download/Southwester/Nov2005Southwester_djvu.txt"
+[[files]]
+bytes = 39045
+path = "news/ia_southwester/2026-12-17/raw/Nov2006Southwester_djvu.txt"
+provider_sha1 = "e5f72bd5a4c6858de1a53b1d941fc57d18120cec"
+sha256 = "19a0c9ca4fb62b2e0f8deca3faa8c9407ec49b3fce2e4501af6be4dca4a9ec8c"
+url = "https://archive.org/download/Southwester/Nov2006Southwester_djvu.txt"
+[[files]]
+bytes = 27448
+path = "news/ia_southwester/2026-12-17/raw/Nov2007Southwester_djvu.txt"
+provider_sha1 = "1bd3abb365330125697db9de150349c6ab70fe5b"
+sha256 = "c7f98f00b9c5b4b1257d180ce8db9ac2d0bb2c8319f3314589923dd99d44ec77"
+url = "https://archive.org/download/Southwester/Nov2007Southwester_djvu.txt"
+[[files]]
+bytes = 39151
+path = "news/ia_southwester/2026-12-17/raw/Nov2008Southwester_djvu.txt"
+provider_sha1 = "f260239bc0630dde2222e8c28e15dd3f9b7b56c0"
+sha256 = "16c85472001dddd8e460326a0cd6b94f699cf19da6d38a13e2174bd1e23de81b"
+url = "https://archive.org/download/Southwester/Nov2008Southwester_djvu.txt"
+[[files]]
+bytes = 95743
+path = "news/ia_southwester/2026-12-17/raw/Nov2009Southwester_djvu.txt"
+provider_sha1 = "96551002b0be4c1532f4991569d4ef2f67530a2a"
+sha256 = "0654024a57b887a670d8a772ba06df7ca0852627060dc95597a53778a54a4006"
+url = "https://archive.org/download/Southwester/Nov2009Southwester_djvu.txt"
+[[files]]
+bytes = 76909
+path = "news/ia_southwester/2026-12-17/raw/Nov2010Southwester_djvu.txt"
+provider_sha1 = "e610c528231f5ff14135fe0a31af510d70485002"
+sha256 = "93b46246c116e21983e9c686622d86151d25c279b06c2db03bbc6766f92c7184"
+url = "https://archive.org/download/Southwester/Nov2010Southwester_djvu.txt"
+[[files]]
+bytes = 57126
+path = "news/ia_southwester/2026-12-17/raw/Nov2011Southwester_djvu.txt"
+provider_sha1 = "fdaf7333e35d1a81ef3bf7a7c758f97693c82afe"
+sha256 = "a6300c083a8b80d1b0bdf99ae1c849f2b59c86aa648301960f088ebaf28e15e8"
+url = "https://archive.org/download/Southwester/Nov2011Southwester_djvu.txt"
+[[files]]
+bytes = 81950
+path = "news/ia_southwester/2026-12-17/raw/Nov2012Southwester_djvu.txt"
+provider_sha1 = "5132f63ac7658d86ac150a77d1472d3d21f3dab7"
+sha256 = "bc2a145de95527425d8cb13bdf681f3b1246db77ae8b8d3e72ab7c5e9ff9cc47"
+url = "https://archive.org/download/Southwester/Nov2012Southwester_djvu.txt"
+[[files]]
+bytes = 81570
+path = "news/ia_southwester/2026-12-17/raw/Nov2013Southwester_djvu.txt"
+provider_sha1 = "24dc218cfe70a1eaf1313c32f80b6a7a5090316f"
+sha256 = "5ef57ea7f1b128bafaa581654e1fc93f0e0d9a66ea53b7a69b10e8304c10726b"
+url = "https://archive.org/download/Southwester/Nov2013Southwester_djvu.txt"
+[[files]]
+bytes = 43538
+path = "news/ia_southwester/2026-12-17/raw/Nov2014Southwester_djvu.txt"
+provider_sha1 = "e1db53dddcc69bd6329e352bda496aea7975fead"
+sha256 = "577c3182b985dd7890571ea343c7f924d93efa47293e453acf35e6641ec45d2b"
+url = "https://archive.org/download/Southwester/Nov2014Southwester_djvu.txt"
+[[files]]
+bytes = 52235
+path = "news/ia_southwester/2026-12-17/raw/Oct1994Southwester_djvu.txt"
+provider_sha1 = "532486247bb57d1e9812fba89962077b0d8001f8"
+sha256 = "233276920bfbb21044e31fb0245e3b78c387f9180398d6339aab5bbd9b2dd6d5"
+url = "https://archive.org/download/Southwester/Oct1994Southwester_djvu.txt"
+[[files]]
+bytes = 51908
+path = "news/ia_southwester/2026-12-17/raw/Oct1995Southwester_djvu.txt"
+provider_sha1 = "9ca9c91156b1371856be0c3f9c929258e3560981"
+sha256 = "a1f0341c621261469088557557aa791d738c08d5a49c88400e43d498452f1604"
+url = "https://archive.org/download/Southwester/Oct1995Southwester_djvu.txt"
+[[files]]
+bytes = 72864
+path = "news/ia_southwester/2026-12-17/raw/Oct1996Southwester_djvu.txt"
+provider_sha1 = "c83cfe3a1dfd0d124f6d45f204854f9af166df6a"
+sha256 = "037343a6c387c67c314fb89190360a58be022e2b031da449da9c9af08bec79e4"
+url = "https://archive.org/download/Southwester/Oct1996Southwester_djvu.txt"
+[[files]]
+bytes = 77443
+path = "news/ia_southwester/2026-12-17/raw/Oct1997Southwester_djvu.txt"
+provider_sha1 = "9034b56fd653298c0232ce583a60489fed5ed026"
+sha256 = "44aee69e6fa794d88fa3b6b0fa2f92eaedb2957a53df17d9e6f0e1349fc4f906"
+url = "https://archive.org/download/Southwester/Oct1997Southwester_djvu.txt"
+[[files]]
+bytes = 40035
+path = "news/ia_southwester/2026-12-17/raw/Oct1998Southwester_djvu.txt"
+provider_sha1 = "0cdbcc85ba06ffb8e0b635dd03675b54e8eb23c3"
+sha256 = "334ecd3bcee5c72281bc3d2674fe9e5cf00e088964e0f66189bc3e8e52907eb4"
+url = "https://archive.org/download/Southwester/Oct1998Southwester_djvu.txt"
+[[files]]
+bytes = 44915
+path = "news/ia_southwester/2026-12-17/raw/Oct1999Southwester_djvu.txt"
+provider_sha1 = "93173dba9d4ba898bd323a9e5b7aecdd6956144e"
+sha256 = "bdc4876acf4f7f46fc47dbeec60d4281fce6e5c3fa38b3878511dc5192668200"
+url = "https://archive.org/download/Southwester/Oct1999Southwester_djvu.txt"
+[[files]]
+bytes = 16840
+path = "news/ia_southwester/2026-12-17/raw/Oct2000Southwester_djvu.txt"
+provider_sha1 = "a9ff0c2aaec079b2e7d0f98490b808809f8d1aa2"
+sha256 = "9db8a87525e269be5b5538a80ca5b6776ae3529cb7ea25b21c27b36eb97e7375"
+url = "https://archive.org/download/Southwester/Oct2000Southwester_djvu.txt"
+[[files]]
+bytes = 25157
+path = "news/ia_southwester/2026-12-17/raw/Oct2001Southwesterr_djvu.txt"
+provider_sha1 = "8bd89d3d5fe4e191c2e3ab37c5c21ec731638a0b"
+sha256 = "ac0ce128b710469b078f4703a4617183d6856b73dd0927ed816af2a219fbb43b"
+url = "https://archive.org/download/Southwester/Oct2001Southwesterr_djvu.txt"
+[[files]]
+bytes = 28596
+path = "news/ia_southwester/2026-12-17/raw/Oct2002Southwester_djvu.txt"
+provider_sha1 = "6821cc32a9b4ba8c69beaeae62cf11a7e7b602d3"
+sha256 = "1e5e0c4fbcbb8e75c2c882cadb146dc97b29e389dff9601307900b614a02b02b"
+url = "https://archive.org/download/Southwester/Oct2002Southwester_djvu.txt"
+[[files]]
+bytes = 27486
+path = "news/ia_southwester/2026-12-17/raw/Oct2004Southwester_djvu.txt"
+provider_sha1 = "fc19619dc60c0b67c95f9db8e1fde7b496e78c64"
+sha256 = "7b66e28cfbfb7ef660ccbfe65309bd636b7e1669e56faeab75510878c0622d6e"
+url = "https://archive.org/download/Southwester/Oct2004Southwester_djvu.txt"
+[[files]]
+bytes = 54129
+path = "news/ia_southwester/2026-12-17/raw/Oct2005Southwester_djvu.txt"
+provider_sha1 = "80d1c17957b09a2bc14f5d48ba3cfb57761ade4f"
+sha256 = "4e5bf5481cb05544b4fe30c57a83fdca9e78176b7bb48c234c3a54a8a77bd71b"
+url = "https://archive.org/download/Southwester/Oct2005Southwester_djvu.txt"
+[[files]]
+bytes = 29572
+path = "news/ia_southwester/2026-12-17/raw/Oct2006Southwester_djvu.txt"
+provider_sha1 = "282d5906a30b6b7d8b055d9352575c1071b02996"
+sha256 = "5e77408e5dde5370d7e1c7d2b52aff8eacb3ae2ed002cbddb2ea1d0909702cf9"
+url = "https://archive.org/download/Southwester/Oct2006Southwester_djvu.txt"
+[[files]]
+bytes = 38429
+path = "news/ia_southwester/2026-12-17/raw/Oct2007Southwester_djvu.txt"
+provider_sha1 = "411dd5cf66b752ef6ca5b350c60004c55e27148f"
+sha256 = "a7892b1b1bed241d17acad928eea6e34f17e4ed7e962c8c689b8fb052f5e059e"
+url = "https://archive.org/download/Southwester/Oct2007Southwester_djvu.txt"
+[[files]]
+bytes = 31204
+path = "news/ia_southwester/2026-12-17/raw/Oct2008Southwester_djvu.txt"
+provider_sha1 = "d8c92a8c62d0d203aa95f8fddbe7f0404796e684"
+sha256 = "e8b94679da1c65707db2ee41764d26a99be6d86af13ea654d8b3f5efdca45bac"
+url = "https://archive.org/download/Southwester/Oct2008Southwester_djvu.txt"
+[[files]]
+bytes = 87129
+path = "news/ia_southwester/2026-12-17/raw/Oct2009Southwester_djvu.txt"
+provider_sha1 = "693c892dce8ce8300beb3b955864bd187ddf93cb"
+sha256 = "c963a48690688e8ef89d3b2fca35faeac1187ffab6bf170a7d9d6cd51133f720"
+url = "https://archive.org/download/Southwester/Oct2009Southwester_djvu.txt"
+[[files]]
+bytes = 81062
+path = "news/ia_southwester/2026-12-17/raw/Oct2014Southwester_djvu.txt"
+provider_sha1 = "f6a0cbdf3dfa6ca5a149a95b89cfbe96535f5a4f"
+sha256 = "22ec0b756b30e96711eaf6078704202689f2409f435dc5ada1e6760633f4b0b3"
+url = "https://archive.org/download/Southwester/Oct2014Southwester_djvu.txt"
+[[files]]
+bytes = 84829
+path = "news/ia_southwester/2026-12-17/raw/October2010Southwester_djvu.txt"
+provider_sha1 = "e9057f1d25bded5440d5db038dc58dafdfcd1d82"
+sha256 = "4d3cefc360ae5bf528dd15b2185411f43d9069071dd89597d96295f7a07f399d"
+url = "https://archive.org/download/Southwester/October2010Southwester_djvu.txt"
+[[files]]
+bytes = 70552
+path = "news/ia_southwester/2026-12-17/raw/October2011Southwester_djvu.txt"
+provider_sha1 = "319870b2a770d008910d6fdaf701874a9dfbdccc"
+sha256 = "6d967283bf17e2763c16b656ed807e0923af32f9e8603178382ea3eec751ceb9"
+url = "https://archive.org/download/Southwester/October2011Southwester_djvu.txt"
+[[files]]
+bytes = 75289
+path = "news/ia_southwester/2026-12-17/raw/October2012Southwester_djvu.txt"
+provider_sha1 = "18714f99b75fba404c5b84891ed9590f29006d79"
+sha256 = "1bbe635d919c044d61238dffc4b2312dc17966968c07a70221f3e204a1693fef"
+url = "https://archive.org/download/Southwester/October2012Southwester_djvu.txt"
+[[files]]
+bytes = 111924
+path = "news/ia_southwester/2026-12-17/raw/SW Guide 1965-66_djvu.txt"
+provider_sha1 = "717c78170d2044356d750e84917bde34e16bb95c"
+sha256 = "4b08c679bd8e1dca26dacc28dcbe2675bf5efa3888683b2a5b036da3cbbc8d5c"
+url = "https://archive.org/download/Southwester/SW%20Guide%201965-66_djvu.txt"
+[[files]]
+bytes = 75956
+path = "news/ia_southwester/2026-12-17/raw/Sept1993Southwester_djvu.txt"
+provider_sha1 = "90f4d3732491d2af190f8c9de419e020f25881fe"
+sha256 = "87293401e2f4dba395983b7a7e4fa30c4d2075859e7552b3cbab2aeb29d0c27f"
+url = "https://archive.org/download/Southwester/Sept1993Southwester_djvu.txt"
+[[files]]
+bytes = 42842
+path = "news/ia_southwester/2026-12-17/raw/Sept1994Southwester_djvu.txt"
+provider_sha1 = "f6e1e0e81b5edc9b11d88e0e1cc13c647639fe1d"
+sha256 = "4ef076daacfb14d0b4a90b74b57beef70c9d9c255a564df5e7f4c5a2e757bda7"
+url = "https://archive.org/download/Southwester/Sept1994Southwester_djvu.txt"
+[[files]]
+bytes = 35858
+path = "news/ia_southwester/2026-12-17/raw/Sept2000Southwester_djvu.txt"
+provider_sha1 = "601722be0f3d0f2be11a484f688ba539535dbcb5"
+sha256 = "deb904437ebaf325762b15565016250a61881b544bf36f71c7080bdc2cc1136d"
+url = "https://archive.org/download/Southwester/Sept2000Southwester_djvu.txt"
+[[files]]
+bytes = 10844
+path = "news/ia_southwester/2026-12-17/raw/Sept2002Southwester_djvu.txt"
+provider_sha1 = "176c722e7f1c88dda296ca98fd44e1a2e1b720be"
+sha256 = "5379e29914b2a750bb95312196ebe236398a6b3f232a7fcbabbafcc9ed148612"
+url = "https://archive.org/download/Southwester/Sept2002Southwester_djvu.txt"
+[[files]]
+bytes = 46531
+path = "news/ia_southwester/2026-12-17/raw/Sept2004Southwester_djvu.txt"
+provider_sha1 = "a26266b33162026043441cb62e0edab039489e10"
+sha256 = "8ad37f6ff7368f379f10ea32edeaa7595ec9fd6a2cf6a73487055def3ae42443"
+url = "https://archive.org/download/Southwester/Sept2004Southwester_djvu.txt"
+[[files]]
+bytes = 54993
+path = "news/ia_southwester/2026-12-17/raw/Sept2005Southwester_djvu.txt"
+provider_sha1 = "fbdc379ffe689bd422e7a9881d90eb1eb9fd8306"
+sha256 = "067cc6757af87632be5abbca9176a64633bf8607f1cc907e90e5e4e78cfb1907"
+url = "https://archive.org/download/Southwester/Sept2005Southwester_djvu.txt"
+[[files]]
+bytes = 39289
+path = "news/ia_southwester/2026-12-17/raw/Sept2006Southwester_djvu.txt"
+provider_sha1 = "1f5a3e4b80dc4419ebff6b22a3a7ba0ceb3a2a62"
+sha256 = "7b54d3705193feb42c2e95c25286b56378fdbcbf71f53a3c3492d56b5a128713"
+url = "https://archive.org/download/Southwester/Sept2006Southwester_djvu.txt"
+[[files]]
+bytes = 42062
+path = "news/ia_southwester/2026-12-17/raw/Sept2007Southwester_djvu.txt"
+provider_sha1 = "b04bf115363bf62e3c3995c3d3dfb425bcc62937"
+sha256 = "3d35497e39afa187bf73ce73b04ce790631316a44e7f508fcf114c0fa1868139"
+url = "https://archive.org/download/Southwester/Sept2007Southwester_djvu.txt"
+[[files]]
+bytes = 30028
+path = "news/ia_southwester/2026-12-17/raw/Sept2008Southwester_djvu.txt"
+provider_sha1 = "123e98e10f59ab0da2a4a080e7ffcc21d8feabdf"
+sha256 = "edf2a76b97ad304544706a9bb496f20cea640b75be3b872bf7ce4dc4d2133f19"
+url = "https://archive.org/download/Southwester/Sept2008Southwester_djvu.txt"
+[[files]]
+bytes = 84946
+path = "news/ia_southwester/2026-12-17/raw/Sept2009Southwester_djvu.txt"
+provider_sha1 = "9dfe594ee8e9b13a763c3f9599ae919a68f5bace"
+sha256 = "95811308c64c13ac0130da463d4cc344a3d66dd64ea2b3640caf58211ca2b6c0"
+url = "https://archive.org/download/Southwester/Sept2009Southwester_djvu.txt"
+[[files]]
+bytes = 65721
+path = "news/ia_southwester/2026-12-17/raw/Sept2013Southwester_djvu.txt"
+provider_sha1 = "f352e3eaad26a9bc8539255707d0e53ad658ba6e"
+sha256 = "14e3bc5a7d7e08dceef0aee8f2712e62f5e9770f7cb1487927c5843bce0bd7b7"
+url = "https://archive.org/download/Southwester/Sept2013Southwester_djvu.txt"
+[[files]]
+bytes = 76908
+path = "news/ia_southwester/2026-12-17/raw/Sept2014Southwester_djvu.txt"
+provider_sha1 = "2b03e512926516f14e7bb299aa16174e6562cc41"
+sha256 = "60a29298add53a3327391de2b1cdd6f073cb7cb02a156dc5f23a029c377a502f"
+url = "https://archive.org/download/Southwester/Sept2014Southwester_djvu.txt"
+[[files]]
+bytes = 48131
+path = "news/ia_southwester/2026-12-17/raw/Sept_oct1990Southwester_djvu.txt"
+provider_sha1 = "7d2a0b591d56e18d7ac581e8593e229b1d304f2e"
+sha256 = "a5e62a23540c5fae5ace6f2bab20553249a2e8209d6879daf4eefd7280c919dd"
+url = "https://archive.org/download/Southwester/Sept_oct1990Southwester_djvu.txt"
+[[files]]
+bytes = 44594
+path = "news/ia_southwester/2026-12-17/raw/Sept_oct1991Southwester_djvu.txt"
+provider_sha1 = "65e2b34d2e2c9a589f1ff70d2948fe62271e8649"
+sha256 = "25cb2e1d24a3104ccfaa820029140c69257cf0d4994971924b6db48fcdc5115a"
+url = "https://archive.org/download/Southwester/Sept_oct1991Southwester_djvu.txt"
+[[files]]
+bytes = 53126
+path = "news/ia_southwester/2026-12-17/raw/Sept_oct1992Southwester_djvu.txt"
+provider_sha1 = "ce3d7087f6274c7079ff6069e28d135e8e015bec"
+sha256 = "ed254eb911dd90d09c4ea7f565daa27205c6c14733646b15311c6760fa4c1e5f"
+url = "https://archive.org/download/Southwester/Sept_oct1992Southwester_djvu.txt"
+[[files]]
+bytes = 51400
+path = "news/ia_southwester/2026-12-17/raw/Sept_oct2003Southwester_djvu.txt"
+provider_sha1 = "9867ecfb73e1dd6147192a4fc15248797df020df"
+sha256 = "f90422cc70a83848ee6409b738aa9538b7f311b58d4e2abb980f6f9e35fddaf9"
+url = "https://archive.org/download/Southwester/Sept_oct2003Southwester_djvu.txt"
+[[files]]
+bytes = 75520
+path = "news/ia_southwester/2026-12-17/raw/September2010Southwester_djvu.txt"
+provider_sha1 = "507e620fb96a55b54d4496fbe1e8225c4734a2c5"
+sha256 = "f9f74600801d361a8e18f60c0b2e4836d78f8a14ec7f5ca286e8ae8af3df1b94"
+url = "https://archive.org/download/Southwester/September2010Southwester_djvu.txt"
+[[files]]
+bytes = 91277
+path = "news/ia_southwester/2026-12-17/raw/September2011Southwester_djvu.txt"
+provider_sha1 = "fdc501f2d4c1836a80061caed60783d99e4bb84e"
+sha256 = "f0e49efea2311a4165b336e32239a2fbb1f5a65d97d368577ed3c8243dce7558"
+url = "https://archive.org/download/Southwester/September2011Southwester_djvu.txt"
+[[files]]
+bytes = 78825
+path = "news/ia_southwester/2026-12-17/raw/September2012Southwester_djvu.txt"
+provider_sha1 = "83620be311614cdcf55f80855240cd77138c024b"
+sha256 = "80c6c39da3a70a30b9bdf65f85cbf246c6ffda857f00dc8cc8335ca0afd67ae1"
+url = "https://archive.org/download/Southwester/September2012Southwester_djvu.txt"
+
+[format_inspection]
+archive_id = "Southwester"
+empty_files = 0
+maximum_characters = 463809
+median_characters = 47932
+minimum_characters = 146
+provider_checksums_verified = true
+source_unit = "Issue or multi-issue OCR text; article segmentation not supplied"
+text_bytes = 18638650
+text_files = 279

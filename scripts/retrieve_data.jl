@@ -5,7 +5,7 @@ include(joinpath(@__DIR__, "..", "src", "SourceRetrieval.jl"))
 using .SourceRetrieval
 
 function retrieve_data(args)
-    length(args) == 4 || error("Usage: julia scripts/retrieve_data.jl plan|verify|fetch noaa|latimes|all DATA_ROOT NEW_REPORT.toml")
+    length(args) == 4 || error("Usage: julia scripts/retrieve_data.jl plan|verify|fetch COLLECTION_ID|all DATA_ROOT NEW_REPORT.toml")
     action, selection, raw_root, raw_report = args
     action in ("plan", "verify", "fetch") || error("Unknown retrieval action: $action")
     repo = normpath(joinpath(@__DIR__, ".."))

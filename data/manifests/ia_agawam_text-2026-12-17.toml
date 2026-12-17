@@ -1,0 +1,2522 @@
+data_root_env = "WEATHER_EXTREMES_DATA"
+julia_version = "1.13.4"
+rights = "Item/publisher terms; no general redistribution permission verified"
+scope = "All currently listed DjVu text files for this Archive item; issue/article boundaries are not supplied as article records"
+snapshot_date = "2026-12-17"
+source = "Agawam Independent — Internet Archive OCR text"
+source_url = "https://archive.org/details/AG_IND_1961_1972"
+verified_at_utc = "2026-12-17T11:25:39.274Z"
+
+[[files]]
+bytes = 66170
+path = "news/ia_agawam/2026-12-17/raw/1961-11-30_V04_N33_djvu.txt"
+provider_sha1 = "94d651b469c4a0b3da303f4b7ed3a5301cf068d3"
+sha256 = "c24786cb49c7db816f1de6e0ec4e80168bf15df4e3579a166dc10e154d4df56b"
+url = "https://archive.org/download/AG_IND_1961_1972/1961-11-30_V04_N33_djvu.txt"
+[[files]]
+bytes = 69835
+path = "news/ia_agawam/2026-12-17/raw/1961-12-07_V04_N34_djvu.txt"
+provider_sha1 = "4474f326286754455444794e40267f976b61e87b"
+sha256 = "36598416db2823d37acb197b9dfcdea63e4c7a3e7c0b6f6d4bd9beecfc4db0a9"
+url = "https://archive.org/download/AG_IND_1961_1972/1961-12-07_V04_N34_djvu.txt"
+[[files]]
+bytes = 59032
+path = "news/ia_agawam/2026-12-17/raw/1961-12-14_V04-N35_djvu.txt"
+provider_sha1 = "2a7ed679ff9884d1c700f3185e0265461c2e0bb1"
+sha256 = "f1c7f2fdcf4352a10cd11eec1ccab7043fe20d620d3d8b857415aa07ead00c2d"
+url = "https://archive.org/download/AG_IND_1961_1972/1961-12-14_V04-N35_djvu.txt"
+[[files]]
+bytes = 95587
+path = "news/ia_agawam/2026-12-17/raw/1961-12-21_V04_N36_djvu.txt"
+provider_sha1 = "565c4a08b6addc7a9566b6362b8e9687be72622e"
+sha256 = "4f19b77877db1c7335f824d87af19168eca15fad06600bca1e463ebcfe916d2f"
+url = "https://archive.org/download/AG_IND_1961_1972/1961-12-21_V04_N36_djvu.txt"
+[[files]]
+bytes = 61055
+path = "news/ia_agawam/2026-12-17/raw/1961-12-28_V04_N37_djvu.txt"
+provider_sha1 = "37c215af87dd93981382f8d6739b43150d2b9831"
+sha256 = "2b83a9c2e9b3eb9769901d263a6c2ca7d584c7606a2f2baf067177547e95caa7"
+url = "https://archive.org/download/AG_IND_1961_1972/1961-12-28_V04_N37_djvu.txt"
+[[files]]
+bytes = 70215
+path = "news/ia_agawam/2026-12-17/raw/1962-01-04_V04_N38_djvu.txt"
+provider_sha1 = "33f9a5ed80133a49f7b259b229dd94dfe4b8f61f"
+sha256 = "d073a11e8a695b606eb29aab769313dfc15a5aa2acb5303d3cf4e3c72e528ff8"
+url = "https://archive.org/download/AG_IND_1961_1972/1962-01-04_V04_N38_djvu.txt"
+[[files]]
+bytes = 73818
+path = "news/ia_agawam/2026-12-17/raw/1962-01-11_V04_N39_djvu.txt"
+provider_sha1 = "d081bc184b0f590e2afc062396a13172a6e0d94d"
+sha256 = "92b1797429b7040a9904fd33db1c2f325e9282ebac06263b70d7d693f868be89"
+url = "https://archive.org/download/AG_IND_1961_1972/1962-01-11_V04_N39_djvu.txt"
+[[files]]
+bytes = 66281
+path = "news/ia_agawam/2026-12-17/raw/1962-01-18_V04_N40_djvu.txt"
+provider_sha1 = "944febaae68f4b4941e6b94daf96efcf549fd698"
+sha256 = "5a070d4e31e9a183b60f5b9f90471f67478d0982ff7f4164a59ae05f8b6c80e9"
+url = "https://archive.org/download/AG_IND_1961_1972/1962-01-18_V04_N40_djvu.txt"
+[[files]]
+bytes = 75716
+path = "news/ia_agawam/2026-12-17/raw/1962-01-25_V04_N41_djvu.txt"
+provider_sha1 = "a64b567f6f01d90b9be55f6d8cd3fbe114b808ed"
+sha256 = "aa312e6e1de696a60928aa9b9f9e0e2ae227ac49c470eda5324aa46b25cc387d"
+url = "https://archive.org/download/AG_IND_1961_1972/1962-01-25_V04_N41_djvu.txt"
+[[files]]
+bytes = 65423
+path = "news/ia_agawam/2026-12-17/raw/1962-02-01_V04_N42_djvu.txt"
+provider_sha1 = "af4c7cd77f544e408867b2624c3821daadd07b73"
+sha256 = "d60b9a695031b7c94cf5da498fcfb3309cbdb1ee59fe7f2682680cbbd12bd1c8"
+url = "https://archive.org/download/AG_IND_1961_1972/1962-02-01_V04_N42_djvu.txt"
+[[files]]
+bytes = 63254
+path = "news/ia_agawam/2026-12-17/raw/1962-02-08_V04_N43_djvu.txt"
+provider_sha1 = "7f0bff5d0bdcf0b9cbfb01f07cf6f6593a0a7d1c"
+sha256 = "5ef74eb43157cf85355d2b44e42f6c4e4c254a6b711f169d9eef5bdd7bcdb9d3"
+url = "https://archive.org/download/AG_IND_1961_1972/1962-02-08_V04_N43_djvu.txt"
+[[files]]
+bytes = 55063
+path = "news/ia_agawam/2026-12-17/raw/1962-02-15_V04_N44_djvu.txt"
+provider_sha1 = "16cd3e6eae0c6dceb192fcc22b9162e5a64a3d81"
+sha256 = "318c57ed25e8fa2c643bccf8aacd05bc9630a1fcc0bbc6ebc6f00fde148fc6b0"
+url = "https://archive.org/download/AG_IND_1961_1972/1962-02-15_V04_N44_djvu.txt"
+[[files]]
+bytes = 68596
+path = "news/ia_agawam/2026-12-17/raw/1962-02-22_V04_N45_djvu.txt"
+provider_sha1 = "0ffc97d92000c962e0044ed220b92bb5a34e3aae"
+sha256 = "8ae992bf3ea2c219841fa773c9d792f93470df3006c82aa1538edafd3aca13da"
+url = "https://archive.org/download/AG_IND_1961_1972/1962-02-22_V04_N45_djvu.txt"
+[[files]]
+bytes = 74557
+path = "news/ia_agawam/2026-12-17/raw/1962-03-01_V04_N46_djvu.txt"
+provider_sha1 = "b045da6bf5e1c97fd69e144ff9414fc87325025e"
+sha256 = "a3b7f9d9a3531ed0714a26f2de140e86b517e26ac14d953168f8148eeed90d6c"
+url = "https://archive.org/download/AG_IND_1961_1972/1962-03-01_V04_N46_djvu.txt"
+[[files]]
+bytes = 73497
+path = "news/ia_agawam/2026-12-17/raw/1962-03-08_V04_N47_djvu.txt"
+provider_sha1 = "76e1db1660c69b1c235523a13e10c73ed91cab69"
+sha256 = "78feff5c25faad605ad49e859bf87f4f8c201b4673a405a8a2f715e795a02470"
+url = "https://archive.org/download/AG_IND_1961_1972/1962-03-08_V04_N47_djvu.txt"
+[[files]]
+bytes = 71197
+path = "news/ia_agawam/2026-12-17/raw/1962-03-15_V04_N48_djvu.txt"
+provider_sha1 = "0da54ca5da5875d04ddade9fe832c51e92324c3a"
+sha256 = "33c555ff2265f30ca359ab478753820e12f25ce57a71ab6d1f38a97025e5d4a5"
+url = "https://archive.org/download/AG_IND_1961_1972/1962-03-15_V04_N48_djvu.txt"
+[[files]]
+bytes = 76609
+path = "news/ia_agawam/2026-12-17/raw/1963-03-14_V05_N48_djvu.txt"
+provider_sha1 = "d47659a3472d383e77b6ff42dc1905600d9c116c"
+sha256 = "15a74914a6ae76c91200aaa47eb0a5fc8f60868ca6488cf95fcf7344417605bc"
+url = "https://archive.org/download/AG_IND_1961_1972/1963-03-14_V05_N48_djvu.txt"
+[[files]]
+bytes = 70278
+path = "news/ia_agawam/2026-12-17/raw/1963-03-21_V05_N49_djvu.txt"
+provider_sha1 = "716a3d294374aa41efaeed125e271a4c32cf9f60"
+sha256 = "600737afd217d1436c9502f1917815662e07457fa2f4fdec1b52120256717ed1"
+url = "https://archive.org/download/AG_IND_1961_1972/1963-03-21_V05_N49_djvu.txt"
+[[files]]
+bytes = 63179
+path = "news/ia_agawam/2026-12-17/raw/1963-03-28_V05_N50_djvu.txt"
+provider_sha1 = "07e17bbc54ecba222ad01f049db059231fc421b2"
+sha256 = "df17f5755fcfba39948bd5f8484081a5f75e5e67f6d0dc3b453d3791092894c9"
+url = "https://archive.org/download/AG_IND_1961_1972/1963-03-28_V05_N50_djvu.txt"
+[[files]]
+bytes = 55370
+path = "news/ia_agawam/2026-12-17/raw/1963-04-04_V05_N51_djvu.txt"
+provider_sha1 = "2bd79129fda7b39cc05438e235739fa6e4a81f42"
+sha256 = "5d1dccb240e4a4c112277ecd3cc93449e35ebba64933d54e06712a962d81be9d"
+url = "https://archive.org/download/AG_IND_1961_1972/1963-04-04_V05_N51_djvu.txt"
+[[files]]
+bytes = 60025
+path = "news/ia_agawam/2026-12-17/raw/1963-04-11_V05_N52_djvu.txt"
+provider_sha1 = "bb83de10babcca8ed919c03194292c0cedf64b7c"
+sha256 = "01a964f6edf0feeec3d26599949e97105901405c824e43f877162e8793a51f55"
+url = "https://archive.org/download/AG_IND_1961_1972/1963-04-11_V05_N52_djvu.txt"
+[[files]]
+bytes = 67735
+path = "news/ia_agawam/2026-12-17/raw/1963-04-18_V06_N01_djvu.txt"
+provider_sha1 = "fc8f08c1a11456b929b113f5850891f216cf301f"
+sha256 = "dbfe528c65609d39a445eda057804e9dae729c2eea1d1a7f2da266cd6960d294"
+url = "https://archive.org/download/AG_IND_1961_1972/1963-04-18_V06_N01_djvu.txt"
+[[files]]
+bytes = 64294
+path = "news/ia_agawam/2026-12-17/raw/1963-04-25_V06_N02_djvu.txt"
+provider_sha1 = "1e1c6039b07a921bf1b7d6b9911c5b3f66c9f369"
+sha256 = "0290058fd0c3654e607f14fa9de61a872ad2b8398422c63872de83b535214b9a"
+url = "https://archive.org/download/AG_IND_1961_1972/1963-04-25_V06_N02_djvu.txt"
+[[files]]
+bytes = 57808
+path = "news/ia_agawam/2026-12-17/raw/1963-05-02_V06_N03_djvu.txt"
+provider_sha1 = "e4d2996769bb252d695cbf2ae1bc06e31b4db048"
+sha256 = "cb71c1f10669023794f424451ffd6e19031b6fce3b9ba0d32a96ad98ffc46738"
+url = "https://archive.org/download/AG_IND_1961_1972/1963-05-02_V06_N03_djvu.txt"
+[[files]]
+bytes = 58555
+path = "news/ia_agawam/2026-12-17/raw/1963-05-09_V06_N04_djvu.txt"
+provider_sha1 = "a73971f1ec60847d5af223ba721a13032fe3390f"
+sha256 = "efda9d1ae586f3dfddc37d8760a318648ee6c719038a125184bc3c3f7cdc5e1e"
+url = "https://archive.org/download/AG_IND_1961_1972/1963-05-09_V06_N04_djvu.txt"
+[[files]]
+bytes = 78374
+path = "news/ia_agawam/2026-12-17/raw/1963-05-16_V06_N05_djvu.txt"
+provider_sha1 = "ea36c1c26a6c5a16d36c330a76bfb565037fe461"
+sha256 = "0295a6460a0249ab11ff1492d86f39c7c242a8352405dddd56b0a5fdc403c550"
+url = "https://archive.org/download/AG_IND_1961_1972/1963-05-16_V06_N05_djvu.txt"
+[[files]]
+bytes = 65262
+path = "news/ia_agawam/2026-12-17/raw/1963-05-23_V06_N06_djvu.txt"
+provider_sha1 = "34b6b96e35a52319558c0f8cc6ae14aefde9677e"
+sha256 = "3305340684ea68350e5667f066ad8d3d2661b3741f1d96b1d695229b96e495bf"
+url = "https://archive.org/download/AG_IND_1961_1972/1963-05-23_V06_N06_djvu.txt"
+[[files]]
+bytes = 76548
+path = "news/ia_agawam/2026-12-17/raw/1963-05-30_V06_N07_djvu.txt"
+provider_sha1 = "e1d7a0180567da8b2ae394ca0cecd800e9f20bb1"
+sha256 = "3c51d21fa863c2e4eae4ec9f558b89d43cf86a5b38445f92456d53b56a8e556d"
+url = "https://archive.org/download/AG_IND_1961_1972/1963-05-30_V06_N07_djvu.txt"
+[[files]]
+bytes = 71870
+path = "news/ia_agawam/2026-12-17/raw/1963-06-06_V06_N08_djvu.txt"
+provider_sha1 = "94d6713332e4d2ad9ca998463a5219b077097c63"
+sha256 = "eca126494d140d2892f120e64f9de7997ef96d0fa52515b5ce8e65c1a33a417e"
+url = "https://archive.org/download/AG_IND_1961_1972/1963-06-06_V06_N08_djvu.txt"
+[[files]]
+bytes = 71813
+path = "news/ia_agawam/2026-12-17/raw/1963-06-13_V06_N09_djvu.txt"
+provider_sha1 = "66589931e2cb9671992518056353c4c7764b000b"
+sha256 = "b7a8227cd6fa9e7c1059dfb35236713644483629316130a6991fb9201cf849ff"
+url = "https://archive.org/download/AG_IND_1961_1972/1963-06-13_V06_N09_djvu.txt"
+[[files]]
+bytes = 54262
+path = "news/ia_agawam/2026-12-17/raw/1963-06-20_V06_N10_djvu.txt"
+provider_sha1 = "ba5ec6db851c6a257aba64302198ad8b3f12fcb9"
+sha256 = "efdb7e0bc32cbea63165fad4e5981c93af36bbe8769dbc8d02d08ed726f2e008"
+url = "https://archive.org/download/AG_IND_1961_1972/1963-06-20_V06_N10_djvu.txt"
+[[files]]
+bytes = 67775
+path = "news/ia_agawam/2026-12-17/raw/1963-06-27_V06_N11_djvu.txt"
+provider_sha1 = "d128be813511e24442f9fb89f92d6e2808e3d34b"
+sha256 = "9e0139780aa9ec55b22732324af78c5013057e784a14c79303bcb65f9eb4dc1f"
+url = "https://archive.org/download/AG_IND_1961_1972/1963-06-27_V06_N11_djvu.txt"
+[[files]]
+bytes = 73099
+path = "news/ia_agawam/2026-12-17/raw/1963-07-04_V06_N12_djvu.txt"
+provider_sha1 = "6e11655ddb3ee304e8482204a9a5b3a93759b639"
+sha256 = "ddb232ce76124310e9daeb57b7e556f866828ed69c9825a2670a8e426a8c2df6"
+url = "https://archive.org/download/AG_IND_1961_1972/1963-07-04_V06_N12_djvu.txt"
+[[files]]
+bytes = 75548
+path = "news/ia_agawam/2026-12-17/raw/1963-07-11_V06_N13_djvu.txt"
+provider_sha1 = "2ea684c35ba29786008628c8f0d65f8eca478829"
+sha256 = "2ad1531b5f1d44ac7f7271a3489a82ed2d245a67e84879c9cd0be245babd8885"
+url = "https://archive.org/download/AG_IND_1961_1972/1963-07-11_V06_N13_djvu.txt"
+[[files]]
+bytes = 74682
+path = "news/ia_agawam/2026-12-17/raw/1963-07-18_V06_N14_djvu.txt"
+provider_sha1 = "db3405ab2b9a46e1250396aa4b29aef7f339af14"
+sha256 = "f823d03b71d6d7199619234bd229c0f836a77b0f3674a695d30bd6f436ea4c75"
+url = "https://archive.org/download/AG_IND_1961_1972/1963-07-18_V06_N14_djvu.txt"
+[[files]]
+bytes = 75060
+path = "news/ia_agawam/2026-12-17/raw/1963-07-25_V06_N15_djvu.txt"
+provider_sha1 = "858294ce751caad6438dfc8e1ac1dc57ccf7200b"
+sha256 = "f46fb651118eec263c254a9ec3efb59fb896927e77c7a3a5d4f124c322366226"
+url = "https://archive.org/download/AG_IND_1961_1972/1963-07-25_V06_N15_djvu.txt"
+[[files]]
+bytes = 70212
+path = "news/ia_agawam/2026-12-17/raw/1963-08-01_V06_N16_djvu.txt"
+provider_sha1 = "d0ba80db2f6047a98813db6e6392a025832cac66"
+sha256 = "2d5d48d98d9376057aa4f8083c7e2005b144d1580c63fb81fedd5c187a41f78a"
+url = "https://archive.org/download/AG_IND_1961_1972/1963-08-01_V06_N16_djvu.txt"
+[[files]]
+bytes = 83676
+path = "news/ia_agawam/2026-12-17/raw/1963-08-08_V06_N17_djvu.txt"
+provider_sha1 = "618cf7171484fc0890b3fb20234d2f4ee85b112d"
+sha256 = "e957fd0488ff00b793baca21e24c9898bb3be90d589b043ac0214999ed125d91"
+url = "https://archive.org/download/AG_IND_1961_1972/1963-08-08_V06_N17_djvu.txt"
+[[files]]
+bytes = 61608
+path = "news/ia_agawam/2026-12-17/raw/1963-08-15_V06-N18_djvu.txt"
+provider_sha1 = "5921f004bf62b0aecce7b8a9de01f6af5a6ef134"
+sha256 = "e182a85239e87a150c281c95b9421d6ff457db5ea3b265e22c9536db7b2ed769"
+url = "https://archive.org/download/AG_IND_1961_1972/1963-08-15_V06-N18_djvu.txt"
+[[files]]
+bytes = 75297
+path = "news/ia_agawam/2026-12-17/raw/1963-08-22_V06_N19_djvu.txt"
+provider_sha1 = "62ae48cfb0328e3cdbeaad369f627887950fd583"
+sha256 = "2002bfd7fc9e6decded4cf846532562d0883c85d6238eae1fa16221cfa6f9850"
+url = "https://archive.org/download/AG_IND_1961_1972/1963-08-22_V06_N19_djvu.txt"
+[[files]]
+bytes = 64032
+path = "news/ia_agawam/2026-12-17/raw/1963-08-29_V06_N20_djvu.txt"
+provider_sha1 = "029eaac6f2bb4d7785b5257f2d09d0584ac2dcc7"
+sha256 = "efca2a917e04a5fa720dabea260573cd772bb3a27533610a9b3c72cc3fe2e1fb"
+url = "https://archive.org/download/AG_IND_1961_1972/1963-08-29_V06_N20_djvu.txt"
+[[files]]
+bytes = 51933
+path = "news/ia_agawam/2026-12-17/raw/1963-09-05_V06_N21_djvu.txt"
+provider_sha1 = "3d5c24919e24714744680bc7187ea7adf77243c1"
+sha256 = "b7c99c77fa4633d253d78e151c0eed1278e1081a6385603eaeb49b497fd9d59b"
+url = "https://archive.org/download/AG_IND_1961_1972/1963-09-05_V06_N21_djvu.txt"
+[[files]]
+bytes = 76401
+path = "news/ia_agawam/2026-12-17/raw/1963-09-12_V06-N22_djvu.txt"
+provider_sha1 = "6bc11225fa7f350347d5c60a59368b98aa20dcb9"
+sha256 = "5c761ea3453c53761d6ea78ed1ff699bb23b7d5695c46d0ae2a5fe58d74ac85c"
+url = "https://archive.org/download/AG_IND_1961_1972/1963-09-12_V06-N22_djvu.txt"
+[[files]]
+bytes = 73109
+path = "news/ia_agawam/2026-12-17/raw/1963-09-19_V06_N23_djvu.txt"
+provider_sha1 = "383fe075d486f8384e73cbec0da6997c57650e07"
+sha256 = "cce0ed25645c57bcc766961523c5f1c4f5fe4c734b5ba376f375a3c5af3a5a53"
+url = "https://archive.org/download/AG_IND_1961_1972/1963-09-19_V06_N23_djvu.txt"
+[[files]]
+bytes = 68487
+path = "news/ia_agawam/2026-12-17/raw/1963-09-26_V06_N24_djvu.txt"
+provider_sha1 = "cb332b689013d39c1bec64e778b3db7ae8e771b2"
+sha256 = "eeed144dc63f5c54b75126bc6d5b0bbcfbc1595574d33e4af118fea43532a4fa"
+url = "https://archive.org/download/AG_IND_1961_1972/1963-09-26_V06_N24_djvu.txt"
+[[files]]
+bytes = 55991
+path = "news/ia_agawam/2026-12-17/raw/1963-10-03_V06_N25_djvu.txt"
+provider_sha1 = "bd2e6e20215863b3b8ef4abaf0d76edef65c586b"
+sha256 = "b7d974b8f7ee9db60b33e14fd45acc523b5747954aa84d855299f82a24063dd4"
+url = "https://archive.org/download/AG_IND_1961_1972/1963-10-03_V06_N25_djvu.txt"
+[[files]]
+bytes = 82360
+path = "news/ia_agawam/2026-12-17/raw/1963-10-10_V06_N26_djvu.txt"
+provider_sha1 = "992a5bed3496c15e0beab15cff8373901cf62ba7"
+sha256 = "58f8c53a91f3a7a3ca89b767dd074131aee55054acbc17b9dd76c71c96b4016e"
+url = "https://archive.org/download/AG_IND_1961_1972/1963-10-10_V06_N26_djvu.txt"
+[[files]]
+bytes = 78886
+path = "news/ia_agawam/2026-12-17/raw/1963-10-17_V06_N27_djvu.txt"
+provider_sha1 = "77bdc5b0987dc06a8358774370d5dfd274325424"
+sha256 = "c4e50c1ffeaab5d64348b5b45e0c410882dd166c4ba16c6508b0c4d9e693af46"
+url = "https://archive.org/download/AG_IND_1961_1972/1963-10-17_V06_N27_djvu.txt"
+[[files]]
+bytes = 66687
+path = "news/ia_agawam/2026-12-17/raw/1963-10-24_V06-N28_djvu.txt"
+provider_sha1 = "42f1f3405a79f1e2f87225fec56ab81c725349a0"
+sha256 = "d8e1689b2ff2d21b6d285e6f44ad67bcfb7d9be710ead456b52fd8ab0e002ddc"
+url = "https://archive.org/download/AG_IND_1961_1972/1963-10-24_V06-N28_djvu.txt"
+[[files]]
+bytes = 70057
+path = "news/ia_agawam/2026-12-17/raw/1963-10-31_V06_N29_djvu.txt"
+provider_sha1 = "bb6aab380ae3e4ac8f592d112aa8aca8dc72291e"
+sha256 = "a709b32f0e8da987d339ea119982c1e7e4e93e75da7de5259d0a15b37723dbc6"
+url = "https://archive.org/download/AG_IND_1961_1972/1963-10-31_V06_N29_djvu.txt"
+[[files]]
+bytes = 68419
+path = "news/ia_agawam/2026-12-17/raw/1963-11-07_V06_N30_djvu.txt"
+provider_sha1 = "43fea441ad8edfc1e7d413fa30337ef7cf96709e"
+sha256 = "d04256b2bb18a1233d82be8e4fc9d681be8375304fe7fe30360de4eb3b6e2509"
+url = "https://archive.org/download/AG_IND_1961_1972/1963-11-07_V06_N30_djvu.txt"
+[[files]]
+bytes = 77631
+path = "news/ia_agawam/2026-12-17/raw/1963-11-14_V06_N31_djvu.txt"
+provider_sha1 = "2a4b8237fb4f8d46e3252ec528124d53d2d349da"
+sha256 = "e95b07f25c92758e21af7f726ca39bf45e754075ec359f49151d7620db07858e"
+url = "https://archive.org/download/AG_IND_1961_1972/1963-11-14_V06_N31_djvu.txt"
+[[files]]
+bytes = 57168
+path = "news/ia_agawam/2026-12-17/raw/1963-11-21_V06_N32_djvu.txt"
+provider_sha1 = "3515c98f217c3675560e23e4ae19d15a24017ecf"
+sha256 = "4be2b2e7ec5032a712645b71c83973f461f436c5e6f64c3ea4a477c33887636f"
+url = "https://archive.org/download/AG_IND_1961_1972/1963-11-21_V06_N32_djvu.txt"
+[[files]]
+bytes = 69680
+path = "news/ia_agawam/2026-12-17/raw/1963-11-28_V06_N33_djvu.txt"
+provider_sha1 = "af9a3360535a4882f546400102d0b8939bea2908"
+sha256 = "fa5e085dfb893b7953b3da164e862d2b6f70d79a975be40a22d3ca68476bc869"
+url = "https://archive.org/download/AG_IND_1961_1972/1963-11-28_V06_N33_djvu.txt"
+[[files]]
+bytes = 61868
+path = "news/ia_agawam/2026-12-17/raw/1963-12-05_V06_N34_djvu.txt"
+provider_sha1 = "fdcb97e39721e0a6e12fe7c7bcb84efaa38c1a67"
+sha256 = "30f7c3f8b0c1d010c196369b3de986172cf0a33e00ae2a005e7a79d155338961"
+url = "https://archive.org/download/AG_IND_1961_1972/1963-12-05_V06_N34_djvu.txt"
+[[files]]
+bytes = 65537
+path = "news/ia_agawam/2026-12-17/raw/1963-12-12_V06_N35_djvu.txt"
+provider_sha1 = "0221ad2393cccad9eef8a3c52ac4cfd94f409e40"
+sha256 = "759887cbb1415c863c64b61558e914ac92319e89495d3f0b8b891973a8869c58"
+url = "https://archive.org/download/AG_IND_1961_1972/1963-12-12_V06_N35_djvu.txt"
+[[files]]
+bytes = 44131
+path = "news/ia_agawam/2026-12-17/raw/1963-12-19_V06_N36_djvu.txt"
+provider_sha1 = "fd17307cfe20e1ca6d040484e08e4d327aac04a0"
+sha256 = "30c24824bed22120165e78a2440b72265c8285ff4f633e6dafb1204fbfe5035f"
+url = "https://archive.org/download/AG_IND_1961_1972/1963-12-19_V06_N36_djvu.txt"
+[[files]]
+bytes = 62088
+path = "news/ia_agawam/2026-12-17/raw/1963-12-26_V06_N37_djvu.txt"
+provider_sha1 = "30d0514a82b30d0d418713664796ea1effef1243"
+sha256 = "9129b7e40624c34ba76e7a15f2dc46b34a565693e825ef8e65d9732c3ca562f6"
+url = "https://archive.org/download/AG_IND_1961_1972/1963-12-26_V06_N37_djvu.txt"
+[[files]]
+bytes = 78263
+path = "news/ia_agawam/2026-12-17/raw/1964-01-02_V06_N38_djvu.txt"
+provider_sha1 = "b6e26dc5240f97b0bd7c52bbdd5cd3ab1b40fc9c"
+sha256 = "a42aa990084c1df160875d20c3c90a5bcb24aadf378702f194e2be333efc4602"
+url = "https://archive.org/download/AG_IND_1961_1972/1964-01-02_V06_N38_djvu.txt"
+[[files]]
+bytes = 73083
+path = "news/ia_agawam/2026-12-17/raw/1964-01-09_V06_N39_djvu.txt"
+provider_sha1 = "7d718fec49556de1dd02cf4d29ce739a5c12d6e0"
+sha256 = "de82bd619c265de52f2718b432e8aa1d4276849e58436ea4831ac82668bba978"
+url = "https://archive.org/download/AG_IND_1961_1972/1964-01-09_V06_N39_djvu.txt"
+[[files]]
+bytes = 67988
+path = "news/ia_agawam/2026-12-17/raw/1964-01-16_V06_N40_djvu.txt"
+provider_sha1 = "459e87c30d602e6c9923b30ecd5eb11d062a6be1"
+sha256 = "90418e21402da03d34f70e498084fa553ff0a0229226c0634aeb2245558dc3b1"
+url = "https://archive.org/download/AG_IND_1961_1972/1964-01-16_V06_N40_djvu.txt"
+[[files]]
+bytes = 71374
+path = "news/ia_agawam/2026-12-17/raw/1964-01-23_V06_N41_djvu.txt"
+provider_sha1 = "00bd527f9412647c5a679cbd9df06135045ba9b2"
+sha256 = "96e9d65a87ae91f9010e87458145be3833f9ea36cb19dcbaff2030127c0095d4"
+url = "https://archive.org/download/AG_IND_1961_1972/1964-01-23_V06_N41_djvu.txt"
+[[files]]
+bytes = 74636
+path = "news/ia_agawam/2026-12-17/raw/1964-01-30_V06_N42_djvu.txt"
+provider_sha1 = "3f6fe10805e4f9f454cb1dd622d93ac654226610"
+sha256 = "b4727517e3134af616588e91ccfe6a61293dd510c020d4bf957e41d39b38275c"
+url = "https://archive.org/download/AG_IND_1961_1972/1964-01-30_V06_N42_djvu.txt"
+[[files]]
+bytes = 65763
+path = "news/ia_agawam/2026-12-17/raw/1964-02-06_V06_N43_djvu.txt"
+provider_sha1 = "d1f6dd120c722465d6786fbfa27111a558e3000e"
+sha256 = "5152e290d3057b7e2e94925253e1b9ba21eff53176b980a978278bcd58947a86"
+url = "https://archive.org/download/AG_IND_1961_1972/1964-02-06_V06_N43_djvu.txt"
+[[files]]
+bytes = 73022
+path = "news/ia_agawam/2026-12-17/raw/1964-02-13_V06_N44_djvu.txt"
+provider_sha1 = "a3c8c477e53fe118d314f20f66d504bddab76937"
+sha256 = "8a0e9e84dc4767af73f3f7de312dbbfa43855c196f88b5de2ad44afe5b998ca8"
+url = "https://archive.org/download/AG_IND_1961_1972/1964-02-13_V06_N44_djvu.txt"
+[[files]]
+bytes = 65642
+path = "news/ia_agawam/2026-12-17/raw/1964-02-20_V06_N45_djvu.txt"
+provider_sha1 = "fafd9cad203a01e04143652ad5a844345619f588"
+sha256 = "a0dce5fb48f813f29e06a1c254b8763f90ff6319bcac46a19cc3f29363ee2f84"
+url = "https://archive.org/download/AG_IND_1961_1972/1964-02-20_V06_N45_djvu.txt"
+[[files]]
+bytes = 69182
+path = "news/ia_agawam/2026-12-17/raw/1964-02-27_V06_N46_djvu.txt"
+provider_sha1 = "7dd87c02e23a5a78961526b8b322e6e59ab1bff2"
+sha256 = "d4bd4dd2d63ae26dfca0ade642bca3266d18d95ee816e3198fefdfaaa11eca7a"
+url = "https://archive.org/download/AG_IND_1961_1972/1964-02-27_V06_N46_djvu.txt"
+[[files]]
+bytes = 66983
+path = "news/ia_agawam/2026-12-17/raw/1964-03-05_V06_N47_djvu.txt"
+provider_sha1 = "756e9642898c298466888fd92c6ed5b3eac4e776"
+sha256 = "bca4932ace09d3ad0d978a3d2582e37bb2687046f78dd30c5a179614858e71c4"
+url = "https://archive.org/download/AG_IND_1961_1972/1964-03-05_V06_N47_djvu.txt"
+[[files]]
+bytes = 79188
+path = "news/ia_agawam/2026-12-17/raw/1964-03-12_V06_N48_djvu.txt"
+provider_sha1 = "c7da1e02f705ee974ca8e9e7cd28bebf068300af"
+sha256 = "c090511efc0f0f40740d10defdba046ccc85fc893dee69bbf6ffed550f49568f"
+url = "https://archive.org/download/AG_IND_1961_1972/1964-03-12_V06_N48_djvu.txt"
+[[files]]
+bytes = 58536
+path = "news/ia_agawam/2026-12-17/raw/1964-03-26_V06_N50_djvu.txt"
+provider_sha1 = "6ec53bbd57ad206dacc31a1324f90259e1213436"
+sha256 = "df7e81ef5680345259f7f47069216c0c16fae716ff08f60622268b900d98b432"
+url = "https://archive.org/download/AG_IND_1961_1972/1964-03-26_V06_N50_djvu.txt"
+[[files]]
+bytes = 63343
+path = "news/ia_agawam/2026-12-17/raw/1964-04-02_V06_N51_djvu.txt"
+provider_sha1 = "57d4432cb99e4c36ef43e53d6782851c7e424c27"
+sha256 = "50e5a607b2b69df8ff80cd1de2abc6b7192985b1d9fb6e73f1a755c9064d1bf1"
+url = "https://archive.org/download/AG_IND_1961_1972/1964-04-02_V06_N51_djvu.txt"
+[[files]]
+bytes = 68307
+path = "news/ia_agawam/2026-12-17/raw/1964-04-09_V06_N52_djvu.txt"
+provider_sha1 = "88b8c28751eb314024003235b7a73f8ae744702b"
+sha256 = "dc1695a04ca875f5c80f297086941406291fa2387b504f889b1737ce1674484d"
+url = "https://archive.org/download/AG_IND_1961_1972/1964-04-09_V06_N52_djvu.txt"
+[[files]]
+bytes = 60266
+path = "news/ia_agawam/2026-12-17/raw/1964-04-16_V07_N01_djvu.txt"
+provider_sha1 = "1146fa653b5017a99befea2b2dc34b108d769657"
+sha256 = "cceaf4ac1430059497c161cdebf2b2e40b3ea66d685ce02ca47a65851695eb7e"
+url = "https://archive.org/download/AG_IND_1961_1972/1964-04-16_V07_N01_djvu.txt"
+[[files]]
+bytes = 65989
+path = "news/ia_agawam/2026-12-17/raw/1964-04-23_V07_N02_djvu.txt"
+provider_sha1 = "16761c2cde32fe11112decb465e3ce4b4aaf035f"
+sha256 = "60a7a42c9be7b0324f1d97b71af4cb0e5b4a237e71999e48b9272c79b4b465b0"
+url = "https://archive.org/download/AG_IND_1961_1972/1964-04-23_V07_N02_djvu.txt"
+[[files]]
+bytes = 70784
+path = "news/ia_agawam/2026-12-17/raw/1964-04-30_V07_N03_djvu.txt"
+provider_sha1 = "17da1a1920b896bae6e2588a9fb1c50e40ff7c34"
+sha256 = "e4a046a42ab7649fde46ab5b14ab55a8b3e1042d62c36409ee6070dfa9c76529"
+url = "https://archive.org/download/AG_IND_1961_1972/1964-04-30_V07_N03_djvu.txt"
+[[files]]
+bytes = 71271
+path = "news/ia_agawam/2026-12-17/raw/1964-05-07_V07_N04_djvu.txt"
+provider_sha1 = "064f5dbd13fc790aa932728a923e753c33c5b01f"
+sha256 = "4b14ac7c2e039947dacf71bad37889bb4418f9620a016c33c8f57b78e7c3f48d"
+url = "https://archive.org/download/AG_IND_1961_1972/1964-05-07_V07_N04_djvu.txt"
+[[files]]
+bytes = 69539
+path = "news/ia_agawam/2026-12-17/raw/1964-05-14_V07_N05_djvu.txt"
+provider_sha1 = "4efa5284de20ddae69609bf074399613ae62f76e"
+sha256 = "bb939ee99ef028e140c5ae4a7718fbe84f1406af32e7567dc7e48ba36fa93ee7"
+url = "https://archive.org/download/AG_IND_1961_1972/1964-05-14_V07_N05_djvu.txt"
+[[files]]
+bytes = 70897
+path = "news/ia_agawam/2026-12-17/raw/1964-05-21)V07_N06_djvu.txt"
+provider_sha1 = "79597878fa0df90cf22ac0b71408da60fcc791ea"
+sha256 = "63d4d8d763e01993f9f33266bc6416dbe86479afc7ae14ff83d375578acfc93f"
+url = "https://archive.org/download/AG_IND_1961_1972/1964-05-21)V07_N06_djvu.txt"
+[[files]]
+bytes = 64631
+path = "news/ia_agawam/2026-12-17/raw/1964-05-28_V07_N07_djvu.txt"
+provider_sha1 = "1ea18a0f2afbef1690dc9e2a482676eb7704b9d9"
+sha256 = "455ce3e8e2c755769e39cd9052b23bbdf0356f6ca7d1a27bfe1b79a2c6da2e95"
+url = "https://archive.org/download/AG_IND_1961_1972/1964-05-28_V07_N07_djvu.txt"
+[[files]]
+bytes = 66884
+path = "news/ia_agawam/2026-12-17/raw/1964-06-04_V07_N08_djvu.txt"
+provider_sha1 = "d540a6af2b8ec690d822511d300f833979a46ee3"
+sha256 = "83328ebbcddb6609152439981c3686f227d5ef6fee8631bef12e9a1a05ee53f8"
+url = "https://archive.org/download/AG_IND_1961_1972/1964-06-04_V07_N08_djvu.txt"
+[[files]]
+bytes = 74777
+path = "news/ia_agawam/2026-12-17/raw/1964-06-11_V07_N09_djvu.txt"
+provider_sha1 = "ba810859b509bfb9a81e101415abf5b683b12b77"
+sha256 = "4b5820530feb431f0b2c49eb6f3e1c01cd2ff4381c6ac57c32191642c87b53df"
+url = "https://archive.org/download/AG_IND_1961_1972/1964-06-11_V07_N09_djvu.txt"
+[[files]]
+bytes = 57909
+path = "news/ia_agawam/2026-12-17/raw/1964-06-18_V07_N10_djvu.txt"
+provider_sha1 = "23362de927ff589c159960951180c2a4fe6e3fba"
+sha256 = "80c042d1685a0fd52931549e18ab504634eae8e712003353d762bddb4a22d2d4"
+url = "https://archive.org/download/AG_IND_1961_1972/1964-06-18_V07_N10_djvu.txt"
+[[files]]
+bytes = 75379
+path = "news/ia_agawam/2026-12-17/raw/1964-06-25_V07_N11_djvu.txt"
+provider_sha1 = "d9366e427d54d366c5aaf1ba9210e376690ff3bc"
+sha256 = "1dba9f93cf50ae86eff42c86b5eab3571eb1b411bd97f29d1ca2a5cc0b956b16"
+url = "https://archive.org/download/AG_IND_1961_1972/1964-06-25_V07_N11_djvu.txt"
+[[files]]
+bytes = 60743
+path = "news/ia_agawam/2026-12-17/raw/1964-07-02_V07_N12_djvu.txt"
+provider_sha1 = "2d2178d5bd71a5adf555dffc897e327391da8111"
+sha256 = "63df5d4f3fb87c0f2d1ecf249943c0ee80aad000bdb96ec37078bb451f416839"
+url = "https://archive.org/download/AG_IND_1961_1972/1964-07-02_V07_N12_djvu.txt"
+[[files]]
+bytes = 68832
+path = "news/ia_agawam/2026-12-17/raw/1964-07-09_V07_N13_djvu.txt"
+provider_sha1 = "f17542fd6d40a5c8c86f2b9e3ee24966ee875431"
+sha256 = "67ffb379dc587bde1c69b557332aaf3178b9dee80aec577519c29db63545ae17"
+url = "https://archive.org/download/AG_IND_1961_1972/1964-07-09_V07_N13_djvu.txt"
+[[files]]
+bytes = 66875
+path = "news/ia_agawam/2026-12-17/raw/1964-07-16_V07_N14_djvu.txt"
+provider_sha1 = "f60cdad11128428817ed6c933568168c74149193"
+sha256 = "7b1034c56248ce26558be4d22f397a5072d6961de70c4ce7a5428204773ffe56"
+url = "https://archive.org/download/AG_IND_1961_1972/1964-07-16_V07_N14_djvu.txt"
+[[files]]
+bytes = 57213
+path = "news/ia_agawam/2026-12-17/raw/1964-07-23_V07_N15_djvu.txt"
+provider_sha1 = "c476052c7a3b3f25b9c5acde08302811f38d320e"
+sha256 = "e2bbe863b51c138fc7cd64019627f7e3294a1c2f6d049ee717d570483bfc4618"
+url = "https://archive.org/download/AG_IND_1961_1972/1964-07-23_V07_N15_djvu.txt"
+[[files]]
+bytes = 75984
+path = "news/ia_agawam/2026-12-17/raw/1964-07-30_V07_N16_djvu.txt"
+provider_sha1 = "651483fbbd2c1b4da771a0ea8b18a1bd646c8127"
+sha256 = "9884acb5a6d97950dc50e44156e3f5d26e41b9a4e08f0d2540b44e631194617e"
+url = "https://archive.org/download/AG_IND_1961_1972/1964-07-30_V07_N16_djvu.txt"
+[[files]]
+bytes = 76778
+path = "news/ia_agawam/2026-12-17/raw/1964-08-06_V07_N17_djvu.txt"
+provider_sha1 = "a8df4e110bf012351558243a902dcee57c8dfd4a"
+sha256 = "9489ccffe87aa4e8e84bb4141fd77f8e7b4dca44999b0887970e23725df773b0"
+url = "https://archive.org/download/AG_IND_1961_1972/1964-08-06_V07_N17_djvu.txt"
+[[files]]
+bytes = 66605
+path = "news/ia_agawam/2026-12-17/raw/1964-08-13_V07_N18_djvu.txt"
+provider_sha1 = "e253de5c79eb36d59a4973d56fda8edb8b008e3f"
+sha256 = "e2fe1b0869049bcb199495790e8120045121a4f759362ffbb1293f5fb04fb75f"
+url = "https://archive.org/download/AG_IND_1961_1972/1964-08-13_V07_N18_djvu.txt"
+[[files]]
+bytes = 57513
+path = "news/ia_agawam/2026-12-17/raw/1964-08-20_V07_N19_djvu.txt"
+provider_sha1 = "da1cdc60ca9f04940cc61e344940c2c485aceb8c"
+sha256 = "7d31f183be14caac1355a5a547975ff5c3eb6661da0b73e56905babc0d930e37"
+url = "https://archive.org/download/AG_IND_1961_1972/1964-08-20_V07_N19_djvu.txt"
+[[files]]
+bytes = 67513
+path = "news/ia_agawam/2026-12-17/raw/1964-08-27_V07_N20_djvu.txt"
+provider_sha1 = "09503042845ce5a98d56efb5d42bbec5078fc6ce"
+sha256 = "7643f2d09bf15bbd6a3beafa5d883d66b1094ad454575f46cd19195f5ee49c3f"
+url = "https://archive.org/download/AG_IND_1961_1972/1964-08-27_V07_N20_djvu.txt"
+[[files]]
+bytes = 59522
+path = "news/ia_agawam/2026-12-17/raw/1964-09-03_V07_N21_djvu.txt"
+provider_sha1 = "de83849e167e4019ace138c191da987789f51be1"
+sha256 = "40b4630df3b68370c8be21dcda3ef2e7b6cee23da2541fe94c0fa6b088929ade"
+url = "https://archive.org/download/AG_IND_1961_1972/1964-09-03_V07_N21_djvu.txt"
+[[files]]
+bytes = 50100
+path = "news/ia_agawam/2026-12-17/raw/1964-09-10_V07_N22_djvu.txt"
+provider_sha1 = "76e8f8b05a6cb70cd618e80174399999da9f054a"
+sha256 = "8222d017a7c5886c5ef9848b5d4a0c4b504bcc76bab241f7f7c9ab7bf764faae"
+url = "https://archive.org/download/AG_IND_1961_1972/1964-09-10_V07_N22_djvu.txt"
+[[files]]
+bytes = 60543
+path = "news/ia_agawam/2026-12-17/raw/1964-09-17_V07_N23_djvu.txt"
+provider_sha1 = "68d7664f1917312a2d30421b715962da487c223a"
+sha256 = "2fb8d3f223fcbd700e1d325fdca793ea3f60ebd998396aa47212956dfa38f92a"
+url = "https://archive.org/download/AG_IND_1961_1972/1964-09-17_V07_N23_djvu.txt"
+[[files]]
+bytes = 63281
+path = "news/ia_agawam/2026-12-17/raw/1964-09-24_V07_N24_djvu.txt"
+provider_sha1 = "5436472ca9d978a76c292b71f165277a60c3f4ed"
+sha256 = "4a03b52c134c59c9ef45fd811ba9968f40c8a419e3b27f1d76f3a1b99d9ef54b"
+url = "https://archive.org/download/AG_IND_1961_1972/1964-09-24_V07_N24_djvu.txt"
+[[files]]
+bytes = 65543
+path = "news/ia_agawam/2026-12-17/raw/1964-10-01_V07_N25_djvu.txt"
+provider_sha1 = "cf3f3a9fb70b229a3bfef52fda8f69f555b88997"
+sha256 = "731b65531c9e392c52eab31424f2e5732a58373c9e531c4efedf526126e1a9c3"
+url = "https://archive.org/download/AG_IND_1961_1972/1964-10-01_V07_N25_djvu.txt"
+[[files]]
+bytes = 51350
+path = "news/ia_agawam/2026-12-17/raw/1964-10-08_V07_N26_djvu.txt"
+provider_sha1 = "17e43672ffce143ac0359766230cd9908ee427d4"
+sha256 = "a2c2aba0525f28f2b387f7218612638db15c2e5d7e7e3fa061a1113228a0b31e"
+url = "https://archive.org/download/AG_IND_1961_1972/1964-10-08_V07_N26_djvu.txt"
+[[files]]
+bytes = 59671
+path = "news/ia_agawam/2026-12-17/raw/1964-10-15_V07_N27_djvu.txt"
+provider_sha1 = "c374831720d893f9b71cde35bea67c5601d74974"
+sha256 = "79cfe3309575d6dfe17ec08cb77d87ff56e29831579accc357c6f5b81bb5344e"
+url = "https://archive.org/download/AG_IND_1961_1972/1964-10-15_V07_N27_djvu.txt"
+[[files]]
+bytes = 58908
+path = "news/ia_agawam/2026-12-17/raw/1964-10-22_V07_N28_djvu.txt"
+provider_sha1 = "322aaf36edb7ccfb3f1e279eeab08df701bf7141"
+sha256 = "950efe582b9b625544f132cabd4bb843e370c58362a2fd2be969d1478ec6be7c"
+url = "https://archive.org/download/AG_IND_1961_1972/1964-10-22_V07_N28_djvu.txt"
+[[files]]
+bytes = 58754
+path = "news/ia_agawam/2026-12-17/raw/1964-10-29_V07_N29_djvu.txt"
+provider_sha1 = "2837049e5cdf046bbb333acc5fa7345bd01d9ba5"
+sha256 = "92528aa320efa3ad99fc420587e399d5f54da4f5676f7199bc353880b4c358de"
+url = "https://archive.org/download/AG_IND_1961_1972/1964-10-29_V07_N29_djvu.txt"
+[[files]]
+bytes = 72548
+path = "news/ia_agawam/2026-12-17/raw/1964-11-05_V07_N30_djvu.txt"
+provider_sha1 = "361853ecc5b12cfd5172c3fd61aa7d000f549c7b"
+sha256 = "76ff6d806160b0432cf96680636dcdffdb366cc3b22273a19d7070f7c0005b9a"
+url = "https://archive.org/download/AG_IND_1961_1972/1964-11-05_V07_N30_djvu.txt"
+[[files]]
+bytes = 47824
+path = "news/ia_agawam/2026-12-17/raw/1964-11-12_V07_N31_djvu.txt"
+provider_sha1 = "585934c4346e48c2dab60ca3a15cac238eb2e019"
+sha256 = "327ff7127385a962bb2f8ffb6166285884bdd32ca57b42799e8ce00d3d901791"
+url = "https://archive.org/download/AG_IND_1961_1972/1964-11-12_V07_N31_djvu.txt"
+[[files]]
+bytes = 57443
+path = "news/ia_agawam/2026-12-17/raw/1964-11-19_V07_N32_djvu.txt"
+provider_sha1 = "597391fd002885d6f698733457f7338e0c26477b"
+sha256 = "b89ec8bada83f4353f92cb83197d700547070c390f8235f829cced7394d6651d"
+url = "https://archive.org/download/AG_IND_1961_1972/1964-11-19_V07_N32_djvu.txt"
+[[files]]
+bytes = 72104
+path = "news/ia_agawam/2026-12-17/raw/1964-11-26_V07_N33_djvu.txt"
+provider_sha1 = "81fb8b3d0881de40f7172dd8d57b1861ad164c54"
+sha256 = "3c9b46afc9520a15ca5e8988222d75756add312e4923fb3a6b69c6eb3899f0ca"
+url = "https://archive.org/download/AG_IND_1961_1972/1964-11-26_V07_N33_djvu.txt"
+[[files]]
+bytes = 64192
+path = "news/ia_agawam/2026-12-17/raw/1964-12-03_V07_N34_djvu.txt"
+provider_sha1 = "7405e41d3f648eb53c52cab66bd910491da424c5"
+sha256 = "eb6a4dd6059a56fe7fb2dd34d61620227c6347ad1645bd5412e43174eaddafb0"
+url = "https://archive.org/download/AG_IND_1961_1972/1964-12-03_V07_N34_djvu.txt"
+[[files]]
+bytes = 56710
+path = "news/ia_agawam/2026-12-17/raw/1964-12-10_V07_N35_djvu.txt"
+provider_sha1 = "768770bb9eaa69f79ebdacc93e6ffa55606c55e9"
+sha256 = "cc2287cfd659956943c0015d9b3bdaf55ceb7def5dfb5d373d9e9ae730f72dd1"
+url = "https://archive.org/download/AG_IND_1961_1972/1964-12-10_V07_N35_djvu.txt"
+[[files]]
+bytes = 55948
+path = "news/ia_agawam/2026-12-17/raw/1964-12-17_V07_N36_djvu.txt"
+provider_sha1 = "73b57cffc826ae9e375775a4ac3e805df9fa9ce0"
+sha256 = "417228246885ec8bb170a071c3a61f576e4285eebfbcb39d1b7b7866313214d7"
+url = "https://archive.org/download/AG_IND_1961_1972/1964-12-17_V07_N36_djvu.txt"
+[[files]]
+bytes = 91123
+path = "news/ia_agawam/2026-12-17/raw/1964-12-24_V07_N37_djvu.txt"
+provider_sha1 = "960956ef8c9ef29ea80222e4b10e09424d7e0ed9"
+sha256 = "4819c11aa3438879faef31f7badaa15d583f30631266ec1df1465a681eb7b202"
+url = "https://archive.org/download/AG_IND_1961_1972/1964-12-24_V07_N37_djvu.txt"
+[[files]]
+bytes = 56611
+path = "news/ia_agawam/2026-12-17/raw/1964-12-31_V07_N38_djvu.txt"
+provider_sha1 = "16848645c977b590618f053a6e2ae61c798ea796"
+sha256 = "e6d40b1fe23bad4d5ac4d7519e66aeafa5cdbb55976ec9e98c7e708078621954"
+url = "https://archive.org/download/AG_IND_1961_1972/1964-12-31_V07_N38_djvu.txt"
+[[files]]
+bytes = 73670
+path = "news/ia_agawam/2026-12-17/raw/1965-01-07_V07_N39_djvu.txt"
+provider_sha1 = "37595006be2736aa8df492a90a20e80a391f973f"
+sha256 = "0837a95007b19c5a786894b55d4fcf2d6f241dc9048144155c823ce11dbfbce2"
+url = "https://archive.org/download/AG_IND_1961_1972/1965-01-07_V07_N39_djvu.txt"
+[[files]]
+bytes = 67746
+path = "news/ia_agawam/2026-12-17/raw/1965-01-14_V07_N40_djvu.txt"
+provider_sha1 = "42bd939874a52c4d3e8188bd326d43795c18e001"
+sha256 = "1c9ec0d1be2720786774482124337b39aa7f95619d4c93f7e05b978895a2a195"
+url = "https://archive.org/download/AG_IND_1961_1972/1965-01-14_V07_N40_djvu.txt"
+[[files]]
+bytes = 65993
+path = "news/ia_agawam/2026-12-17/raw/1965-01-21_V07_N41_djvu.txt"
+provider_sha1 = "90eb368bc7478b0a63107a9cb05366c253c9082a"
+sha256 = "bb4eea2310c5ab8d912c9e9f5b4c9aeee1843ceafb40bacc2d1e7fb80b2ef204"
+url = "https://archive.org/download/AG_IND_1961_1972/1965-01-21_V07_N41_djvu.txt"
+[[files]]
+bytes = 63920
+path = "news/ia_agawam/2026-12-17/raw/1965-01-28_V07_N42_djvu.txt"
+provider_sha1 = "8d755d9232f998b6b331593220d09d3076e20c70"
+sha256 = "4f97ecefd2bed2f76c10b57fc4bdea0a044c65f1c313179f07ffbe37d230f4d5"
+url = "https://archive.org/download/AG_IND_1961_1972/1965-01-28_V07_N42_djvu.txt"
+[[files]]
+bytes = 63861
+path = "news/ia_agawam/2026-12-17/raw/1965-02-04_V07_N43_djvu.txt"
+provider_sha1 = "029f2da6371d6678e6b198120d4d5136ec376a76"
+sha256 = "70d7bd87c66dd22d0ea09fe530252218bb4cebb0dcccf2daea43197f51420e26"
+url = "https://archive.org/download/AG_IND_1961_1972/1965-02-04_V07_N43_djvu.txt"
+[[files]]
+bytes = 67332
+path = "news/ia_agawam/2026-12-17/raw/1965-02-11_V07_N44_djvu.txt"
+provider_sha1 = "a83fff3748e12336c23ea144ae3a59ab67e36785"
+sha256 = "c8fc9505f1f25304df1c85289003bde1259b16a514e27f816823eb7847f85d3a"
+url = "https://archive.org/download/AG_IND_1961_1972/1965-02-11_V07_N44_djvu.txt"
+[[files]]
+bytes = 66650
+path = "news/ia_agawam/2026-12-17/raw/1965-02-18_V07_N45_djvu.txt"
+provider_sha1 = "f64111a245f3d3764b06e362d5e70ea20b54b1dd"
+sha256 = "448d5e2f04e39f8ac6928ba22feb7b315c9d75e51cf92aef1766ee8b374d3d57"
+url = "https://archive.org/download/AG_IND_1961_1972/1965-02-18_V07_N45_djvu.txt"
+[[files]]
+bytes = 69170
+path = "news/ia_agawam/2026-12-17/raw/1965-02-25_V07_N46_djvu.txt"
+provider_sha1 = "9758121bc3f8d2eb4571815f6b2c9c67fc68e72e"
+sha256 = "af7895819e2b86c146d5810f8c7a3cfac4b76b1f0ec01a0d27791961f8ceb7cd"
+url = "https://archive.org/download/AG_IND_1961_1972/1965-02-25_V07_N46_djvu.txt"
+[[files]]
+bytes = 78408
+path = "news/ia_agawam/2026-12-17/raw/1965-03-04_V07_N47_djvu.txt"
+provider_sha1 = "7e52c4001fb327a7f4201a2159920c7894eb8fa8"
+sha256 = "f81b116546e9aea8a170b2723d27c458ceb401225353394ff197e5de0f4f9429"
+url = "https://archive.org/download/AG_IND_1961_1972/1965-03-04_V07_N47_djvu.txt"
+[[files]]
+bytes = 78495
+path = "news/ia_agawam/2026-12-17/raw/1965-03-11_V07_N48_djvu.txt"
+provider_sha1 = "eb26bf6bde0f0e12a5ba4e0ff16f6430fbb7b29c"
+sha256 = "adc5b597fa6d0bf0b0ae12104447abd5c3211541716d01d87b373542dcff3407"
+url = "https://archive.org/download/AG_IND_1961_1972/1965-03-11_V07_N48_djvu.txt"
+[[files]]
+bytes = 71464
+path = "news/ia_agawam/2026-12-17/raw/1965-03-18_V07_N49_djvu.txt"
+provider_sha1 = "e3aaf565ce43f5645c5a0a8c94f87fc8924a87da"
+sha256 = "d1247661199befe7754fe66d89575cf7d06bce11dabf8279bc19ab68c1ef814a"
+url = "https://archive.org/download/AG_IND_1961_1972/1965-03-18_V07_N49_djvu.txt"
+[[files]]
+bytes = 73839
+path = "news/ia_agawam/2026-12-17/raw/1965-03-25_V07_N50_djvu.txt"
+provider_sha1 = "baae4862636b21211a2c26797548769dad1794f0"
+sha256 = "5860550981faf2d57b387a350c1623d3c79d31be675c1fe52315e25f92a0d96a"
+url = "https://archive.org/download/AG_IND_1961_1972/1965-03-25_V07_N50_djvu.txt"
+[[files]]
+bytes = 64828
+path = "news/ia_agawam/2026-12-17/raw/1965-04-01_V07_N51_djvu.txt"
+provider_sha1 = "346a27671ff3609213fe998d963c6101fa1a0ea3"
+sha256 = "6063999bdd1fd7019a8b50ce83ae9cda79eae10e632793c145bd26ad00e88c89"
+url = "https://archive.org/download/AG_IND_1961_1972/1965-04-01_V07_N51_djvu.txt"
+[[files]]
+bytes = 51376
+path = "news/ia_agawam/2026-12-17/raw/1965-04-08_V07_N52_djvu.txt"
+provider_sha1 = "9594733fc8142a6f3e193a52ff82782989b51116"
+sha256 = "fd4b8565ac546dee8793142aaebeb6ed943735f7f3232d5085594dd21776a30f"
+url = "https://archive.org/download/AG_IND_1961_1972/1965-04-08_V07_N52_djvu.txt"
+[[files]]
+bytes = 67560
+path = "news/ia_agawam/2026-12-17/raw/1965-04-15_V08_N01_djvu.txt"
+provider_sha1 = "6d009cc0848391635e0457b138eb797fb7b6b23f"
+sha256 = "05395ee74151c5d5927eba8fc53b7c5ee78538a0e0c1d10d551d9779e14e1d2c"
+url = "https://archive.org/download/AG_IND_1961_1972/1965-04-15_V08_N01_djvu.txt"
+[[files]]
+bytes = 78502
+path = "news/ia_agawam/2026-12-17/raw/1965-04-22_V08_N02_djvu.txt"
+provider_sha1 = "3881f5e07fac82afc9947b7084ba3d0533867131"
+sha256 = "6e7a4d7ccb182aeadb6bdccef35c36aac6ea6bed653982d466196eb434cd3b6f"
+url = "https://archive.org/download/AG_IND_1961_1972/1965-04-22_V08_N02_djvu.txt"
+[[files]]
+bytes = 71219
+path = "news/ia_agawam/2026-12-17/raw/1965-04-29_V08_N03_djvu.txt"
+provider_sha1 = "36c38df26ee8ace106f53d296038036317056862"
+sha256 = "a54d90d50602b4e58268c418f1bf07b2bdae6d7e4d3efe51d64bc531bc8cc4ae"
+url = "https://archive.org/download/AG_IND_1961_1972/1965-04-29_V08_N03_djvu.txt"
+[[files]]
+bytes = 55778
+path = "news/ia_agawam/2026-12-17/raw/1965-05-06_V08_N04_djvu.txt"
+provider_sha1 = "6144e6d869e8041cf71bc91ec5693a9787207a1c"
+sha256 = "885aee6b0c7af6af6f97dcb5955a09834419fd656b01e265fcc01e38519b1d16"
+url = "https://archive.org/download/AG_IND_1961_1972/1965-05-06_V08_N04_djvu.txt"
+[[files]]
+bytes = 67641
+path = "news/ia_agawam/2026-12-17/raw/1965-05-13_V08_N05_djvu.txt"
+provider_sha1 = "f7afdef6b19a300c248ec66aed6da4100aae6513"
+sha256 = "b57bd73acf92812f2f6a70f3142a369ffe048c621a108a289ed3c4c8c34ce179"
+url = "https://archive.org/download/AG_IND_1961_1972/1965-05-13_V08_N05_djvu.txt"
+[[files]]
+bytes = 78252
+path = "news/ia_agawam/2026-12-17/raw/1965-05-20_V08_N06_djvu.txt"
+provider_sha1 = "71faeaa046791cbb16366c8cca31266e6f5dc914"
+sha256 = "4fccf24f6f13a6bf1a54a52a6766d5015fb8ab1cfc672f286df01ddf4043e013"
+url = "https://archive.org/download/AG_IND_1961_1972/1965-05-20_V08_N06_djvu.txt"
+[[files]]
+bytes = 67957
+path = "news/ia_agawam/2026-12-17/raw/1965-05-27_V08_N07_djvu.txt"
+provider_sha1 = "4ea5e076f67b656f4177b6296476839a28beedee"
+sha256 = "dc5d100302cd950809ae0fa750c1039bf85856fae2cc68aa2fe8811f00d7ca87"
+url = "https://archive.org/download/AG_IND_1961_1972/1965-05-27_V08_N07_djvu.txt"
+[[files]]
+bytes = 76720
+path = "news/ia_agawam/2026-12-17/raw/1965-06-03_V08_N08_djvu.txt"
+provider_sha1 = "776d95822e6f120759d9aee2479c198750cf673d"
+sha256 = "416058091e28e9c6bfd4f6cb9dce24bc3abd94ddc4aa19a5bfc83ede5eecea7e"
+url = "https://archive.org/download/AG_IND_1961_1972/1965-06-03_V08_N08_djvu.txt"
+[[files]]
+bytes = 60669
+path = "news/ia_agawam/2026-12-17/raw/1965-06-10_V08_N09_djvu.txt"
+provider_sha1 = "951de251cc14dfceabb9d041986ce02c96aa4e06"
+sha256 = "a9816b2c7f9c98203d8bece5cf95ac11ee20af64b7779945cc3fad64f77a7d3a"
+url = "https://archive.org/download/AG_IND_1961_1972/1965-06-10_V08_N09_djvu.txt"
+[[files]]
+bytes = 66056
+path = "news/ia_agawam/2026-12-17/raw/1965-06-17_V08_N10_djvu.txt"
+provider_sha1 = "635e6862ad398f271030939ca23e0b9c5cd340ce"
+sha256 = "bd31c8cc0a2fa9d43b857bb9b3f5bf71d57b64d16b6edd051ecd708b55b8fd54"
+url = "https://archive.org/download/AG_IND_1961_1972/1965-06-17_V08_N10_djvu.txt"
+[[files]]
+bytes = 63364
+path = "news/ia_agawam/2026-12-17/raw/1965-06-24_V08_N11_djvu.txt"
+provider_sha1 = "7bef282cf09e6e5026888ed10bc667221f62703d"
+sha256 = "c6bd0bbbb56f8a34ec566e32cf91d44a1fd6b4e77f66e90f7bc747bc643a1ef5"
+url = "https://archive.org/download/AG_IND_1961_1972/1965-06-24_V08_N11_djvu.txt"
+[[files]]
+bytes = 72022
+path = "news/ia_agawam/2026-12-17/raw/1965-07-08_V08_N13_djvu.txt"
+provider_sha1 = "442fec5c24d3b1e52d38cad859087c2f5560831d"
+sha256 = "6b2632d8da736a160ec456a0ecfe87c1d7aee5fdd45c2d01543633e86573db97"
+url = "https://archive.org/download/AG_IND_1961_1972/1965-07-08_V08_N13_djvu.txt"
+[[files]]
+bytes = 58871
+path = "news/ia_agawam/2026-12-17/raw/1965-07-15_V08_N14_djvu.txt"
+provider_sha1 = "124cbd45cd898ef863f89feb05cd353810f06e4b"
+sha256 = "89dc83d562122b675b117936f786375a8eb59a82e328b75c602261cbc0d6e6ba"
+url = "https://archive.org/download/AG_IND_1961_1972/1965-07-15_V08_N14_djvu.txt"
+[[files]]
+bytes = 77197
+path = "news/ia_agawam/2026-12-17/raw/1965-07-22_V08_N15_djvu.txt"
+provider_sha1 = "c31ae0c48f517d9a9bea99c413cadce49f3b09b8"
+sha256 = "f6bfbc4e396289789c27144d475fd0b0595721dc8e9775dfb96acbfb47401be9"
+url = "https://archive.org/download/AG_IND_1961_1972/1965-07-22_V08_N15_djvu.txt"
+[[files]]
+bytes = 55800
+path = "news/ia_agawam/2026-12-17/raw/1965-07-29_V08_N16_djvu.txt"
+provider_sha1 = "669a4ea31e601c73dec69bb3e5c0a787b57bd14e"
+sha256 = "4413f2cd250da7ba55d54b2fd5e6be7ef7cb0f98f766eda319f0b61402ecd54a"
+url = "https://archive.org/download/AG_IND_1961_1972/1965-07-29_V08_N16_djvu.txt"
+[[files]]
+bytes = 66665
+path = "news/ia_agawam/2026-12-17/raw/1965-08-05_V08_N17_djvu.txt"
+provider_sha1 = "fe259b19b7a01ca848c3fd3dc54cca36c8288d9b"
+sha256 = "70dee6f291f92de031afdf22c90794ac8874ca99ef85da5c2710433ba98f6dac"
+url = "https://archive.org/download/AG_IND_1961_1972/1965-08-05_V08_N17_djvu.txt"
+[[files]]
+bytes = 67810
+path = "news/ia_agawam/2026-12-17/raw/1965-08-12_V08_N18_djvu.txt"
+provider_sha1 = "caea0522c77b27bf0d508e4962dfbc6cbdd7d731"
+sha256 = "1f52380b009d2b57b142a33f1b86348bc68d3680d77865bdfd63de840ce9f85c"
+url = "https://archive.org/download/AG_IND_1961_1972/1965-08-12_V08_N18_djvu.txt"
+[[files]]
+bytes = 67116
+path = "news/ia_agawam/2026-12-17/raw/1965-08-19_V08_N19_djvu.txt"
+provider_sha1 = "439c0ae6f31de87df0f96b3d3050346e18873d33"
+sha256 = "8de719719820a523219825cee42e2f4a2a256f50ca1828aa8a0d9309bffcff79"
+url = "https://archive.org/download/AG_IND_1961_1972/1965-08-19_V08_N19_djvu.txt"
+[[files]]
+bytes = 72196
+path = "news/ia_agawam/2026-12-17/raw/1965-08-26_V08_N20_djvu.txt"
+provider_sha1 = "8609af0a50388266394b473fb185d42fdafce242"
+sha256 = "2b2ad90e3de0998ad2e5167cca4a060f5debcade549a90cc0d39f84907a3cbee"
+url = "https://archive.org/download/AG_IND_1961_1972/1965-08-26_V08_N20_djvu.txt"
+[[files]]
+bytes = 74522
+path = "news/ia_agawam/2026-12-17/raw/1965-09-02_V08_N21_djvu.txt"
+provider_sha1 = "377e26837898afcbd609406e33f3fe81fe495537"
+sha256 = "45f04f26b011e4b3e5e0892224044ed33372bad7c8c3b4fb827782e8b3808e34"
+url = "https://archive.org/download/AG_IND_1961_1972/1965-09-02_V08_N21_djvu.txt"
+[[files]]
+bytes = 64971
+path = "news/ia_agawam/2026-12-17/raw/1965-09-09_V08_N22_djvu.txt"
+provider_sha1 = "a80e16666742a046e6b38f5cc2b52c7ada4ee28a"
+sha256 = "bf72bc16c3ba6f337261c32eb4d5e6ab10cf3e94eb10a2a10361594859015f1e"
+url = "https://archive.org/download/AG_IND_1961_1972/1965-09-09_V08_N22_djvu.txt"
+[[files]]
+bytes = 59502
+path = "news/ia_agawam/2026-12-17/raw/1965-09-16_V08_N23_djvu.txt"
+provider_sha1 = "94245f840fd6761f35a6f17bc7e3cbfc1c5d7dec"
+sha256 = "0e201e26495212fdb9e7949b5122d3b008f3d013f4999751a15c096d1337eb48"
+url = "https://archive.org/download/AG_IND_1961_1972/1965-09-16_V08_N23_djvu.txt"
+[[files]]
+bytes = 69762
+path = "news/ia_agawam/2026-12-17/raw/1965-09-23_V08_N24_djvu.txt"
+provider_sha1 = "0d71399a0d3dd37ed7ebbead1504821c7068be6d"
+sha256 = "dd750c0f8946730cf8426be96a41eca8c5a4057700b3146ba268623a8afec8d0"
+url = "https://archive.org/download/AG_IND_1961_1972/1965-09-23_V08_N24_djvu.txt"
+[[files]]
+bytes = 72607
+path = "news/ia_agawam/2026-12-17/raw/1965-09-30_V08_N25_djvu.txt"
+provider_sha1 = "67a5b31fca901324c16f6c7a90435defb703c0cf"
+sha256 = "f0f8f03356f8e9f3157e43cdb1987271440e9536448d43df46b59972a2a46926"
+url = "https://archive.org/download/AG_IND_1961_1972/1965-09-30_V08_N25_djvu.txt"
+[[files]]
+bytes = 68521
+path = "news/ia_agawam/2026-12-17/raw/1965-10-07_V08_N26_djvu.txt"
+provider_sha1 = "dcbbd365b5b058aa25ab22f176bc03f241b1ddb9"
+sha256 = "7ea6a2b26dca0e30605e2021034d9c11491e6e6a1371647b5958d415e190781a"
+url = "https://archive.org/download/AG_IND_1961_1972/1965-10-07_V08_N26_djvu.txt"
+[[files]]
+bytes = 64945
+path = "news/ia_agawam/2026-12-17/raw/1965-10-14_V08_N27_djvu.txt"
+provider_sha1 = "4fdb416b60f4eb9974047702a54cbe7efeb62872"
+sha256 = "ddb02819c25200124475feb920bbd3b8c1489aa62b34884754b630400de8411a"
+url = "https://archive.org/download/AG_IND_1961_1972/1965-10-14_V08_N27_djvu.txt"
+[[files]]
+bytes = 69791
+path = "news/ia_agawam/2026-12-17/raw/1965-10-21_V08_N28_djvu.txt"
+provider_sha1 = "ba679ceed2e8b51fbd2ccb4c34152f043cd57b1e"
+sha256 = "b4f7a4ca9c26a0024b84cf4e511b9cd737456bb9fb6cd2719f167c01d0ececfd"
+url = "https://archive.org/download/AG_IND_1961_1972/1965-10-21_V08_N28_djvu.txt"
+[[files]]
+bytes = 74984
+path = "news/ia_agawam/2026-12-17/raw/1965-10-28_V08_N29_djvu.txt"
+provider_sha1 = "7f6a33baa3937318456cec088142711f96dffef8"
+sha256 = "9c6feb6d476db45bef90e39cd9ab916d5a9e7d80f78f710575d0b66fa2507753"
+url = "https://archive.org/download/AG_IND_1961_1972/1965-10-28_V08_N29_djvu.txt"
+[[files]]
+bytes = 65175
+path = "news/ia_agawam/2026-12-17/raw/1965-11-04_V08_N30_djvu.txt"
+provider_sha1 = "825afeb24dd5b9c9c75346fa827bff403a00d33f"
+sha256 = "f4d8a355d29c8954b08b9bad3f563e8d2f25288ad106f1676a48a415ef49ad84"
+url = "https://archive.org/download/AG_IND_1961_1972/1965-11-04_V08_N30_djvu.txt"
+[[files]]
+bytes = 59733
+path = "news/ia_agawam/2026-12-17/raw/1965-11-11_V08_N31_djvu.txt"
+provider_sha1 = "e8b11a584296bfbaa46bbb86773b4a19575fce34"
+sha256 = "fd658996cd5ad89a7251520423ff66c42175288dca2a814a1caf17c82cc50a7c"
+url = "https://archive.org/download/AG_IND_1961_1972/1965-11-11_V08_N31_djvu.txt"
+[[files]]
+bytes = 67289
+path = "news/ia_agawam/2026-12-17/raw/1965-11-18_V08_N32_djvu.txt"
+provider_sha1 = "6f4136da330f3b5afeb9a4c071fd04c200b2a286"
+sha256 = "04e89da769cd2164491af7e5eb444d06a97a93e193f1ecc617ec9f9fdd88f51a"
+url = "https://archive.org/download/AG_IND_1961_1972/1965-11-18_V08_N32_djvu.txt"
+[[files]]
+bytes = 68986
+path = "news/ia_agawam/2026-12-17/raw/1965-11-25_V08_N33_djvu.txt"
+provider_sha1 = "1f1ffdebcbf261c71ee6d0ba36f8ba3846ee495e"
+sha256 = "efca12731c595a9cfad1c22543c6d29aa63184493c21d29fce8ab4d341e2fc0f"
+url = "https://archive.org/download/AG_IND_1961_1972/1965-11-25_V08_N33_djvu.txt"
+[[files]]
+bytes = 66306
+path = "news/ia_agawam/2026-12-17/raw/1965-12-02_V08_N34_djvu.txt"
+provider_sha1 = "3277c6614bfb4e399e76a271457e1a04f73d787a"
+sha256 = "89b706ee118b7160228954475c0f6295364db1f5ca6d725bbd5a433100f64a43"
+url = "https://archive.org/download/AG_IND_1961_1972/1965-12-02_V08_N34_djvu.txt"
+[[files]]
+bytes = 62421
+path = "news/ia_agawam/2026-12-17/raw/1965-12-09_V08_N35_djvu.txt"
+provider_sha1 = "b11ed765a563c1a43bdc1f800468dd1bce17e92b"
+sha256 = "4ce445d06021fecb22ef2a66e2c3706c1e493ac79a2dee174aa32c1dff7f7e84"
+url = "https://archive.org/download/AG_IND_1961_1972/1965-12-09_V08_N35_djvu.txt"
+[[files]]
+bytes = 59286
+path = "news/ia_agawam/2026-12-17/raw/1965-12-16_V08_N36_djvu.txt"
+provider_sha1 = "307968f8295fc4415e9377a33d55169f3c7367d0"
+sha256 = "e415f494166c42e6fe3d44b6f291f7583c9df92ad7a8e2e4fb6f0b1e0603f9a4"
+url = "https://archive.org/download/AG_IND_1961_1972/1965-12-16_V08_N36_djvu.txt"
+[[files]]
+bytes = 89407
+path = "news/ia_agawam/2026-12-17/raw/1965-12-23_V08_N37_djvu.txt"
+provider_sha1 = "2c689b57d3280812ef11593f58ea55daf6427d56"
+sha256 = "cd9ac0473a1fa83a29997b5956631babe18c0bd3dc135c99dd9d5dcf3f633fcb"
+url = "https://archive.org/download/AG_IND_1961_1972/1965-12-23_V08_N37_djvu.txt"
+[[files]]
+bytes = 57594
+path = "news/ia_agawam/2026-12-17/raw/1965-12-30_V08_N38_djvu.txt"
+provider_sha1 = "aff03da9d42b0e8e68afeb33d4c1e2aa60e297a0"
+sha256 = "be46996a54e9b89be40c1e7494c4a36edd303c094db63963084adde75b55b9d8"
+url = "https://archive.org/download/AG_IND_1961_1972/1965-12-30_V08_N38_djvu.txt"
+[[files]]
+bytes = 64998
+path = "news/ia_agawam/2026-12-17/raw/1966-01-06_V08_N39_djvu.txt"
+provider_sha1 = "2441dbfdf3a83521c561e5483965dac84e04bcfc"
+sha256 = "f2df8fb65ac86de3656c6b5008c1f8c14ca5254e8aa8e897ca101628076ddc17"
+url = "https://archive.org/download/AG_IND_1961_1972/1966-01-06_V08_N39_djvu.txt"
+[[files]]
+bytes = 64629
+path = "news/ia_agawam/2026-12-17/raw/1966-01-13_V08_N40_djvu.txt"
+provider_sha1 = "2df1c6749833bf2d4a325bccbcb7f49137cf3809"
+sha256 = "84acb02233ad4be04a6e100735716eff9fa532073d23a35436b4296ead21db6f"
+url = "https://archive.org/download/AG_IND_1961_1972/1966-01-13_V08_N40_djvu.txt"
+[[files]]
+bytes = 71270
+path = "news/ia_agawam/2026-12-17/raw/1966-01-20_V08_N41_djvu.txt"
+provider_sha1 = "77aa908aab54ccfc123b5b672488ca43615a036f"
+sha256 = "15912ccce9851acb979abe9d146d08818f5daddf8029459e03875695cd6d9bbf"
+url = "https://archive.org/download/AG_IND_1961_1972/1966-01-20_V08_N41_djvu.txt"
+[[files]]
+bytes = 52892
+path = "news/ia_agawam/2026-12-17/raw/1966-01-27_V08_N42_djvu.txt"
+provider_sha1 = "f112c2ba6b376873df61e8e1f0df08780a33e4b4"
+sha256 = "cbac80cb8c0ca1555c8deb40033d9c5592f8b739f7d0276ccf20543cd6da63a5"
+url = "https://archive.org/download/AG_IND_1961_1972/1966-01-27_V08_N42_djvu.txt"
+[[files]]
+bytes = 64046
+path = "news/ia_agawam/2026-12-17/raw/1966-02-03_V08_N43_djvu.txt"
+provider_sha1 = "43c42444af8e4b871cdea36945d10702a545d57d"
+sha256 = "6778c2f6fe85106ceff37aa79cc03a053bdb3900c899f757f36335d9ccee7567"
+url = "https://archive.org/download/AG_IND_1961_1972/1966-02-03_V08_N43_djvu.txt"
+[[files]]
+bytes = 61221
+path = "news/ia_agawam/2026-12-17/raw/1966-02-10_V08_N44_djvu.txt"
+provider_sha1 = "a320c17fde4fbe498df129d62559183f1f491574"
+sha256 = "23a1c285e2c42802edc3aa2f795f4b0c0760f15593a3d79041825cb643a25955"
+url = "https://archive.org/download/AG_IND_1961_1972/1966-02-10_V08_N44_djvu.txt"
+[[files]]
+bytes = 72138
+path = "news/ia_agawam/2026-12-17/raw/1966-02-17_V08_N45_djvu.txt"
+provider_sha1 = "636e90e8bb55839f30cc6bc1ee86dfa8588bcc42"
+sha256 = "388477deabc04c4e2c40df7acc5dc3304c65bece6cc51d9f71d4ba8893d35c1b"
+url = "https://archive.org/download/AG_IND_1961_1972/1966-02-17_V08_N45_djvu.txt"
+[[files]]
+bytes = 75928
+path = "news/ia_agawam/2026-12-17/raw/1966-02-24_V08_N46_djvu.txt"
+provider_sha1 = "0cbd9bb20d8de6390e9526c58cb9d14225650fb3"
+sha256 = "dd417e93155baa671b564907cd8378a89a9d07451a0833c72aa063ad7061ac09"
+url = "https://archive.org/download/AG_IND_1961_1972/1966-02-24_V08_N46_djvu.txt"
+[[files]]
+bytes = 76889
+path = "news/ia_agawam/2026-12-17/raw/1966-03-03_V08_N47_djvu.txt"
+provider_sha1 = "1e69161909c94604d8b10e39aa1581e78d5d3a81"
+sha256 = "3bf224833c8513e93fca658ac6f9815f36406aa3939c7b88edd170d8f5582738"
+url = "https://archive.org/download/AG_IND_1961_1972/1966-03-03_V08_N47_djvu.txt"
+[[files]]
+bytes = 75477
+path = "news/ia_agawam/2026-12-17/raw/1966-03-10_V08_N48_djvu.txt"
+provider_sha1 = "a08ea27bfb782cde304f4d2f7b9570434a4338cb"
+sha256 = "54f0333c9b98415c3598d2bc39bd38309530ee71ab117871d1530a5fa5ef08db"
+url = "https://archive.org/download/AG_IND_1961_1972/1966-03-10_V08_N48_djvu.txt"
+[[files]]
+bytes = 75841
+path = "news/ia_agawam/2026-12-17/raw/1966-03-17_V08_N49_djvu.txt"
+provider_sha1 = "e5874c9f849c96b069c47207282e6269b2989b99"
+sha256 = "8ca746b269104e490d180637718f71f5de3b12a0de95dff33d0dc668f2526a0f"
+url = "https://archive.org/download/AG_IND_1961_1972/1966-03-17_V08_N49_djvu.txt"
+[[files]]
+bytes = 75147
+path = "news/ia_agawam/2026-12-17/raw/1966-03-24_V08_N50_djvu.txt"
+provider_sha1 = "740384e1c33ccb2fdfde137b156a51658c9ef241"
+sha256 = "c216fc94a9c8cd16eb014278f2534e91a9f91ef1862bdb61b79294f8860d3c4b"
+url = "https://archive.org/download/AG_IND_1961_1972/1966-03-24_V08_N50_djvu.txt"
+[[files]]
+bytes = 61322
+path = "news/ia_agawam/2026-12-17/raw/1966-04-07_V08_N52_djvu.txt"
+provider_sha1 = "5f82e002201641d0ab6f7370de29a9cc4fee8e45"
+sha256 = "b6d7271e0b9ecee4e53ecf525a2c21d5058132786e21e8d3f54173f29232e907"
+url = "https://archive.org/download/AG_IND_1961_1972/1966-04-07_V08_N52_djvu.txt"
+[[files]]
+bytes = 68808
+path = "news/ia_agawam/2026-12-17/raw/1966-04-14_V09_N01_djvu.txt"
+provider_sha1 = "ddcabd20f00a865131499efacb488c2475876f25"
+sha256 = "045dba4de0282b1df6cf35743ed506e76d4669c91b3bf24f2d5a88f0f987eea3"
+url = "https://archive.org/download/AG_IND_1961_1972/1966-04-14_V09_N01_djvu.txt"
+[[files]]
+bytes = 62850
+path = "news/ia_agawam/2026-12-17/raw/1966-04-21_V09_N02_djvu.txt"
+provider_sha1 = "33175320c38122404bac3d5dfd302a9500580086"
+sha256 = "19e479e17ab82ff7400487a51655e8e7a10aec2f782df1658445dc0f60fe1ac3"
+url = "https://archive.org/download/AG_IND_1961_1972/1966-04-21_V09_N02_djvu.txt"
+[[files]]
+bytes = 62764
+path = "news/ia_agawam/2026-12-17/raw/1966-04-28_V09_N03_djvu.txt"
+provider_sha1 = "b17c5ca1a9afaddd2ceb87a231232ce94e947096"
+sha256 = "45e533a31e598516ece9a79c025f07101b683157b15e1fbeede53c464c2f0d99"
+url = "https://archive.org/download/AG_IND_1961_1972/1966-04-28_V09_N03_djvu.txt"
+[[files]]
+bytes = 80585
+path = "news/ia_agawam/2026-12-17/raw/1966-05-05_V09_N04_djvu.txt"
+provider_sha1 = "bd1b5bf5e6845eb43c9f69ee67295000f72625e5"
+sha256 = "7513f3ac1ec3d02978a47f5c77f601f473f7146d7d716f5149c82c02f5a7ba19"
+url = "https://archive.org/download/AG_IND_1961_1972/1966-05-05_V09_N04_djvu.txt"
+[[files]]
+bytes = 80440
+path = "news/ia_agawam/2026-12-17/raw/1966-05-12_V09_N05_djvu.txt"
+provider_sha1 = "1f48c65e053122e8b644a7d8ab068d97b4a3a53d"
+sha256 = "d21fb0941b66fb28b7173cbaf5df6a46af3beade873a0fb686b2045ee5386bb9"
+url = "https://archive.org/download/AG_IND_1961_1972/1966-05-12_V09_N05_djvu.txt"
+[[files]]
+bytes = 84918
+path = "news/ia_agawam/2026-12-17/raw/1966-05-19_V09_N06_djvu.txt"
+provider_sha1 = "17973c85e314059d67a6cf884cbfb09b539fa7ff"
+sha256 = "d5a6c410b41f02a4d5f7a02136835846da397f068bc7e68c7432fbd4252fd741"
+url = "https://archive.org/download/AG_IND_1961_1972/1966-05-19_V09_N06_djvu.txt"
+[[files]]
+bytes = 65411
+path = "news/ia_agawam/2026-12-17/raw/1966-05-26_V09_N07_djvu.txt"
+provider_sha1 = "1506595906e52e33496d186a9a5ffef7f9bcca09"
+sha256 = "2514cba0104e4a08f0385a7564e3e9e44bee4d1942755124e74d4b0ce3a0724f"
+url = "https://archive.org/download/AG_IND_1961_1972/1966-05-26_V09_N07_djvu.txt"
+[[files]]
+bytes = 65757
+path = "news/ia_agawam/2026-12-17/raw/1966-06-02_V09_N08_djvu.txt"
+provider_sha1 = "e3b6fe558c55faa658ccfb6a14e6d9a8a47110c5"
+sha256 = "4f580a6ee6695effe593d3bba3d9831b4ebe478da8d246f44930020d2708fe71"
+url = "https://archive.org/download/AG_IND_1961_1972/1966-06-02_V09_N08_djvu.txt"
+[[files]]
+bytes = 64791
+path = "news/ia_agawam/2026-12-17/raw/1966-06-09_V09_N09_djvu.txt"
+provider_sha1 = "65814847c843604f4a83bec5c4be326c40514206"
+sha256 = "d94faeb697327bfa820ee0bcbff0e626882a43c9d35f3b002ffd282f5bc8248b"
+url = "https://archive.org/download/AG_IND_1961_1972/1966-06-09_V09_N09_djvu.txt"
+[[files]]
+bytes = 57119
+path = "news/ia_agawam/2026-12-17/raw/1966-06-16_V09_N10_djvu.txt"
+provider_sha1 = "7decc7b510d6d259046fb1d0990e332bda73c776"
+sha256 = "4bd5f477e2e61582441edaa412e064b322603d329ab3741ef4cae47ca7bcbe03"
+url = "https://archive.org/download/AG_IND_1961_1972/1966-06-16_V09_N10_djvu.txt"
+[[files]]
+bytes = 64903
+path = "news/ia_agawam/2026-12-17/raw/1966-06-23_V09_N11_djvu.txt"
+provider_sha1 = "8bbbe5c05c95221b06903883f534ab7eafdb54f1"
+sha256 = "2e02f135c44779e43ed961b83fa0e18235bf0ae2f40d2bf5e1cc1c920b1ceae5"
+url = "https://archive.org/download/AG_IND_1961_1972/1966-06-23_V09_N11_djvu.txt"
+[[files]]
+bytes = 52319
+path = "news/ia_agawam/2026-12-17/raw/1966-06-30_V09_N12_djvu.txt"
+provider_sha1 = "7e4be839af0361ebd7b3eb9ec6431d0f5602a03c"
+sha256 = "4fe1f926684a7387d60623a4951813868be76a6993eb8c336609d41f6a14ade3"
+url = "https://archive.org/download/AG_IND_1961_1972/1966-06-30_V09_N12_djvu.txt"
+[[files]]
+bytes = 61151
+path = "news/ia_agawam/2026-12-17/raw/1966-07-07_V09_N13_djvu.txt"
+provider_sha1 = "137980a2e446dd4faf7c0f5773617e9af1fe8c1f"
+sha256 = "77f83a2545c126e78b52825b28d93aee3c37861b4368030aa794597ed1a28378"
+url = "https://archive.org/download/AG_IND_1961_1972/1966-07-07_V09_N13_djvu.txt"
+[[files]]
+bytes = 56763
+path = "news/ia_agawam/2026-12-17/raw/1966-07-14_V09_N14_djvu.txt"
+provider_sha1 = "77d36e55f144f15d608498a28288de90c6cb9e11"
+sha256 = "5464bf2991d601a647f4354a18020d42a8da95cafb2a0699eb0152c5ca2b0b95"
+url = "https://archive.org/download/AG_IND_1961_1972/1966-07-14_V09_N14_djvu.txt"
+[[files]]
+bytes = 74319
+path = "news/ia_agawam/2026-12-17/raw/1966-07-21_V09_N15_djvu.txt"
+provider_sha1 = "3c90dfa5401875f0925e4d14604435f3764bc3c4"
+sha256 = "d8f04fb3ed9e58ef2d7d96d0e9245a8ce03f89e006826759d0024bdbcc18941e"
+url = "https://archive.org/download/AG_IND_1961_1972/1966-07-21_V09_N15_djvu.txt"
+[[files]]
+bytes = 62190
+path = "news/ia_agawam/2026-12-17/raw/1966-07-28_V09_N16_djvu.txt"
+provider_sha1 = "70c765ed08f2211ad7dc2f0b3318f95d55646bb8"
+sha256 = "10ed27733c10adb0f9cd1ad41109f544579e16f83ec1006fca0f13ba6bbe8928"
+url = "https://archive.org/download/AG_IND_1961_1972/1966-07-28_V09_N16_djvu.txt"
+[[files]]
+bytes = 77936
+path = "news/ia_agawam/2026-12-17/raw/1966-08-04_V09_N17_djvu.txt"
+provider_sha1 = "1130f2620f9167fd268e2f6880f8f0f3b75ce9ac"
+sha256 = "c8ecd42b308c481136eea1b233c3d3e16753688bc2bcf1f0f0d6324195408cf0"
+url = "https://archive.org/download/AG_IND_1961_1972/1966-08-04_V09_N17_djvu.txt"
+[[files]]
+bytes = 68520
+path = "news/ia_agawam/2026-12-17/raw/1966-08-11_V09_N18_djvu.txt"
+provider_sha1 = "b2ef546f41e79db62726d62cacddfc299bd6ec91"
+sha256 = "7c2c1802302afb8142595790f9a6e6e19f48cab401c3ed335138967d7190c19d"
+url = "https://archive.org/download/AG_IND_1961_1972/1966-08-11_V09_N18_djvu.txt"
+[[files]]
+bytes = 74210
+path = "news/ia_agawam/2026-12-17/raw/1966-08-18_V09_N19_djvu.txt"
+provider_sha1 = "e0233656b905d3e4a2441d613b8d2b104a73c22f"
+sha256 = "4d6fa8f034ade3a0a6fede4c096785a163949f263afc598157a18cbd27dc2df6"
+url = "https://archive.org/download/AG_IND_1961_1972/1966-08-18_V09_N19_djvu.txt"
+[[files]]
+bytes = 71968
+path = "news/ia_agawam/2026-12-17/raw/1966-08-25_V09_N20_djvu.txt"
+provider_sha1 = "e4c324db322c1d9cbaf9af01708643c149c33c2e"
+sha256 = "ab290e4e071ba71dc65ede8d4d5732ed4f6f59cf4e6cc2f23aba9fab48c1527c"
+url = "https://archive.org/download/AG_IND_1961_1972/1966-08-25_V09_N20_djvu.txt"
+[[files]]
+bytes = 74737
+path = "news/ia_agawam/2026-12-17/raw/1966-09-01_V09_N21_djvu.txt"
+provider_sha1 = "a7ffd6e0fc177e359bc49a54d1e16f1edecfe7d6"
+sha256 = "de98914179560e9535055b901dcf353e9ddb776102b18c840ad1a983a0bd2ad7"
+url = "https://archive.org/download/AG_IND_1961_1972/1966-09-01_V09_N21_djvu.txt"
+[[files]]
+bytes = 64687
+path = "news/ia_agawam/2026-12-17/raw/1966-09-08_V09_N22_djvu.txt"
+provider_sha1 = "8b1012c848fe6ec71398e7a8ff7b3640b56e9c6a"
+sha256 = "a45a1db17018ee941f621b2e1b6f1b5de95615a6f05e0a3f9f2c59c2224b935a"
+url = "https://archive.org/download/AG_IND_1961_1972/1966-09-08_V09_N22_djvu.txt"
+[[files]]
+bytes = 71609
+path = "news/ia_agawam/2026-12-17/raw/1966-09-15_V09_N23_djvu.txt"
+provider_sha1 = "e96689eba8aaaf87aac677cf1fef9b9f61c7f157"
+sha256 = "bc189db5f28d8135c87ac7492f4cbe955775dac37d8049f30f3da2b7a0904fa8"
+url = "https://archive.org/download/AG_IND_1961_1972/1966-09-15_V09_N23_djvu.txt"
+[[files]]
+bytes = 55184
+path = "news/ia_agawam/2026-12-17/raw/1966-09-22_V09_N24_djvu.txt"
+provider_sha1 = "be2e4a421e0938bb3cec09ff0e83741c3daf49bf"
+sha256 = "c36908ffeb7f79ab1c17e3034418aea8adc9510b8fa2e0f288aa1affc1368ddb"
+url = "https://archive.org/download/AG_IND_1961_1972/1966-09-22_V09_N24_djvu.txt"
+[[files]]
+bytes = 93252
+path = "news/ia_agawam/2026-12-17/raw/1966-09-29_V09_N25_djvu.txt"
+provider_sha1 = "d704a385618b12e836d7e23955298aba859cdd94"
+sha256 = "f9a7d7bac720cf179298f18ceb523136c0008ca9e15a188e5bf93f1abe0c755a"
+url = "https://archive.org/download/AG_IND_1961_1972/1966-09-29_V09_N25_djvu.txt"
+[[files]]
+bytes = 60271
+path = "news/ia_agawam/2026-12-17/raw/1966-10-06_V09_N26_djvu.txt"
+provider_sha1 = "114159f3767b11dd5e24e7ddc108edc55c282ba8"
+sha256 = "4115ea631ddfa1baa2bfcb004753a39f140db5b52b331de1886cbac285e9e652"
+url = "https://archive.org/download/AG_IND_1961_1972/1966-10-06_V09_N26_djvu.txt"
+[[files]]
+bytes = 76956
+path = "news/ia_agawam/2026-12-17/raw/1966-10-13_V09_N27_djvu.txt"
+provider_sha1 = "549dfb4ea777ef0491544834bec33987a24206b3"
+sha256 = "c9de3ae344ffac4b5c02db0278a5aa33d4ce0a02822ec818eec0e82d67eae9c6"
+url = "https://archive.org/download/AG_IND_1961_1972/1966-10-13_V09_N27_djvu.txt"
+[[files]]
+bytes = 76218
+path = "news/ia_agawam/2026-12-17/raw/1966-10-20_V09_N28_djvu.txt"
+provider_sha1 = "030e4da061902d46965cd9f34e13fdd6bac60963"
+sha256 = "9ebca3102474b725da85b76601e4da5797a068272a6f295afe9033b5d2cc6a55"
+url = "https://archive.org/download/AG_IND_1961_1972/1966-10-20_V09_N28_djvu.txt"
+[[files]]
+bytes = 55981
+path = "news/ia_agawam/2026-12-17/raw/1966-10-27_V09_N29_djvu.txt"
+provider_sha1 = "eb6aa59f8eeba9925442b86ee28aea6d1fac4d09"
+sha256 = "3873d137c744e1660724691486e42abdc78036887c763aed9e453858a2559aea"
+url = "https://archive.org/download/AG_IND_1961_1972/1966-10-27_V09_N29_djvu.txt"
+[[files]]
+bytes = 106973
+path = "news/ia_agawam/2026-12-17/raw/1966-11-03_V09_N30_djvu.txt"
+provider_sha1 = "8faee297c1e47b057cd09b8545b6e3e2b15566b5"
+sha256 = "d1d3444749f8f9c420374708578d9b8ede264ae272817c649afcc9d2d7b79f6b"
+url = "https://archive.org/download/AG_IND_1961_1972/1966-11-03_V09_N30_djvu.txt"
+[[files]]
+bytes = 72295
+path = "news/ia_agawam/2026-12-17/raw/1966-11-10_V09_N31_djvu.txt"
+provider_sha1 = "586d0cd98ff3bcd9771ec8d21809dbf9e5c3a38e"
+sha256 = "f758a5b0ceffbb7c5d4707fe41744911a85dfd6dd795bb72b91633158b3716e6"
+url = "https://archive.org/download/AG_IND_1961_1972/1966-11-10_V09_N31_djvu.txt"
+[[files]]
+bytes = 76845
+path = "news/ia_agawam/2026-12-17/raw/1966-11-17_V09_N32_djvu.txt"
+provider_sha1 = "53b942114c2ccc8bdb709a368eb63aba4c596eb0"
+sha256 = "3e55c6130ff8232c6c28a56cf4399bd96e59a11ed8ba1f383cdf09532d63df9c"
+url = "https://archive.org/download/AG_IND_1961_1972/1966-11-17_V09_N32_djvu.txt"
+[[files]]
+bytes = 77402
+path = "news/ia_agawam/2026-12-17/raw/1966-11-24_V09_N33_djvu.txt"
+provider_sha1 = "d7c891a7bff1b9427cef063f06f1f48dad1f272a"
+sha256 = "cca0413fbec6a2db6979397fcae27edf5c99489692b64c9a07a4fdd4c981cf37"
+url = "https://archive.org/download/AG_IND_1961_1972/1966-11-24_V09_N33_djvu.txt"
+[[files]]
+bytes = 62914
+path = "news/ia_agawam/2026-12-17/raw/1966-12-08_V09_N35_djvu.txt"
+provider_sha1 = "e0c3a73503b32dc9af7f0ec6a64480118a940d33"
+sha256 = "8ad5a8f1d7cd74ea087195b9cc859404a3c906528f8cb30cd2042187e5a17daa"
+url = "https://archive.org/download/AG_IND_1961_1972/1966-12-08_V09_N35_djvu.txt"
+[[files]]
+bytes = 56917
+path = "news/ia_agawam/2026-12-17/raw/1966-12-15_V09_N36_djvu.txt"
+provider_sha1 = "29c0b32c343a90fa41f525d5b0d77619ed67d6dd"
+sha256 = "32a4798d9421cea4e46d2b49d4de88113bb46bf04ff8288db436e0745a8b1f3e"
+url = "https://archive.org/download/AG_IND_1961_1972/1966-12-15_V09_N36_djvu.txt"
+[[files]]
+bytes = 76654
+path = "news/ia_agawam/2026-12-17/raw/1966-12-1_V09_N34_djvu.txt"
+provider_sha1 = "f65593d349ef34b9ff7a00bf0d4495e37972a02d"
+sha256 = "9985d9f5fcc3a65d0d4a97ed0543c2d7c608e24948d91f6f8d52955f1af89e10"
+url = "https://archive.org/download/AG_IND_1961_1972/1966-12-1_V09_N34_djvu.txt"
+[[files]]
+bytes = 130769
+path = "news/ia_agawam/2026-12-17/raw/1966-12-22_V09_N37_djvu.txt"
+provider_sha1 = "692d123c5ef62c36ba30307cecb9d0ea62497f95"
+sha256 = "0b6f3a39ed954298d0617bbefb453041a6a47efee1c2cdef245da0787ecdf77e"
+url = "https://archive.org/download/AG_IND_1961_1972/1966-12-22_V09_N37_djvu.txt"
+[[files]]
+bytes = 58887
+path = "news/ia_agawam/2026-12-17/raw/1966-12-29_V09_N38_djvu.txt"
+provider_sha1 = "69009dc1ca9e02bccd423b77cb1a26715af47835"
+sha256 = "ce6a6793d16c89e75b9414e66a17a5c627bcee60cd20de2e6df56ffeb20c8a89"
+url = "https://archive.org/download/AG_IND_1961_1972/1966-12-29_V09_N38_djvu.txt"
+[[files]]
+bytes = 64402
+path = "news/ia_agawam/2026-12-17/raw/1967-04-06_V09_N52_djvu.txt"
+provider_sha1 = "58dea3f55f4867607a86bd944f475444a1a91a7b"
+sha256 = "91edf51945317ccbdb2fac8d7acfdd3c6ba33626e99ee2b24d195b0fc9ec61d0"
+url = "https://archive.org/download/AG_IND_1961_1972/1967-04-06_V09_N52_djvu.txt"
+[[files]]
+bytes = 65874
+path = "news/ia_agawam/2026-12-17/raw/1967-04-13_V10_N01_djvu.txt"
+provider_sha1 = "a824bf74ea9c181cbbbcad1d325e3d3800cc9fee"
+sha256 = "25aa566caa6c2b3316f8d11755a4c48182877696c97cf882faa984060075b4be"
+url = "https://archive.org/download/AG_IND_1961_1972/1967-04-13_V10_N01_djvu.txt"
+[[files]]
+bytes = 72516
+path = "news/ia_agawam/2026-12-17/raw/1967-04-20_V10_N02_djvu.txt"
+provider_sha1 = "9faf79a811fb5bcbf2095ba85c88c44360182fb9"
+sha256 = "bded48e3f075e09662436e054ab6be94c3d8f252c7f63ebc6410afd445db2a09"
+url = "https://archive.org/download/AG_IND_1961_1972/1967-04-20_V10_N02_djvu.txt"
+[[files]]
+bytes = 75194
+path = "news/ia_agawam/2026-12-17/raw/1967-04-27_V10_N03_djvu.txt"
+provider_sha1 = "c5af5c5214fddf3ea188e5279c061feb5ace3e3c"
+sha256 = "b45a02ccf9227bb39ae6f9af84d5f95ae6f2f53699f5c1b7b75bf16a832b0527"
+url = "https://archive.org/download/AG_IND_1961_1972/1967-04-27_V10_N03_djvu.txt"
+[[files]]
+bytes = 75124
+path = "news/ia_agawam/2026-12-17/raw/1967-05-04_V10_N04_djvu.txt"
+provider_sha1 = "3244dd8bd7277dce583086426639581086782532"
+sha256 = "36875d032b3374cb26ce4f8e0606ffc1ba354494b7f2a8ca861b0f2c562dbea8"
+url = "https://archive.org/download/AG_IND_1961_1972/1967-05-04_V10_N04_djvu.txt"
+[[files]]
+bytes = 66571
+path = "news/ia_agawam/2026-12-17/raw/1967-05-11_V10_N05_djvu.txt"
+provider_sha1 = "4c360e6a35cf4810d0b27cb28faae4f21c6654f3"
+sha256 = "8e65994abe1f5f63d1a3298aa3f06fd8de14e39ecda134a6037994542f51baff"
+url = "https://archive.org/download/AG_IND_1961_1972/1967-05-11_V10_N05_djvu.txt"
+[[files]]
+bytes = 62898
+path = "news/ia_agawam/2026-12-17/raw/1967-05-18_V10_N06_djvu.txt"
+provider_sha1 = "196b3bb4f232c66ed5ae158554c96252a938cc40"
+sha256 = "14ceb8c4e8627892d5eb55de75d8a06052bb9f71a02e3f5549850dffd56dbf49"
+url = "https://archive.org/download/AG_IND_1961_1972/1967-05-18_V10_N06_djvu.txt"
+[[files]]
+bytes = 73460
+path = "news/ia_agawam/2026-12-17/raw/1967-05-23_V10_N07_djvu.txt"
+provider_sha1 = "a8cb975e5eb6c7b8ebc2e6b8d183b9ef147648ba"
+sha256 = "bdc0b87394028d357e7192ccba256bc245da795d702e10b2cb97e661f21bb575"
+url = "https://archive.org/download/AG_IND_1961_1972/1967-05-23_V10_N07_djvu.txt"
+[[files]]
+bytes = 68209
+path = "news/ia_agawam/2026-12-17/raw/1967-06-01_V10_N08_djvu.txt"
+provider_sha1 = "2771cfdc0fac8fdd0a2ade94d5e8563ad4e4bb5c"
+sha256 = "1b5ce34fea4611a7251d8003d91f942a0a337e99b493d10b099fcff57d0ca6d6"
+url = "https://archive.org/download/AG_IND_1961_1972/1967-06-01_V10_N08_djvu.txt"
+[[files]]
+bytes = 72525
+path = "news/ia_agawam/2026-12-17/raw/1967-06-08_V10_N09_djvu.txt"
+provider_sha1 = "8fabe02e1c5a2bd4a57ab7dadfd6b5665ec30dd3"
+sha256 = "b328bc9dee2c7092561631c7cee56e3fdfb11384e30f1c4ba52e8c21dce079eb"
+url = "https://archive.org/download/AG_IND_1961_1972/1967-06-08_V10_N09_djvu.txt"
+[[files]]
+bytes = 66438
+path = "news/ia_agawam/2026-12-17/raw/1967-06-15_V10_N10_djvu.txt"
+provider_sha1 = "6624c8fb03f68679b5ea480062a9c64dda2d60f2"
+sha256 = "0e58c6d1fdebf851ac06b300f7b40454dcce9ec03019a5a1a0cc5d22a7c2d2d9"
+url = "https://archive.org/download/AG_IND_1961_1972/1967-06-15_V10_N10_djvu.txt"
+[[files]]
+bytes = 55756
+path = "news/ia_agawam/2026-12-17/raw/1967-06-22_V10_N11_djvu.txt"
+provider_sha1 = "98898f5885e90cd2222d82cc79473102e7715fc5"
+sha256 = "3cee24f8b253206cacc470da7be2af7da7e7a89d83464d0b3922d5cdba1e30a0"
+url = "https://archive.org/download/AG_IND_1961_1972/1967-06-22_V10_N11_djvu.txt"
+[[files]]
+bytes = 61327
+path = "news/ia_agawam/2026-12-17/raw/1967-06-29_V10_N12_djvu.txt"
+provider_sha1 = "31dcb0688e5c541250b1c6e50ed962c32363ba24"
+sha256 = "fdf2c285ce5bfc7fd753738605d003223c7d521d984445784485810fa0d69274"
+url = "https://archive.org/download/AG_IND_1961_1972/1967-06-29_V10_N12_djvu.txt"
+[[files]]
+bytes = 61861
+path = "news/ia_agawam/2026-12-17/raw/1967-07-06_V10_N13_djvu.txt"
+provider_sha1 = "4fd2c31ec96e10fb2fec10a1c8361e9a4141deb6"
+sha256 = "1617a4eb241a397159c014887d4ce70b05f06f8ce9ecb80e08441aad790f7cbf"
+url = "https://archive.org/download/AG_IND_1961_1972/1967-07-06_V10_N13_djvu.txt"
+[[files]]
+bytes = 72670
+path = "news/ia_agawam/2026-12-17/raw/1967-07-13_V10_N14_djvu.txt"
+provider_sha1 = "2290b4450bdd1c22c16785724cbd2cc777818627"
+sha256 = "6a451b89b3c9af78e39d94d62b5505abcb20cc6fa2e7df39d1f2c22e8b379474"
+url = "https://archive.org/download/AG_IND_1961_1972/1967-07-13_V10_N14_djvu.txt"
+[[files]]
+bytes = 68125
+path = "news/ia_agawam/2026-12-17/raw/1967-07-20_V10_N15_djvu.txt"
+provider_sha1 = "f23921b8358187584533bc099d72a0330b26e46e"
+sha256 = "ca6f44e0839331bc855769968007290c911f2c1b3ec048d846b1cdf1f1943099"
+url = "https://archive.org/download/AG_IND_1961_1972/1967-07-20_V10_N15_djvu.txt"
+[[files]]
+bytes = 65497
+path = "news/ia_agawam/2026-12-17/raw/1967-07-27_V10_N16_djvu.txt"
+provider_sha1 = "d22102c27d4cc6e97e764a16adbc4310fbfdd21f"
+sha256 = "7af71f9701b85edc9fb633e770f2b462b7b7b2ce61050c88289d838bc026be42"
+url = "https://archive.org/download/AG_IND_1961_1972/1967-07-27_V10_N16_djvu.txt"
+[[files]]
+bytes = 82670
+path = "news/ia_agawam/2026-12-17/raw/1967-08-03_V10_N17_djvu.txt"
+provider_sha1 = "b01f77254d46d2a827f88514ac0ffce916f3a2e2"
+sha256 = "3ba563f772089937a67d20a484a2ae63ab3104131598e50534e22eeddcaaedf0"
+url = "https://archive.org/download/AG_IND_1961_1972/1967-08-03_V10_N17_djvu.txt"
+[[files]]
+bytes = 67192
+path = "news/ia_agawam/2026-12-17/raw/1967-08-10_V10_N18_djvu.txt"
+provider_sha1 = "52fea54314b30191bc8ef4125340adecf21740a6"
+sha256 = "27be95ceb54289937f5b661e3c82d49bd5b24fdc07522f79e5ff43cbad3fad1a"
+url = "https://archive.org/download/AG_IND_1961_1972/1967-08-10_V10_N18_djvu.txt"
+[[files]]
+bytes = 81647
+path = "news/ia_agawam/2026-12-17/raw/1967-08-17_V10_N19_djvu.txt"
+provider_sha1 = "a35c8535c66560c5caddc5d2364b7b88fda40deb"
+sha256 = "9d743513b91142d6c143ef69865b1d27cf44714bab6ae64a575d41cc41e2e21c"
+url = "https://archive.org/download/AG_IND_1961_1972/1967-08-17_V10_N19_djvu.txt"
+[[files]]
+bytes = 70608
+path = "news/ia_agawam/2026-12-17/raw/1967-08-24_V10_N20_djvu.txt"
+provider_sha1 = "9d4140a26bab88629eff7b4f28f6726d5c8f282e"
+sha256 = "ef3e4326d2551c0faeb2e6c019175c9594010d688a19b66d6553ba357b10312c"
+url = "https://archive.org/download/AG_IND_1961_1972/1967-08-24_V10_N20_djvu.txt"
+[[files]]
+bytes = 72809
+path = "news/ia_agawam/2026-12-17/raw/1967-08-31_V10_N21_djvu.txt"
+provider_sha1 = "ccd943a810e70078772c913ca084fe4da883c539"
+sha256 = "effa63643296bd667e17fe640e998c329b1dac0a22d08c406c660d56470fd947"
+url = "https://archive.org/download/AG_IND_1961_1972/1967-08-31_V10_N21_djvu.txt"
+[[files]]
+bytes = 66361
+path = "news/ia_agawam/2026-12-17/raw/1967-09-07_V10_N22_djvu.txt"
+provider_sha1 = "fb0138cfa55668da210b0ce9563807962d39f881"
+sha256 = "4e5c848c44130e3b13cc707b67612b54e3d6b69126c5179aaef5b8679d94150d"
+url = "https://archive.org/download/AG_IND_1961_1972/1967-09-07_V10_N22_djvu.txt"
+[[files]]
+bytes = 65605
+path = "news/ia_agawam/2026-12-17/raw/1967-09-14_V10_N23_djvu.txt"
+provider_sha1 = "c76b30d8f2c8280f213c03a3e561e376db5e7741"
+sha256 = "f4219b571854aebcfd8ce014cff7c50890d411f875843a6f788e6f1d4543649f"
+url = "https://archive.org/download/AG_IND_1961_1972/1967-09-14_V10_N23_djvu.txt"
+[[files]]
+bytes = 59854
+path = "news/ia_agawam/2026-12-17/raw/1967-09-21_V10_N24_djvu.txt"
+provider_sha1 = "1e92bc31b65468040b883d265d86de2da1f939bb"
+sha256 = "a21dc371210ad33ffe814f33eb18fdc30af29ac4a0c12853a5e637e5935b6c17"
+url = "https://archive.org/download/AG_IND_1961_1972/1967-09-21_V10_N24_djvu.txt"
+[[files]]
+bytes = 71506
+path = "news/ia_agawam/2026-12-17/raw/1967-09-28_V10_N25_djvu.txt"
+provider_sha1 = "2438bb521032e60c10a93908ddc68250c41d6269"
+sha256 = "f65529868de805259c108bd9595650f47711209ff7ff1d7960d081a62a074bc2"
+url = "https://archive.org/download/AG_IND_1961_1972/1967-09-28_V10_N25_djvu.txt"
+[[files]]
+bytes = 75579
+path = "news/ia_agawam/2026-12-17/raw/1967-10-05_V10_N26_djvu.txt"
+provider_sha1 = "d597c4f39eb24604569364e37753a5094340ff7d"
+sha256 = "6d213b03df84212eec947ce30962490c97213dc8e558ad8891e4f722f4bd8c5b"
+url = "https://archive.org/download/AG_IND_1961_1972/1967-10-05_V10_N26_djvu.txt"
+[[files]]
+bytes = 74773
+path = "news/ia_agawam/2026-12-17/raw/1967-10-12_V10_N27_djvu.txt"
+provider_sha1 = "f9dc0ce8e3d5256156abd9847fe1feef51ab43c7"
+sha256 = "523df49d65c4d536e096d6592e22642a2ab68e5c01a4efd1e1df5befb65ce98d"
+url = "https://archive.org/download/AG_IND_1961_1972/1967-10-12_V10_N27_djvu.txt"
+[[files]]
+bytes = 78383
+path = "news/ia_agawam/2026-12-17/raw/1967-10-19_V10_N28_djvu.txt"
+provider_sha1 = "9f5ecf72c2ace31c782a6845baaa06a16b650ad9"
+sha256 = "7c10c80855240dd86abd6072ea6fd268adf69c8428241e2f7b8ec13dd67f5a7e"
+url = "https://archive.org/download/AG_IND_1961_1972/1967-10-19_V10_N28_djvu.txt"
+[[files]]
+bytes = 73252
+path = "news/ia_agawam/2026-12-17/raw/1967-10-26_V10_N29_djvu.txt"
+provider_sha1 = "42c881490d64380d8ecd9e36283d5d115c640ea5"
+sha256 = "dd3534e2071838d3eed75ad379e9ca9ed0740ef0bcedbfcb8e0db2440155e3f8"
+url = "https://archive.org/download/AG_IND_1961_1972/1967-10-26_V10_N29_djvu.txt"
+[[files]]
+bytes = 62097
+path = "news/ia_agawam/2026-12-17/raw/1967-11-02_V10_N30_djvu.txt"
+provider_sha1 = "ca488cf9668196ce8266ecfda9a3f67a4cd1f4fd"
+sha256 = "f341562f5ff5b3d41007eee05c0966fbdaef2ac5378acd05dcf86f0e3cff4493"
+url = "https://archive.org/download/AG_IND_1961_1972/1967-11-02_V10_N30_djvu.txt"
+[[files]]
+bytes = 51328
+path = "news/ia_agawam/2026-12-17/raw/1967-11-09_V10_N31_djvu.txt"
+provider_sha1 = "a1014c8a567502dd67e97d22de47f287d9f303b2"
+sha256 = "139b756e536dda1b65d0135087759df8eeb3da30681e55a4e03b55f255294619"
+url = "https://archive.org/download/AG_IND_1961_1972/1967-11-09_V10_N31_djvu.txt"
+[[files]]
+bytes = 78702
+path = "news/ia_agawam/2026-12-17/raw/1967-11-16_V10_N32_djvu.txt"
+provider_sha1 = "bd85898b202112fc66f89be95614fb5b72fe6c3a"
+sha256 = "7cbdd0146806486d06f8589566e7e23fd82018d8c321ccd74b7654d20fa51503"
+url = "https://archive.org/download/AG_IND_1961_1972/1967-11-16_V10_N32_djvu.txt"
+[[files]]
+bytes = 60626
+path = "news/ia_agawam/2026-12-17/raw/1967-11-23_V10_N33_djvu.txt"
+provider_sha1 = "b4e0029417cea79aeb70ec765bf2914b72e80cda"
+sha256 = "95397d35dd9490c9f158abe7e0432a6788ac44a5c3da98969d1b5d619052bc94"
+url = "https://archive.org/download/AG_IND_1961_1972/1967-11-23_V10_N33_djvu.txt"
+[[files]]
+bytes = 68317
+path = "news/ia_agawam/2026-12-17/raw/1967-11-30_V10_N34_djvu.txt"
+provider_sha1 = "5f498421baae78fdf1994ab2c79469808350bb04"
+sha256 = "b6a5e294eb4d7bda7f1be28e3d74b834b5fd8b148c0f338b104ab40441d5ec76"
+url = "https://archive.org/download/AG_IND_1961_1972/1967-11-30_V10_N34_djvu.txt"
+[[files]]
+bytes = 69176
+path = "news/ia_agawam/2026-12-17/raw/1967-12-07_V10_N35_djvu.txt"
+provider_sha1 = "85e60bb3bccde849f4fe08ecd446e5ca7a134141"
+sha256 = "55838be43ad5a71b42fb30f6440f85c72590500c40e87a198c0d1b12d812e69b"
+url = "https://archive.org/download/AG_IND_1961_1972/1967-12-07_V10_N35_djvu.txt"
+[[files]]
+bytes = 63130
+path = "news/ia_agawam/2026-12-17/raw/1967-12-14_V10_N36_djvu.txt"
+provider_sha1 = "b5cff8fc43672d2a5e3a14d0a2f1fa57d3c4ce4b"
+sha256 = "8cc1f8410e149cbf682f339860facd535ccc8400cc71f24156b07ece637f24e5"
+url = "https://archive.org/download/AG_IND_1961_1972/1967-12-14_V10_N36_djvu.txt"
+[[files]]
+bytes = 77234
+path = "news/ia_agawam/2026-12-17/raw/1967-12-21_V10_N37_djvu.txt"
+provider_sha1 = "4d6e42ca6c5aefbf9768efc83a41c8fc9b9cada2"
+sha256 = "c7ce42056f475028ff24f426753ec17e825bb15fece741d07e1a6ba9ebbc902e"
+url = "https://archive.org/download/AG_IND_1961_1972/1967-12-21_V10_N37_djvu.txt"
+[[files]]
+bytes = 56532
+path = "news/ia_agawam/2026-12-17/raw/1967-12-28_V10_N38_djvu.txt"
+provider_sha1 = "44b6b27a183b72e630c3bad5b25120f70ecc5a1e"
+sha256 = "724f2d20deb867e0597be41edbcd583b2b6b3065051948412b003ebe928f4d77"
+url = "https://archive.org/download/AG_IND_1961_1972/1967-12-28_V10_N38_djvu.txt"
+[[files]]
+bytes = 67719
+path = "news/ia_agawam/2026-12-17/raw/1968-01-04_V10_N39_djvu.txt"
+provider_sha1 = "a456e4a2fd51231b7145cd5ae5079439a13760f7"
+sha256 = "0ad2f601cbb8c012c351bad1213627f8695fbe09d3b247927a0ecb4a2a5022d4"
+url = "https://archive.org/download/AG_IND_1961_1972/1968-01-04_V10_N39_djvu.txt"
+[[files]]
+bytes = 65662
+path = "news/ia_agawam/2026-12-17/raw/1968-01-11_V10_N40_djvu.txt"
+provider_sha1 = "9c5caf1c7637a1883c1f230bf6f4b79e3985c4dc"
+sha256 = "9e9cb0b1e51380db453ccb84b0d477cccabd84f382fa8810e86df4622a68d83d"
+url = "https://archive.org/download/AG_IND_1961_1972/1968-01-11_V10_N40_djvu.txt"
+[[files]]
+bytes = 65168
+path = "news/ia_agawam/2026-12-17/raw/1968-01-18_V10_N41_djvu.txt"
+provider_sha1 = "708f1e5b0e12713ee5b14de21f285ee7d91dd7b8"
+sha256 = "6230eb69afbbc586f7ea43f04fce44159aec184da1132f756a5d29d341741b93"
+url = "https://archive.org/download/AG_IND_1961_1972/1968-01-18_V10_N41_djvu.txt"
+[[files]]
+bytes = 68554
+path = "news/ia_agawam/2026-12-17/raw/1968-01-25_V10_N42_djvu.txt"
+provider_sha1 = "b53274c5cff601376023dd15d60d36d9a99a241e"
+sha256 = "f1d650c4462845007f1d0e64e9313cabe8bf22cf2f6953c418d7dc0290948345"
+url = "https://archive.org/download/AG_IND_1961_1972/1968-01-25_V10_N42_djvu.txt"
+[[files]]
+bytes = 73548
+path = "news/ia_agawam/2026-12-17/raw/1968-02-01_V10_N43_djvu.txt"
+provider_sha1 = "680a93ca63c56f72894db65035ade7ac7235317a"
+sha256 = "f747ab8c1eb06462b46dc65d3357f8f5575bd0a77a8d5b4f5197461c849e4d9a"
+url = "https://archive.org/download/AG_IND_1961_1972/1968-02-01_V10_N43_djvu.txt"
+[[files]]
+bytes = 75519
+path = "news/ia_agawam/2026-12-17/raw/1968-02-08_V10_N44_djvu.txt"
+provider_sha1 = "0a9aeb85c9b14d91747d30d3ab53c745316b50a7"
+sha256 = "f6b2b3390ea399e0b5add72cbf7c65498eb0c5bc3981a2c2c131592efab030cb"
+url = "https://archive.org/download/AG_IND_1961_1972/1968-02-08_V10_N44_djvu.txt"
+[[files]]
+bytes = 72785
+path = "news/ia_agawam/2026-12-17/raw/1968-02-15_V10_N45_djvu.txt"
+provider_sha1 = "a1ba3a6a21bbd143924403b9cccad520e7dd1634"
+sha256 = "a3e53fbaf2dd8d89f28a47938b2196adce996922bfb11e38566d11a9d55af8f2"
+url = "https://archive.org/download/AG_IND_1961_1972/1968-02-15_V10_N45_djvu.txt"
+[[files]]
+bytes = 80396
+path = "news/ia_agawam/2026-12-17/raw/1968-02-20_V10_N47_djvu.txt"
+provider_sha1 = "855a8fa9c490523fcd293c8960ffb5840c3a9d3f"
+sha256 = "619cf8f9ad9e7e1329088d0957f00b0f73a0e2cf7cf4423ed21d5ee714c4e0ae"
+url = "https://archive.org/download/AG_IND_1961_1972/1968-02-20_V10_N47_djvu.txt"
+[[files]]
+bytes = 79226
+path = "news/ia_agawam/2026-12-17/raw/1968-02-22_V10_N46_djvu.txt"
+provider_sha1 = "197ae06483eb628be345f80ab8d48ea047b65c53"
+sha256 = "a7fddcb0d467a9bd10755eb4d71092860022defb01302f2502b7162a8a72b09e"
+url = "https://archive.org/download/AG_IND_1961_1972/1968-02-22_V10_N46_djvu.txt"
+[[files]]
+bytes = 73474
+path = "news/ia_agawam/2026-12-17/raw/1968-03-07_V10_N48_djvu.txt"
+provider_sha1 = "91c9c50c030cd76d99801b24248fe9696e59db4e"
+sha256 = "dc90ba1ea9e0715bb6e4712f0e0baca4cddc6ccd233be14a5a95b85f68d2215a"
+url = "https://archive.org/download/AG_IND_1961_1972/1968-03-07_V10_N48_djvu.txt"
+[[files]]
+bytes = 76083
+path = "news/ia_agawam/2026-12-17/raw/1968-03-14_V10_N49_djvu.txt"
+provider_sha1 = "15678fee6598553cddcac3b032d30f8cdf5d4d6a"
+sha256 = "2bfaa6af825893b9218a69ad58efc6d740efee6055af8de975437965909edc57"
+url = "https://archive.org/download/AG_IND_1961_1972/1968-03-14_V10_N49_djvu.txt"
+[[files]]
+bytes = 74610
+path = "news/ia_agawam/2026-12-17/raw/1968-03-21_V10_N50_djvu.txt"
+provider_sha1 = "b3be967f264bb6e089da9bde1a0d25e97c301288"
+sha256 = "d8842ab2a7bda6c3bdf1f9bf7c712f7d81e5a1a8a9184d3abb82d816139b0f41"
+url = "https://archive.org/download/AG_IND_1961_1972/1968-03-21_V10_N50_djvu.txt"
+[[files]]
+bytes = 85810
+path = "news/ia_agawam/2026-12-17/raw/1968-03-28_V10_N51_djvu.txt"
+provider_sha1 = "1e53ad5d2ea9fcd3d416ed7edde99f7eb4f8f18a"
+sha256 = "fd2c250a35284c1226957de1a3e477e8081fdc53245c83a9a372fe747276bc31"
+url = "https://archive.org/download/AG_IND_1961_1972/1968-03-28_V10_N51_djvu.txt"
+[[files]]
+bytes = 76822
+path = "news/ia_agawam/2026-12-17/raw/1968-04-04_V10_N52_djvu.txt"
+provider_sha1 = "dc1c6e1d07d3bcca962e7313dd2c99699bf22b78"
+sha256 = "2b1dd4b801a36c3538afd601e4fa573ebb6897531f4d515033aba74e8a7c8055"
+url = "https://archive.org/download/AG_IND_1961_1972/1968-04-04_V10_N52_djvu.txt"
+[[files]]
+bytes = 58522
+path = "news/ia_agawam/2026-12-17/raw/1968-04-11_V11_N01_djvu.txt"
+provider_sha1 = "88b1b72912641254f363c7af1b8f6bba3b9fcf50"
+sha256 = "f5b26dd8d040c4122dec5429f32a1d4e8e46f18862031956d559880f387a95e6"
+url = "https://archive.org/download/AG_IND_1961_1972/1968-04-11_V11_N01_djvu.txt"
+[[files]]
+bytes = 64265
+path = "news/ia_agawam/2026-12-17/raw/1968-04-18_V11_N02_djvu.txt"
+provider_sha1 = "80cc626beeabe6424adb42203ae3219397ffdb69"
+sha256 = "642768b6b7249083b43489d9878e876dd543fc9be346159afa590c2800944664"
+url = "https://archive.org/download/AG_IND_1961_1972/1968-04-18_V11_N02_djvu.txt"
+[[files]]
+bytes = 76343
+path = "news/ia_agawam/2026-12-17/raw/1968-04-25_V11_N03_djvu.txt"
+provider_sha1 = "99005ee52d795298c5eab0dee229ff3120e76bfa"
+sha256 = "5b0d02ff1e3845036f98a48b2a9e566a20ddacf0ccd08bcf21a0588da8e2e3b8"
+url = "https://archive.org/download/AG_IND_1961_1972/1968-04-25_V11_N03_djvu.txt"
+[[files]]
+bytes = 81205
+path = "news/ia_agawam/2026-12-17/raw/1968-05-02_V11_N04_djvu.txt"
+provider_sha1 = "bb43c2c22810a92e184ecd483355c49067b33808"
+sha256 = "f6df3a036e2ba5b39d7384fd7e75a899e44f8f12d3ee9816bd192f69cdac0a6a"
+url = "https://archive.org/download/AG_IND_1961_1972/1968-05-02_V11_N04_djvu.txt"
+[[files]]
+bytes = 69777
+path = "news/ia_agawam/2026-12-17/raw/1968-05-09_V11_N05_djvu.txt"
+provider_sha1 = "89b79671eb6464bcc2c8af37d2eea4dd3b84dc69"
+sha256 = "1d49efd13ea1618c151f32f366bf3a1f4f3d34e5ba2afd50ef800e1dc7a84fcc"
+url = "https://archive.org/download/AG_IND_1961_1972/1968-05-09_V11_N05_djvu.txt"
+[[files]]
+bytes = 80120
+path = "news/ia_agawam/2026-12-17/raw/1968-05-16_V11_N06_djvu.txt"
+provider_sha1 = "c50552694253c7154e20ad45639ffab2acc65fc4"
+sha256 = "6b0ce47874bf3b5dd58c9c036e31228f9e396e76347ebbcb65f116c2e4cdf885"
+url = "https://archive.org/download/AG_IND_1961_1972/1968-05-16_V11_N06_djvu.txt"
+[[files]]
+bytes = 66208
+path = "news/ia_agawam/2026-12-17/raw/1968-05-23_V11_N07_djvu.txt"
+provider_sha1 = "6fc42351c78cb2ae9f8ab3a30bc524dd7b379418"
+sha256 = "f4055fb30cb4bbbb8fb3b9bfdecbef9dd451796622a6d2bc3b55eba2889132a7"
+url = "https://archive.org/download/AG_IND_1961_1972/1968-05-23_V11_N07_djvu.txt"
+[[files]]
+bytes = 62989
+path = "news/ia_agawam/2026-12-17/raw/1968-05-30_V11_N08_djvu.txt"
+provider_sha1 = "99d6e95464172fc6c95cf57b053db7ba209ad332"
+sha256 = "7ad94354348fb5c512461e76188094a0a894babe19e182bcaa7ad3e3d5c829e9"
+url = "https://archive.org/download/AG_IND_1961_1972/1968-05-30_V11_N08_djvu.txt"
+[[files]]
+bytes = 72538
+path = "news/ia_agawam/2026-12-17/raw/1968-06-06_V11_N09_djvu.txt"
+provider_sha1 = "36c3347cc5d0a8dddaa6469fc0f57045b16718e8"
+sha256 = "98cabd0829d84793828eaf301f487a8e54390a30f0d57dabdc61aedce29225be"
+url = "https://archive.org/download/AG_IND_1961_1972/1968-06-06_V11_N09_djvu.txt"
+[[files]]
+bytes = 65855
+path = "news/ia_agawam/2026-12-17/raw/1968-06-13_V11_N10_djvu.txt"
+provider_sha1 = "85bcb5b10c321da469a4fae68e03d2af2d894a04"
+sha256 = "9e5a3d9fa53a4ffbfe1297384bfe4170888380c9ac0980d97b675dd47a03e6b5"
+url = "https://archive.org/download/AG_IND_1961_1972/1968-06-13_V11_N10_djvu.txt"
+[[files]]
+bytes = 54480
+path = "news/ia_agawam/2026-12-17/raw/1968-06-20_V11_N11_djvu.txt"
+provider_sha1 = "d786a245b36f71a888e42be7bf9a831186b6dcff"
+sha256 = "8bc83e95cd824abe84b282fbe168840755de18df2ea5d7bdc7219b8bad0bdef7"
+url = "https://archive.org/download/AG_IND_1961_1972/1968-06-20_V11_N11_djvu.txt"
+[[files]]
+bytes = 55656
+path = "news/ia_agawam/2026-12-17/raw/1968-06-27_V11_N12_djvu.txt"
+provider_sha1 = "fe5583ead629f5dfc22e522db4ea5af921e5e197"
+sha256 = "0e89a0a9f3eb92d86ae4e64cbbbf6ed19de560ba9c9a53776430dde7c61703b6"
+url = "https://archive.org/download/AG_IND_1961_1972/1968-06-27_V11_N12_djvu.txt"
+[[files]]
+bytes = 49302
+path = "news/ia_agawam/2026-12-17/raw/1968-07-04_V11_N13_djvu.txt"
+provider_sha1 = "d0a96e40e90d21ea7ac8bd47d9a292fd709233eb"
+sha256 = "743bdd96e69842c1f7838afbdfb5bb0344ae871b63418ae783d4b326cff70952"
+url = "https://archive.org/download/AG_IND_1961_1972/1968-07-04_V11_N13_djvu.txt"
+[[files]]
+bytes = 64000
+path = "news/ia_agawam/2026-12-17/raw/1968-07-11_V11_N14_djvu.txt"
+provider_sha1 = "552217dec5886af9415ae74a024baa337c7eec95"
+sha256 = "272cb345098bea500c5274c2f91b5a90441d2b51b516f1dae3eeb818e0601cd8"
+url = "https://archive.org/download/AG_IND_1961_1972/1968-07-11_V11_N14_djvu.txt"
+[[files]]
+bytes = 67420
+path = "news/ia_agawam/2026-12-17/raw/1968-07-18_V11_N15_djvu.txt"
+provider_sha1 = "f1be9e97397f3346afdf883a51ba42f7789ab9f8"
+sha256 = "0fa602e1c555362366b8c7e4ede554ff4b43bca8726579babb02a5f2362b9667"
+url = "https://archive.org/download/AG_IND_1961_1972/1968-07-18_V11_N15_djvu.txt"
+[[files]]
+bytes = 72859
+path = "news/ia_agawam/2026-12-17/raw/1968-07-25_V11_N16_djvu.txt"
+provider_sha1 = "ac3a10b962bcc65d541bcc2195d30966dbf9d1be"
+sha256 = "accfb5e519cc61b2a5ea08f20b8c62eee163c6dff256ab1dfcebdf554aea327b"
+url = "https://archive.org/download/AG_IND_1961_1972/1968-07-25_V11_N16_djvu.txt"
+[[files]]
+bytes = 72514
+path = "news/ia_agawam/2026-12-17/raw/1968-08-01_V11_N17_djvu.txt"
+provider_sha1 = "f1676618e725c2fa9378432bcb0d2bf27fef6d8b"
+sha256 = "d5a2c2ca597f59537a1292cbabd859ccddae0b56305240cfb9fbcfe5366eb973"
+url = "https://archive.org/download/AG_IND_1961_1972/1968-08-01_V11_N17_djvu.txt"
+[[files]]
+bytes = 76594
+path = "news/ia_agawam/2026-12-17/raw/1968-08-08_V11_N18_djvu.txt"
+provider_sha1 = "c2154d08875bd96371ccb76a31f0b476a58d2da3"
+sha256 = "0b9e6dac4049cdb6e7efa3a415c14f65c963e43f99f966df2a8dd9f90eb70da9"
+url = "https://archive.org/download/AG_IND_1961_1972/1968-08-08_V11_N18_djvu.txt"
+[[files]]
+bytes = 71331
+path = "news/ia_agawam/2026-12-17/raw/1968-08-15_V11_N19_djvu.txt"
+provider_sha1 = "3af22561bff69bf99219182796458369df9d3e5e"
+sha256 = "0e23106674274223feb2954d328f6527ff4f340abc0e9d02d1cf8c45bb409e12"
+url = "https://archive.org/download/AG_IND_1961_1972/1968-08-15_V11_N19_djvu.txt"
+[[files]]
+bytes = 67470
+path = "news/ia_agawam/2026-12-17/raw/1968-08-22_V11_N20_djvu.txt"
+provider_sha1 = "e29cf437a9c3d6d23f75081dde54e69b2d04fbc7"
+sha256 = "a9752669e553e4436608aadc727e7875f59ac9a6caa3b65a2d7b838caf1971de"
+url = "https://archive.org/download/AG_IND_1961_1972/1968-08-22_V11_N20_djvu.txt"
+[[files]]
+bytes = 66996
+path = "news/ia_agawam/2026-12-17/raw/1968-08-29_V11_N21_djvu.txt"
+provider_sha1 = "a641b68f15092bbd9c83555504be0c38137f8d14"
+sha256 = "a60f262791a6922d510ca787454646f3da76db2724a6d03e2e7fba95380a6429"
+url = "https://archive.org/download/AG_IND_1961_1972/1968-08-29_V11_N21_djvu.txt"
+[[files]]
+bytes = 65427
+path = "news/ia_agawam/2026-12-17/raw/1968-09-05_V11_N22_djvu.txt"
+provider_sha1 = "29639aafe34e0ef57b1998d1e9357344ddac6901"
+sha256 = "e043d46cf40528a56b7341d07a3e9459fed0e28ab0ff65e42186454a1fa7c533"
+url = "https://archive.org/download/AG_IND_1961_1972/1968-09-05_V11_N22_djvu.txt"
+[[files]]
+bytes = 42368
+path = "news/ia_agawam/2026-12-17/raw/1968-09-12_V11_N23_djvu.txt"
+provider_sha1 = "c3a7452a0ec5b40e9757306460f44d5abfa39015"
+sha256 = "49b0a6bec6e768c84f32c46911d60905c1bdb5b657df1f2cf4fa2d2e0f047225"
+url = "https://archive.org/download/AG_IND_1961_1972/1968-09-12_V11_N23_djvu.txt"
+[[files]]
+bytes = 67677
+path = "news/ia_agawam/2026-12-17/raw/1968-09-19_V11_N24_djvu.txt"
+provider_sha1 = "846d4ab8ac2264f6f96b0d6d8368c6fc696a1ace"
+sha256 = "22b39d70ea36eb5e9085d2846bc4c0fdf0b575982edb205083ae151df9cd5b6e"
+url = "https://archive.org/download/AG_IND_1961_1972/1968-09-19_V11_N24_djvu.txt"
+[[files]]
+bytes = 56935
+path = "news/ia_agawam/2026-12-17/raw/1968-09-26_V11_N25_djvu.txt"
+provider_sha1 = "c6f9b9b75c7a244e419c9142fe527b3102bf2118"
+sha256 = "86fc923031b63a505912d1896bcce0e1c86b4705961ac6f5a826b4f93a7685bb"
+url = "https://archive.org/download/AG_IND_1961_1972/1968-09-26_V11_N25_djvu.txt"
+[[files]]
+bytes = 75908
+path = "news/ia_agawam/2026-12-17/raw/1968-10-10_V11_N27_djvu.txt"
+provider_sha1 = "ef23f571885abbd21a1df2817a48b18a8cbca9ab"
+sha256 = "bdb776af953be3c5fbc02d6f64f929e38c49d27b7ddb76f69572d4c5fc39de23"
+url = "https://archive.org/download/AG_IND_1961_1972/1968-10-10_V11_N27_djvu.txt"
+[[files]]
+bytes = 72003
+path = "news/ia_agawam/2026-12-17/raw/1968-10-17_V11_N28_djvu.txt"
+provider_sha1 = "d75ba3fca2b310f8f2139dd35b113f4248fda827"
+sha256 = "6ed0b2affd79a19fc91f97eaf48c25974dfb4244d9a30844c4e8158ae2a75852"
+url = "https://archive.org/download/AG_IND_1961_1972/1968-10-17_V11_N28_djvu.txt"
+[[files]]
+bytes = 61286
+path = "news/ia_agawam/2026-12-17/raw/1968-10-24_V11_N29_djvu.txt"
+provider_sha1 = "62334454292b1cb4de20f85700a222fda9bd4c7e"
+sha256 = "9d2b024fb81a22202afbf7fae15a84bcd5e9814594aebc5a60556440f7db2ae1"
+url = "https://archive.org/download/AG_IND_1961_1972/1968-10-24_V11_N29_djvu.txt"
+[[files]]
+bytes = 62806
+path = "news/ia_agawam/2026-12-17/raw/1968-10-31_V11_N30_djvu.txt"
+provider_sha1 = "334fb830988e5ed2b478e332b5393c5ed1abc351"
+sha256 = "a6cf9e7d0477570c93888b3a5366973a94e002063fee356d1c152654f94b5f68"
+url = "https://archive.org/download/AG_IND_1961_1972/1968-10-31_V11_N30_djvu.txt"
+[[files]]
+bytes = 71016
+path = "news/ia_agawam/2026-12-17/raw/1968-11-07_V11_N31_djvu.txt"
+provider_sha1 = "e87f9e1c6691c94d169a0ab17367fddfd18b3053"
+sha256 = "92f0b864bbd8d93da74c9f8653f61260cc306b935a979703daa0c10c2debd5c1"
+url = "https://archive.org/download/AG_IND_1961_1972/1968-11-07_V11_N31_djvu.txt"
+[[files]]
+bytes = 48535
+path = "news/ia_agawam/2026-12-17/raw/1968-11-14_V11_N32_djvu.txt"
+provider_sha1 = "56835c958a6fc18a1ca21d5e7a4c83d8a9e7436f"
+sha256 = "bfd319d64859562affc091e32831369cd417ec7ee609749a288d459de05000ca"
+url = "https://archive.org/download/AG_IND_1961_1972/1968-11-14_V11_N32_djvu.txt"
+[[files]]
+bytes = 75618
+path = "news/ia_agawam/2026-12-17/raw/1968-11-21_V11_N33_djvu.txt"
+provider_sha1 = "5ebd7c656edd320b65003df56e600c7a3ebe71dd"
+sha256 = "a83356bf2688f58258525c8308f23bb863c6674598604f79ebbfce1ef0f5b8a1"
+url = "https://archive.org/download/AG_IND_1961_1972/1968-11-21_V11_N33_djvu.txt"
+[[files]]
+bytes = 63900
+path = "news/ia_agawam/2026-12-17/raw/1968-11-28_V11_N34_djvu.txt"
+provider_sha1 = "3b313cf195ad148c06bc767b2c903ca58d19c0b6"
+sha256 = "d061c9faba20ff308083dc33cb6564f9f2fff877c8b50564582aa24e891645f7"
+url = "https://archive.org/download/AG_IND_1961_1972/1968-11-28_V11_N34_djvu.txt"
+[[files]]
+bytes = 51696
+path = "news/ia_agawam/2026-12-17/raw/1968-12-05_V11_N35_djvu.txt"
+provider_sha1 = "f184f42ba2bbc4cbb7eaa440604ecde15973e7e7"
+sha256 = "d50f4685532e1e4a72bf710206f317b2759a3140db86d275bb670e242f37b45c"
+url = "https://archive.org/download/AG_IND_1961_1972/1968-12-05_V11_N35_djvu.txt"
+[[files]]
+bytes = 64453
+path = "news/ia_agawam/2026-12-17/raw/1968-12-12_V11_N36_djvu.txt"
+provider_sha1 = "84ddb91bf06769339f748a4691b7b6ea70257ec2"
+sha256 = "7b98af5fa3c89ba1468b85fd4fb8d66cdff00ef14fb3d5750c1f3929f0015354"
+url = "https://archive.org/download/AG_IND_1961_1972/1968-12-12_V11_N36_djvu.txt"
+[[files]]
+bytes = 87246
+path = "news/ia_agawam/2026-12-17/raw/1968-12-19_V11_N37_djvu.txt"
+provider_sha1 = "05a369e93822676332a47f0afa6064f81fc9a785"
+sha256 = "942108cb23439762f2e3016aeb90ebe6c35c7f1d2f64717c44e5656c66acf787"
+url = "https://archive.org/download/AG_IND_1961_1972/1968-12-19_V11_N37_djvu.txt"
+[[files]]
+bytes = 59789
+path = "news/ia_agawam/2026-12-17/raw/1968-12-26_V11_N38_djvu.txt"
+provider_sha1 = "6e5dc224153a7a7e2b2bfacc5c7a14b2327a73eb"
+sha256 = "8dd47d0c1c2d8f7f9ffcd413eca98007dfc515548dd0b0ec65e291be17ce9a9e"
+url = "https://archive.org/download/AG_IND_1961_1972/1968-12-26_V11_N38_djvu.txt"
+[[files]]
+bytes = 65765
+path = "news/ia_agawam/2026-12-17/raw/1969-01-02_V11_N39_djvu.txt"
+provider_sha1 = "167ec0bbabcfcb328b5227fee0f505a188d8b5bf"
+sha256 = "2d9f31ad948bc375de9fd9dd4dd3326a1eb467b92cdb552e7965f3a735a220f5"
+url = "https://archive.org/download/AG_IND_1961_1972/1969-01-02_V11_N39_djvu.txt"
+[[files]]
+bytes = 66346
+path = "news/ia_agawam/2026-12-17/raw/1969-01-09_V11_N40_djvu.txt"
+provider_sha1 = "c0ad77b5d89bafaefd6545a3de7d6be5dcc14b12"
+sha256 = "16a99ec021951346c25b8b4863c60c5deb113248501fd645fa72998c403da5ae"
+url = "https://archive.org/download/AG_IND_1961_1972/1969-01-09_V11_N40_djvu.txt"
+[[files]]
+bytes = 62469
+path = "news/ia_agawam/2026-12-17/raw/1969-01-16_V11_N41_djvu.txt"
+provider_sha1 = "143aec8ae098a47073ea7ba39cb9b994fe38022f"
+sha256 = "ab48a0e0dc9538650415fe56881a3f2ee384d4099a92e4c1f388f215f7270d1a"
+url = "https://archive.org/download/AG_IND_1961_1972/1969-01-16_V11_N41_djvu.txt"
+[[files]]
+bytes = 70834
+path = "news/ia_agawam/2026-12-17/raw/1969-01-23_V11_N42_djvu.txt"
+provider_sha1 = "e2775919a5065ce550e3867b05ba1c57e4daa41d"
+sha256 = "955d09195ac4c9f5fb5e50dab5257491348617b850e9be39521bc7957fa2b658"
+url = "https://archive.org/download/AG_IND_1961_1972/1969-01-23_V11_N42_djvu.txt"
+[[files]]
+bytes = 63416
+path = "news/ia_agawam/2026-12-17/raw/1969-01-30_V11_N43_djvu.txt"
+provider_sha1 = "1b01d7177e27352fef2bba5d5239673a338ff017"
+sha256 = "fa56b69cba4dcab235e7f70a32aa732cd16d107b8783a0a258dba9971a4e6929"
+url = "https://archive.org/download/AG_IND_1961_1972/1969-01-30_V11_N43_djvu.txt"
+[[files]]
+bytes = 70039
+path = "news/ia_agawam/2026-12-17/raw/1969-02-06_V11_N44_djvu.txt"
+provider_sha1 = "f15bb116c0632d44eef79107091bc97a67a58d5f"
+sha256 = "8bc6435e4b82f70475f17a5703cc77c7bd7092dfa4090f8cb4aab0a71867578f"
+url = "https://archive.org/download/AG_IND_1961_1972/1969-02-06_V11_N44_djvu.txt"
+[[files]]
+bytes = 74131
+path = "news/ia_agawam/2026-12-17/raw/1969-02-13_V11_N45_djvu.txt"
+provider_sha1 = "293e80c4b47b19716adf6c42eabffde71c20f552"
+sha256 = "091f07ac6c885d064080e900325caf035cfd2202457c036ca6ff85593f69364a"
+url = "https://archive.org/download/AG_IND_1961_1972/1969-02-13_V11_N45_djvu.txt"
+[[files]]
+bytes = 73428
+path = "news/ia_agawam/2026-12-17/raw/1969-02-20_V11_N46_djvu.txt"
+provider_sha1 = "1928139199fad86a81aa2539cdc33a3c2c0bdfca"
+sha256 = "f8c28f01bb3601abbde5caaa2a61b597b368e605bdc90836eedf02eacdca8086"
+url = "https://archive.org/download/AG_IND_1961_1972/1969-02-20_V11_N46_djvu.txt"
+[[files]]
+bytes = 59135
+path = "news/ia_agawam/2026-12-17/raw/1969-02-27_V11_N47_djvu.txt"
+provider_sha1 = "16aadd2eae1d274096ece47d5f894a953c745e6b"
+sha256 = "f77acf4efe4c1835b7c52e880e5cc38555ab06442e265d069c5a1d28c4038fd6"
+url = "https://archive.org/download/AG_IND_1961_1972/1969-02-27_V11_N47_djvu.txt"
+[[files]]
+bytes = 55968
+path = "news/ia_agawam/2026-12-17/raw/1969-03-06_V11_N48_djvu.txt"
+provider_sha1 = "95d167aab982eed50ed0f97a5d7a34214d7d86bc"
+sha256 = "b2d535d83f611a8587fd342c3c0eb11bd04cc73fb530a76d2243cf17840a657e"
+url = "https://archive.org/download/AG_IND_1961_1972/1969-03-06_V11_N48_djvu.txt"
+[[files]]
+bytes = 79424
+path = "news/ia_agawam/2026-12-17/raw/1969-03-13_V11_N49_djvu.txt"
+provider_sha1 = "905a6ec380fee84866577205df55a009329fe04a"
+sha256 = "cdb4985e68fbbdc01c7e0ef4208e8e5364a97367264c42ad1d0c33f18c6090c1"
+url = "https://archive.org/download/AG_IND_1961_1972/1969-03-13_V11_N49_djvu.txt"
+[[files]]
+bytes = 79924
+path = "news/ia_agawam/2026-12-17/raw/1969-03-20_V11_N50_djvu.txt"
+provider_sha1 = "77482b37925bf284a608c34584ae2f841438508d"
+sha256 = "da7cf9418419f454a9c097bf52d801b927dcb56cba0c43a2081b6945cf687be8"
+url = "https://archive.org/download/AG_IND_1961_1972/1969-03-20_V11_N50_djvu.txt"
+[[files]]
+bytes = 61687
+path = "news/ia_agawam/2026-12-17/raw/1969-03-27_V11_N51_djvu.txt"
+provider_sha1 = "b3c492d51bb45e5058fb456e860b54001e7f697e"
+sha256 = "a08d2ad98a98750ccc100527a772998abee258f4c13961e5cd9d02a7ca52f50d"
+url = "https://archive.org/download/AG_IND_1961_1972/1969-03-27_V11_N51_djvu.txt"
+[[files]]
+bytes = 61152
+path = "news/ia_agawam/2026-12-17/raw/1969-04-03_V11_N52_djvu.txt"
+provider_sha1 = "8abcf0275bbec34987a2be62a79a025ce68a585a"
+sha256 = "fd0b8c9436049ef36a378a01e91cc027c88d490a76028b3a14cf56f01812b22f"
+url = "https://archive.org/download/AG_IND_1961_1972/1969-04-03_V11_N52_djvu.txt"
+[[files]]
+bytes = 79370
+path = "news/ia_agawam/2026-12-17/raw/1969-04-10_V12_N01_djvu.txt"
+provider_sha1 = "7bca08ed4387a91657b389d814ac9e98e756489f"
+sha256 = "3d44f1c0ca977f4ca62177d3165d55c6dcc6a280afeac589ebce5fc8600507a9"
+url = "https://archive.org/download/AG_IND_1961_1972/1969-04-10_V12_N01_djvu.txt"
+[[files]]
+bytes = 56734
+path = "news/ia_agawam/2026-12-17/raw/1969-04-17_V12_N02_djvu.txt"
+provider_sha1 = "eb2df879b784222eeafe24a3027e3e17d60c43e1"
+sha256 = "14718940957e8de4642ec37454dab21de8469d050c7de1c9b7d72aea998c0163"
+url = "https://archive.org/download/AG_IND_1961_1972/1969-04-17_V12_N02_djvu.txt"
+[[files]]
+bytes = 72352
+path = "news/ia_agawam/2026-12-17/raw/1969-04-24_V12_N03_djvu.txt"
+provider_sha1 = "a477b1e602f5c7aa7cfef68e26e0bb68fc8b4084"
+sha256 = "68fad3ae650ce4ca6b95ed417d7fb1418965671e1b1a3ee00f63223823613509"
+url = "https://archive.org/download/AG_IND_1961_1972/1969-04-24_V12_N03_djvu.txt"
+[[files]]
+bytes = 81525
+path = "news/ia_agawam/2026-12-17/raw/1969-05-01_V12_N04_djvu.txt"
+provider_sha1 = "e6a566b4d3af56cc18e9f35fb6912ce3dd37d58d"
+sha256 = "7a5db4d2a364eca8c5ca262fade8c503d6fab1b145b4242336e4b0709bafc26a"
+url = "https://archive.org/download/AG_IND_1961_1972/1969-05-01_V12_N04_djvu.txt"
+[[files]]
+bytes = 69920
+path = "news/ia_agawam/2026-12-17/raw/1969-05-08_V12_N05_djvu.txt"
+provider_sha1 = "4bf93c6caa06dd7bcf955862c0c8384cb80f42e1"
+sha256 = "753d25abece4f1db1ca538a2f440b0821d57400c085a08648d49f15672b662b8"
+url = "https://archive.org/download/AG_IND_1961_1972/1969-05-08_V12_N05_djvu.txt"
+[[files]]
+bytes = 75154
+path = "news/ia_agawam/2026-12-17/raw/1969-05-15_V12_N06_djvu.txt"
+provider_sha1 = "4d6f85a4a3f74375eaef25c3f57210b5b94066a6"
+sha256 = "52fcbb0a82778faacc2d5526ea2d1587ecdf87b72a63fa6bf431d396eb5c48f6"
+url = "https://archive.org/download/AG_IND_1961_1972/1969-05-15_V12_N06_djvu.txt"
+[[files]]
+bytes = 85284
+path = "news/ia_agawam/2026-12-17/raw/1969-05-22_V12_N07_djvu.txt"
+provider_sha1 = "425cbdde0172b6cdfa4350934311b47f09374341"
+sha256 = "90f021cf9bbf6cf7b7c79bb7f7d36a75163f16dae49738650708b5831ce93d61"
+url = "https://archive.org/download/AG_IND_1961_1972/1969-05-22_V12_N07_djvu.txt"
+[[files]]
+bytes = 89963
+path = "news/ia_agawam/2026-12-17/raw/1969-05-29_V12_N08_djvu.txt"
+provider_sha1 = "b1ba58d252223b49f6ae1c4c85015c285a8e221f"
+sha256 = "5d24e36e694071d147acd5f06df2a07e39d23b6bd40e601c01a2f5e9dfccf039"
+url = "https://archive.org/download/AG_IND_1961_1972/1969-05-29_V12_N08_djvu.txt"
+[[files]]
+bytes = 65022
+path = "news/ia_agawam/2026-12-17/raw/1969-06-05_V12_N09_djvu.txt"
+provider_sha1 = "4c3c0f7984b2c0a8e9b22c37d05cad8f893611c2"
+sha256 = "e8952ec9d803ec51a2717d75106784e3b3a52a3879e82ec5a2060e94ced4827f"
+url = "https://archive.org/download/AG_IND_1961_1972/1969-06-05_V12_N09_djvu.txt"
+[[files]]
+bytes = 75565
+path = "news/ia_agawam/2026-12-17/raw/1969-06-12_V12_N10_djvu.txt"
+provider_sha1 = "6ddf2a8f7d05b2e62d7ad948fd2496134082ec73"
+sha256 = "d90864767b2fd53ac92b830bd2d3e3ed9950cc261638c3969be49f6efcfcc8d3"
+url = "https://archive.org/download/AG_IND_1961_1972/1969-06-12_V12_N10_djvu.txt"
+[[files]]
+bytes = 69931
+path = "news/ia_agawam/2026-12-17/raw/1969-06-19_V12_N11_djvu.txt"
+provider_sha1 = "a5971523018b87e105c1ebb00715d7b162c9a17f"
+sha256 = "17603c18534df992052625f9ee1522294c4ed8fad95a88e00ecb6ad6f8d55153"
+url = "https://archive.org/download/AG_IND_1961_1972/1969-06-19_V12_N11_djvu.txt"
+[[files]]
+bytes = 59498
+path = "news/ia_agawam/2026-12-17/raw/1969-07-03_V12_N13_djvu.txt"
+provider_sha1 = "f47acb9ca24e9c3cc5868a13eabb5cccc938dfbc"
+sha256 = "c3e6767fd506004a9221df8c9ef5ec50a6fce79932d466fcfa160f2b4c51e851"
+url = "https://archive.org/download/AG_IND_1961_1972/1969-07-03_V12_N13_djvu.txt"
+[[files]]
+bytes = 57587
+path = "news/ia_agawam/2026-12-17/raw/1969-07-10-V12_N14_djvu.txt"
+provider_sha1 = "46c8c33862d20e22b808656b0dd6ba2cd429bf63"
+sha256 = "ca612c8be55e00840e7c863491307e9f826c9ce13ff6633da510c6813e4132a7"
+url = "https://archive.org/download/AG_IND_1961_1972/1969-07-10-V12_N14_djvu.txt"
+[[files]]
+bytes = 70897
+path = "news/ia_agawam/2026-12-17/raw/1969-07-17_V12_N15_djvu.txt"
+provider_sha1 = "777325824605a2b02da99575bf9809c386af6925"
+sha256 = "56338163b78d1913854dee97a193fa5ec27b48c5f8a5aef5b7a5f004941cda21"
+url = "https://archive.org/download/AG_IND_1961_1972/1969-07-17_V12_N15_djvu.txt"
+[[files]]
+bytes = 73171
+path = "news/ia_agawam/2026-12-17/raw/1969-07-24_V12_N16_djvu.txt"
+provider_sha1 = "961eb711756c9e7de88efa619b68a36316db4bf6"
+sha256 = "de1efd8123b66906bd5cb851aaa44a82498cd95a6f79cc5618d0a9600fdbcfee"
+url = "https://archive.org/download/AG_IND_1961_1972/1969-07-24_V12_N16_djvu.txt"
+[[files]]
+bytes = 74417
+path = "news/ia_agawam/2026-12-17/raw/1969-07-31_V12_N17_djvu.txt"
+provider_sha1 = "a6ef6cfbff0a4e69d03b1e5d521089ac6a4f33c7"
+sha256 = "86650e0fded27a1ec834f5af1da9d5382c5d7a16e10489830c56e6e3194eabf6"
+url = "https://archive.org/download/AG_IND_1961_1972/1969-07-31_V12_N17_djvu.txt"
+[[files]]
+bytes = 71592
+path = "news/ia_agawam/2026-12-17/raw/1969-08-07_V12_N18_djvu.txt"
+provider_sha1 = "68221d4e55c7d65b35a0344fac33abd39a53d330"
+sha256 = "3df2a6c7d69afa9254a5115e2293ec4e9cba75e118adca114dfd3d4b169aebd7"
+url = "https://archive.org/download/AG_IND_1961_1972/1969-08-07_V12_N18_djvu.txt"
+[[files]]
+bytes = 76964
+path = "news/ia_agawam/2026-12-17/raw/1969-08-14_V12_N19_djvu.txt"
+provider_sha1 = "7daca6dd194fcec40089ce2a3af8cd7275689d09"
+sha256 = "613c3ed24475bfe306ae620d021ac18be7efa06b43c058cd7696aa593011483e"
+url = "https://archive.org/download/AG_IND_1961_1972/1969-08-14_V12_N19_djvu.txt"
+[[files]]
+bytes = 60742
+path = "news/ia_agawam/2026-12-17/raw/1969-08-21_V12_N20_djvu.txt"
+provider_sha1 = "e3bb6411672ed7003ae27509b876b05c20c13d9e"
+sha256 = "4bfab2a05eaa2a8df083e8b0cdda7f64d6f0a6c73a295cde33a79a548db2c796"
+url = "https://archive.org/download/AG_IND_1961_1972/1969-08-21_V12_N20_djvu.txt"
+[[files]]
+bytes = 69114
+path = "news/ia_agawam/2026-12-17/raw/1969-08-28_V12_N21_djvu.txt"
+provider_sha1 = "aa5eb3dbeafc9d1c6f996311115b6dfb314b8700"
+sha256 = "136b8cd577361cfd4c9733b514187f55b6dfa8cfdf79689bba461ac89f22cb0f"
+url = "https://archive.org/download/AG_IND_1961_1972/1969-08-28_V12_N21_djvu.txt"
+[[files]]
+bytes = 64893
+path = "news/ia_agawam/2026-12-17/raw/1969-09-04_V12_N22_djvu.txt"
+provider_sha1 = "aca546ca5c762d5b689f9d9f78ddebf55108f54d"
+sha256 = "ead5cbfa2bbfffb7d14f68cd14c23571658c71bfc5c13c4997ee895284e2713a"
+url = "https://archive.org/download/AG_IND_1961_1972/1969-09-04_V12_N22_djvu.txt"
+[[files]]
+bytes = 73714
+path = "news/ia_agawam/2026-12-17/raw/1969-09-11_V12_N23_djvu.txt"
+provider_sha1 = "3db96a5c990cff6b5c815ed59113fe2cdaea3cdd"
+sha256 = "fba923578a89f56c2d9bfa69a01b9cd0bb42ddb293869f57a426264962a03276"
+url = "https://archive.org/download/AG_IND_1961_1972/1969-09-11_V12_N23_djvu.txt"
+[[files]]
+bytes = 51567
+path = "news/ia_agawam/2026-12-17/raw/1969-09-18_V12_N24_djvu.txt"
+provider_sha1 = "3ee49936f93576e2ebe3ba1b3c6fe3f3c38e3ec9"
+sha256 = "9fafd25d795c3e425a2db28570f9bf5f2dd1e94beb1aa53b52949f367e80f9a6"
+url = "https://archive.org/download/AG_IND_1961_1972/1969-09-18_V12_N24_djvu.txt"
+[[files]]
+bytes = 68175
+path = "news/ia_agawam/2026-12-17/raw/1969-09-25_V12_N25_djvu.txt"
+provider_sha1 = "565942183067bd552c39e640b07e4bc105a7241b"
+sha256 = "46f557325c5ec8d5093db4a21331a3bb91a24569ca37ea31c6c93b1ce1a38251"
+url = "https://archive.org/download/AG_IND_1961_1972/1969-09-25_V12_N25_djvu.txt"
+[[files]]
+bytes = 68979
+path = "news/ia_agawam/2026-12-17/raw/1969-10-02_V12_N26_djvu.txt"
+provider_sha1 = "67cd37212badd95f55659ba33d01b07c82b0a358"
+sha256 = "e662249716647772c822cc6a56b98a2e6f1c9aac20f853dc4843afe04f3fcbaa"
+url = "https://archive.org/download/AG_IND_1961_1972/1969-10-02_V12_N26_djvu.txt"
+[[files]]
+bytes = 74326
+path = "news/ia_agawam/2026-12-17/raw/1969-10-09_V12_N27_djvu.txt"
+provider_sha1 = "8732736f15ed8a33daeca80e5d016f2f3549a7bf"
+sha256 = "2c5d2c27819e0c8d41aa9d56215d60b0cd33fbbc3e239a2e6b40c4ff3b856550"
+url = "https://archive.org/download/AG_IND_1961_1972/1969-10-09_V12_N27_djvu.txt"
+[[files]]
+bytes = 60044
+path = "news/ia_agawam/2026-12-17/raw/1969-10-16_V12_N28_djvu.txt"
+provider_sha1 = "5b00554be16270a34fd6d52c17b2d665ccf5153a"
+sha256 = "36ad900e709a1f80308bb8d1f6006c873ac392ac919ee94936cccece5c49b78c"
+url = "https://archive.org/download/AG_IND_1961_1972/1969-10-16_V12_N28_djvu.txt"
+[[files]]
+bytes = 75491
+path = "news/ia_agawam/2026-12-17/raw/1969-10-23_V12_N29_djvu.txt"
+provider_sha1 = "93ccc61d0597a489ef9f1a3ed611cca39c27a951"
+sha256 = "8b0be14303de60b0fb8c9fda39c4e16a567d03c0c7344ad2bc32c5a401ad1c3e"
+url = "https://archive.org/download/AG_IND_1961_1972/1969-10-23_V12_N29_djvu.txt"
+[[files]]
+bytes = 69442
+path = "news/ia_agawam/2026-12-17/raw/1969-10-30_V12_N30_djvu.txt"
+provider_sha1 = "b9a0203c59fa4ecd78c79127e85b324f4daf9a52"
+sha256 = "927b9b5e0cab71b1fceef7fa47e93746a9d82a98bf18a233cb6c651518bf5243"
+url = "https://archive.org/download/AG_IND_1961_1972/1969-10-30_V12_N30_djvu.txt"
+[[files]]
+bytes = 61914
+path = "news/ia_agawam/2026-12-17/raw/1969-11-06_V12_N31_djvu.txt"
+provider_sha1 = "f8ad097cecb96b9a55ed15723d0b5b41e114ecc8"
+sha256 = "5f5164bc92b9b1457320ee0b62e366d50f3a67e394163102ddee03e7e1181bd8"
+url = "https://archive.org/download/AG_IND_1961_1972/1969-11-06_V12_N31_djvu.txt"
+[[files]]
+bytes = 77867
+path = "news/ia_agawam/2026-12-17/raw/1969-11-13_V12_N32_djvu.txt"
+provider_sha1 = "d5e4b3ec831c23cf0f63f65cd2bfb8dd9fca6e46"
+sha256 = "5b6af94a019f3da5d5e1da8193cdd24fbd55ee5affe0d1c2f26a57584b3f1c30"
+url = "https://archive.org/download/AG_IND_1961_1972/1969-11-13_V12_N32_djvu.txt"
+[[files]]
+bytes = 56310
+path = "news/ia_agawam/2026-12-17/raw/1969-11-20_V12_N33_djvu.txt"
+provider_sha1 = "a8aae1bcc9fff77ba1015315dfc8c63c2eebe142"
+sha256 = "123063304d9896ef19ffd675239398a6b5e5034b7d848c5152c50323ddce1f2c"
+url = "https://archive.org/download/AG_IND_1961_1972/1969-11-20_V12_N33_djvu.txt"
+[[files]]
+bytes = 68707
+path = "news/ia_agawam/2026-12-17/raw/1969-11-27_V12_N34_djvu.txt"
+provider_sha1 = "c2097ef3e6447d6305673c8db8f6fe1a0442e1cf"
+sha256 = "f91ae3ce11476e16d27f1b42cf9e5c9c6563c6d055d2002c52b74da8127ac453"
+url = "https://archive.org/download/AG_IND_1961_1972/1969-11-27_V12_N34_djvu.txt"
+[[files]]
+bytes = 76215
+path = "news/ia_agawam/2026-12-17/raw/1969-12-04_V12_N35_djvu.txt"
+provider_sha1 = "516936d8af8217251678a58bc91565de49a6ec25"
+sha256 = "009e5f2a578c3037963eb79d0d5b019e46797c8ec65a7115fdb168dc117fb3fe"
+url = "https://archive.org/download/AG_IND_1961_1972/1969-12-04_V12_N35_djvu.txt"
+[[files]]
+bytes = 62970
+path = "news/ia_agawam/2026-12-17/raw/1969-12-11_V12_N36_djvu.txt"
+provider_sha1 = "2ea3f45c4c4628eefd16e3bb8b48a34870b97357"
+sha256 = "801e1bcd756000bcc78295b820fcaf6664278d30b4a29abd77b7f11b668918fe"
+url = "https://archive.org/download/AG_IND_1961_1972/1969-12-11_V12_N36_djvu.txt"
+[[files]]
+bytes = 49678
+path = "news/ia_agawam/2026-12-17/raw/1969-12-18_V12_N37_djvu.txt"
+provider_sha1 = "0cdb4c2e96fe61a24b79c67cf5bc3a460ce923f3"
+sha256 = "855e391c96b30c6a74ff5c84a95adde8849a9f2f4fbe90120ad0de66d088f080"
+url = "https://archive.org/download/AG_IND_1961_1972/1969-12-18_V12_N37_djvu.txt"
+[[files]]
+bytes = 41893
+path = "news/ia_agawam/2026-12-17/raw/1969-12-25_V12_N38_djvu.txt"
+provider_sha1 = "1e72e6377309dce0f60f03a6f24d27c4dd8081ba"
+sha256 = "b9e50668b5658a08511a01d5a0d3a3d49b1163ac6f630d4cd37b15b11c1552aa"
+url = "https://archive.org/download/AG_IND_1961_1972/1969-12-25_V12_N38_djvu.txt"
+[[files]]
+bytes = 66285
+path = "news/ia_agawam/2026-12-17/raw/1970-01-01_V12_N39_djvu.txt"
+provider_sha1 = "6b89b704b06f3bc0aed69b6ea94702b5b846bc48"
+sha256 = "a832336d94aa7120a53480bdbc8738252d779a3382a45d91997f5a00d2716692"
+url = "https://archive.org/download/AG_IND_1961_1972/1970-01-01_V12_N39_djvu.txt"
+[[files]]
+bytes = 50764
+path = "news/ia_agawam/2026-12-17/raw/1970-01-08_V12_N40_djvu.txt"
+provider_sha1 = "9e43659050475393777307ac36fe003a9ff124ed"
+sha256 = "21babf9491c98e5f89764714b29b63e00f8d649210d02fd6446f204aaeebc0c8"
+url = "https://archive.org/download/AG_IND_1961_1972/1970-01-08_V12_N40_djvu.txt"
+[[files]]
+bytes = 59916
+path = "news/ia_agawam/2026-12-17/raw/1970-01-15_V12_N41_djvu.txt"
+provider_sha1 = "ac0347e7db4e855d96c6c3b8c6781fd3947c8565"
+sha256 = "74bb88590864b9fc9da1c6e179f367cb4a4751639be3683b5b150983f24a12b5"
+url = "https://archive.org/download/AG_IND_1961_1972/1970-01-15_V12_N41_djvu.txt"
+[[files]]
+bytes = 64635
+path = "news/ia_agawam/2026-12-17/raw/1970-01-22_V12_N42_djvu.txt"
+provider_sha1 = "2b732344ffa91b5c354c7819dd873e7bb3af9deb"
+sha256 = "64f9acc8d7e49de46daf451e109b0e4f5697dd6475fdd247cbabe09e5ede2347"
+url = "https://archive.org/download/AG_IND_1961_1972/1970-01-22_V12_N42_djvu.txt"
+[[files]]
+bytes = 62296
+path = "news/ia_agawam/2026-12-17/raw/1970-01-29_V12_N43_djvu.txt"
+provider_sha1 = "d74826995b5b3accfdf5f30627e64a0db6d36a57"
+sha256 = "3cbd325204f88f5bc8063af93087468dd4f07ee811da1ec61ab038b2b1d0e6d3"
+url = "https://archive.org/download/AG_IND_1961_1972/1970-01-29_V12_N43_djvu.txt"
+[[files]]
+bytes = 71919
+path = "news/ia_agawam/2026-12-17/raw/1970-02-05_V12_N44_djvu.txt"
+provider_sha1 = "be518149c04e4316c4607cfdedfbfb934d6c4280"
+sha256 = "3d59d2e0f78c270dcf3081e27430630f2476c1f6520867b635a5c302e9df76e8"
+url = "https://archive.org/download/AG_IND_1961_1972/1970-02-05_V12_N44_djvu.txt"
+[[files]]
+bytes = 82806
+path = "news/ia_agawam/2026-12-17/raw/1970-02-12_V12_N45_djvu.txt"
+provider_sha1 = "c52781f2ffdfd039b0eaff08b03dce1a0ec488b7"
+sha256 = "f35e27845e5a7094ba8eb32d000a8509f6d12711a453b57fc4caea991129fe92"
+url = "https://archive.org/download/AG_IND_1961_1972/1970-02-12_V12_N45_djvu.txt"
+[[files]]
+bytes = 75782
+path = "news/ia_agawam/2026-12-17/raw/1970-02-19_V12_N46_djvu.txt"
+provider_sha1 = "487802050d691bcff3bde659e03787838fbf3806"
+sha256 = "c44a112052663b7a680bdd02b4bc80c7289ad0a7fe698d5d6251949636255d85"
+url = "https://archive.org/download/AG_IND_1961_1972/1970-02-19_V12_N46_djvu.txt"
+[[files]]
+bytes = 74834
+path = "news/ia_agawam/2026-12-17/raw/1970-02-26_V12_N47_djvu.txt"
+provider_sha1 = "83d93356785390d9359673b67d20fc589c51c123"
+sha256 = "5c8ba9a2c245c7ec92806fb396c17a18e396ec07ba55ed29f39bb364fd82bd8c"
+url = "https://archive.org/download/AG_IND_1961_1972/1970-02-26_V12_N47_djvu.txt"
+[[files]]
+bytes = 59833
+path = "news/ia_agawam/2026-12-17/raw/1970-03-05_V12_N48_djvu.txt"
+provider_sha1 = "cbc7f621d5c78928c359fd3242d75f8bb481977c"
+sha256 = "ed21fe3c9204ab975c60e191a8f32bba7712bb603f8428b9cf52901501cf29f1"
+url = "https://archive.org/download/AG_IND_1961_1972/1970-03-05_V12_N48_djvu.txt"
+[[files]]
+bytes = 69527
+path = "news/ia_agawam/2026-12-17/raw/1970-03-12_V12_N49_djvu.txt"
+provider_sha1 = "3224655f44cefa4523b04ee0f149248dfe0b3b3c"
+sha256 = "449cb41dfbcf6418bb44348bd777e31d75e65bdd54c51384ba19fd5db1ed4854"
+url = "https://archive.org/download/AG_IND_1961_1972/1970-03-12_V12_N49_djvu.txt"
+[[files]]
+bytes = 74786
+path = "news/ia_agawam/2026-12-17/raw/1970-03-19_V12_N50_djvu.txt"
+provider_sha1 = "ed855e36401307fb56974afbf86ff286bfa63af4"
+sha256 = "ba3011cf43c423d1a2a04a66c40053247fced4660198e6929554e8d82eedc144"
+url = "https://archive.org/download/AG_IND_1961_1972/1970-03-19_V12_N50_djvu.txt"
+[[files]]
+bytes = 66060
+path = "news/ia_agawam/2026-12-17/raw/1970-03-26_V12_N51_djvu.txt"
+provider_sha1 = "a6214d04347695cc91b2bba5e8942b914a6824a7"
+sha256 = "c5aeec499b23207b63befcd1bb15a81d08cf678f5a3b2f761511b13b29c4db16"
+url = "https://archive.org/download/AG_IND_1961_1972/1970-03-26_V12_N51_djvu.txt"
+[[files]]
+bytes = 77103
+path = "news/ia_agawam/2026-12-17/raw/1970-04-02_V12_N52_djvu.txt"
+provider_sha1 = "7c26dfb0b45f18c6f570531793f6290a2206b6eb"
+sha256 = "44792163092d5e2675504ca67057d7d53ca86d612062781479faefe93a5b231c"
+url = "https://archive.org/download/AG_IND_1961_1972/1970-04-02_V12_N52_djvu.txt"
+[[files]]
+bytes = 75200
+path = "news/ia_agawam/2026-12-17/raw/1970-04-09_V13_N01_djvu.txt"
+provider_sha1 = "db2178c7d21bac3cc1da3d366bcb66a3a7d28a72"
+sha256 = "cc89c54b147f9f677cfaba510de51d5825e5746dda468bd78ccc6a6ff218ca23"
+url = "https://archive.org/download/AG_IND_1961_1972/1970-04-09_V13_N01_djvu.txt"
+[[files]]
+bytes = 70734
+path = "news/ia_agawam/2026-12-17/raw/1970-04-16_V13_N02_djvu.txt"
+provider_sha1 = "1668a244426d566b39295b9f4972536e57b2170f"
+sha256 = "c921d631e017bb4cf686f4a148cceff8d24b0cdf710d8c3582d4bbf0dfe41619"
+url = "https://archive.org/download/AG_IND_1961_1972/1970-04-16_V13_N02_djvu.txt"
+[[files]]
+bytes = 71467
+path = "news/ia_agawam/2026-12-17/raw/1970-04-23_V13_N03_djvu.txt"
+provider_sha1 = "3b1780bfc7c3e3dc6976e82ba11e3b89ec008b26"
+sha256 = "0e6cd88a374b626183e727484552a64d73311bfb5047e43fca6b95163550dda7"
+url = "https://archive.org/download/AG_IND_1961_1972/1970-04-23_V13_N03_djvu.txt"
+[[files]]
+bytes = 80966
+path = "news/ia_agawam/2026-12-17/raw/1970-04-30_V13_N04_djvu.txt"
+provider_sha1 = "09eb4ba5b63f6bdf65ef33dc3292e864219fb2b3"
+sha256 = "a378adc02b7138c42f5549b0d619156e7482b428abeb9863408d77f365788afd"
+url = "https://archive.org/download/AG_IND_1961_1972/1970-04-30_V13_N04_djvu.txt"
+[[files]]
+bytes = 80177
+path = "news/ia_agawam/2026-12-17/raw/1970-05-07_V13_N05_djvu.txt"
+provider_sha1 = "b4c5af2b22728c9940aedab633fab12f55b17d33"
+sha256 = "f283a106a4c62b283e1b145c57d63cb3aadceac506c6a16cbe432bb367d637e8"
+url = "https://archive.org/download/AG_IND_1961_1972/1970-05-07_V13_N05_djvu.txt"
+[[files]]
+bytes = 67628
+path = "news/ia_agawam/2026-12-17/raw/1970-05-14_V13_N06_djvu.txt"
+provider_sha1 = "8f887317df09f0dadeac63da5f6833470c2c261a"
+sha256 = "22efc5aa7c313c0f1ceaac411c9e38e4d8f6e701193552ef62f7919221ef8ecf"
+url = "https://archive.org/download/AG_IND_1961_1972/1970-05-14_V13_N06_djvu.txt"
+[[files]]
+bytes = 73946
+path = "news/ia_agawam/2026-12-17/raw/1970-05-21_V13_N07_djvu.txt"
+provider_sha1 = "51cbb1a70ac664dc1e309bbd3a4586c57fb6da55"
+sha256 = "1ee811bb0ceb0eb4dca568f87df081bab08b3a9b66651f2daeb8105a104aa825"
+url = "https://archive.org/download/AG_IND_1961_1972/1970-05-21_V13_N07_djvu.txt"
+[[files]]
+bytes = 77235
+path = "news/ia_agawam/2026-12-17/raw/1970-05-28_V13_N08_djvu.txt"
+provider_sha1 = "bc7b251c64569139e424034ae6367edefe3e1df6"
+sha256 = "13ab1edc2953f324b9f092637fb99a1830a9791f96c6a77ad26ef955bbaea390"
+url = "https://archive.org/download/AG_IND_1961_1972/1970-05-28_V13_N08_djvu.txt"
+[[files]]
+bytes = 62241
+path = "news/ia_agawam/2026-12-17/raw/1970-06-04_V13_N09_djvu.txt"
+provider_sha1 = "82cad601021241f33207a2f469ecddc834691d16"
+sha256 = "f57b46001a05008befd1cf95a3af22e34a0cf43c5070187d617167207faa0c13"
+url = "https://archive.org/download/AG_IND_1961_1972/1970-06-04_V13_N09_djvu.txt"
+[[files]]
+bytes = 77315
+path = "news/ia_agawam/2026-12-17/raw/1970-06-11_V13_N10_djvu.txt"
+provider_sha1 = "f3435c93702237a83540b7c2c6672ae0a18d846b"
+sha256 = "aae9e88e22b1303856cfb2594b19dcb8a7e6d068c1e34c357861c9650d2f7ed3"
+url = "https://archive.org/download/AG_IND_1961_1972/1970-06-11_V13_N10_djvu.txt"
+[[files]]
+bytes = 66845
+path = "news/ia_agawam/2026-12-17/raw/1970-06-18_V13_N11_djvu.txt"
+provider_sha1 = "6625e365e40c15f030543cb2dbe073c6bc2fe38f"
+sha256 = "ab74efce315c6242d99c468ecaffdd3ecffb480855db1b5a5c277c8f294a0f4e"
+url = "https://archive.org/download/AG_IND_1961_1972/1970-06-18_V13_N11_djvu.txt"
+[[files]]
+bytes = 72344
+path = "news/ia_agawam/2026-12-17/raw/1970-06-25_V13_N12_djvu.txt"
+provider_sha1 = "bafc06cfc7bf96f7b5f4376a7f2149397384cc88"
+sha256 = "6a3f2e8bb1f0eadbc4f9fcc23430395cbfb6507827d81ca3339aecbb70655812"
+url = "https://archive.org/download/AG_IND_1961_1972/1970-06-25_V13_N12_djvu.txt"
+[[files]]
+bytes = 68333
+path = "news/ia_agawam/2026-12-17/raw/1970-07-02_V13_N13_djvu.txt"
+provider_sha1 = "e3af3fc3ec468b348012144028ec27f9ac1bd4b1"
+sha256 = "3f38e2b42bd2c1699df143aa317c9c648663407251280b1b08fd790c35e1d937"
+url = "https://archive.org/download/AG_IND_1961_1972/1970-07-02_V13_N13_djvu.txt"
+[[files]]
+bytes = 71971
+path = "news/ia_agawam/2026-12-17/raw/1970-07-09_V13_N14_djvu.txt"
+provider_sha1 = "ad1dfd92298a23fa73f330ca093b7f2fdeee3bdd"
+sha256 = "2a702906ff94e9cd80cdaee2a814e1a82e94a87f96031053501741aee8c42608"
+url = "https://archive.org/download/AG_IND_1961_1972/1970-07-09_V13_N14_djvu.txt"
+[[files]]
+bytes = 76196
+path = "news/ia_agawam/2026-12-17/raw/1970-07-16_V13_N15_djvu.txt"
+provider_sha1 = "af805f1bcad1c1cf2c45a863cff8d8015d535cb2"
+sha256 = "46732d97abdc22717957001d927a3c1a4b3e5436eb2eacdeff5551a18d15688d"
+url = "https://archive.org/download/AG_IND_1961_1972/1970-07-16_V13_N15_djvu.txt"
+[[files]]
+bytes = 73663
+path = "news/ia_agawam/2026-12-17/raw/1970-07-23_V13_N16_djvu.txt"
+provider_sha1 = "89e99611afdca629e58fd71f71c76b45a54dfbd4"
+sha256 = "32ac64e4f843a32baed2812d96f49066f6bee8d78aed5b63d8b5605a0ec7121c"
+url = "https://archive.org/download/AG_IND_1961_1972/1970-07-23_V13_N16_djvu.txt"
+[[files]]
+bytes = 79098
+path = "news/ia_agawam/2026-12-17/raw/1970-07-30_V13_N17_djvu.txt"
+provider_sha1 = "771718a126ef6b0190ad48bfb02a0b06a67dd775"
+sha256 = "7e8f75cb27c22d5d61772979fa2de8568db550181cfe82d4110727c9d703cf1c"
+url = "https://archive.org/download/AG_IND_1961_1972/1970-07-30_V13_N17_djvu.txt"
+[[files]]
+bytes = 72725
+path = "news/ia_agawam/2026-12-17/raw/1970-08-06_V13_N18_djvu.txt"
+provider_sha1 = "9f5aceef90e6c838bfbaed57a94c826ecebd9a2b"
+sha256 = "c67036ed66295083b20e71439807729ca03ab9c8c2c34391294d98c9925398fe"
+url = "https://archive.org/download/AG_IND_1961_1972/1970-08-06_V13_N18_djvu.txt"
+[[files]]
+bytes = 64786
+path = "news/ia_agawam/2026-12-17/raw/1970-08-13_V13_N19_djvu.txt"
+provider_sha1 = "8bac80012bae683638a98e90e9de60c67f645111"
+sha256 = "f4047800266dd75478b6086ababff95043a2f19a2486ba71a6eead1fb15b61dc"
+url = "https://archive.org/download/AG_IND_1961_1972/1970-08-13_V13_N19_djvu.txt"
+[[files]]
+bytes = 77577
+path = "news/ia_agawam/2026-12-17/raw/1970-08-20_V13_N20_djvu.txt"
+provider_sha1 = "66829dc663a63e0872cc8e3be5d422e52e95b634"
+sha256 = "dc3f813c7c4579f31650647150ebbbb5d0c4f9ae227aa8f666bc406ebb55379b"
+url = "https://archive.org/download/AG_IND_1961_1972/1970-08-20_V13_N20_djvu.txt"
+[[files]]
+bytes = 74942
+path = "news/ia_agawam/2026-12-17/raw/1970-08-27_V13_N21_djvu.txt"
+provider_sha1 = "773f324aae38cfe3bff99a21b68355874dd7fc8f"
+sha256 = "9e0e59f92a2a22ca51307fbff70e5f3666db19d24d576e0af70bc29a1e31a4d4"
+url = "https://archive.org/download/AG_IND_1961_1972/1970-08-27_V13_N21_djvu.txt"
+[[files]]
+bytes = 65535
+path = "news/ia_agawam/2026-12-17/raw/1970-09-03_V13_N22_djvu.txt"
+provider_sha1 = "8259f59e21e37d1a72345abd095da044ae544b82"
+sha256 = "2c8c2ddd87b6989fe29d47e2f478f3cd6034a6eaf8fbe7580967e1cd8426c952"
+url = "https://archive.org/download/AG_IND_1961_1972/1970-09-03_V13_N22_djvu.txt"
+[[files]]
+bytes = 62635
+path = "news/ia_agawam/2026-12-17/raw/1970-09-10_V13_N23_djvu.txt"
+provider_sha1 = "88b2a9027fc301cc4fb8847237db6d99b6bd561d"
+sha256 = "2ef741d849a0e2bdf7ae21c63877bbc2c1eca29e1c23ae68aa4deca3455d9dac"
+url = "https://archive.org/download/AG_IND_1961_1972/1970-09-10_V13_N23_djvu.txt"
+[[files]]
+bytes = 64708
+path = "news/ia_agawam/2026-12-17/raw/1970-09-17_V13_N24_djvu.txt"
+provider_sha1 = "072dada068175f14ab7f1e0e2efc263d668cebf3"
+sha256 = "45d697e340a7352e59bf4b9da4d01c88b958baea2a8c71eb7f94ee6cbaf5fa8b"
+url = "https://archive.org/download/AG_IND_1961_1972/1970-09-17_V13_N24_djvu.txt"
+[[files]]
+bytes = 79503
+path = "news/ia_agawam/2026-12-17/raw/1970-09-24_V13_N25_djvu.txt"
+provider_sha1 = "5102f57ca1e0bf6e3defab3271a371fbf5306803"
+sha256 = "f2df66043350add3f7868d1fba328d27c1540b526e2bebf30e41bc39bd6d6bd0"
+url = "https://archive.org/download/AG_IND_1961_1972/1970-09-24_V13_N25_djvu.txt"
+[[files]]
+bytes = 60735
+path = "news/ia_agawam/2026-12-17/raw/1970-10-01_V13_N26_djvu.txt"
+provider_sha1 = "c14cd7d2635a1cffb7665592c41533895ff44c08"
+sha256 = "7ab8d10f1f02260bca18d4db5e30cd2d8868678c0fe204afc2597dc0f265fa9e"
+url = "https://archive.org/download/AG_IND_1961_1972/1970-10-01_V13_N26_djvu.txt"
+[[files]]
+bytes = 76279
+path = "news/ia_agawam/2026-12-17/raw/1970-10-08_V13_N27_djvu.txt"
+provider_sha1 = "b94dbb6b0ffb8dfc90f9baf881360811e2e2f88b"
+sha256 = "3c3b237bf77a84f88762d6db31d3c873b03bffccf615748c789927e9366c838b"
+url = "https://archive.org/download/AG_IND_1961_1972/1970-10-08_V13_N27_djvu.txt"
+[[files]]
+bytes = 72383
+path = "news/ia_agawam/2026-12-17/raw/1970-10-15_V13_N28_djvu.txt"
+provider_sha1 = "987adc00e029e8434e855bf4933690f3d5fb2041"
+sha256 = "5b269e7434281dad49a923bc82931895c76f86ed08ef606a737a022e66355e14"
+url = "https://archive.org/download/AG_IND_1961_1972/1970-10-15_V13_N28_djvu.txt"
+[[files]]
+bytes = 72515
+path = "news/ia_agawam/2026-12-17/raw/1970-10-22_V13_N29_djvu.txt"
+provider_sha1 = "5acf861074a7b7ed3f65d510c813794cecd0108c"
+sha256 = "a0dbd0a2bef245c65f580cb2c5ca1c9f790e3a3b9ca0942a7b7e07b3fb6f54d1"
+url = "https://archive.org/download/AG_IND_1961_1972/1970-10-22_V13_N29_djvu.txt"
+[[files]]
+bytes = 60735
+path = "news/ia_agawam/2026-12-17/raw/1970-10-29_V13_N30_djvu.txt"
+provider_sha1 = "d283f915bae84ee97c5c587e7ba50663370cde44"
+sha256 = "e6566df7995bcc11f9d47c751369699d3d4d2abbeffb94d4905685195efb3de8"
+url = "https://archive.org/download/AG_IND_1961_1972/1970-10-29_V13_N30_djvu.txt"
+[[files]]
+bytes = 60027
+path = "news/ia_agawam/2026-12-17/raw/1970-11-05_V13_N31_djvu.txt"
+provider_sha1 = "3b0d634efe15d75e90faae8baf76e15bf23f7467"
+sha256 = "5a4534e7a229baf417bf6f69c1dc89a0790148438d65070787b9a564a76a93d9"
+url = "https://archive.org/download/AG_IND_1961_1972/1970-11-05_V13_N31_djvu.txt"
+[[files]]
+bytes = 89081
+path = "news/ia_agawam/2026-12-17/raw/1970-11-12_V13_N32_djvu.txt"
+provider_sha1 = "727bafb7ae41c24b7993004ad8bf10702763bee4"
+sha256 = "4c3adc7bae72bf239eb4b61e05b3f7e03a66ae01998b0024a97c383299b22153"
+url = "https://archive.org/download/AG_IND_1961_1972/1970-11-12_V13_N32_djvu.txt"
+[[files]]
+bytes = 71358
+path = "news/ia_agawam/2026-12-17/raw/1970-11-19_V13_N33_djvu.txt"
+provider_sha1 = "bbb382f17b21ef174f9594a7bc4af4009879ea6f"
+sha256 = "aa8cb8690562232cb47db94e3d1518fb7b231b794ea79186324095dc0a29dbee"
+url = "https://archive.org/download/AG_IND_1961_1972/1970-11-19_V13_N33_djvu.txt"
+[[files]]
+bytes = 59435
+path = "news/ia_agawam/2026-12-17/raw/1970-11-26_V13_N34_djvu.txt"
+provider_sha1 = "a73bdaa4247b60d87cec275aebe54050c3f892c3"
+sha256 = "ac37780088c1e04c71a8e9d8edbebc6a1f5da1aed145cacf3dff6c4e9c9f006f"
+url = "https://archive.org/download/AG_IND_1961_1972/1970-11-26_V13_N34_djvu.txt"
+[[files]]
+bytes = 68927
+path = "news/ia_agawam/2026-12-17/raw/1970-12-03_V13_N35_djvu.txt"
+provider_sha1 = "955b6b97e0440a7e6a331b1331acc97dddc74e11"
+sha256 = "2546bab23406725ddd80b8b70585c70b67d62caef72dce6fd285416cd96be5c9"
+url = "https://archive.org/download/AG_IND_1961_1972/1970-12-03_V13_N35_djvu.txt"
+[[files]]
+bytes = 74535
+path = "news/ia_agawam/2026-12-17/raw/1970-12-10_V13_N36_djvu.txt"
+provider_sha1 = "496093a7a7c8bd60c9de67389a36ace1d1d0066d"
+sha256 = "b9f7ce82e2d0ee9f44aacb97f0a2d880e98160249f0c6302167985911befeeeb"
+url = "https://archive.org/download/AG_IND_1961_1972/1970-12-10_V13_N36_djvu.txt"
+[[files]]
+bytes = 74262
+path = "news/ia_agawam/2026-12-17/raw/1970-12-17_V13_N37_djvu.txt"
+provider_sha1 = "815414f3b7e832f5e55cbb395cb83251ca712290"
+sha256 = "4d0e6eccbdf02dd403ee9d4d0cc97af2616a3d3fb3c73d56e6c697522a80ee01"
+url = "https://archive.org/download/AG_IND_1961_1972/1970-12-17_V13_N37_djvu.txt"
+[[files]]
+bytes = 49448
+path = "news/ia_agawam/2026-12-17/raw/1970-12-24_V13_N38_djvu.txt"
+provider_sha1 = "0d88c2ecdc90cac881210deb01e69b926aeee9e6"
+sha256 = "86c5a89291f6c760784745f41d55044c16272550be6d82a215a62b3746a262bb"
+url = "https://archive.org/download/AG_IND_1961_1972/1970-12-24_V13_N38_djvu.txt"
+[[files]]
+bytes = 70743
+path = "news/ia_agawam/2026-12-17/raw/1970-12-31_V13_N39_djvu.txt"
+provider_sha1 = "d1f43a31fdd9276798eec0710e0810523eed92b1"
+sha256 = "3c4cac35c852ae639e359bbfe3bd31fa075fafb31e73089ee6592867271efda5"
+url = "https://archive.org/download/AG_IND_1961_1972/1970-12-31_V13_N39_djvu.txt"
+[[files]]
+bytes = 70285
+path = "news/ia_agawam/2026-12-17/raw/1972-03-09_V14_N49_djvu.txt"
+provider_sha1 = "d2b0b05995ae470786a0cff452eff78bb2a0352a"
+sha256 = "6f76e8ce32a6b72f6fc2a33d2217a93a9d536df6dd6f0cdce49d65c3dd075551"
+url = "https://archive.org/download/AG_IND_1961_1972/1972-03-09_V14_N49_djvu.txt"
+[[files]]
+bytes = 72509
+path = "news/ia_agawam/2026-12-17/raw/1972-03-16_V14_N50_djvu.txt"
+provider_sha1 = "6bfd79c2d4f562534824fc4de8630f79134e1ed4"
+sha256 = "840a62f7f6c90919e7c14e2c314bb762bbaa7d7e53767a922fa11c5295eb482d"
+url = "https://archive.org/download/AG_IND_1961_1972/1972-03-16_V14_N50_djvu.txt"
+[[files]]
+bytes = 72359
+path = "news/ia_agawam/2026-12-17/raw/1972-03-23_V14_N51_djvu.txt"
+provider_sha1 = "0a7f6ab358a8aefe9041439d534fa2d2b32eebc7"
+sha256 = "36f32a71f14cb6814e3f9a9c231ccb02a6fb99b839beb3de16156098a96968d8"
+url = "https://archive.org/download/AG_IND_1961_1972/1972-03-23_V14_N51_djvu.txt"
+[[files]]
+bytes = 83602
+path = "news/ia_agawam/2026-12-17/raw/1972-03-30_V14_N52_djvu.txt"
+provider_sha1 = "fad684ff949e2b9aa8e8fe02be8f6a3ab1903ec9"
+sha256 = "ebe9f405b1ca8694b09dfc29db43f4a00fb62fde5d270f049116cc3309002586"
+url = "https://archive.org/download/AG_IND_1961_1972/1972-03-30_V14_N52_djvu.txt"
+[[files]]
+bytes = 68055
+path = "news/ia_agawam/2026-12-17/raw/1972-04-06_V15_N01_djvu.txt"
+provider_sha1 = "6fded1a23bcfea1b817496c1f15dd0f7355fb8f9"
+sha256 = "4deaba0228b1ef7e5955fb79a8aeff2165b0614d9417e9c291e27ad826f26c72"
+url = "https://archive.org/download/AG_IND_1961_1972/1972-04-06_V15_N01_djvu.txt"
+[[files]]
+bytes = 77065
+path = "news/ia_agawam/2026-12-17/raw/1972-04-13_V15_N02_djvu.txt"
+provider_sha1 = "5a24103c5aaef615e50cda572ff0c918068873b6"
+sha256 = "48e74b1b528072c4ac71be29a864b85f953698f1f881fc35892aba0c2f0eb99b"
+url = "https://archive.org/download/AG_IND_1961_1972/1972-04-13_V15_N02_djvu.txt"
+[[files]]
+bytes = 75529
+path = "news/ia_agawam/2026-12-17/raw/1972-04-20_V15_N03_djvu.txt"
+provider_sha1 = "33d0e11b152d25015296ee661d14618731eee5bd"
+sha256 = "eb8c25d48e157e46c4240e7279decddf253f311aa5ba2f26331b9beca3f21139"
+url = "https://archive.org/download/AG_IND_1961_1972/1972-04-20_V15_N03_djvu.txt"
+[[files]]
+bytes = 72035
+path = "news/ia_agawam/2026-12-17/raw/1972-04-27_V15_N04_djvu.txt"
+provider_sha1 = "1d22b6ac2f87bfc4acea96c3b124ecc52f0bf6f3"
+sha256 = "e3af6759a634f8a06f7f3fe39ce7db17f569a5e33d10dfb5da9cc08bc233a7eb"
+url = "https://archive.org/download/AG_IND_1961_1972/1972-04-27_V15_N04_djvu.txt"
+[[files]]
+bytes = 53798
+path = "news/ia_agawam/2026-12-17/raw/1972-05-04_V15_N05_djvu.txt"
+provider_sha1 = "4e4f1e8852d752deb3c93b4cc2f41e12120a33a8"
+sha256 = "05a81963572993507446b656ae27c45f297f331bae29d8269e82512638456590"
+url = "https://archive.org/download/AG_IND_1961_1972/1972-05-04_V15_N05_djvu.txt"
+[[files]]
+bytes = 77050
+path = "news/ia_agawam/2026-12-17/raw/1972-05-11_V15_N06_djvu.txt"
+provider_sha1 = "b8b4a1ed2799dbf16cd287ffb3c3d65462669395"
+sha256 = "f7763cd9e70fff46c6b23103ff243e441f0b0894d66c092d7236b74caf04d36f"
+url = "https://archive.org/download/AG_IND_1961_1972/1972-05-11_V15_N06_djvu.txt"
+[[files]]
+bytes = 74164
+path = "news/ia_agawam/2026-12-17/raw/1972-05-18_V15_N07_djvu.txt"
+provider_sha1 = "3f5c3d242309bed01b168e864004c6d00dd15480"
+sha256 = "98c23c6f3702be191545f3d5d01561176c6ab7dfa1e6a2bd7647b7fadf286b9b"
+url = "https://archive.org/download/AG_IND_1961_1972/1972-05-18_V15_N07_djvu.txt"
+
+[format_inspection]
+archive_id = "AG_IND_1961_1972"
+empty_files = 0
+maximum_characters = 129297
+median_characters = 67618
+minimum_characters = 41278
+provider_checksums_verified = true
+source_unit = "Issue or multi-issue OCR text; article segmentation not supplied"
+text_bytes = 28594833
+text_files = 417
