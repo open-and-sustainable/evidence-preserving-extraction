@@ -7,15 +7,15 @@ archives requiring reconstruction and unusable leads remain visible.
 
 The [machine-readable map](../data/corpora.toml) contains **33 sources or access
 routes**, with geography, document format, dates, size, rights, access references
-and unresolved limitations. This covers the main relevant corpus/archive families
-identified in the search; it is not a claim to have enumerated every local publisher.
-Unknown coverage and sizes are labelled explicitly.
+and unresolved limitations. Entries distinguish article corpora, newspaper
+archives, publisher archives and discovery services. Unknown coverage and sizes
+are labelled explicitly.
 
 ## Long-span article corpora
 
 | Source | Historical period and geography | Local acquisition and qualifications |
 |---|---|---|
-| [LA Times](https://huggingface.co/datasets/Astris/LA-Times) | Downloaded shards: 1994–2024; one California-based outlet | Already local, 4.90 GB. It does not represent uniform California or national reporting. |
+| [LA Times](https://huggingface.co/datasets/Astris/LA-Times) | Downloaded shards: 1994–2024; Los Angeles-based newspaper | Already local, 4.90 GB; eight Parquet shards and source metadata. |
 | [3DLNews2](https://github.com/wm-newslab/3DLNews2) | Advertised 1995–2024; local media across all US states | Free Globus account; about 7 GB processed, with article `content` documented. Separate HTML is about 247 GB. Exact transfer links are in the map. Search/social selection and actual publication dates need inspection. |
 | [NEWSROOM](https://lil.nlp.cornell.edu/newsroom/download/index.html) | 1998–2017; 38 major publications | Original complete-text access requires its licence form. A public mirror file responds successfully, but its presence does not settle publisher rights. The documented `date` is archive capture time. |
 | [Newswire](https://huggingface.co/datasets/dell-research-harvard/newswire) | 1878–1977; US newspaper wire reproductions | Public yearly JSON. The 1950 file endpoint was verified. Card declares CC BY 4.0 and public-domain wire texts. Wire selection omits local-only reporting. |
@@ -101,8 +101,8 @@ acquisition, complete bodies and continuous year coverage remain unverified.
 The file listings and pinned historical endpoints were checked for NEWSROOM,
 All the News, Newswire and American Stories. All four endpoint probes returned
 HTTP 200 with the expected binary/JSON content type. Exact revisions, URLs and
-individual file sizes are in the map. These were metadata/header checks: no new
-article archive was downloaded, and a complete-body audit is not claimed.
+individual file sizes are in the map. These checks inspected file listings and
+HTTP headers.
 
 The local NOAA source snapshot was checked independently: **235 files,
 360,753,215 bytes, all matching the recorded SHA-256 values**. Its national annual
@@ -111,5 +111,4 @@ verification, and [retrieval instructions](../data/README.md) remain available.
 
 The strongest public long-span acquisition lead is 3DLNews2; NEWSROOM requires
 dating/terms checks, while Newswire and American Stories offer historical material
-with early-reference limitations. No checked source establishes complete newspaper
-coverage across NOAA's full national history.
+with early-reference limitations.

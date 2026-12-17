@@ -13,9 +13,7 @@ SHA-256 checksums. The [retrieval guide](data/README.md) supplies quiet Julia co
 
 Paths are relative to the external `WEATHER_EXTREMES_DATA` directory. The current
 machine's existing store remains `/home/riccardo/data/weather-extremes-corpus`.
-The LA Times shards include dates outside the illustrative 1996–2018 source window;
-1,975,536 downloaded articles fall within that interval. These counts describe
-outlet holdings, not confirmed weather claims or comprehensive California coverage.
+The LA Times shards span 1994–2024.
 The latest NOAA year is partial and historical event-type coverage changes.
 
 The local NOAA snapshot has been reverified: all 235 files match their recorded
@@ -45,5 +43,5 @@ use [CC BY 4.0](LICENSE-RESULTS.md), subject to its third-party exclusions.
 The [historical corpus map](docs/news-corpora.md) examines long US reporting periods
 to complement LA Times. The [catalogue](data/corpora.toml) records 33 sources/access
 routes with document structure, dates, sizes, rights and download conditions.
-Listing a source does not mean it has been downloaded, licensed for this use or
-selected for an experiment.
+Entries distinguish local holdings, article corpora, licensed collections,
+newspaper archives and discovery services.

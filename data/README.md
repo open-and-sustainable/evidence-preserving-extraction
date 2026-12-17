@@ -17,8 +17,8 @@ $WEATHER_EXTREMES_DATA/
   runs/                              local requests, responses and verification
 ```
 
-The current local store is `/home/riccardo/data/weather-extremes-corpus`; its
-source files have not been moved. On another machine, retain the relative layout
+The current local store is `/home/riccardo/data/weather-extremes-corpus`.
+On another machine, retain the relative layout
 under an external directory of your choice.
 
 ## Inspect or verify existing files
@@ -73,6 +73,5 @@ The scripts also use the system `gzip` and `curl` utilities respectively.
 
 Supporting acquisition manifests record geography and tokenizer assets separately.
 Geography can inform downstream place resolution; it is not part of the model's
-Source text. The [corpus assessment](../docs/news-corpora.md) identifies news
-sources that could broaden geographic and temporal coverage before a study design
-is selected.
+Source text. The [corpus assessment](../docs/news-corpora.md) documents additional
+news sources and their access routes.

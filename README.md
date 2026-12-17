@@ -6,9 +6,6 @@ extraction moves from mentions and quantities to context and reported causal cla
 Extreme-weather damage in English news is the first case study, with NOAA Storm
 Events as an imperfect external benchmark.
 
-Research questions, hypotheses and registration precede agreement on the study
-workflow. No extraction performance or registered evaluation is claimed here.
-
 ## Source data
 
 The repository contains metadata and retrieval code, not source datasets.
@@ -18,14 +15,11 @@ The repository contains metadata and retrieval code, not source datasets.
 - [Acquisition manifests](data/manifests) and [source registry](data/sources.toml)
 - [Historical US news-corpus map](docs/news-corpora.md) and [source/access catalogue](data/corpora.toml)
 
-LA Times is one geographically uneven outlet. Its holdings cannot stand in for
-national newspaper coverage or justify comparison with all nationwide NOAA records.
-
 ## Julia tools
 
-`src/` retains reusable local-model transport, Gemma/Qwen token counters and source
+`src/` provides local-model transport, Gemma/Qwen token counters and source
 retrieval functions. `scripts/` contains acquisition and verification commands.
-Serving recipes are in `config/models/`. The application code requires no Python.
+Serving recipes are in `config/models/`.
 
 ```bash
 julia --project=. -e 'using Pkg; Pkg.instantiate()' > setup.log 2>&1
@@ -34,8 +28,7 @@ julia scripts/retrieve_data.jl verify all "$WEATHER_EXTREMES_DATA" /tmp/source-c
 ```
 
 The separate `environments/jacquard/` environment pins Jacquard for source-evidence
-checks. Literal quote and schema checks alone cannot establish contextual support,
-correct causal attribution or extraction completeness. Study protocols remain open.
+checks.
 
 Software unit checks use synthetic inputs and do not run models or acquire data:
 
@@ -44,7 +37,7 @@ julia --project=. test/runtests.jl > tests.log 2>&1
 ```
 
 The manuscript has its own repository. Data, model weights and raw responses stay
-outside Git. No model service or experiment is started by setup or source inventory.
+outside Git.
 
 ## Licensing and citation
 
@@ -53,4 +46,4 @@ results use [CC BY 4.0](LICENSE-RESULTS.md), subject to third-party exclusions.
 Neither grants rights to news, model assets or other source material. See [DATA.md](DATA.md).
 
 Cite the exact commit or archived release and the underlying data/software sources;
-[CITATION.cff](CITATION.cff) provides metadata. No Zenodo DOI or registration is claimed.
+[CITATION.cff](CITATION.cff) provides metadata.
