@@ -14,6 +14,7 @@ function download_news(args)
     ids = Set(e["id"] for e in registry["collections"] if e["role"] == "source_text")
     entries = [(collection["id"], file) for collection in source_collections(repo, "all")
         if collection["id"] in ids for file in collection["files"]]
+    isempty(entries) && error("No news input is enabled; select a period aligned with the NOAA reference before downloading")
     # Start with the small annual partitions; every listed year remains in the queue.
     sort!(entries; by=entry -> entry[2]["bytes"])
     findings = [Dict{String,Any}("corpus" => id, "year" => file["year"],

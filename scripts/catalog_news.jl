@@ -45,6 +45,7 @@ function catalog_news()
         path = destination(repo, relative)
         open(io -> TOML.print(io, manifest; sorted=true), path, "w")
         push!(registry["collections"], Dict("id" => id, "name" => spec["name"],
+            "enabled" => get(spec,"enabled",false),
             "role" => "source_text", "manifest" => relative,
             "manifest_sha256" => bytes2hex(open(sha256, path)), "files" => length(files),
             "bytes" => sum(file["bytes"] for file in files), "snapshot" => snapshot,

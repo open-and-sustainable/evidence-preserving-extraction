@@ -1,6 +1,6 @@
 data_directory = "data/raw"
 distribution = "Metadata and retrieval code only; no source datasets are distributed."
-version = "source-registry-v5"
+version = "source-registry-v6"
 
 [[collections]]
 analysis_permission = "US federal public-domain data"
@@ -29,6 +29,7 @@ source_url = "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/"
 analysis_permission = "CC-BY-4.0 dataset licence; provider describes the source texts as public domain"
 bytes = 340384546734
 directory = "news/american_stories/2026-12-17"
+enabled = false
 files = 180
 id = "american_stories"
 manifest = "data/manifests/american_stories-2026-12-17.toml"
@@ -45,6 +46,7 @@ source_url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStor
 analysis_permission = "CC-BY-4.0 dataset licence; provider describes the source texts as public domain"
 bytes = 35141709550
 directory = "news/newswire/2026-12-17"
+enabled = false
 files = 100
 id = "newswire"
 manifest = "data/manifests/newswire-2026-12-17.toml"

@@ -22,7 +22,7 @@ end
 
 function source_collections(repo, selection; registry="data/sources.toml")
     settings = TOML.parsefile(joinpath(repo, registry))
-    entries = settings["collections"]
+    entries = filter(entry -> get(entry, "enabled", true), settings["collections"])
     ids = [entry["id"] for entry in entries]
     length(ids) == length(unique(ids)) || error("Duplicate collection IDs")
     selection == "all" || selection in ids || error("Unknown collection: $selection")
