@@ -1,4 +1,4 @@
-# Evidence-Preserving Extraction
+# Evidence-Preserving Extraction with LLMs. Methods and Evaluation for Knowledge Synthesis
 
 Methodological research on information extraction and knowledge synthesis with
 LLMs: source fidelity, unsupported additions, omissions, uncertainty and cost as
@@ -36,14 +36,10 @@ Software unit checks use synthetic inputs and do not run models or acquire data:
 julia --project=. test/runtests.jl > tests.log 2>&1
 ```
 
-The manuscript has its own repository. Data, model weights and raw responses stay
-outside Git.
-
 ## Licensing and citation
 
-Original software and documentation use [Apache-2.0](LICENSE); original research
-results use [CC BY 4.0](LICENSE-RESULTS.md), subject to third-party exclusions.
-Neither grants rights to news, model assets or other source material. See [DATA.md](DATA.md).
+Software and documentation use [Apache-2.0](LICENSE). Data and model assets retain
+their source-specific terms; see [DATA.md](DATA.md).
 
 Cite the exact commit or archived release and the underlying data/software sources;
 [CITATION.cff](CITATION.cff) provides metadata.

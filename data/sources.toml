@@ -34,13 +34,12 @@ id = "latimes"
 manifest = "data/manifests/latimes-2026-11-01.toml"
 manifest_sha256 = "4d12bd8ff97317f82956e60421d2551496450a3d187d1a7dfba9dcc0dba43f53"
 name = "LA Times via Astris/LA-Times"
-period = "Downloaded shards span 1994–2024; study-window coverage was audited for 1996–2018"
+period = "Downloaded shards span 1994–2024"
 revision = "67b0901083f16a8b74d5f9640b32cb8742febe2c"
 rights = "No redistribution permission verified. Users must obtain access under applicable source terms."
 role = "source_text"
 snapshot = "2026-11-01"
 source_url = "https://huggingface.co/datasets/Astris/LA-Times"
-study_window_articles = 1975536
 
 [[supporting_assets]]
 manifest = "data/manifests/census-place-county-2020-2026-11-03.toml"

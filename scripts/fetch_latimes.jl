@@ -25,8 +25,6 @@ function main(args)
     tree_path = joinpath(directory, "files.json")
     isfile(tree_path) || Downloads.download(tree_url, tree_path)
     tree = JSON3.read(read(tree_path, String))
-    # Boundary verified using dateTime statistics for all 13 source shards.
-    # Files 0–7 contain every dated article in the study window, plus boundary years.
     selected_names = Set("train-" * lpad(i,5,'0') * "-of-00013.parquet" for i in CONFIG["news"]["shards"])
     selected = [f for f in tree if basename(String(f.path)) in selected_names]
     length(selected) == length(selected_names) || error("Missing configured source shards at the pinned revision")
@@ -57,16 +55,14 @@ function main(args)
                             "sha256" => digest(path), "bytes" => filesize(path)))
     end
     config_path = CONFIG_PATH
-    config = TOML.parsefile(config_path)
     manifest = Dict("source" => DATASET, "source_url" => "https://huggingface.co/datasets/$DATASET",
                     "source_revision" => REVISION, "snapshot_date" => snapshot,
                     "verified_at_utc" => string(now(UTC)) * "Z", "data_root_env" => "WEATHER_EXTREMES_DATA",
-                    "study_region" => "California; article locations still require resolution from text",
-                    "study_first_year" => config["study"]["first_year"], "study_last_year" => config["study"]["last_year"], "language" => "en",
-                    "scope" => "Eight original shards covering all dated articles in the study window; includes boundary years; no topic or severity filter",
+                    "language" => "en",
+                    "scope" => "Original Parquet shards selected in config/sources.toml",
                     "licence" => CONFIG["news"]["reuse_licence"],
                     "files" => entries, "fetch_script_sha256" => digest(@__FILE__),
-                    "julia_version" => string(VERSION), "config_version" => config["version"],
+                    "julia_version" => string(VERSION), "config_version" => CONFIG["version"],
                     "config_sha256" => digest(config_path))
     open(io -> TOML.print(io, manifest; sorted=true), manifest_path, "w")
     println("Manifest: $manifest_path")

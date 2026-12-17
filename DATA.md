@@ -11,8 +11,7 @@ SHA-256 checksums. The [retrieval guide](data/README.md) supplies quiet Julia co
 | LA Times | Eight Parquet shards plus source metadata; 4,898,665,526 bytes; 2,229,902 articles in the downloaded shards | `news/latimes/2026-11-01/` |
 | Supporting assets | Census/NWS/GeoNames geography and Gemma/Qwen tokenizer files, with separate acquisition manifests | `gazetteer/` and `models/` |
 
-Paths are relative to the external `WEATHER_EXTREMES_DATA` directory. The current
-machine's existing store remains `/home/riccardo/data/weather-extremes-corpus`.
+Paths are relative to the external `WEATHER_EXTREMES_DATA` directory.
 The LA Times shards span 1994–2024.
 The latest NOAA year is partial and historical event-type coverage changes.
 
@@ -34,9 +33,8 @@ public repository is separate from the newspaper's copyright. Users obtain their
 own access under applicable conditions. Full texts, copied evidence and raw model
 requests/responses are excluded from the software release.
 
-Geography, tokenizers and model weights retain source-specific terms. Original
-software/documentation use [Apache-2.0](LICENSE); original project-authored results
-use [CC BY 4.0](LICENSE-RESULTS.md), subject to its third-party exclusions.
+Geography, tokenizers and model weights retain source-specific terms.
+Software and documentation use [Apache-2.0](LICENSE).
 
 ## Additional news corpora
 

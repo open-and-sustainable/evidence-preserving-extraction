@@ -14,12 +14,9 @@ $WEATHER_EXTREMES_DATA/
   news/latimes/2026-11-01/            pinned source card and file listing
   gazetteer/                         supporting geography
   models/                            tokenizer assets; serving runtime owns weights
-  runs/                              local requests, responses and verification
 ```
 
-The current local store is `/home/riccardo/data/weather-extremes-corpus`.
-On another machine, retain the relative layout
-under an external directory of your choice.
+Set `WEATHER_EXTREMES_DATA` to an external directory containing this layout.
 
 ## Inspect or verify existing files
 
@@ -72,6 +69,5 @@ server listing. News acquisition follows the revision/shards in
 The scripts also use the system `gzip` and `curl` utilities respectively.
 
 Supporting acquisition manifests record geography and tokenizer assets separately.
-Geography can inform downstream place resolution; it is not part of the model's
-Source text. The [corpus assessment](../docs/news-corpora.md) documents additional
-news sources and their access routes.
+The [corpus assessment](../docs/news-corpora.md) documents additional news sources
+and their access routes.
