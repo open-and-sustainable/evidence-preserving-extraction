@@ -21,6 +21,7 @@ below describe the source holdings.
 
 | Source | Material now local | Format and observations |
 |---|---|---|
+| [3DLNews2](https://github.com/wm-newslab/3DLNews2) | Complete **7.77 GB ZIP**, **18,823 files**, including **9,084 preprocessed partitions** with file-year labels **1995–2024** and **51 state/DC codes** | Archive size and ZIP CRC verified. Four newspaper files inspected and matched to their archived copies. Text availability and publication dates vary; see the checks below. |
 | NEWSROOM | Complete development split: **108,837 texts**, 235 MB; archive captures **1998–2016** | JSONL.gz; all records parsed, with text, URL and capture date present. The supplied date is not an original publication timestamp. |
 | Newswire | Complete **1950** JSON file: **42,089 stories**, 564 MB | Article text and reproduction dates; no empty article fields. Newspaper metadata includes tuple-formatted strings. Wire stories include international reporting. |
 | American Stories | Complete **1950** archive: **54,883 scans**, **745,085 associated article regions**, 585 MB compressed | All scan JSON parsed. There are 94 title strings; 16,908 scans have an empty state field and 12,758 have no page number. Scan IDs and issue dates remain available. Cross-page completeness requires inspection. |
@@ -37,21 +38,45 @@ These checks establish the structure of the downloaded files. The issue-based
 archives still need article boundaries and continuations resolved before they
 provide individual Source texts for extraction.
 
+## 3DLNews2 text and date checks
+
+The complete archive is available through a
+[direct HTTPS URL](https://g-e840e1.746abe.8540.data.globus.org/3DLNews2.zip).
+Its four Google media groups each contain 1,530 preprocessed state/year files;
+Twitter contributes a further 2,964 preprocessed files. These are file/query-year
+partitions. Their names alone do not establish article publication periods.
+
+Four newspaper files were parsed in full, and their SHA-256 values match the
+corresponding members of the downloaded ZIP. The source article flag and stored
+fetch status were inspected alongside `content` and `publication_date`.
+
+| File label | URL records | Nonempty `content` | Source-flagged news URLs (without text) | Parseable dates outside file year / all parseable dates |
+|---|---:|---:|---:|---:|
+| California 1996 | 106 | 26 | 39 (13) | 16 / 26 |
+| Florida 1996 | 1,525 | 312 | 462 (150) | 137 / 285 |
+| Minnesota 2005 | 11,676 | 5,226 | 8,772 (3,546) | 3,623 / 3,627 |
+| Texas 2014 | 6,166 | 2,799 | 4,166 (1,367) | 288 / 2,502 |
+
+Some source-flagged news records have HTTP 200 metadata and empty text; others
+retain text alongside a non-200 status. The stored `location` describes the media
+outlet. The [manifest](../data/manifests/3dlnews2-2026-12-17.toml) preserves these
+counts, the source flags and the inspected member checksums. The complete source
+archive is retained unchanged.
+
 ## Long-span article corpora
 
 | Source | Historical period and geography | Local acquisition and qualifications |
 |---|---|---|
 | [LA Times](https://huggingface.co/datasets/Astris/LA-Times) | Downloaded shards: 1994–2024; Los Angeles-based newspaper | Already local, 4.90 GB; eight Parquet shards and source metadata. |
-| [3DLNews2](https://github.com/wm-newslab/3DLNews2) | Advertised 1995–2024; local media across all US states | Free Globus account; about 7 GB processed, with article `content` documented. Separate HTML is about 247 GB. Exact transfer links are in the map. Search/social selection and actual publication dates need inspection. |
+| [3DLNews2](https://github.com/wm-newslab/3DLNews2) | State/query-year partitions labelled 1995–2024 | Complete 7.77 GB archive acquired through direct HTTPS. Inspected files contain article text alongside missing content and date/filename mismatches. Separate HTML is documented as about 247 GB and has not been acquired. |
 | [NEWSROOM](https://lil.nlp.cornell.edu/newsroom/download/index.html) | Described as 1998–2017; 38 major publications | Public mirror development split downloaded and parsed, with 1998–2016 capture dates. Original release uses a licence form; publisher rights require assessment. |
 | [Newswire](https://huggingface.co/datasets/dell-research-harvard/newswire) | 1878–1977; US newspaper wire reproductions | Complete 1950 file downloaded and parsed. Card declares CC BY 4.0 and public-domain wire texts. Wire selection omits local-only reporting. |
 | [American Stories](https://huggingface.co/datasets/dell-research-harvard/AmericanStories) | Historical US papers through 1963 | Complete 1950 scan archive downloaded and parsed. Structured scans preserve article associations. Dataset declares CC BY 4.0. |
 
 3DLNews2's [release notes](https://github.com/wm-newslab/3DLNews2/releases)
-document full article content in processed records. The file-listing attempt
-returned `ClientError.AuthenticationFailed` with `No credentials supplied` from
-the Globus Transfer API. A Globus login is required to inspect or acquire those
-files; no local article copy has been obtained.
+document article content in processed records. The local copy and inspected
+availability are detailed above; the catalogue records both direct HTTPS and
+Globus collection links.
 
 NEWSROOM is a second long-period lead with a substantial dating qualification:
 the [original format documentation](https://lil.nlp.cornell.edu/newsroom/download/index.html)

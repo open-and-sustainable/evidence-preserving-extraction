@@ -1,11 +1,5 @@
-checked_at_utc = "2026-12-17T11:25:39.274Z"
+checked_at_utc = "2026-12-17T12:07:21.696Z"
 
-[[blocked]]
-check_url = "https://transfer.api.globus.org/v0.10/operation/endpoint/e524969c-7dff-474c-899c-efddf8d15b83/ls?path=%2F"
-code = "ClientError.AuthenticationFailed"
-http_status = 400
-id = "3dlnews2"
-message = "No credentials supplied"
 [[blocked]]
 check_url = "https://cdnc.ucr.edu/"
 http_status = 403
@@ -179,3 +173,47 @@ scope = "Complete listed PDF and extracted text for one issue"
 source_unit = "Issue PDF and extracted issue text"
 status = "downloaded_and_parsed"
 text_characters = 363492
+[[sources]]
+bytes = 7771863719
+files = 1
+id = "3dlnews2"
+manifest = "data/manifests/3dlnews2-2026-12-17.toml"
+name = "3DLNews2 complete archive"
+period = "Partition labels 1995–2024; publication dates differ from labels in inspected samples"
+provider_size_verified = true
+scope = "Complete distributed 3DLNews2.zip; four preprocessed newspaper partitions inspected for text and date fields"
+status = "downloaded_and_zip_verified"
+zip_crc_verified = true
+
+    [[sources.sample_partitions]]
+    archive_member = "3DLNews2/1-Google/1-Newspaper/preprocessed_state/CA/preprocessed_newspaper_articles_CA_1996.jsonl.gz"
+    dates_outside_partition_year = 16
+    empty_content = 80
+    missing_or_unparseable_dates = 80
+    records = 106
+    source_news_records = 39
+    source_news_without_text = 13
+    [[sources.sample_partitions]]
+    archive_member = "3DLNews2/1-Google/1-Newspaper/preprocessed_state/FL/preprocessed_newspaper_articles_FL_1996.jsonl.gz"
+    dates_outside_partition_year = 137
+    empty_content = 1213
+    missing_or_unparseable_dates = 1240
+    records = 1525
+    source_news_records = 462
+    source_news_without_text = 150
+    [[sources.sample_partitions]]
+    archive_member = "3DLNews2/1-Google/1-Newspaper/preprocessed_state/MN/preprocessed_newspaper_articles_MN_2005.jsonl.gz"
+    dates_outside_partition_year = 3623
+    empty_content = 6450
+    missing_or_unparseable_dates = 8049
+    records = 11676
+    source_news_records = 8772
+    source_news_without_text = 3546
+    [[sources.sample_partitions]]
+    archive_member = "3DLNews2/1-Google/1-Newspaper/preprocessed_state/TX/preprocessed_newspaper_articles_TX_2014.jsonl.gz"
+    dates_outside_partition_year = 288
+    empty_content = 3367
+    missing_or_unparseable_dates = 3664
+    records = 6166
+    source_news_records = 4166
+    source_news_without_text = 1367

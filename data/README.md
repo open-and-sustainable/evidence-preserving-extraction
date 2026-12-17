@@ -13,6 +13,7 @@ $WEATHER_EXTREMES_DATA/
   noaa-storm-events/2026-11-01/       source format documents and listing
   news/latimes/2026-11-01/raw/        eight original Parquet shards
   news/latimes/2026-11-01/            pinned source card and file listing
+  news/3dlnews2/2026-12-17/raw/       complete original 3DLNews2 ZIP
   news/newsroom/2026-12-17/raw/       complete development split
   news/newswire/2026-12-17/raw/       complete 1950 partition
   news/american_stories/2026-12-17/raw/ complete 1950 scan archive
@@ -56,6 +57,7 @@ julia scripts/retrieve_data.jl fetch noaa "$WEATHER_EXTREMES_DATA" /tmp/noaa-fet
 julia scripts/retrieve_data.jl fetch latimes "$WEATHER_EXTREMES_DATA" /tmp/news-fetch.toml > news-fetch.log 2>&1
 julia scripts/retrieve_data.jl fetch newsroom_dev "$WEATHER_EXTREMES_DATA" /tmp/newsroom-fetch.toml > newsroom-fetch.log 2>&1
 julia scripts/retrieve_data.jl fetch ia_southwester_text "$WEATHER_EXTREMES_DATA" /tmp/southwester-fetch.toml > southwester-fetch.log 2>&1
+julia scripts/retrieve_data.jl fetch 3dlnews2 "$WEATHER_EXTREMES_DATA" /tmp/3dlnews2-fetch.toml > 3dlnews2-fetch.log 2>&1
 ```
 
 The LA Times revision is `67b0901083f16a8b74d5f9640b32cb8742febe2c`.
@@ -66,6 +68,11 @@ The other acquired news IDs are `newswire_1950`, `american_stories_1950`,
 `texas_dallas_voice_sample` and `florida_la_gaceta_sample`. Each selects exactly
 the files in its acquisition manifest. For the two Internet Archive title bundles,
 retrieval uses individual text-file URLs and checksums.
+
+The 3DLNews2 manifest uses the collection's direct HTTPS archive URL. The archive
+contains its original directory structure and compressed JSONL partitions; the
+[format inventory](../docs/news-corpora.md#3dlnews2-text-and-date-checks) describes
+the inspected fields and file-year labels.
 
 An upstream historic file may be unavailable or changed, especially mutable NOAA
 listings and supporting documents. The script reports this instead of relabelling

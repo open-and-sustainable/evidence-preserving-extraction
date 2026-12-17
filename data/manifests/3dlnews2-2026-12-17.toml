@@ -1,0 +1,420 @@
+data_root_env = "WEATHER_EXTREMES_DATA"
+globus_collection_id = "e524969c-7dff-474c-899c-efddf8d15b83"
+julia_version = "1.13.4"
+rights = "Repository MIT licence covers code; article-text reuse and redistribution remain subject to source/publisher terms."
+scope = "Complete distributed 3DLNews2.zip; four preprocessed newspaper partitions inspected for text and date fields"
+snapshot_date = "2026-12-17"
+source = "3DLNews2"
+source_url = "https://github.com/wm-newslab/3DLNews2"
+upstream_last_modified = "2025-09-16 17:46:15+00:00"
+verified_at_utc = "2026-12-17T12:07:21.696Z"
+
+[[files]]
+bytes = 7771863719
+path = "news/3dlnews2/2026-12-17/raw/3DLNews2.zip"
+sha256 = "2b45cf19b403d2f3e0994c078b9697dbf00e798627a3bc9aa0bab0724ababe8d"
+url = "https://g-e840e1.746abe.8540.data.globus.org/3DLNews2.zip"
+
+[format_inspection]
+archive_files = 18823
+date_field = "Extracted publication_date; filename/query years differ from many dates in the inspected files"
+location_field = "Media-outlet location; separate from places described in article text"
+partition_states = ["AK", "AL", "AR", "AZ", "CA", "CO", "CT", "DC", "DE", "FL", "GA", "HI", "IA", "ID", "IL", "IN", "KS", "KY", "LA", "MA", "MD", "ME", "MI", "MN", "MO", "MS", "MT", "NC", "ND", "NE", "NH", "NJ", "NM", "NV", "NY", "OH", "OK", "OR", "PA", "RI", "SC", "SD", "TN", "TX", "UT", "VA", "VT", "WA", "WI", "WV", "WY"]
+partition_years = [1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024]
+preprocessed_files = 9084
+provider_size_verified = true
+zip_crc_verified = true
+
+    [format_inspection.preprocessed_file_groups]
+    "1-Google/1-Newspaper" = 1530
+    "1-Google/2-Radio" = 1530
+    "1-Google/3-TV" = 1530
+    "1-Google/4-Broadcast" = 1530
+    "2-Twitter/1-Newspaper" = 880
+    "2-Twitter/2-Radio" = 757
+    "2-Twitter/3-TV" = 638
+    "2-Twitter/4-Broadcast" = 689
+
+    [[format_inspection.sample_partitions]]
+    archive_member = "3DLNews2/1-Google/1-Newspaper/preprocessed_state/CA/preprocessed_newspaper_articles_CA_1996.jsonl.gz"
+    content_length_quantiles = [1000, 6344, 46028, 51351]
+    date_max = "2025-02-12 00:00:00"
+    date_min = "1996-02-06 00:00:00"
+    dates_outside_partition_year = 16
+    empty_content = 80
+    matches_live_partition = true
+    member_sha256 = "b09bc15a2c33573be42df8be76b7b0168941a30a0d0c12f1343a6b2bd2fd4096"
+    missing_links = 0
+    missing_or_unparseable_dates = 80
+    outlets = 23
+    partition_year = 1996
+    records = 106
+    source_news_records = 39
+    source_news_without_text = 13
+
+        [[format_inspection.sample_partitions.source_flag_counts]]
+        empty_content = true
+        records = 29
+        response_code = "404"
+        source_is_news_article = "false"
+        [[format_inspection.sample_partitions.source_flag_counts]]
+        empty_content = false
+        records = 25
+        response_code = "200"
+        source_is_news_article = "true"
+        [[format_inspection.sample_partitions.source_flag_counts]]
+        empty_content = true
+        records = 21
+        response_code = "null"
+        source_is_news_article = "false"
+        [[format_inspection.sample_partitions.source_flag_counts]]
+        empty_content = true
+        records = 14
+        response_code = "200"
+        source_is_news_article = "false"
+        [[format_inspection.sample_partitions.source_flag_counts]]
+        empty_content = true
+        records = 9
+        response_code = "200"
+        source_is_news_article = "true"
+        [[format_inspection.sample_partitions.source_flag_counts]]
+        empty_content = true
+        records = 4
+        response_code = "null"
+        source_is_news_article = "true"
+        [[format_inspection.sample_partitions.source_flag_counts]]
+        empty_content = true
+        records = 3
+        response_code = "403"
+        source_is_news_article = "false"
+        [[format_inspection.sample_partitions.source_flag_counts]]
+        empty_content = false
+        records = 1
+        response_code = "403"
+        source_is_news_article = "true"
+    [[format_inspection.sample_partitions]]
+    archive_member = "3DLNews2/1-Google/1-Newspaper/preprocessed_state/FL/preprocessed_newspaper_articles_FL_1996.jsonl.gz"
+    content_length_quantiles = [0, 2684, 7676, 18953]
+    date_max = "2024-03-01 00:00:00"
+    date_min = "1996-01-07 00:00:00"
+    dates_outside_partition_year = 137
+    empty_content = 1213
+    matches_live_partition = true
+    member_sha256 = "5019489e3247b21e1be0ea7f34fc741535b3476681a62754c2c5b713eace6a00"
+    missing_links = 0
+    missing_or_unparseable_dates = 1240
+    outlets = 263
+    partition_year = 1996
+    records = 1525
+    source_news_records = 462
+    source_news_without_text = 150
+
+        [[format_inspection.sample_partitions.source_flag_counts]]
+        empty_content = true
+        records = 573
+        response_code = "404"
+        source_is_news_article = "false"
+        [[format_inspection.sample_partitions.source_flag_counts]]
+        empty_content = true
+        records = 315
+        response_code = "null"
+        source_is_news_article = "false"
+        [[format_inspection.sample_partitions.source_flag_counts]]
+        empty_content = false
+        records = 291
+        response_code = "200"
+        source_is_news_article = "true"
+        [[format_inspection.sample_partitions.source_flag_counts]]
+        empty_content = true
+        records = 107
+        response_code = "200"
+        source_is_news_article = "false"
+        [[format_inspection.sample_partitions.source_flag_counts]]
+        empty_content = true
+        records = 48
+        response_code = "null"
+        source_is_news_article = "true"
+        [[format_inspection.sample_partitions.source_flag_counts]]
+        empty_content = true
+        records = 41
+        response_code = "404"
+        source_is_news_article = "true"
+        [[format_inspection.sample_partitions.source_flag_counts]]
+        empty_content = true
+        records = 34
+        response_code = "200"
+        source_is_news_article = "true"
+        [[format_inspection.sample_partitions.source_flag_counts]]
+        empty_content = true
+        records = 20
+        response_code = "202"
+        source_is_news_article = "false"
+        [[format_inspection.sample_partitions.source_flag_counts]]
+        empty_content = true
+        records = 20
+        response_code = "400"
+        source_is_news_article = "false"
+        [[format_inspection.sample_partitions.source_flag_counts]]
+        empty_content = true
+        records = 20
+        response_code = "403"
+        source_is_news_article = "false"
+        [[format_inspection.sample_partitions.source_flag_counts]]
+        empty_content = true
+        records = 15
+        response_code = "503"
+        source_is_news_article = "true"
+        [[format_inspection.sample_partitions.source_flag_counts]]
+        empty_content = false
+        records = 14
+        response_code = "404"
+        source_is_news_article = "true"
+        [[format_inspection.sample_partitions.source_flag_counts]]
+        empty_content = true
+        records = 8
+        response_code = "403"
+        source_is_news_article = "true"
+        [[format_inspection.sample_partitions.source_flag_counts]]
+        empty_content = false
+        records = 5
+        response_code = "503"
+        source_is_news_article = "true"
+        [[format_inspection.sample_partitions.source_flag_counts]]
+        empty_content = true
+        records = 4
+        response_code = "503"
+        source_is_news_article = "false"
+        [[format_inspection.sample_partitions.source_flag_counts]]
+        empty_content = true
+        records = 4
+        response_code = "500"
+        source_is_news_article = "false"
+        [[format_inspection.sample_partitions.source_flag_counts]]
+        empty_content = true
+        records = 4
+        response_code = "400"
+        source_is_news_article = "true"
+        [[format_inspection.sample_partitions.source_flag_counts]]
+        empty_content = false
+        records = 2
+        response_code = "null"
+        source_is_news_article = "true"
+    [[format_inspection.sample_partitions]]
+    archive_member = "3DLNews2/1-Google/1-Newspaper/preprocessed_state/MN/preprocessed_newspaper_articles_MN_2005.jsonl.gz"
+    content_length_quantiles = [0, 1209, 7142, 359201]
+    date_max = "2025-07-08 00:00:00"
+    date_min = "1997-01-01 00:00:00"
+    dates_outside_partition_year = 3623
+    empty_content = 6450
+    matches_live_partition = true
+    member_sha256 = "337c1f1efebf89497fcafffc1bcab06e634e1f73a2642a9599f9a48461449b55"
+    missing_links = 0
+    missing_or_unparseable_dates = 8049
+    outlets = 276
+    partition_year = 2005
+    records = 11676
+    source_news_records = 8772
+    source_news_without_text = 3546
+
+        [[format_inspection.sample_partitions.source_flag_counts]]
+        empty_content = false
+        records = 4619
+        response_code = "200"
+        source_is_news_article = "true"
+        [[format_inspection.sample_partitions.source_flag_counts]]
+        empty_content = true
+        records = 1845
+        response_code = "200"
+        source_is_news_article = "true"
+        [[format_inspection.sample_partitions.source_flag_counts]]
+        empty_content = true
+        records = 1081
+        response_code = "null"
+        source_is_news_article = "true"
+        [[format_inspection.sample_partitions.source_flag_counts]]
+        empty_content = true
+        records = 1031
+        response_code = "404"
+        source_is_news_article = "false"
+        [[format_inspection.sample_partitions.source_flag_counts]]
+        empty_content = true
+        records = 1020
+        response_code = "200"
+        source_is_news_article = "false"
+        [[format_inspection.sample_partitions.source_flag_counts]]
+        empty_content = true
+        records = 754
+        response_code = "null"
+        source_is_news_article = "false"
+        [[format_inspection.sample_partitions.source_flag_counts]]
+        empty_content = false
+        records = 540
+        response_code = "404"
+        source_is_news_article = "true"
+        [[format_inspection.sample_partitions.source_flag_counts]]
+        empty_content = true
+        records = 464
+        response_code = "404"
+        source_is_news_article = "true"
+        [[format_inspection.sample_partitions.source_flag_counts]]
+        empty_content = true
+        records = 148
+        response_code = "403"
+        source_is_news_article = "true"
+        [[format_inspection.sample_partitions.source_flag_counts]]
+        empty_content = true
+        records = 76
+        response_code = "403"
+        source_is_news_article = "false"
+        [[format_inspection.sample_partitions.source_flag_counts]]
+        empty_content = false
+        records = 37
+        response_code = "null"
+        source_is_news_article = "true"
+        [[format_inspection.sample_partitions.source_flag_counts]]
+        empty_content = false
+        records = 13
+        response_code = "403"
+        source_is_news_article = "true"
+        [[format_inspection.sample_partitions.source_flag_counts]]
+        empty_content = false
+        records = 9
+        response_code = "500"
+        source_is_news_article = "true"
+        [[format_inspection.sample_partitions.source_flag_counts]]
+        empty_content = false
+        records = 8
+        response_code = "400"
+        source_is_news_article = "true"
+        [[format_inspection.sample_partitions.source_flag_counts]]
+        empty_content = true
+        records = 8
+        response_code = "410"
+        source_is_news_article = "false"
+        [[format_inspection.sample_partitions.source_flag_counts]]
+        empty_content = true
+        records = 8
+        response_code = "500"
+        source_is_news_article = "false"
+        [[format_inspection.sample_partitions.source_flag_counts]]
+        empty_content = true
+        records = 6
+        response_code = "400"
+        source_is_news_article = "false"
+        [[format_inspection.sample_partitions.source_flag_counts]]
+        empty_content = true
+        records = 4
+        response_code = "410"
+        source_is_news_article = "true"
+        [[format_inspection.sample_partitions.source_flag_counts]]
+        empty_content = true
+        records = 3
+        response_code = "400"
+        source_is_news_article = "true"
+        [[format_inspection.sample_partitions.source_flag_counts]]
+        empty_content = true
+        records = 1
+        response_code = "429"
+        source_is_news_article = "false"
+        [[format_inspection.sample_partitions.source_flag_counts]]
+        empty_content = true
+        records = 1
+        response_code = "429"
+        source_is_news_article = "true"
+    [[format_inspection.sample_partitions]]
+    archive_member = "3DLNews2/1-Google/1-Newspaper/preprocessed_state/TX/preprocessed_newspaper_articles_TX_2014.jsonl.gz"
+    content_length_quantiles = [0, 1545, 8001, 44846]
+    date_max = "2025-07-08 00:00:00"
+    date_min = "2006-02-16 00:00:00"
+    dates_outside_partition_year = 288
+    empty_content = 3367
+    matches_live_partition = true
+    member_sha256 = "ef494780d2a42ef50bbbb58d96a24e96228d5fa6e0d648d0d76477c2eae45f5e"
+    missing_links = 0
+    missing_or_unparseable_dates = 3664
+    outlets = 412
+    partition_year = 2014
+    records = 6166
+    source_news_records = 4166
+    source_news_without_text = 1367
+
+        [[format_inspection.sample_partitions.source_flag_counts]]
+        empty_content = false
+        records = 2673
+        response_code = "200"
+        source_is_news_article = "true"
+        [[format_inspection.sample_partitions.source_flag_counts]]
+        empty_content = true
+        records = 913
+        response_code = "404"
+        source_is_news_article = "false"
+        [[format_inspection.sample_partitions.source_flag_counts]]
+        empty_content = true
+        records = 774
+        response_code = "403"
+        source_is_news_article = "true"
+        [[format_inspection.sample_partitions.source_flag_counts]]
+        empty_content = true
+        records = 709
+        response_code = "null"
+        source_is_news_article = "false"
+        [[format_inspection.sample_partitions.source_flag_counts]]
+        empty_content = true
+        records = 468
+        response_code = "200"
+        source_is_news_article = "true"
+        [[format_inspection.sample_partitions.source_flag_counts]]
+        empty_content = true
+        records = 226
+        response_code = "200"
+        source_is_news_article = "false"
+        [[format_inspection.sample_partitions.source_flag_counts]]
+        empty_content = true
+        records = 132
+        response_code = "403"
+        source_is_news_article = "false"
+        [[format_inspection.sample_partitions.source_flag_counts]]
+        empty_content = true
+        records = 82
+        response_code = "null"
+        source_is_news_article = "true"
+        [[format_inspection.sample_partitions.source_flag_counts]]
+        empty_content = false
+        records = 63
+        response_code = "404"
+        source_is_news_article = "true"
+        [[format_inspection.sample_partitions.source_flag_counts]]
+        empty_content = true
+        records = 43
+        response_code = "404"
+        source_is_news_article = "true"
+        [[format_inspection.sample_partitions.source_flag_counts]]
+        empty_content = false
+        records = 35
+        response_code = "403"
+        source_is_news_article = "true"
+        [[format_inspection.sample_partitions.source_flag_counts]]
+        empty_content = false
+        records = 25
+        response_code = "null"
+        source_is_news_article = "true"
+        [[format_inspection.sample_partitions.source_flag_counts]]
+        empty_content = true
+        records = 12
+        response_code = "500"
+        source_is_news_article = "false"
+        [[format_inspection.sample_partitions.source_flag_counts]]
+        empty_content = true
+        records = 4
+        response_code = "530"
+        source_is_news_article = "false"
+        [[format_inspection.sample_partitions.source_flag_counts]]
+        empty_content = true
+        records = 4
+        response_code = "400"
+        source_is_news_article = "false"
+        [[format_inspection.sample_partitions.source_flag_counts]]
+        empty_content = false
+        records = 3
+        response_code = "509"
+        source_is_news_article = "true"

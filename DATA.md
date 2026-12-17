@@ -9,6 +9,7 @@ SHA-256 checksums. The [retrieval guide](data/README.md) supplies quiet Julia co
 |---|---|---|
 | NOAA Storm Events | Nationwide details, fatalities and locations, 1950–2026; 231 annual archives plus four supporting files; 360,753,215 bytes | `noaa-storm-events/2026-11-01/` |
 | LA Times | Eight Parquet shards plus source metadata; 4,898,665,526 bytes; 2,229,902 articles in the downloaded shards | `news/latimes/2026-11-01/` |
+| 3DLNews2 | Complete 7,771,863,719-byte ZIP; 18,823 files including 9,084 preprocessed partitions, with file-year labels 1995–2024 | `news/3dlnews2/2026-12-17/` |
 | NEWSROOM development split | 108,837 article texts; archive capture dates 1998–2016; 235,258,225 bytes | `news/newsroom/2026-12-17/` |
 | Newswire, 1950 | 42,089 wire-story records; 564,087,023 bytes | `news/newswire/2026-12-17/` |
 | American Stories, 1950 | 54,883 scan JSON files containing 745,085 associated article regions; 585,498,532-byte archive | `news/american_stories/2026-12-17/` |
@@ -28,11 +29,16 @@ The local NOAA snapshot has been reverified: all 235 files match their recorded
 SHA-256 checksums (360,753,215 bytes). The verification is recorded in
 [`data/sources.toml`](data/sources.toml).
 
-The additional news downloads contain **761 registered files, 1,759,850,260 bytes**.
+The additional news downloads contain **762 registered files, 9,531,713,979 bytes**.
 The [availability and format inventory](data/manifests/news-availability-2026-12-17.toml)
 records their scope and measured structure. The archive bundles contain issue or
 multi-issue text; article segmentation is required. Original transport ZIP files
 are retained locally alongside their extracted text files.
+
+3DLNews2's complete ZIP passed its archive CRC checks and matches the byte count
+reported by Globus. Four inspected newspaper partitions match their archived
+copies. Their content and date findings are recorded in the
+[acquisition manifest](data/manifests/3dlnews2-2026-12-17.toml).
 
 ## Rights
 
