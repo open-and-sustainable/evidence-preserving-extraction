@@ -1,0 +1,1092 @@
+data_directory = "data/raw"
+inventory_checked_at_utc = "2026-12-17T13:31:16.274Z"
+inventory_sha256 = "bec60c18a950e558f330dc33dc32daa778d220b7798efa509fe023d4f64ae804"
+inventory_url = "https://huggingface.co/api/datasets/dell-research-harvard/AmericanStories/revision/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a?blobs=true"
+rights = "CC-BY-4.0 dataset licence; provider describes the source texts as public domain"
+scope = "Every annual source file listed at the pinned revision, without a year filter"
+snapshot_date = "2026-12-17"
+source = "American Stories"
+source_revision = "77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a"
+source_url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories"
+year_labels = [1770, 1771, 1772, 1773, 1774, 1777, 1778, 1779, 1791, 1792, 1793, 1796, 1797, 1798, 1799, 1800, 1801, 1802, 1803, 1804, 1805, 1806, 1807, 1808, 1809, 1810, 1811, 1812, 1813, 1814, 1815, 1816, 1817, 1818, 1819, 1820, 1821, 1822, 1823, 1824, 1825, 1826, 1827, 1828, 1829, 1830, 1831, 1832, 1833, 1834, 1835, 1836, 1837, 1838, 1839, 1840, 1841, 1842, 1843, 1844, 1845, 1846, 1847, 1848, 1849, 1850, 1851, 1852, 1853, 1854, 1855, 1856, 1857, 1858, 1859, 1860, 1861, 1862, 1863, 1864, 1865, 1866, 1867, 1868, 1869, 1870, 1871, 1872, 1873, 1874, 1875, 1876, 1877, 1878, 1879, 1880, 1881, 1882, 1883, 1884, 1885, 1886, 1887, 1888, 1889, 1890, 1891, 1892, 1893, 1894, 1895, 1896, 1897, 1898, 1899, 1900, 1901, 1902, 1903, 1904, 1905, 1906, 1907, 1908, 1909, 1910, 1911, 1912, 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939, 1940, 1941, 1942, 1943, 1944, 1945, 1946, 1947, 1948, 1949, 1950, 1951, 1952, 1953, 1954, 1955, 1956, 1957, 1958, 1959, 1960, 1961, 1962, 1963, 1964]
+
+[[files]]
+bytes = 171635
+path = "news/american_stories/2026-12-17/raw/faro_1770.tar.gz"
+sha256 = "acd80412e46157ff175bb6af9708c39a5b263a7c081e717e43cf9e2c6a199004"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1770.tar.gz"
+year = 1770
+[[files]]
+bytes = 809087
+path = "news/american_stories/2026-12-17/raw/faro_1771.tar.gz"
+sha256 = "d429d4c65e6d2f979361445c1da9330742ba051003a3b22b05cade2923b2f3bf"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1771.tar.gz"
+year = 1771
+[[files]]
+bytes = 1718947
+path = "news/american_stories/2026-12-17/raw/faro_1772.tar.gz"
+sha256 = "008c296cf358f93308802a8cf7907e06615d25a13bab57802e47b903a89d288c"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1772.tar.gz"
+year = 1772
+[[files]]
+bytes = 1460409
+path = "news/american_stories/2026-12-17/raw/faro_1773.tar.gz"
+sha256 = "e54c9305cbda830fcbe41cc4a48566b1a450cf0920ef2765de5a2e3ad3a1018f"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1773.tar.gz"
+year = 1773
+[[files]]
+bytes = 2224867
+path = "news/american_stories/2026-12-17/raw/faro_1774.tar.gz"
+sha256 = "1d3dc62e5dd85901e5c8fe620eaed08cbb2f7ce575b5923dd5e1cb949b2ac881"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1774.tar.gz"
+year = 1774
+[[files]]
+bytes = 867389
+path = "news/american_stories/2026-12-17/raw/faro_1777.tar.gz"
+sha256 = "c02b1de22dae1dd64d624478984a8cd3498dbef4e913d85f40d61024b4a70ffe"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1777.tar.gz"
+year = 1777
+[[files]]
+bytes = 615649
+path = "news/american_stories/2026-12-17/raw/faro_1778.tar.gz"
+sha256 = "93982fc9af1d35441912c1134f818a601849ffd3eb1d9d5167e571ecddbb98a2"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1778.tar.gz"
+year = 1778
+[[files]]
+bytes = 371204
+path = "news/american_stories/2026-12-17/raw/faro_1779.tar.gz"
+sha256 = "a4dadac4fb594688d6374f2aa6b54eb1da4549bea6f7ace2afcb70e48f2d3994"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1779.tar.gz"
+year = 1779
+[[files]]
+bytes = 115724
+path = "news/american_stories/2026-12-17/raw/faro_1791.tar.gz"
+sha256 = "e472b60cb120db09f6ba266686d75388337c5fd0c76b6999b262b0d563adc76f"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1791.tar.gz"
+year = 1791
+[[files]]
+bytes = 98259
+path = "news/american_stories/2026-12-17/raw/faro_1792.tar.gz"
+sha256 = "54cd8782d8627224823746b9a1bddbfaf6716eb3cb968288ae7d2f486b2c794e"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1792.tar.gz"
+year = 1792
+[[files]]
+bytes = 42404
+path = "news/american_stories/2026-12-17/raw/faro_1793.tar.gz"
+sha256 = "99f583845d7d6cdb47bb02e7a0f58f074faf0849dea462a5989d6606687e7555"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1793.tar.gz"
+year = 1793
+[[files]]
+bytes = 390488
+path = "news/american_stories/2026-12-17/raw/faro_1796.tar.gz"
+sha256 = "332317baaeb7568d889a593a7323ac44fee7be3d8055b3d05bfbc248d8e0087a"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1796.tar.gz"
+year = 1796
+[[files]]
+bytes = 631874
+path = "news/american_stories/2026-12-17/raw/faro_1797.tar.gz"
+sha256 = "9651513ed06c4aba6e899d16aa4d9d22f1aae359e098ac4cbdcf6c0eb430ef6b"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1797.tar.gz"
+year = 1797
+[[files]]
+bytes = 2025030
+path = "news/american_stories/2026-12-17/raw/faro_1798.tar.gz"
+sha256 = "33c3c8cbae3031cf328bf19437d5888d61ee5a73b579d2209558ca4b600c8b97"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1798.tar.gz"
+year = 1798
+[[files]]
+bytes = 2674475
+path = "news/american_stories/2026-12-17/raw/faro_1799.tar.gz"
+sha256 = "3bb71d16c79b84a28ad393ea35eac163fa59e8b7d992f978eca6b45083216341"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1799.tar.gz"
+year = 1799
+[[files]]
+bytes = 4203130
+path = "news/american_stories/2026-12-17/raw/faro_1800.tar.gz"
+sha256 = "e337c792d1c324274e6a43b234e479deffc516c0a05cb2a64fb240963094ca62"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1800.tar.gz"
+year = 1800
+[[files]]
+bytes = 8317318
+path = "news/american_stories/2026-12-17/raw/faro_1801.tar.gz"
+sha256 = "445695c98d8922b7cebdb6cffbb8a9d0e6ed2d461ebbf0f5ff6627e122e19315"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1801.tar.gz"
+year = 1801
+[[files]]
+bytes = 15706459
+path = "news/american_stories/2026-12-17/raw/faro_1802.tar.gz"
+sha256 = "35a7b9cbf67148f2bafcb2fcbe3361a03206141a17e071a00d60f07e660ec8ad"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1802.tar.gz"
+year = 1802
+[[files]]
+bytes = 18241740
+path = "news/american_stories/2026-12-17/raw/faro_1803.tar.gz"
+sha256 = "2edecc341a8bf1bd5954c3d989f95d2e670d99a4492340766e1114a372237a0d"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1803.tar.gz"
+year = 1803
+[[files]]
+bytes = 30338494
+path = "news/american_stories/2026-12-17/raw/faro_1804.tar.gz"
+sha256 = "ee46035fd354bb465891c306d8335313a8667a2ce3b8bb8e54fd35a7d5402134"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1804.tar.gz"
+year = 1804
+[[files]]
+bytes = 36550851
+path = "news/american_stories/2026-12-17/raw/faro_1805.tar.gz"
+sha256 = "7aa1cf77895b5645eda241d30847bc2aa8a0ea466a0efa51af9e17227dca8e70"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1805.tar.gz"
+year = 1805
+[[files]]
+bytes = 40875266
+path = "news/american_stories/2026-12-17/raw/faro_1806.tar.gz"
+sha256 = "a7f45b22b2768c93eb8f49d1e1a04c619ceda3bf84638b9ce3bf7c00fcdfa12c"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1806.tar.gz"
+year = 1806
+[[files]]
+bytes = 43250719
+path = "news/american_stories/2026-12-17/raw/faro_1807.tar.gz"
+sha256 = "96fa4af2c202550a93f12552a6aab08fe7e6835cea535e20f991f85d1dd31170"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1807.tar.gz"
+year = 1807
+[[files]]
+bytes = 41763886
+path = "news/american_stories/2026-12-17/raw/faro_1808.tar.gz"
+sha256 = "6922741fe0fcd32d38069d9c19429d057c6ec551f68ec412b9a2c7543072c5f8"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1808.tar.gz"
+year = 1808
+[[files]]
+bytes = 42318765
+path = "news/american_stories/2026-12-17/raw/faro_1809.tar.gz"
+sha256 = "cfbe49ef459e57bb15e1cd34b026a7c890c63d6211fba30b241c5b5976029a25"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1809.tar.gz"
+year = 1809
+[[files]]
+bytes = 42380127
+path = "news/american_stories/2026-12-17/raw/faro_1810.tar.gz"
+sha256 = "f869938988a6bf660830ae22564f9ef7da2d5afad484be1642dc5bc0dc0063ba"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1810.tar.gz"
+year = 1810
+[[files]]
+bytes = 44191181
+path = "news/american_stories/2026-12-17/raw/faro_1811.tar.gz"
+sha256 = "607b1fdef4920835d4ab6e306843c967caea4b7b1e64603dbcae17b4f614fdd5"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1811.tar.gz"
+year = 1811
+[[files]]
+bytes = 46980418
+path = "news/american_stories/2026-12-17/raw/faro_1812.tar.gz"
+sha256 = "b535c99f4a2d3766f19e58ce7f9bd4ea8d6a8aa973169b07909f5ca2737d3eca"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1812.tar.gz"
+year = 1812
+[[files]]
+bytes = 52516318
+path = "news/american_stories/2026-12-17/raw/faro_1813.tar.gz"
+sha256 = "1bce16fb2dff62c2c05e2a790c569af6ccab2d8000f90c9877095d00d2bb39e2"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1813.tar.gz"
+year = 1813
+[[files]]
+bytes = 44018511
+path = "news/american_stories/2026-12-17/raw/faro_1814.tar.gz"
+sha256 = "bad7b8e067970772cbc4a79f06580c60b1791e063e4dc07872e62bffaa0e7500"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1814.tar.gz"
+year = 1814
+[[files]]
+bytes = 48254575
+path = "news/american_stories/2026-12-17/raw/faro_1815.tar.gz"
+sha256 = "f3c1a6fe81d0d52c1eca8657afff4757a4e84424f58de66b0969dfa4a3c7ffe2"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1815.tar.gz"
+year = 1815
+[[files]]
+bytes = 60387116
+path = "news/american_stories/2026-12-17/raw/faro_1816.tar.gz"
+sha256 = "984d17f94472177894dcd4dfb61007738b38c500d07b214e2b5ba4806603aff1"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1816.tar.gz"
+year = 1816
+[[files]]
+bytes = 45159395
+path = "news/american_stories/2026-12-17/raw/faro_1817.tar.gz"
+sha256 = "2a69130916dbb0704c76626d15164117dc51e26c8b87f2c46828732204fa0585"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1817.tar.gz"
+year = 1817
+[[files]]
+bytes = 59813035
+path = "news/american_stories/2026-12-17/raw/faro_1818.tar.gz"
+sha256 = "19d2d467e67f0e58c553d49422bcc9f311d9aae83a873d31c6f5b81747aaea69"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1818.tar.gz"
+year = 1818
+[[files]]
+bytes = 60156778
+path = "news/american_stories/2026-12-17/raw/faro_1819.tar.gz"
+sha256 = "6fefa14b9890e6a1209a3208828fc78bdbdca784ebac513145cff20b2d0e1eca"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1819.tar.gz"
+year = 1819
+[[files]]
+bytes = 55139988
+path = "news/american_stories/2026-12-17/raw/faro_1820.tar.gz"
+sha256 = "cdbef3d6ba55912b2ddd209c7522f95e7187342b3a3c5f15301e369d1af970fb"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1820.tar.gz"
+year = 1820
+[[files]]
+bytes = 57947928
+path = "news/american_stories/2026-12-17/raw/faro_1821.tar.gz"
+sha256 = "5bfe9011e31556624bdc77671a2fd6bc010a9a71dc269aaf7edd1b3177fec52c"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1821.tar.gz"
+year = 1821
+[[files]]
+bytes = 58769935
+path = "news/american_stories/2026-12-17/raw/faro_1822.tar.gz"
+sha256 = "b532e4176e2c87ead9aa40b0439771c77d095b53d1e669cc51911fa79045a13e"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1822.tar.gz"
+year = 1822
+[[files]]
+bytes = 72684462
+path = "news/american_stories/2026-12-17/raw/faro_1823.tar.gz"
+sha256 = "fb9e903cd143a3d58a7238aa02d5c208292cfffe9f1f66d33330de2e056cc619"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1823.tar.gz"
+year = 1823
+[[files]]
+bytes = 91569376
+path = "news/american_stories/2026-12-17/raw/faro_1824.tar.gz"
+sha256 = "7ec0397ba251aa978b755cf2b8f5cd01cba6639bf416ad0cef755a9534847285"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1824.tar.gz"
+year = 1824
+[[files]]
+bytes = 79486474
+path = "news/american_stories/2026-12-17/raw/faro_1825.tar.gz"
+sha256 = "87455c363d6ae2593c233146a5963ca8d2ff3d68650b3244cfd7290d101cfd81"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1825.tar.gz"
+year = 1825
+[[files]]
+bytes = 108594518
+path = "news/american_stories/2026-12-17/raw/faro_1826.tar.gz"
+sha256 = "5b502511fee3266de0ad13132f5c8e961e1b2d3004bb273aa60722b5ee704e58"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1826.tar.gz"
+year = 1826
+[[files]]
+bytes = 124068006
+path = "news/american_stories/2026-12-17/raw/faro_1827.tar.gz"
+sha256 = "2d309f43acb67be58ea6e740180677ed1e39de2d555c595f325cac0db74a5c40"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1827.tar.gz"
+year = 1827
+[[files]]
+bytes = 137444009
+path = "news/american_stories/2026-12-17/raw/faro_1828.tar.gz"
+sha256 = "7d0d787c711862a0be528a68a8129bdc8e6d8281a6111512676606910036a39e"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1828.tar.gz"
+year = 1828
+[[files]]
+bytes = 145527647
+path = "news/american_stories/2026-12-17/raw/faro_1829.tar.gz"
+sha256 = "4a04c49ba15e35e7db9a801548eae66dce2a7448d86bc29e55619655a6f61ae4"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1829.tar.gz"
+year = 1829
+[[files]]
+bytes = 162035039
+path = "news/american_stories/2026-12-17/raw/faro_1830.tar.gz"
+sha256 = "3cec5d441f154486010799e09b29b7ee8694881bab46a660a8741e9a17bb5f30"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1830.tar.gz"
+year = 1830
+[[files]]
+bytes = 143561660
+path = "news/american_stories/2026-12-17/raw/faro_1831.tar.gz"
+sha256 = "9c654a528426ed6eae6e684edacc6e660dfb999f8d624c074f0e86ea10883762"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1831.tar.gz"
+year = 1831
+[[files]]
+bytes = 125446963
+path = "news/american_stories/2026-12-17/raw/faro_1832.tar.gz"
+sha256 = "c2923b04e08d493ac2eaa53dac8815c2070befc79ba0c3a1b2682248f484fe9a"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1832.tar.gz"
+year = 1832
+[[files]]
+bytes = 108018161
+path = "news/american_stories/2026-12-17/raw/faro_1833.tar.gz"
+sha256 = "e30cec22e8ed174a9b40ce13fd4feb013216aaf1541f61dbeb95a55cbdbdf951"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1833.tar.gz"
+year = 1833
+[[files]]
+bytes = 101193860
+path = "news/american_stories/2026-12-17/raw/faro_1834.tar.gz"
+sha256 = "d9de7be50b398016a87ab3fd38234da012650a4f3a40d5c7fcc49c1b4ab283c4"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1834.tar.gz"
+year = 1834
+[[files]]
+bytes = 94042853
+path = "news/american_stories/2026-12-17/raw/faro_1835.tar.gz"
+sha256 = "88d11d4618cb8b44314c0c89c1c78837866810cb307f0babe2258a2346d8d837"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1835.tar.gz"
+year = 1835
+[[files]]
+bytes = 158312576
+path = "news/american_stories/2026-12-17/raw/faro_1836.tar.gz"
+sha256 = "4d117f3f4acd8cfb44694f6a1c52acd98972b6399cb00bb739c56d0ef9e4411e"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1836.tar.gz"
+year = 1836
+[[files]]
+bytes = 206804198
+path = "news/american_stories/2026-12-17/raw/faro_1837.tar.gz"
+sha256 = "ab98c49660f2e370caa5f6875deaef82487be18a5f7a27ed8fbe1ea9f933b0c8"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1837.tar.gz"
+year = 1837
+[[files]]
+bytes = 278419080
+path = "news/american_stories/2026-12-17/raw/faro_1838.tar.gz"
+sha256 = "565d2502bd48b35b14354b54ec6f5ce39a652c042d6ab4cc2e4d823816760ae7"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1838.tar.gz"
+year = 1838
+[[files]]
+bytes = 339612371
+path = "news/american_stories/2026-12-17/raw/faro_1839.tar.gz"
+sha256 = "6126bb6e7bda889468093b6008e8370409ba6631083d1032b8846642dc289744"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1839.tar.gz"
+year = 1839
+[[files]]
+bytes = 371886464
+path = "news/american_stories/2026-12-17/raw/faro_1840.tar.gz"
+sha256 = "6fc6158dc6c7a2b214c41af945395d5223acb6c7513a3053d4ca652f6801ae51"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1840.tar.gz"
+year = 1840
+[[files]]
+bytes = 446485929
+path = "news/american_stories/2026-12-17/raw/faro_1841.tar.gz"
+sha256 = "aa44e567f4d1dc8f4f7324df658d612ce53cc16ede14fae82cee2c4f9d8aac25"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1841.tar.gz"
+year = 1841
+[[files]]
+bytes = 528450549
+path = "news/american_stories/2026-12-17/raw/faro_1842.tar.gz"
+sha256 = "21c54489ae826e54906939645b21a6d7ac609b6a909aef876751669171f88dbf"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1842.tar.gz"
+year = 1842
+[[files]]
+bytes = 560547551
+path = "news/american_stories/2026-12-17/raw/faro_1843.tar.gz"
+sha256 = "68624a5e75b02591f5ab5b87ff37147a29abd522fbd6595745144ba3ed32f6e2"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1843.tar.gz"
+year = 1843
+[[files]]
+bytes = 568220751
+path = "news/american_stories/2026-12-17/raw/faro_1844.tar.gz"
+sha256 = "daff0866a2919710016b5559b0869b1b6ffc77e478d302e6d40c8aec20f6784a"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1844.tar.gz"
+year = 1844
+[[files]]
+bytes = 766855221
+path = "news/american_stories/2026-12-17/raw/faro_1845.tar.gz"
+sha256 = "95fa2e5833cda791b2a66f195372811d639f7d9d9747f75e7277514d6cb2f71b"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1845.tar.gz"
+year = 1845
+[[files]]
+bytes = 785899158
+path = "news/american_stories/2026-12-17/raw/faro_1846.tar.gz"
+sha256 = "c7dbe5fd5685a143ddbe89107a0ff8e925ba55f1894f9b1e52cdedd2d0c1d0e3"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1846.tar.gz"
+year = 1846
+[[files]]
+bytes = 654344841
+path = "news/american_stories/2026-12-17/raw/faro_1847.tar.gz"
+sha256 = "633f61c439717ce37ac5296deb2fbef15ac751d96e9b57ca87837eaea337ac4b"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1847.tar.gz"
+year = 1847
+[[files]]
+bytes = 748094460
+path = "news/american_stories/2026-12-17/raw/faro_1848.tar.gz"
+sha256 = "132f55ce16145bad81b80e895a16d17f129d55adc71ea026a1833f034a0f3db6"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1848.tar.gz"
+year = 1848
+[[files]]
+bytes = 745196322
+path = "news/american_stories/2026-12-17/raw/faro_1849.tar.gz"
+sha256 = "8a2f57cd7a1eee1c78c23cf2e093094f160862ea0b080400988f88aee16797e8"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1849.tar.gz"
+year = 1849
+[[files]]
+bytes = 989144629
+path = "news/american_stories/2026-12-17/raw/faro_1850.tar.gz"
+sha256 = "74e307e32222c4d63e7034414a6174a2806302dbb338bf4c1d4a98df476a2fe2"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1850.tar.gz"
+year = 1850
+[[files]]
+bytes = 1147153385
+path = "news/american_stories/2026-12-17/raw/faro_1851.tar.gz"
+sha256 = "914cd5077214378a06fc79d547a00f9ba83d4de32806fa1853d974392c40144b"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1851.tar.gz"
+year = 1851
+[[files]]
+bytes = 1195646195
+path = "news/american_stories/2026-12-17/raw/faro_1852.tar.gz"
+sha256 = "5173024a6007d697ebe81097ccab4ae3b7d8228a53b69a81fc4b8664dde3ffd1"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1852.tar.gz"
+year = 1852
+[[files]]
+bytes = 1358708574
+path = "news/american_stories/2026-12-17/raw/faro_1853.tar.gz"
+sha256 = "5b209aa12cc58f7572337ba6db6c6d2ce3e35e9680dee061f09d5dc64dc71d63"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1853.tar.gz"
+year = 1853
+[[files]]
+bytes = 1556766923
+path = "news/american_stories/2026-12-17/raw/faro_1854.tar.gz"
+sha256 = "a752e65e819bbc130269b0ebcda54f9bdddaa9a490b3e493454a9b71e84d1340"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1854.tar.gz"
+year = 1854
+[[files]]
+bytes = 1538391818
+path = "news/american_stories/2026-12-17/raw/faro_1855.tar.gz"
+sha256 = "d03aa363e3176f1749364efc9e65c81cdabed7e4e559935b245c1c25cd3834fc"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1855.tar.gz"
+year = 1855
+[[files]]
+bytes = 1690164652
+path = "news/american_stories/2026-12-17/raw/faro_1856.tar.gz"
+sha256 = "03d23ed1bc6d46bdbdc5735013556529a8122811b451f8484177d33c760e9386"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1856.tar.gz"
+year = 1856
+[[files]]
+bytes = 1684467413
+path = "news/american_stories/2026-12-17/raw/faro_1857.tar.gz"
+sha256 = "fa56be85999d560a6074880c182b4cacc40e156da7dbbd0ea9bff63578f12da6"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1857.tar.gz"
+year = 1857
+[[files]]
+bytes = 1892980015
+path = "news/american_stories/2026-12-17/raw/faro_1858.tar.gz"
+sha256 = "bc24ef45031be98c555d0f6e1be783eb4472fd2f99551fde4ed0601f5b18a223"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1858.tar.gz"
+year = 1858
+[[files]]
+bytes = 2005102695
+path = "news/american_stories/2026-12-17/raw/faro_1859.tar.gz"
+sha256 = "3f15312a60f794cb39c7c65a549411a2126dab95f71d717317304c6011710b23"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1859.tar.gz"
+year = 1859
+[[files]]
+bytes = 2065759122
+path = "news/american_stories/2026-12-17/raw/faro_1860.tar.gz"
+sha256 = "8f71d594bef2ddd50bc90feb14967a210f200ba45e980cce27c5c4f3b3228148"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1860.tar.gz"
+year = 1860
+[[files]]
+bytes = 2076811651
+path = "news/american_stories/2026-12-17/raw/faro_1861.tar.gz"
+sha256 = "a51e35577fc24a49c2bb8cdf6aab0b4c6a03c4c49073b4b467ad8ea7edcd557d"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1861.tar.gz"
+year = 1861
+[[files]]
+bytes = 1788944650
+path = "news/american_stories/2026-12-17/raw/faro_1862.tar.gz"
+sha256 = "5176b6e6183b4941fb2e29eab4d2bfd7d35b920b79c339a08c475ec5f16c3a3e"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1862.tar.gz"
+year = 1862
+[[files]]
+bytes = 1676765062
+path = "news/american_stories/2026-12-17/raw/faro_1863.tar.gz"
+sha256 = "f66526e81cf2ea3dedb5ec874f71145da268fbac2e6c116927e9f1f11b527017"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1863.tar.gz"
+year = 1863
+[[files]]
+bytes = 1718547898
+path = "news/american_stories/2026-12-17/raw/faro_1864.tar.gz"
+sha256 = "3e4b24884123cdb27942254c783302af68fccd1e0f752a3174050600e26b38d4"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1864.tar.gz"
+year = 1864
+[[files]]
+bytes = 1666009722
+path = "news/american_stories/2026-12-17/raw/faro_1865.tar.gz"
+sha256 = "faf8c6d8223b96bd3b72d70c845ab74a993c5af55487457ab61689afb8dbbe4d"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1865.tar.gz"
+year = 1865
+[[files]]
+bytes = 2099332557
+path = "news/american_stories/2026-12-17/raw/faro_1866.tar.gz"
+sha256 = "4e34232f4c03ae08e9ed9500ac6ada25d01450ddc6adbaed9e7a4ffde19c3048"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1866.tar.gz"
+year = 1866
+[[files]]
+bytes = 2002450712
+path = "news/american_stories/2026-12-17/raw/faro_1867.tar.gz"
+sha256 = "5c72317545ba0f84e0db9c65b1521943eee6b56ca0efaf663c976db07e867e95"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1867.tar.gz"
+year = 1867
+[[files]]
+bytes = 2113771827
+path = "news/american_stories/2026-12-17/raw/faro_1868.tar.gz"
+sha256 = "3238e71bf56734d1d68cf85990ccd83bf3436488c61611b8540e9abfdec2d5b7"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1868.tar.gz"
+year = 1868
+[[files]]
+bytes = 2108022076
+path = "news/american_stories/2026-12-17/raw/faro_1869.tar.gz"
+sha256 = "fe179ba655e2cc9a901d31b36c794b2f8a4e820f94463e2161b3bd8c821d7f50"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1869.tar.gz"
+year = 1869
+[[files]]
+bytes = 2200454754
+path = "news/american_stories/2026-12-17/raw/faro_1870.tar.gz"
+sha256 = "3ddca7f7d7916936f55fbd374c79908aecd1843f3af90ec1460868cf2ac6b4b8"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1870.tar.gz"
+year = 1870
+[[files]]
+bytes = 2113743891
+path = "news/american_stories/2026-12-17/raw/faro_1871.tar.gz"
+sha256 = "89fb7c6df7e8f00807b1960204f435da229aec3a59f9d0cfdc4f5b5d1ced3094"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1871.tar.gz"
+year = 1871
+[[files]]
+bytes = 2310675564
+path = "news/american_stories/2026-12-17/raw/faro_1872.tar.gz"
+sha256 = "8b246fb4894f5ce54ed841e3f66dbbcb832b378551ca51f4ba23af75d9087f67"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1872.tar.gz"
+year = 1872
+[[files]]
+bytes = 2395888047
+path = "news/american_stories/2026-12-17/raw/faro_1873.tar.gz"
+sha256 = "e948a5a388f2307576e622a4d513820ff60c5dbdedf057291531ca73d133010c"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1873.tar.gz"
+year = 1873
+[[files]]
+bytes = 2457261300
+path = "news/american_stories/2026-12-17/raw/faro_1874.tar.gz"
+sha256 = "b2365792a2e2a667f7faca9dd5aa626e98ebdcdd2fd703f88dbf44a95cf6971f"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1874.tar.gz"
+year = 1874
+[[files]]
+bytes = 2645347050
+path = "news/american_stories/2026-12-17/raw/faro_1875.tar.gz"
+sha256 = "7214c74841030e43e03c96e1c9d36afca0411960bc7bce9f92de740fd9de91f8"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1875.tar.gz"
+year = 1875
+[[files]]
+bytes = 2586839291
+path = "news/american_stories/2026-12-17/raw/faro_1876.tar.gz"
+sha256 = "d1d8cba1e21a34b5c79473e3b1d2ac47ec9088e3373a9e90aa2067db8c2d5c82"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1876.tar.gz"
+year = 1876
+[[files]]
+bytes = 2482403980
+path = "news/american_stories/2026-12-17/raw/faro_1877.tar.gz"
+sha256 = "5b66c87d97c67af6b59cb768ff82641b00432f9f36f4c98903fd75c64d6cff6c"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1877.tar.gz"
+year = 1877
+[[files]]
+bytes = 2512860413
+path = "news/american_stories/2026-12-17/raw/faro_1878.tar.gz"
+sha256 = "16f28e609d00d9d1dee2b29b686a23c0e7dd2e3d7037de25308d5f11b83c0310"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1878.tar.gz"
+year = 1878
+[[files]]
+bytes = 2557289019
+path = "news/american_stories/2026-12-17/raw/faro_1879.tar.gz"
+sha256 = "6ef827e878ffcd702d45a68596d9bc8aa23f84f7fff735e9a6c870841bea1627"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1879.tar.gz"
+year = 1879
+[[files]]
+bytes = 2625885167
+path = "news/american_stories/2026-12-17/raw/faro_1880.tar.gz"
+sha256 = "0552a2a177b2da56434919be81bc1dfea5989906f6e702c3d035014efe14c555"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1880.tar.gz"
+year = 1880
+[[files]]
+bytes = 2661498973
+path = "news/american_stories/2026-12-17/raw/faro_1881.tar.gz"
+sha256 = "15ae632e3d36dcb9d308d003945c358a48fe1236a0d9a176047098bd8c8d0a75"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1881.tar.gz"
+year = 1881
+[[files]]
+bytes = 2698729518
+path = "news/american_stories/2026-12-17/raw/faro_1882.tar.gz"
+sha256 = "cea8eda108782ab3ea7a4f2100f603bdd20f6cc450602e645ce6387e751db2a8"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1882.tar.gz"
+year = 1882
+[[files]]
+bytes = 3002510390
+path = "news/american_stories/2026-12-17/raw/faro_1883.tar.gz"
+sha256 = "7db800d3532fa06cc9b8cff67edd4e69ea9bf836e32f3d86949fbcf4f91cdfff"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1883.tar.gz"
+year = 1883
+[[files]]
+bytes = 3120936839
+path = "news/american_stories/2026-12-17/raw/faro_1884.tar.gz"
+sha256 = "25c7ed22b5e6c52b573c3e2c040eebd90ba3952fd756c526ff62c4885234fcda"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1884.tar.gz"
+year = 1884
+[[files]]
+bytes = 3313140679
+path = "news/american_stories/2026-12-17/raw/faro_1885.tar.gz"
+sha256 = "2c727bb651db82ca672f8de45f5e2ca47a50bca138c62e9bf7e622ef20acf369"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1885.tar.gz"
+year = 1885
+[[files]]
+bytes = 3486907520
+path = "news/american_stories/2026-12-17/raw/faro_1886.tar.gz"
+sha256 = "1ba5422fb807b526eb77c7c93ca38e39ae555bd125660c2c2f32809a17a3df60"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1886.tar.gz"
+year = 1886
+[[files]]
+bytes = 3735923276
+path = "news/american_stories/2026-12-17/raw/faro_1887.tar.gz"
+sha256 = "02d75724654af95ad32134c6679c3977d7e4bbd6eda193a6d23b7af5a1354fac"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1887.tar.gz"
+year = 1887
+[[files]]
+bytes = 3816903950
+path = "news/american_stories/2026-12-17/raw/faro_1888.tar.gz"
+sha256 = "2369a87e93a4683e0d739885bc1d8ab2dc49ff122e8d5148e0de8fedf77904d3"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1888.tar.gz"
+year = 1888
+[[files]]
+bytes = 4011471427
+path = "news/american_stories/2026-12-17/raw/faro_1889.tar.gz"
+sha256 = "8ea6a0e9fc5e8ada1d20e4cbd2e3ba0adaf0da856d5b27e5fb665a1c0b864eb6"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1889.tar.gz"
+year = 1889
+[[files]]
+bytes = 4333571338
+path = "news/american_stories/2026-12-17/raw/faro_1890.tar.gz"
+sha256 = "1966e03bb24571655dfd238349f5450ba00135dddc2fff2bea8a03c1a0c299db"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1890.tar.gz"
+year = 1890
+[[files]]
+bytes = 4742316794
+path = "news/american_stories/2026-12-17/raw/faro_1891.tar.gz"
+sha256 = "bf0048a46fe693c62bc1385eefdceb661de6aec41992d0c7f77aae64bb33d505"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1891.tar.gz"
+year = 1891
+[[files]]
+bytes = 4891946574
+path = "news/american_stories/2026-12-17/raw/faro_1892.tar.gz"
+sha256 = "1ccebd4efc132565453d852e336bf480857f1ec5d6f62e04e4390f6d440cdc14"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1892.tar.gz"
+year = 1892
+[[files]]
+bytes = 4894089385
+path = "news/american_stories/2026-12-17/raw/faro_1893.tar.gz"
+sha256 = "884a5b42a2e325e811a6ccdc4d592ff76651d4c747c655b8b509c67161f85372"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1893.tar.gz"
+year = 1893
+[[files]]
+bytes = 5260966505
+path = "news/american_stories/2026-12-17/raw/faro_1894.tar.gz"
+sha256 = "a8b8e8cda2f79dec78faa15054626cca14addbe2d6fb21fdfdc4ec81e078811f"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1894.tar.gz"
+year = 1894
+[[files]]
+bytes = 5324598156
+path = "news/american_stories/2026-12-17/raw/faro_1895.tar.gz"
+sha256 = "cea7532ba0df298671fb1b6615c19675a0da42582fd7e921450c75dbca3994cf"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1895.tar.gz"
+year = 1895
+[[files]]
+bytes = 5862827101
+path = "news/american_stories/2026-12-17/raw/faro_1896.tar.gz"
+sha256 = "4f8794c657b9f885d7883ac58e3ad64ac22c18b5c17b47159cc8cf1234e6ecb6"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1896.tar.gz"
+year = 1896
+[[files]]
+bytes = 6152275423
+path = "news/american_stories/2026-12-17/raw/faro_1897.tar.gz"
+sha256 = "9bf3b15023e49fcd23b26b289ae9da35934571e7a95066d7dfc2e7022d3a4b6b"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1897.tar.gz"
+year = 1897
+[[files]]
+bytes = 6222622254
+path = "news/american_stories/2026-12-17/raw/faro_1898.tar.gz"
+sha256 = "13e98e8fe492778770048224601938a538d9bbc1537037b21fd1955cecc72039"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1898.tar.gz"
+year = 1898
+[[files]]
+bytes = 6569758971
+path = "news/american_stories/2026-12-17/raw/faro_1899.tar.gz"
+sha256 = "ba2f79f66a158f6c366546b529d3ede6fdf8244cb472c87d6e7f6ba9cd762035"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1899.tar.gz"
+year = 1899
+[[files]]
+bytes = 5975260605
+path = "news/american_stories/2026-12-17/raw/faro_1900.tar.gz"
+sha256 = "05871556f897dab9ae9cd09f1d140b2681bf0d77bf601fc99138ce8ff5d2e54c"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1900.tar.gz"
+year = 1900
+[[files]]
+bytes = 5905461876
+path = "news/american_stories/2026-12-17/raw/faro_1901.tar.gz"
+sha256 = "328a0b34a85cf46b3e6b255ab0486f9f3888da6a6e8d0766832decb57c3abfce"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1901.tar.gz"
+year = 1901
+[[files]]
+bytes = 6205531380
+path = "news/american_stories/2026-12-17/raw/faro_1902.tar.gz"
+sha256 = "0310b5e87c9f08112b1d94c4d60d7558872befa98f2a972b71b800c6e7975a3b"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1902.tar.gz"
+year = 1902
+[[files]]
+bytes = 6168868027
+path = "news/american_stories/2026-12-17/raw/faro_1903.tar.gz"
+sha256 = "0a93db1d4c7916a99062250ba783805789c0879f123fb3c61140c3a4a5aaadb3"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1903.tar.gz"
+year = 1903
+[[files]]
+bytes = 6135474557
+path = "news/american_stories/2026-12-17/raw/faro_1904.tar.gz"
+sha256 = "4a4df8039cf5791c194192ebf12bdd316e0f949888a6f2257298d797d6c5601c"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1904.tar.gz"
+year = 1904
+[[files]]
+bytes = 6280449569
+path = "news/american_stories/2026-12-17/raw/faro_1905.tar.gz"
+sha256 = "aa6e24ed7f1a04ca2aef1a3be6106549782cbb69809b61386a16352a5517a8a1"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1905.tar.gz"
+year = 1905
+[[files]]
+bytes = 6733727570
+path = "news/american_stories/2026-12-17/raw/faro_1906.tar.gz"
+sha256 = "c9c056d12e4a1891f2894ee2b04f73405077d4c743c5de7b381aeca202ea9c63"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1906.tar.gz"
+year = 1906
+[[files]]
+bytes = 6594116099
+path = "news/american_stories/2026-12-17/raw/faro_1907.tar.gz"
+sha256 = "fd3af90e418d5cfd1571fa2788a4e8c7cb31a4050f8f4de35065ff9b27754cd1"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1907.tar.gz"
+year = 1907
+[[files]]
+bytes = 6641228155
+path = "news/american_stories/2026-12-17/raw/faro_1908.tar.gz"
+sha256 = "ccdf6ef15dbad32ce0e8105468088ca74640ad3270d07bc5c9f1dfffd81840e3"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1908.tar.gz"
+year = 1908
+[[files]]
+bytes = 6943955919
+path = "news/american_stories/2026-12-17/raw/faro_1909.tar.gz"
+sha256 = "eb856a73f63bc14a7951f73c6e776050fc0aa7af04a96728e265d29f42da0f36"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1909.tar.gz"
+year = 1909
+[[files]]
+bytes = 7617289201
+path = "news/american_stories/2026-12-17/raw/faro_1910.tar.gz"
+sha256 = "dc6dcd68690bb16f7ab6d8188722056197f2a09218a69f9492ffd0bc72d15f3f"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1910.tar.gz"
+year = 1910
+[[files]]
+bytes = 6570971786
+path = "news/american_stories/2026-12-17/raw/faro_1911.tar.gz"
+sha256 = "5fd3347571240f81b4ec7ccf90164c49d61e1950cc3579d7126e576ad82b7623"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1911.tar.gz"
+year = 1911
+[[files]]
+bytes = 6831015906
+path = "news/american_stories/2026-12-17/raw/faro_1912.tar.gz"
+sha256 = "b779e5b7bae754345538eaebddf3e68dff8485e96e03ab83b1c02494f5314b33"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1912.tar.gz"
+year = 1912
+[[files]]
+bytes = 6969997215
+path = "news/american_stories/2026-12-17/raw/faro_1913.tar.gz"
+sha256 = "cd839c05abad8e2960d0b066dd7189d2153d003fecb26208eb6a8b01c60a2d0a"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1913.tar.gz"
+year = 1913
+[[files]]
+bytes = 7280031290
+path = "news/american_stories/2026-12-17/raw/faro_1914.tar.gz"
+sha256 = "caf226522a12cdb03ecc42b5fd0e029be114b127d75d164986a73093019366f5"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1914.tar.gz"
+year = 1914
+[[files]]
+bytes = 7013526938
+path = "news/american_stories/2026-12-17/raw/faro_1915.tar.gz"
+sha256 = "2bdeaa3e341f358119969a070fa67eaf401f39445f34056b4fe95a764e9fc4dc"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1915.tar.gz"
+year = 1915
+[[files]]
+bytes = 6972431515
+path = "news/american_stories/2026-12-17/raw/faro_1916.tar.gz"
+sha256 = "6162b79d8d08bb5ba1622313f948c62d19877c50a31e9e24e7a8cb8d642e43d1"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1916.tar.gz"
+year = 1916
+[[files]]
+bytes = 6680641082
+path = "news/american_stories/2026-12-17/raw/faro_1917.tar.gz"
+sha256 = "28c579182e4c6cc607449c87580d890b0eeca428453e235d3327be50fc5ad970"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1917.tar.gz"
+year = 1917
+[[files]]
+bytes = 6350287481
+path = "news/american_stories/2026-12-17/raw/faro_1918.tar.gz"
+sha256 = "0588f393d8b4844253ef7fd95c733a776c53986b3f4c20830cd4bf3f443a4e38"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1918.tar.gz"
+year = 1918
+[[files]]
+bytes = 6521132820
+path = "news/american_stories/2026-12-17/raw/faro_1919.tar.gz"
+sha256 = "6483311a3f397b4faae3170070bc717a9849f897d200a6534b5b96d72da82793"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1919.tar.gz"
+year = 1919
+[[files]]
+bytes = 5845464570
+path = "news/american_stories/2026-12-17/raw/faro_1920.tar.gz"
+sha256 = "225df1857078802794fc6846ac3579f4512a495728bfec4c990e0b4129ea626a"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1920.tar.gz"
+year = 1920
+[[files]]
+bytes = 5894838078
+path = "news/american_stories/2026-12-17/raw/faro_1921.tar.gz"
+sha256 = "7711d081ea0e9165cb0bd6bda254ae05a5618445ba97775949c8b10c0afb0f95"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1921.tar.gz"
+year = 1921
+[[files]]
+bytes = 5978367817
+path = "news/american_stories/2026-12-17/raw/faro_1922.tar.gz"
+sha256 = "86d8ec35e90f5310d1a388ddebf49a50212545411b9827f2179052e99419265a"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1922.tar.gz"
+year = 1922
+[[files]]
+bytes = 2093251313
+path = "news/american_stories/2026-12-17/raw/faro_1923.tar.gz"
+sha256 = "e6a9595c9383b70013cc651b1f6bb8a3a6e00fa043fc3a3629dd2ee6f75d0fac"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1923.tar.gz"
+year = 1923
+[[files]]
+bytes = 1733513774
+path = "news/american_stories/2026-12-17/raw/faro_1924.tar.gz"
+sha256 = "488c1954be8a59fed7600fcd80a9a4a393d1b332e179f228a65ab600a2121f99"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1924.tar.gz"
+year = 1924
+[[files]]
+bytes = 1406233845
+path = "news/american_stories/2026-12-17/raw/faro_1925.tar.gz"
+sha256 = "cdb9d9e84405fdf6689de9f4d2682476a678f087a0b0300454fe6ec02c96d102"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1925.tar.gz"
+year = 1925
+[[files]]
+bytes = 1225152593
+path = "news/american_stories/2026-12-17/raw/faro_1926.tar.gz"
+sha256 = "e57bf50525df240b811429db569e9fb4784a818a51074da610d4d60e26ea5ccd"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1926.tar.gz"
+year = 1926
+[[files]]
+bytes = 1039609485
+path = "news/american_stories/2026-12-17/raw/faro_1927.tar.gz"
+sha256 = "589a4de1304960f4ca16a8c78431b096df25321790f1c8a9c3e0f38ef0c9bca7"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1927.tar.gz"
+year = 1927
+[[files]]
+bytes = 1048441441
+path = "news/american_stories/2026-12-17/raw/faro_1928.tar.gz"
+sha256 = "5a1ee3ba9b691821f1ba0272b184d970b385fae9a484718377f407d4b457a632"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1928.tar.gz"
+year = 1928
+[[files]]
+bytes = 1060865249
+path = "news/american_stories/2026-12-17/raw/faro_1929.tar.gz"
+sha256 = "2427adb344d7ca622a4a2413e6374f19e0de4ea0d691735d0ac21ea33a4c35c8"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1929.tar.gz"
+year = 1929
+[[files]]
+bytes = 1069912327
+path = "news/american_stories/2026-12-17/raw/faro_1930.tar.gz"
+sha256 = "bec8801614342054862d78209eae70a65f18525a8461d8a423249e3f719b472e"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1930.tar.gz"
+year = 1930
+[[files]]
+bytes = 1011380891
+path = "news/american_stories/2026-12-17/raw/faro_1931.tar.gz"
+sha256 = "99449c03def796b62782989997b2cbe7ece1195121be9d5361df6d57b77272a5"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1931.tar.gz"
+year = 1931
+[[files]]
+bytes = 970563494
+path = "news/american_stories/2026-12-17/raw/faro_1932.tar.gz"
+sha256 = "27ae2f32c15c8ceca1573f3a0ef51d07974c30d14a4d68a663dd5a488d1cd76b"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1932.tar.gz"
+year = 1932
+[[files]]
+bytes = 1016246928
+path = "news/american_stories/2026-12-17/raw/faro_1933.tar.gz"
+sha256 = "aa12831bbb826a90ae1ce1f65a6523dde490de2392f3871e3e067007bd146924"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1933.tar.gz"
+year = 1933
+[[files]]
+bytes = 1093185804
+path = "news/american_stories/2026-12-17/raw/faro_1934.tar.gz"
+sha256 = "58c5d51a2359840716b994c3d6563a58e9c5db8bf76844e7e5bc6d481dcedd38"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1934.tar.gz"
+year = 1934
+[[files]]
+bytes = 1086209164
+path = "news/american_stories/2026-12-17/raw/faro_1935.tar.gz"
+sha256 = "1b1a9a8c2bd6aec14bc1cbf49a74225e94f10086ca8e3ff1883272de3fd3747c"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1935.tar.gz"
+year = 1935
+[[files]]
+bytes = 960050089
+path = "news/american_stories/2026-12-17/raw/faro_1936.tar.gz"
+sha256 = "551a6d59c51d245fc495fce7d037bd0b154d761f6ddd4ad6dc889cd3c0490cc1"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1936.tar.gz"
+year = 1936
+[[files]]
+bytes = 912710943
+path = "news/american_stories/2026-12-17/raw/faro_1937.tar.gz"
+sha256 = "fc7a98ee01b73dd1c02a6ca9add84bce0c58d339bef0fc0a44392a31bd61c640"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1937.tar.gz"
+year = 1937
+[[files]]
+bytes = 880034869
+path = "news/american_stories/2026-12-17/raw/faro_1938.tar.gz"
+sha256 = "028a5bf85fa600b8b6a7b883a9708b685131d76116012ca944e94495889d9bf6"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1938.tar.gz"
+year = 1938
+[[files]]
+bytes = 854040782
+path = "news/american_stories/2026-12-17/raw/faro_1939.tar.gz"
+sha256 = "2968d96dc2f4956e07760635e3be6aae9267be2db1d63a17805fba2436e93ffd"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1939.tar.gz"
+year = 1939
+[[files]]
+bytes = 969749819
+path = "news/american_stories/2026-12-17/raw/faro_1940.tar.gz"
+sha256 = "1056e5c286cc6112a8a9edacdc186f4a25b548fe636c0b91e33768164e5b5ba0"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1940.tar.gz"
+year = 1940
+[[files]]
+bytes = 1146706127
+path = "news/american_stories/2026-12-17/raw/faro_1941.tar.gz"
+sha256 = "a554c5f787f6740fd5f55aec611cf665d3edfd6c3daf8f5d92b4f428d43cf34e"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1941.tar.gz"
+year = 1941
+[[files]]
+bytes = 1024515019
+path = "news/american_stories/2026-12-17/raw/faro_1942.tar.gz"
+sha256 = "0976e2367c55d33e0a8e1075a293a705e05c74b67ca45e7302a7eb452af19ac1"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1942.tar.gz"
+year = 1942
+[[files]]
+bytes = 1310757416
+path = "news/american_stories/2026-12-17/raw/faro_1943.tar.gz"
+sha256 = "de60b360c3d1ce8996cd52d87f964d5b08f0f779ed943674bb2e0e686bbf8927"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1943.tar.gz"
+year = 1943
+[[files]]
+bytes = 891117430
+path = "news/american_stories/2026-12-17/raw/faro_1944.tar.gz"
+sha256 = "d19402acdad7dccbb6a631c00f4abb036bcf77f44540a0b9fd1d7fcbb7bc6fc0"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1944.tar.gz"
+year = 1944
+[[files]]
+bytes = 948710698
+path = "news/american_stories/2026-12-17/raw/faro_1945.tar.gz"
+sha256 = "cdc1a3145ad2ae479934b011a30a0898f12c17e404d0663f672a1b032c883cb0"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1945.tar.gz"
+year = 1945
+[[files]]
+bytes = 834473482
+path = "news/american_stories/2026-12-17/raw/faro_1946.tar.gz"
+sha256 = "01726576395c9742aa20f6dac4b9f3ab17f6438994b98ccfe81409a6f788c915"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1946.tar.gz"
+year = 1946
+[[files]]
+bytes = 733309051
+path = "news/american_stories/2026-12-17/raw/faro_1947.tar.gz"
+sha256 = "49dbd15497d9a9cc69d658359f715f0a3345a63ea3756279e5dfed07bf9bc7de"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1947.tar.gz"
+year = 1947
+[[files]]
+bytes = 648239349
+path = "news/american_stories/2026-12-17/raw/faro_1948.tar.gz"
+sha256 = "2cc3170b7f1b3f0196df9ed665ea5deb841302e7fa15fbdd709f03d82bd5161c"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1948.tar.gz"
+year = 1948
+[[files]]
+bytes = 643779352
+path = "news/american_stories/2026-12-17/raw/faro_1949.tar.gz"
+sha256 = "eefa4f8010f9f482fa345d7017df6cca89ddef7ff43401a113b071c6ada5325b"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1949.tar.gz"
+year = 1949
+[[files]]
+bytes = 585498532
+path = "news/american_stories/2026-12-17/raw/faro_1950.tar.gz"
+sha256 = "74326b98aaf786ad197bd6b618a7c5dcd692298e23c34b60daecf988d74ee31a"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1950.tar.gz"
+year = 1950
+[[files]]
+bytes = 563070425
+path = "news/american_stories/2026-12-17/raw/faro_1951.tar.gz"
+sha256 = "3b0a41e0eb772adb6a7f80f07063b81a201b44d0839d973681992219a7cc3308"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1951.tar.gz"
+year = 1951
+[[files]]
+bytes = 544743406
+path = "news/american_stories/2026-12-17/raw/faro_1952.tar.gz"
+sha256 = "32ba211f4df84df299e535ba6781f3d1e2667e4393d2160d9dc79f686d593d28"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1952.tar.gz"
+year = 1952
+[[files]]
+bytes = 551672916
+path = "news/american_stories/2026-12-17/raw/faro_1953.tar.gz"
+sha256 = "d4162682f6c4c45d6ad83c906af3514b14ab7025daeeed48df96e3e527407ade"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1953.tar.gz"
+year = 1953
+[[files]]
+bytes = 551760084
+path = "news/american_stories/2026-12-17/raw/faro_1954.tar.gz"
+sha256 = "f6cf96673b6b70c06e7e5fae86f1ed020352018f5467afbc73fff3ae4548cc01"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1954.tar.gz"
+year = 1954
+[[files]]
+bytes = 526570319
+path = "news/american_stories/2026-12-17/raw/faro_1955.tar.gz"
+sha256 = "b7b14e57732e736da990c1ea2b4870c8d4a952bd0aff8f68ab7d06158d1b28fd"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1955.tar.gz"
+year = 1955
+[[files]]
+bytes = 478140912
+path = "news/american_stories/2026-12-17/raw/faro_1956.tar.gz"
+sha256 = "256fc060336589af1b576522120a957a19083ec4a6d096a2d6848f4d80535101"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1956.tar.gz"
+year = 1956
+[[files]]
+bytes = 440792543
+path = "news/american_stories/2026-12-17/raw/faro_1957.tar.gz"
+sha256 = "d0c37a54125a15f544d3fb3daf41556ebea892e506d5c02e2d4b3aa2766a802d"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1957.tar.gz"
+year = 1957
+[[files]]
+bytes = 430621866
+path = "news/american_stories/2026-12-17/raw/faro_1958.tar.gz"
+sha256 = "5f3118e5a3402f0c131c2bd2f81cc4f1438e5674a0222b5529b2a7f10bb91d8b"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1958.tar.gz"
+year = 1958
+[[files]]
+bytes = 412697371
+path = "news/american_stories/2026-12-17/raw/faro_1959.tar.gz"
+sha256 = "77eb85caa7c5f51969803ff741f2506e3315113e6fddf50a5a166b0a563b3d63"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1959.tar.gz"
+year = 1959
+[[files]]
+bytes = 407401563
+path = "news/american_stories/2026-12-17/raw/faro_1960.tar.gz"
+sha256 = "d51e1badd9879eecac0d830e2a5db1909614fda8358f6f46064773b5348c3450"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1960.tar.gz"
+year = 1960
+[[files]]
+bytes = 399846315
+path = "news/american_stories/2026-12-17/raw/faro_1961.tar.gz"
+sha256 = "7831b0ed40dd8d5f840dd11f9bb9158de69c075c037dfe08111a4e46fd6094f3"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1961.tar.gz"
+year = 1961
+[[files]]
+bytes = 393207347
+path = "news/american_stories/2026-12-17/raw/faro_1962.tar.gz"
+sha256 = "eecce8a70bd26735ff0ecdb41ed86d66740f574d25bbe0baf5cb13aab360aed2"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1962.tar.gz"
+year = 1962
+[[files]]
+bytes = 383562717
+path = "news/american_stories/2026-12-17/raw/faro_1963.tar.gz"
+sha256 = "53c6235597775005ed4f449e10d07c39885a7099d8d9b89f8cab7a4b70d195d8"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1963.tar.gz"
+year = 1963
+[[files]]
+bytes = 1243230
+path = "news/american_stories/2026-12-17/raw/faro_1964.tar.gz"
+sha256 = "d0962e5a12221362a9ef87e0c357b24d1734112d3eecc8a7225ba4d17e9c764d"
+url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories/resolve/77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a/faro_1964.tar.gz"
+year = 1964

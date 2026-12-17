@@ -1,0 +1,612 @@
+data_directory = "data/raw"
+inventory_checked_at_utc = "2026-12-17T13:31:16.531Z"
+inventory_sha256 = "612450601fbff9d02650ad8376a6dc57ee66f3897f53d6dacf17f8dc530e2da7"
+inventory_url = "https://huggingface.co/api/datasets/dell-research-harvard/newswire/revision/e6c55987e4124d51d64cde4ee4713feac6f942ef?blobs=true"
+rights = "CC-BY-4.0 dataset licence; provider describes the source texts as public domain"
+scope = "Every annual source file listed at the pinned revision, without a year filter"
+snapshot_date = "2026-12-17"
+source = "Newswire"
+source_revision = "e6c55987e4124d51d64cde4ee4713feac6f942ef"
+source_url = "https://huggingface.co/datasets/dell-research-harvard/newswire"
+year_labels = [1878, 1879, 1880, 1881, 1882, 1883, 1884, 1885, 1886, 1887, 1888, 1889, 1890, 1891, 1892, 1893, 1894, 1895, 1896, 1897, 1898, 1899, 1900, 1901, 1902, 1903, 1904, 1905, 1906, 1907, 1908, 1909, 1910, 1911, 1912, 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939, 1940, 1941, 1942, 1943, 1944, 1945, 1946, 1947, 1948, 1949, 1950, 1951, 1952, 1953, 1954, 1955, 1956, 1957, 1958, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1967, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1977]
+
+[[files]]
+bytes = 17255106
+path = "news/newswire/2026-12-17/raw/1878_data_clean.json"
+sha256 = "9ff0f8b14954ff0287cbe0e22fd6bf74a45b38c2454e58b681aa58a952fdf884"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1878_data_clean.json"
+year = 1878
+[[files]]
+bytes = 22463659
+path = "news/newswire/2026-12-17/raw/1879_data_clean.json"
+sha256 = "71edeaadc04beb34bd43d66378e716a8cddb8e7d8301b4e95dceee64f26c3196"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1879_data_clean.json"
+year = 1879
+[[files]]
+bytes = 29703279
+path = "news/newswire/2026-12-17/raw/1880_data_clean.json"
+sha256 = "526316a2f504906e2382351c7271e13ab6e4852ff355c179efdcac29b3ff7f48"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1880_data_clean.json"
+year = 1880
+[[files]]
+bytes = 34295676
+path = "news/newswire/2026-12-17/raw/1881_data_clean.json"
+sha256 = "90f2e55205d2057d6c5d8494ff2dbcfa52272c264d7527f33c18c99b0ba97679"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1881_data_clean.json"
+year = 1881
+[[files]]
+bytes = 32465815
+path = "news/newswire/2026-12-17/raw/1882_data_clean.json"
+sha256 = "0d3c5f3687ff7562fe5fef3718984ba1f6c1af5bc3de582c8fd3811dc1b5ace5"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1882_data_clean.json"
+year = 1882
+[[files]]
+bytes = 40950607
+path = "news/newswire/2026-12-17/raw/1883_data_clean.json"
+sha256 = "562a0be69d25424fb7163f2456b82fe61582930fec968466b030b5233b34e2d9"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1883_data_clean.json"
+year = 1883
+[[files]]
+bytes = 37495641
+path = "news/newswire/2026-12-17/raw/1884_data_clean.json"
+sha256 = "235f506f8d17c87c4a1c00a2fa52738191ddf2f73e5f13a6cafc6f1651aafcd7"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1884_data_clean.json"
+year = 1884
+[[files]]
+bytes = 59007374
+path = "news/newswire/2026-12-17/raw/1885_data_clean.json"
+sha256 = "c1bd294cf313247582e447328fcd2e06b42df5190f5c736779e6799404ef49b5"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1885_data_clean.json"
+year = 1885
+[[files]]
+bytes = 58097028
+path = "news/newswire/2026-12-17/raw/1886_data_clean.json"
+sha256 = "2431601adc9840dd30a5b3d91ace70ab1ceeaa9d07eaccaaa46e15515fe6ff60"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1886_data_clean.json"
+year = 1886
+[[files]]
+bytes = 73100225
+path = "news/newswire/2026-12-17/raw/1887_data_clean.json"
+sha256 = "ed661b4bcaffe3971de1c62cffa9a18e934140ac39facc4e758b47707a45edac"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1887_data_clean.json"
+year = 1887
+[[files]]
+bytes = 69800038
+path = "news/newswire/2026-12-17/raw/1888_data_clean.json"
+sha256 = "a734ec5047c4ef7c0ccb854177e3412aa58693bf97d2b12fa363a801c1ae7b9b"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1888_data_clean.json"
+year = 1888
+[[files]]
+bytes = 90353153
+path = "news/newswire/2026-12-17/raw/1889_data_clean.json"
+sha256 = "b0ed2544ea5fe384cc42d657d79436b542e71f50f4084dfcd730c605611f6832"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1889_data_clean.json"
+year = 1889
+[[files]]
+bytes = 105285392
+path = "news/newswire/2026-12-17/raw/1890_data_clean.json"
+sha256 = "abf0ffc3737b1796d93c35baf4a987894dacb10cf078857b7dc052c42bcdef9a"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1890_data_clean.json"
+year = 1890
+[[files]]
+bytes = 119916607
+path = "news/newswire/2026-12-17/raw/1891_data_clean.json"
+sha256 = "313d01e687184ed17745bfa39057ac1448273f249664b319a6a0138c011dc3e3"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1891_data_clean.json"
+year = 1891
+[[files]]
+bytes = 99315049
+path = "news/newswire/2026-12-17/raw/1892_data_clean.json"
+sha256 = "805be9f0b1cfca4b590be7fd8e40c740db1d66106e1052e662db4a4be373cf62"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1892_data_clean.json"
+year = 1892
+[[files]]
+bytes = 113979678
+path = "news/newswire/2026-12-17/raw/1893_data_clean.json"
+sha256 = "05d733d35b9d1c8b6b188001359c504548bbda04abb53f2b0a88c7e6ec3ec79c"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1893_data_clean.json"
+year = 1893
+[[files]]
+bytes = 125672407
+path = "news/newswire/2026-12-17/raw/1894_data_clean.json"
+sha256 = "0648cdc58954bb8a7c406e86763500a2b547bb11d7df4655b61596044611d3f4"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1894_data_clean.json"
+year = 1894
+[[files]]
+bytes = 121833722
+path = "news/newswire/2026-12-17/raw/1895_data_clean.json"
+sha256 = "3a5e67dc339c0276776f31566d8277a018249d33c1c799063ec4cbea76e60c1a"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1895_data_clean.json"
+year = 1895
+[[files]]
+bytes = 139362094
+path = "news/newswire/2026-12-17/raw/1896_data_clean.json"
+sha256 = "7cd587acae31df78d514b2960803849dea85ebba673ee725b83e19e7c9acab96"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1896_data_clean.json"
+year = 1896
+[[files]]
+bytes = 154003834
+path = "news/newswire/2026-12-17/raw/1897_data_clean.json"
+sha256 = "70b84c96845a70c97f21ee60ef0bb42651eb253d81d4713ba19eb5f4a33f447b"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1897_data_clean.json"
+year = 1897
+[[files]]
+bytes = 162400883
+path = "news/newswire/2026-12-17/raw/1898_data_clean.json"
+sha256 = "79fbcd1f3580f86f1885f5c1c52fc539711a3471afb196e32b155916152fb3da"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1898_data_clean.json"
+year = 1898
+[[files]]
+bytes = 148989045
+path = "news/newswire/2026-12-17/raw/1899_data_clean.json"
+sha256 = "94fd2f6b6dc59c6d3584a4084a029400aca657b62e5e8466a70aec5740c3ccf0"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1899_data_clean.json"
+year = 1899
+[[files]]
+bytes = 135594600
+path = "news/newswire/2026-12-17/raw/1900_data_clean.json"
+sha256 = "5c853a15a8d19345a912b6fc06e5e3bb202fa6af2e6bf14851524e7b641ba58d"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1900_data_clean.json"
+year = 1900
+[[files]]
+bytes = 122932836
+path = "news/newswire/2026-12-17/raw/1901_data_clean.json"
+sha256 = "0bd319544f1d9afba96ab8d60a00ecde617188762bdbca91806ed7b273b3653c"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1901_data_clean.json"
+year = 1901
+[[files]]
+bytes = 120939791
+path = "news/newswire/2026-12-17/raw/1902_data_clean.json"
+sha256 = "3beca12c48546790294a692397789f514db047f3683450f45168896d5a10e6c2"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1902_data_clean.json"
+year = 1902
+[[files]]
+bytes = 108177974
+path = "news/newswire/2026-12-17/raw/1903_data_clean.json"
+sha256 = "481e1a721d806cb6c2f08417b01f6145992f44c1b93d5d4a87a85d67445fd0b2"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1903_data_clean.json"
+year = 1903
+[[files]]
+bytes = 117298029
+path = "news/newswire/2026-12-17/raw/1904_data_clean.json"
+sha256 = "2d4ef9ddd2e3abd664836ce023def34268211600f3fe8cf20d7370bd97f9cf94"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1904_data_clean.json"
+year = 1904
+[[files]]
+bytes = 115318608
+path = "news/newswire/2026-12-17/raw/1905_data_clean.json"
+sha256 = "65e4d9332c8fa23b4f5d31f2253de55f80d31e5596c94f0b96b2dc6286383f95"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1905_data_clean.json"
+year = 1905
+[[files]]
+bytes = 127989315
+path = "news/newswire/2026-12-17/raw/1906_data_clean.json"
+sha256 = "363971816d4e5e638a4d1b521c5847c746e0df60f164a916cb5d8dd596db9e99"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1906_data_clean.json"
+year = 1906
+[[files]]
+bytes = 108283424
+path = "news/newswire/2026-12-17/raw/1907_data_clean.json"
+sha256 = "b9b6d7b7fe54db229b1552d62ed57df88b4616046f1ff75871ff6672996a5a64"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1907_data_clean.json"
+year = 1907
+[[files]]
+bytes = 100215776
+path = "news/newswire/2026-12-17/raw/1908_data_clean.json"
+sha256 = "bee3465b4729700fbf40ccfe1bfdc0e690b830f52374707028822eb033c3b88d"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1908_data_clean.json"
+year = 1908
+[[files]]
+bytes = 125178425
+path = "news/newswire/2026-12-17/raw/1909_data_clean.json"
+sha256 = "2191fc6d234f7f8b397c35951456c66d06164da71067e9cd4dd1eeece41b57cb"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1909_data_clean.json"
+year = 1909
+[[files]]
+bytes = 140240941
+path = "news/newswire/2026-12-17/raw/1910_data_clean.json"
+sha256 = "ff558b0fb81026385edfaa8bcbf20c3abceb8d072b4898f820725d1aabb69ffa"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1910_data_clean.json"
+year = 1910
+[[files]]
+bytes = 121906816
+path = "news/newswire/2026-12-17/raw/1911_data_clean.json"
+sha256 = "c4188ee856e75898cb98f057a14fdf2871bb7e2b77ce29a7cb8899e3922bd191"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1911_data_clean.json"
+year = 1911
+[[files]]
+bytes = 133657187
+path = "news/newswire/2026-12-17/raw/1912_data_clean.json"
+sha256 = "ac4b602f32edf72cfbbeea53ba4a91d723c1ac96071fb7d89b69b8ace3f6a32b"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1912_data_clean.json"
+year = 1912
+[[files]]
+bytes = 137364088
+path = "news/newswire/2026-12-17/raw/1913_data_clean.json"
+sha256 = "c79ac86e8b0c0a28a2c276d5d780b0350e96ae37b227b5253618ef14be5dc40a"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1913_data_clean.json"
+year = 1913
+[[files]]
+bytes = 133627540
+path = "news/newswire/2026-12-17/raw/1914_data_clean.json"
+sha256 = "42a363ae548711b5d3b92fc1afc314acf1f1270a57e245a83e9a358e9b4458a2"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1914_data_clean.json"
+year = 1914
+[[files]]
+bytes = 132740719
+path = "news/newswire/2026-12-17/raw/1915_data_clean.json"
+sha256 = "f2b58fe1c64d9fbc254f289d92655c4584477478b4150472e7e0486fadbb54de"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1915_data_clean.json"
+year = 1915
+[[files]]
+bytes = 138923104
+path = "news/newswire/2026-12-17/raw/1916_data_clean.json"
+sha256 = "08ea6ef2d1463943b0ed301526697543d376c04867f8b756526917cf59a0ae32"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1916_data_clean.json"
+year = 1916
+[[files]]
+bytes = 182404255
+path = "news/newswire/2026-12-17/raw/1917_data_clean.json"
+sha256 = "bf175749dd8f618a82400d39c3bd712a798d94e24d3cbf8d314db24a3d790f4c"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1917_data_clean.json"
+year = 1917
+[[files]]
+bytes = 187317640
+path = "news/newswire/2026-12-17/raw/1918_data_clean.json"
+sha256 = "fc60c72d7997578beac3d16f964bddf9b01d95a20c4dbecf071e1fca1c80cb33"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1918_data_clean.json"
+year = 1918
+[[files]]
+bytes = 188227876
+path = "news/newswire/2026-12-17/raw/1919_data_clean.json"
+sha256 = "e8b02c03ddcf7f2cece5b150f05f04c452a55470207072c341cfee5a33347b2b"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1919_data_clean.json"
+year = 1919
+[[files]]
+bytes = 401035525
+path = "news/newswire/2026-12-17/raw/1920_data_clean.json"
+sha256 = "33e1f0a28b07caa31a55559d0524c32ba6069519045680a5cf3a51bcaa481ede"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1920_data_clean.json"
+year = 1920
+[[files]]
+bytes = 413984523
+path = "news/newswire/2026-12-17/raw/1921_data_clean.json"
+sha256 = "935ad2be4bdd59fb24e2dba53af8cc47708792fcaa65a0fbee44398066f4c734"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1921_data_clean.json"
+year = 1921
+[[files]]
+bytes = 408236820
+path = "news/newswire/2026-12-17/raw/1922_data_clean.json"
+sha256 = "eb15de293fd4a5cf15e909ea7b4af2bccb5ad01f90be96bc4ebcd9d42c6860c3"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1922_data_clean.json"
+year = 1922
+[[files]]
+bytes = 416249521
+path = "news/newswire/2026-12-17/raw/1923_data_clean.json"
+sha256 = "875baaed27ba43e601be42091c3af623045d87c9136570902d8143000b0bddda"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1923_data_clean.json"
+year = 1923
+[[files]]
+bytes = 418053608
+path = "news/newswire/2026-12-17/raw/1924_data_clean.json"
+sha256 = "2e4cf76ee66afe6434f55fa1e02d51e4085d59961fc39bbfb902130292aa96a8"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1924_data_clean.json"
+year = 1924
+[[files]]
+bytes = 418195725
+path = "news/newswire/2026-12-17/raw/1925_data_clean.json"
+sha256 = "7fbbc949aea51513f808b260fd6b7b5f7fccf015eafbb1be14028f0c846c3ab7"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1925_data_clean.json"
+year = 1925
+[[files]]
+bytes = 414094259
+path = "news/newswire/2026-12-17/raw/1926_data_clean.json"
+sha256 = "f4848a58f401107c406f6572254bf28312b660b204602c391c85343c678132aa"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1926_data_clean.json"
+year = 1926
+[[files]]
+bytes = 426918246
+path = "news/newswire/2026-12-17/raw/1927_data_clean.json"
+sha256 = "7a1b4db4a22b907f2fd9759492bd47c7ca964d5ab2a8416ffeaf5facac1aff65"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1927_data_clean.json"
+year = 1927
+[[files]]
+bytes = 474740719
+path = "news/newswire/2026-12-17/raw/1928_data_clean.json"
+sha256 = "36049ebd5ab2d53066bc4cb7b183f9c62d7822548e6d2ec7d7de5a1a5b509140"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1928_data_clean.json"
+year = 1928
+[[files]]
+bytes = 501969419
+path = "news/newswire/2026-12-17/raw/1929_data_clean.json"
+sha256 = "3aa5e8a9fb601a967f7a625a831786e93aaacf0f21a92fe55af962d288562dc0"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1929_data_clean.json"
+year = 1929
+[[files]]
+bytes = 496875809
+path = "news/newswire/2026-12-17/raw/1930_data_clean.json"
+sha256 = "3ba8417280a62a1c7bd839867d1291dc7a84af19fa00ea7449adcc2a5ab10099"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1930_data_clean.json"
+year = 1930
+[[files]]
+bytes = 483412452
+path = "news/newswire/2026-12-17/raw/1931_data_clean.json"
+sha256 = "b12f807860cde99d95d5804c38828dc634dcd7528a648707431425874e205c53"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1931_data_clean.json"
+year = 1931
+[[files]]
+bytes = 501215455
+path = "news/newswire/2026-12-17/raw/1932_data_clean.json"
+sha256 = "1b76d8bc1a0ddc8cc3e7891d24c930c95158a7601f1adff16b19b0dc9260a28a"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1932_data_clean.json"
+year = 1932
+[[files]]
+bytes = 502189031
+path = "news/newswire/2026-12-17/raw/1933_data_clean.json"
+sha256 = "b7ba7e630b9840d0128cda653d8b560fc0640681a8ef69c47f1098ec84578161"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1933_data_clean.json"
+year = 1933
+[[files]]
+bytes = 516605136
+path = "news/newswire/2026-12-17/raw/1934_data_clean.json"
+sha256 = "c8cc6ff689da67820094e8f1adbbe4dd86772758e7726178baf7b0028ee085b0"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1934_data_clean.json"
+year = 1934
+[[files]]
+bytes = 504761136
+path = "news/newswire/2026-12-17/raw/1935_data_clean.json"
+sha256 = "02d321cacd4a4a3dfd5115ccae3675ceecade79151d52bf906765f133ad23937"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1935_data_clean.json"
+year = 1935
+[[files]]
+bytes = 487289119
+path = "news/newswire/2026-12-17/raw/1936_data_clean.json"
+sha256 = "7d3c0486d4344bf0b338edd08283e9d46de37803138258f3277a7864de85acf1"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1936_data_clean.json"
+year = 1936
+[[files]]
+bytes = 492104243
+path = "news/newswire/2026-12-17/raw/1937_data_clean.json"
+sha256 = "34b22c15dd8660b986d66af4f55e3d38029e75b2fd18f4cf20e38c9ce7c37f3a"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1937_data_clean.json"
+year = 1937
+[[files]]
+bytes = 501444178
+path = "news/newswire/2026-12-17/raw/1938_data_clean.json"
+sha256 = "c251a74e1abaf60c9223ea51431e1c0a65ffabbd6ef294baabadc238c402d248"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1938_data_clean.json"
+year = 1938
+[[files]]
+bytes = 496991505
+path = "news/newswire/2026-12-17/raw/1939_data_clean.json"
+sha256 = "66cbe8c3ba32acc19e4947cc9eedeb37a2cd6e0c1b9c31c7cd41dce9c5cb871b"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1939_data_clean.json"
+year = 1939
+[[files]]
+bytes = 465878227
+path = "news/newswire/2026-12-17/raw/1940_data_clean.json"
+sha256 = "44d34be161f83016502907ba90ef0aa43c068f8873efd91a3d4a1874d1dac30e"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1940_data_clean.json"
+year = 1940
+[[files]]
+bytes = 475409651
+path = "news/newswire/2026-12-17/raw/1941_data_clean.json"
+sha256 = "509a55aee1d4b6b4d1dacfb7580a85f37a3cd292b302651620dd57b2aa9caf4f"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1941_data_clean.json"
+year = 1941
+[[files]]
+bytes = 504891569
+path = "news/newswire/2026-12-17/raw/1942_data_clean.json"
+sha256 = "108825bbd94a7974e5e494fd76f14cffb77fa4ea6330fd0ba5e9d63c8b8db448"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1942_data_clean.json"
+year = 1942
+[[files]]
+bytes = 546297043
+path = "news/newswire/2026-12-17/raw/1943_data_clean.json"
+sha256 = "3bd44b4d239a3e2288b3783b5205b403039cca3d228d8413020d809e71c092eb"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1943_data_clean.json"
+year = 1943
+[[files]]
+bytes = 562721212
+path = "news/newswire/2026-12-17/raw/1944_data_clean.json"
+sha256 = "4c60d6252d0880b1a2a19d2d06a18b016ec1e64ba330ff82280ab97f27485ee6"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1944_data_clean.json"
+year = 1944
+[[files]]
+bytes = 544777135
+path = "news/newswire/2026-12-17/raw/1945_data_clean.json"
+sha256 = "e00c886092beffa8620f27dfe5f73b9f3a05ec5f1dc53cdef0cda59ae125cd05"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1945_data_clean.json"
+year = 1945
+[[files]]
+bytes = 599993740
+path = "news/newswire/2026-12-17/raw/1946_data_clean.json"
+sha256 = "f877de71224aa3e715a3452a4f6ec25fc137e80657c2f4afda2f4753848e1534"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1946_data_clean.json"
+year = 1946
+[[files]]
+bytes = 589073550
+path = "news/newswire/2026-12-17/raw/1947_data_clean.json"
+sha256 = "2b6a0d6bd95ab50bb30987ac39729a033d519f9e4298b29951dafa0ab8f06170"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1947_data_clean.json"
+year = 1947
+[[files]]
+bytes = 549774029
+path = "news/newswire/2026-12-17/raw/1948_data_clean.json"
+sha256 = "f3fd0d7aa26a3a8d8e69c4837f6548f8c22114f744c0d7b6df610720d8fcded1"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1948_data_clean.json"
+year = 1948
+[[files]]
+bytes = 553679100
+path = "news/newswire/2026-12-17/raw/1949_data_clean.json"
+sha256 = "4238534107a021f58bd17a3659b263b6b9d863791f5adab4c51a5681c98359bb"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1949_data_clean.json"
+year = 1949
+[[files]]
+bytes = 564087023
+path = "news/newswire/2026-12-17/raw/1950_data_clean.json"
+sha256 = "5f569dd8a2dd1316f89f3aa4d4ea4231cd3d0bffceea30dfe3e21a15be359308"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1950_data_clean.json"
+year = 1950
+[[files]]
+bytes = 584489267
+path = "news/newswire/2026-12-17/raw/1951_data_clean.json"
+sha256 = "9e5d6bba399ca5f4cb2fb405f414f3d6bbdb34137c26bdad91afddc027cce3c0"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1951_data_clean.json"
+year = 1951
+[[files]]
+bytes = 662591040
+path = "news/newswire/2026-12-17/raw/1952_data_clean.json"
+sha256 = "a5bf2db91de88a75172603370f28fac0d0de7ed038bbd1050395f040502bc4db"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1952_data_clean.json"
+year = 1952
+[[files]]
+bytes = 685401696
+path = "news/newswire/2026-12-17/raw/1953_data_clean.json"
+sha256 = "2f88e861507b04bf99368e08b932b715f726beca7b165e88a651924df21841e2"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1953_data_clean.json"
+year = 1953
+[[files]]
+bytes = 664011666
+path = "news/newswire/2026-12-17/raw/1954_data_clean.json"
+sha256 = "820f3248e046f30b20e8c2bd23e7b843ba4a7d376eaef351769d562ac721bfd8"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1954_data_clean.json"
+year = 1954
+[[files]]
+bytes = 659055764
+path = "news/newswire/2026-12-17/raw/1955_data_clean.json"
+sha256 = "ed87fb8d9c06f49bd764c2a2c35662981c0adbb062f379e38e5b106d5d8e9d18"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1955_data_clean.json"
+year = 1955
+[[files]]
+bytes = 659623692
+path = "news/newswire/2026-12-17/raw/1956_data_clean.json"
+sha256 = "8fc0612073a5f359289a3b95debeebe5abcac88dfdc5bfad75c143711e560bfe"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1956_data_clean.json"
+year = 1956
+[[files]]
+bytes = 677107012
+path = "news/newswire/2026-12-17/raw/1957_data_clean.json"
+sha256 = "53e22a38492e969423e42c468b7175636d06c5851d932b9232b0bb683e48e687"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1957_data_clean.json"
+year = 1957
+[[files]]
+bytes = 648442922
+path = "news/newswire/2026-12-17/raw/1958_data_clean.json"
+sha256 = "de9ca3b1efe76d85ef31d66ab2a183dcce952b637dcef0629e3e9b7a7b5651b0"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1958_data_clean.json"
+year = 1958
+[[files]]
+bytes = 656630667
+path = "news/newswire/2026-12-17/raw/1959_data_clean.json"
+sha256 = "9c6587293d2b181a8a50c14e25d2b2c761a552bda303aa8fb86e1d9f8720239d"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1959_data_clean.json"
+year = 1959
+[[files]]
+bytes = 632184793
+path = "news/newswire/2026-12-17/raw/1960_data_clean.json"
+sha256 = "e64755b3442835260566a90d572dff2d04af79134d2ffa241ffb214accd16182"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1960_data_clean.json"
+year = 1960
+[[files]]
+bytes = 609036346
+path = "news/newswire/2026-12-17/raw/1961_data_clean.json"
+sha256 = "3ed73c6644a48384e6fc992266f8e45bcadbea8efa7fb1193077aee579edad9a"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1961_data_clean.json"
+year = 1961
+[[files]]
+bytes = 597789262
+path = "news/newswire/2026-12-17/raw/1962_data_clean.json"
+sha256 = "1963e4a5e24a7606e09b6e7f8a9bbf5ac5d149843bf4523854ef5e51644fd5f6"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1962_data_clean.json"
+year = 1962
+[[files]]
+bytes = 606433990
+path = "news/newswire/2026-12-17/raw/1963_data_clean.json"
+sha256 = "b0e07f16ca1f7191531f096ff3b555fc23c524b24802568763020d47d3e45801"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1963_data_clean.json"
+year = 1963
+[[files]]
+bytes = 608690732
+path = "news/newswire/2026-12-17/raw/1964_data_clean.json"
+sha256 = "ef6e4ba189583d22276c225400316a842bfe881669086ce3fb467586d1677bdf"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1964_data_clean.json"
+year = 1964
+[[files]]
+bytes = 554656243
+path = "news/newswire/2026-12-17/raw/1965_data_clean.json"
+sha256 = "8ff784ecad8263d9420ed1ac1cdd48a8246f67e59e53587b7775857f654a5679"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1965_data_clean.json"
+year = 1965
+[[files]]
+bytes = 551164837
+path = "news/newswire/2026-12-17/raw/1966_data_clean.json"
+sha256 = "125a2fc4e8fd8df8aa73481d2b7d6e616cbdf98c7c999aa2cc0130ae517e0944"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1966_data_clean.json"
+year = 1966
+[[files]]
+bytes = 549189221
+path = "news/newswire/2026-12-17/raw/1967_data_clean.json"
+sha256 = "ca5c76de3d1f30a50cfb93a45c67f394797f48a3900872e942c4ecd66ac480c3"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1967_data_clean.json"
+year = 1967
+[[files]]
+bytes = 514468508
+path = "news/newswire/2026-12-17/raw/1968_data_clean.json"
+sha256 = "ce9194f2b6156e86487c4dbb7afa04f97689991cb778d0b279606dce9abadc44"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1968_data_clean.json"
+year = 1968
+[[files]]
+bytes = 527405041
+path = "news/newswire/2026-12-17/raw/1969_data_clean.json"
+sha256 = "f116bbbdf4e639a4d68ff917a9a9bcbcfd612af599dc625ecc9453f956d572ba"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1969_data_clean.json"
+year = 1969
+[[files]]
+bytes = 516742469
+path = "news/newswire/2026-12-17/raw/1970_data_clean.json"
+sha256 = "bc402e9c5378323779a48c494d512b8c5d8cc92a97b4e62b329f70aab76560a1"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1970_data_clean.json"
+year = 1970
+[[files]]
+bytes = 507735436
+path = "news/newswire/2026-12-17/raw/1971_data_clean.json"
+sha256 = "06a786a4ee36f5c7f50475ba9ab02fac128291b008e0906725f357bec6e6c036"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1971_data_clean.json"
+year = 1971
+[[files]]
+bytes = 483882972
+path = "news/newswire/2026-12-17/raw/1972_data_clean.json"
+sha256 = "0a39afd95ec3bd03965041980cf2976faf56d7503ec06d596c5ef1c0127a61be"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1972_data_clean.json"
+year = 1972
+[[files]]
+bytes = 458607956
+path = "news/newswire/2026-12-17/raw/1973_data_clean.json"
+sha256 = "abd715a768631f3d7e66306f230ae302e25d07f0ab62d3908c7acb9779ba573d"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1973_data_clean.json"
+year = 1973
+[[files]]
+bytes = 462207931
+path = "news/newswire/2026-12-17/raw/1974_data_clean.json"
+sha256 = "2e7e9c08c2f781e805ccc1cdec5cc6c5e099655f03bb7fd0b2eecac6ffb3472e"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1974_data_clean.json"
+year = 1974
+[[files]]
+bytes = 465834609
+path = "news/newswire/2026-12-17/raw/1975_data_clean.json"
+sha256 = "7e547fd5cbc56ff24f6e0f27b853654f7c6332cdf34c265d2050432dd0a9e66b"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1975_data_clean.json"
+year = 1975
+[[files]]
+bytes = 429583017
+path = "news/newswire/2026-12-17/raw/1976_data_clean.json"
+sha256 = "7507e1dd17191a422f4a41eba3fd58403ef3b1c3db3d7dd92defc9cc5aa2e413"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1976_data_clean.json"
+year = 1976
+[[files]]
+bytes = 401708497
+path = "news/newswire/2026-12-17/raw/1977_data_clean.json"
+sha256 = "eb8cc8c15a97fb6868c926f715682757a2c8cf9dc7e1aeb926637390c3888f5a"
+url = "https://huggingface.co/datasets/dell-research-harvard/newswire/resolve/e6c55987e4124d51d64cde4ee4713feac6f942ef/1977_data_clean.json"
+year = 1977

@@ -33,7 +33,12 @@ using .SourceRetrieval
         end
     end
     collections = source_collections(normpath(joinpath(@__DIR__, "..")), "all")
-    @test Set(collection["id"] for collection in collections) == Set(["noaa", "american_stories_1950", "newswire_1950"])
-    @test sum(length(collection["files"]) for collection in collections) == 236
+    @test Set(collection["id"] for collection in collections) == Set(["noaa", "american_stories", "newswire"])
+    @test sum(length(collection["files"]) for collection in collections) == 514
+    american=only(filter(c->c["id"]=="american_stories",collections))
+    wire=only(filter(c->c["id"]=="newswire",collections))
+    @test length(american["files"])==180
+    @test extrema(file["year"] for file in american["files"])==(1770,1964)
+    @test sort([file["year"] for file in wire["files"]])==collect(1878:1977)
     @test_throws ErrorException source_collections(normpath(joinpath(@__DIR__, "..")), "unknown")
 end

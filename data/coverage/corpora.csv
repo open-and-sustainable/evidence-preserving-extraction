@@ -1,3 +1,0 @@
-corpus,analysis_licence,text_records,nonempty_text_records,distinct_exact_texts,newspaper_ids,first_publication_date,last_publication_date,observed_publication_days,publication_states,publication_places,source_days,state_days,city_days,records_without_state,records_without_city,date_geography_link
-"american_stories_1950","CC-BY-4.0","745085","745085","736681","66","1950-01-01","1950-12-31","364","17","54","4054","2225","3473","7943","17792","paired_issue_dates"
-"newswire_1950","CC-BY-4.0","42089","42089","42089","675","1950-01-01","1950-12-31","365","44","374",,,,,,"outlets_and_dates_unpaired"

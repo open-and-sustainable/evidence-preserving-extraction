@@ -1,6 +1,6 @@
 data_directory = "data/raw"
 distribution = "Metadata and retrieval code only; no source datasets are distributed."
-version = "source-registry-v4"
+version = "source-registry-v5"
 
 [[collections]]
 analysis_permission = "US federal public-domain data"
@@ -26,37 +26,37 @@ source_url = "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/"
     passed = true
     sha256_verified = true
 [[collections]]
-analysis_permission = "CC-BY-4.0 dataset licence; provider describes source wire articles as public domain"
-bytes = 564087023
-directory = "news/newswire/2026-12-17"
-files = 1
-id = "newswire_1950"
-manifest = "data/manifests/newswire_1950-2026-12-17.toml"
-manifest_sha256 = "0f960d1656bf0b5226efc9440ca3f679a04878e0cf570f47b2085c98d969b07e"
-name = "Newswire 1950 partition"
-period = "1950"
-permission_url = "https://huggingface.co/datasets/dell-research-harvard/newswire"
-rights = "Dataset declares CC BY 4.0 and public-domain wire source texts"
-role = "source_text"
-scope = "Complete 1950 JSON file from the pinned release"
-snapshot = "2026-12-17"
-source_url = "https://huggingface.co/datasets/dell-research-harvard/newswire"
-[[collections]]
-analysis_permission = "CC-BY-4.0 dataset licence; public-domain Chronicling America source material"
-bytes = 585498532
+analysis_permission = "CC-BY-4.0 dataset licence; provider describes the source texts as public domain"
+bytes = 340384546734
 directory = "news/american_stories/2026-12-17"
-files = 1
-id = "american_stories_1950"
-manifest = "data/manifests/american_stories_1950-2026-12-17.toml"
-manifest_sha256 = "c6edbf7e6b39477b5ae01d223d525de19e9d21b5fd1fdf2e5dab24a6fb4a194d"
-name = "American Stories 1950 partition"
-period = "1950"
-permission_url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories"
-rights = "Dataset declares CC BY 4.0 and public-domain source scans"
+files = 180
+id = "american_stories"
+manifest = "data/manifests/american_stories-2026-12-17.toml"
+manifest_sha256 = "fc0555c2d35736bc29788b44c9495356beceeff146492d59c296859f62861d14"
+name = "American Stories"
+period = "1770–1964; all 180 available annual files"
+permission_url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories#licensing-information"
+rights = "CC-BY-4.0 dataset licence; provider describes the source texts as public domain"
 role = "source_text"
-scope = "Complete 1950 scan archive from the pinned release"
+scope = "Every annual source file listed at the pinned revision, without a year filter"
 snapshot = "2026-12-17"
 source_url = "https://huggingface.co/datasets/dell-research-harvard/AmericanStories"
+[[collections]]
+analysis_permission = "CC-BY-4.0 dataset licence; provider describes the source texts as public domain"
+bytes = 35141709550
+directory = "news/newswire/2026-12-17"
+files = 100
+id = "newswire"
+manifest = "data/manifests/newswire-2026-12-17.toml"
+manifest_sha256 = "ff5316b209578690cc1c8bf4aad36a96af7a9001e153aa8915acfc386c7f2e44"
+name = "Newswire"
+period = "1878–1977; all 100 available annual files"
+permission_url = "https://huggingface.co/datasets/dell-research-harvard/newswire#licensing-information"
+rights = "CC-BY-4.0 dataset licence; provider describes the source texts as public domain"
+role = "source_text"
+scope = "Every annual source file listed at the pinned revision, without a year filter"
+snapshot = "2026-12-17"
+source_url = "https://huggingface.co/datasets/dell-research-harvard/newswire"
 
 [[supporting_assets]]
 manifest = "data/manifests/census-place-county-2020-2026-11-03.toml"
