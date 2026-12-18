@@ -28,6 +28,17 @@ jobs:
           python-version: '3.12'
       - name: Install ScienceLogo Documenter
         run: pip install --disable-pip-version-check --quiet sciencelogo-documenter==0.2.1
+      - name: Render required calls by procedure name
+        # Documenter 0.2.1 prints internal IDs containing absolute paths for
+        # "must do" requirements. Resolve them before its path safety check.
+        run: |
+          package=$(pip show sciencelogo-documenter | sed -n 's/^Location: //p')
+          renderer="$package/sciencelogo_documenter/racket/extract.rkt"
+          sed -i '/(define target (condition-model-target c))/c\
+                (define id (condition-model-target c))\
+                (define target (if (hash-has-key? procedure-by-id id)\
+                                   (procedure-model-name (hash-ref procedure-by-id id)) id))' "$renderer"
+          grep -Fq '(hash-has-key? procedure-by-id id)' "$renderer"
       - name: Build the workflow site and PDF
         shell: bash
         run: |
