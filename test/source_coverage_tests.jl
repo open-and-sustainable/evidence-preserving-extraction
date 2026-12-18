@@ -22,7 +22,7 @@ include(joinpath(@__DIR__,"../scripts/summarize_data.jl"))
         earlier=joinpath(root,only(filter(f->f["year"]==1920,manifest["files"]))["path"])
         write(earlier,JSON3.write([merge(wire,Dict("article"=>"fifth","dates"=>["Jan-01-1920"]))]))
         @test_throws ErrorException main([root,scans];output_directory=output)
-        main([root,scans];output_directory=output,write_readme=false)
+        main([root,scans];output_directory=output,allow_partial=true)
         totals=TOML.parsefile(joinpath(output,"totals.toml"))
         @test totals["text_records"]==7
         @test totals["distinct_exact_texts"]==6

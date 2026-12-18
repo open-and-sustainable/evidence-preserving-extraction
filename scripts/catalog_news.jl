@@ -8,7 +8,7 @@ function catalog_news()
     settings = TOML.parsefile(joinpath(repo, "config/sources.toml"))
     registry_path = joinpath(repo, "data/sources.toml")
     registry = TOML.parsefile(registry_path)
-    filter!(entry -> entry["role"] != "source_text", registry["collections"])
+    filter!(entry -> !haskey(settings["news"], entry["id"]), registry["collections"])
     snapshot = string(Date(now(UTC)))
     cache = destination(repo, "data/local/source-indices")
     mkpath(cache)
@@ -56,7 +56,6 @@ function catalog_news()
             "scope" => manifest["scope"]))
         println(id, ": ", length(files), " files; ", first(years), "–", last(years), "; ", sum(f["bytes"] for f in files), " bytes")
     end
-    registry["version"] = "source-registry-v5"
     open(io -> TOML.print(io, registry; sorted=true), registry_path, "w")
 end
 

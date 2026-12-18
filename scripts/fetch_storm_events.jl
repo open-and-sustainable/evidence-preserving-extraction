@@ -30,8 +30,11 @@ function main(args)
     snapshot = string(Date(args[2]))
     manifest_path = joinpath(repo, "data", "manifests", "noaa-storm-events-$snapshot.toml")
     ispath(manifest_path) && error("Acquisition manifest already exists; use retrieve_data.jl or choose a new snapshot date")
-    first_year = length(args) >= 3 ? parse(Int, args[3]) : CONFIG["noaa"]["first_year"]
-    last_year = length(args) >= 4 ? parse(Int, args[4]) : CONFIG["noaa"]["last_year"]
+    period = CONFIG["target_period"]
+    first_year = length(args) >= 3 ? parse(Int, args[3]) : period["first_year"]
+    last_year = length(args) >= 4 ? parse(Int, args[4]) : period["last_year"]
+    period["first_year"] <= first_year <= last_year <= period["last_year"] ||
+        error("Choose years within the study period")
     directory = joinpath(root, "noaa-storm-events", snapshot)
     listing_path = joinpath(directory, "index.html")
     if !isfile(listing_path)
@@ -64,7 +67,6 @@ function main(args)
                             "table" => kind, "year" => y,
                             "source_revision_date" => string(Date(match(r"_c(\d{8})", filename)[1], dateformat"yyyymmdd")),
                             "source_revision_raw" => match(r"_c(\d{8})", filename)[1]))
-        i % 10 == 0 && println("Verified $i / $(length(selected)) annual files")
     end
     for name in ("README", "Storm-Data-Bulk-csv-Format.pdf", "Storm-Data-Export-Format.pdf")
         path = joinpath(directory, name)
@@ -77,15 +79,13 @@ function main(args)
     manifest = Dict("source" => "NOAA NCEI Storm Events", "source_url" => BASE,
                     "snapshot_date" => snapshot, "verified_at_utc" => string(now(UTC)) * "Z",
                     "first_year" => first_year, "last_year" => last_year,
-                    "scope" => "Nationwide original annual exports, all rows, no severity filter; latest year may be partial",
-                    "data_root_env" => "WEATHER_EXTREMES_DATA", "files" => entries,
+                    "scope" => "Nationwide annual exports for the selected study years",
+                    "local_data_directory" => relpath(root, repo), "files" => entries,
                     "julia_version" => string(VERSION),
                     "config_version" => CONFIG["version"], "config_sha256" => open(sha256, CONFIG_PATH) |> bytes2hex,
                     "fetch_script_sha256" => open(sha256, @__FILE__) |> bytes2hex)
     mkpath(dirname(manifest_path))
     open(io -> TOML.print(io, manifest; sorted=true), manifest_path, "w")
-    println("Manifest: $manifest_path")
-    println("Annual files: $(length(selected)); total bytes: $(sum(e["bytes"] for e in entries))")
 end
 
 abspath(PROGRAM_FILE) == (@__FILE__) && main(ARGS)

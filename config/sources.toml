@@ -1,4 +1,4 @@
-version = "source-acquisition-v6"
+version = "source-acquisition-v7"
 
 [target_period]
 first_year = 2005
@@ -20,6 +20,4 @@ name = "Newswire"
 
 [noaa]
 base_url = "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/"
-first_year = 1950
-last_year = 2026
 tables = ["details", "fatalities", "locations"]

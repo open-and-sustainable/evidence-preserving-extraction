@@ -2,7 +2,7 @@
 
 julia_version = "1.13.4"
 manifest_format = "2.1"
-project_hash = "b1d8437564937f7c90fc5be3ec946ec8e7f53517"
+project_hash = "e51662635986b39fda5c6a7bc35208d5c43954ae"
 
 [[deps.AbstractTrees]]
 git-tree-sha1 = "2d9c9a55f9c93e8887ad391fbae72f8ef55e1177"

@@ -1,20 +1,65 @@
-target_first_year = 2005
-target_last_year = 2025
+first_year = 2005
+last_year = 2025
 
-[commonswire]
-in_period_sources = 62
-all_article_records = 297287
-geography = "not geocoded; no state assignment"
-snapshot = "v0.3.0"
-in_period_article_records = 291703
+[3dlnews2]
+articles = 1390955
+articles_without_city = 20656
+cities = 2988
+city_days = 943460
+distinct_exact_texts = 1249401
+first_date = "2005-01-01"
+jurisdictions = 51
+last_date = "2025-07-09"
+publication_days = 7495
+source_days = 1082272
+source_labels = 5895
+state_days = 265088
+
+[cleaning.3dlnews2]
+candidates = 1589149
+duplicate_captures = 160636
+empty_members = 2
+empty_text = 124443
+folder_state_disagreements = 20576
+http_error = 17265
+input = 4598778
+invalid_or_missing_date = 1460715
+not_flagged = 1365690
+other_copies_of_conflicting_outlets = 16982
+outside_period = 41516
+retained = 1390955
+
+[cleaning.media_storms]
+candidates = 1356927
+empty_text = 146
+input = 4567468
+retained = 1356927
+unknown_state = 3210395
+
+[combined]
+articles = 2747882
+articles_without_city = 25505
+cities = 3057
+city_days = 1049272
+distinct_exact_texts = 2401544
+first_date = "2005-01-01"
+jurisdictions = 51
+last_date = "2025-07-09"
+publication_days = 7495
+source_days = 1208266
+source_labels = 6208
+state_days = 267961
 
 [media_storms]
-outlet_states = 46
-distinct_outlet_state_source_days = 305775
-records_with_outlet_state = 1356927
-in_period_full_text_records = 4567322
-distinct_outlet_city_days = 121839
-all_article_records = 4567468
-file = "storyClusterData.tsv.gz"
-distinct_outlet_state_days = 26757
-geography = "outlet location, not article event location"
+articles = 1356927
+articles_without_city = 4849
+cities = 294
+city_days = 121235
+distinct_exact_texts = 1152143
+first_date = "2020-04-01"
+jurisdictions = 46
+last_date = "2021-12-31"
+publication_days = 640
+source_days = 125994
+source_labels = 313
+state_days = 26757

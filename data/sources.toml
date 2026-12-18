@@ -1,30 +1,37 @@
 data_directory = "data/raw"
 distribution = "Metadata and retrieval code only; no source datasets are distributed."
-version = "source-registry-v7"
+version = "source-registry-v8"
 
 [[collections]]
 analysis_permission = "US federal public-domain data"
-bytes = 360700076
+bytes = 264804358
 directory = "noaa-storm-events/2026-11-01"
-files = 234
+files = 66
 fresh_acquisition_script = "scripts/fetch_storm_events.jl"
 id = "noaa"
 manifest = "data/manifests/noaa-storm-events-2026-11-01.toml"
-manifest_sha256 = "9c72c6ec3742829b7beda94cd320c151e20cac0f047283376317088107adc1d9"
+manifest_sha256 = "23991ec5f9e99e18757e2f7321eea831da0660a3c92032286de09d4b223789d7"
 name = "NOAA NCEI Storm Events"
-period = "1950–2026; the latest year is partial and event-type coverage changes over time"
+period = "2005–2025"
 permission_url = "https://www.ncei.noaa.gov/access/storm-events-database/"
 rights = "NOAA public-domain information with applicable source and third-party notices; not redistributed here."
 role = "external_benchmark"
 snapshot = "2026-11-01"
 source_url = "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/"
 
-    [collections.local_verification]
-    bytes = 360700076
-    checked_at_utc = "2026-12-17T13:15:33.512Z"
-    files = 234
-    passed = true
-    sha256_verified = true
+[[collections]]
+id = "3dlnews2"
+name = "3DLNews2"
+directory = "news/3dlnews2"
+manifest = "data/manifests/3dlnews2.toml"
+manifest_sha256 = "b0f98dfaad49923e68f629033720cdc4f34ec17c0bf96aa02064eefe7ad2d7ef"
+files = 1
+bytes = 7771863719
+role = "source_text"
+period = "1995–2024 query years, filtered by article publication date"
+source_url = "https://github.com/wm-newslab/3DLNews2"
+rights = "The repository MIT licence covers code. Article-text permissions remain unverified."
+
 [[collections]]
 analysis_permission = "CC-BY-4.0 dataset licence; provider describes the source texts as public domain"
 bytes = 340384546734
@@ -63,7 +70,7 @@ source_url = "https://huggingface.co/datasets/dell-research-harvard/newswire"
 analysis_permission = "Open licence recorded on each article; retain each article's attribution requirements"
 bytes = 721020431
 directory = "news/commonswire/v0.3.0"
-enabled = true
+enabled = false
 files = 14
 id = "commonswire"
 manifest = "data/manifests/commonswire-v0.3.0.toml"
@@ -73,7 +80,7 @@ period = "2001–2026 snapshot; select article publication dates in 2005–2025"
 permission_url = "https://huggingface.co/datasets/obadakr/commonswire/blob/v0.3.0/LICENSES.md"
 rights = "Publisher-specific open licence per article; source text is not redistributed in this repository."
 role = "source_text"
-scope = "Full pinned snapshot; article-date filter applied in analyses"
+scope = "Excluded from the US outlet corpus because the index lacks outlet states"
 snapshot = "v0.3.0"
 source_url = "https://huggingface.co/datasets/obadakr/commonswire/tree/v0.3.0"
 [[collections]]

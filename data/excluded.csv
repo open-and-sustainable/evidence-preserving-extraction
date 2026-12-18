@@ -7,4 +7,4 @@ source_id,reason,source_url
 "ia_issue_samples","Individual issue samples without a verified research-use grant or article boundaries","https://archive.org/details/newspapers"
 "texas_dallas_voice_sample","One issue with copyright notice; no project research-use grant verified; word-level OCR","https://texashistory.unt.edu/ark:/67531/metapth616245/"
 "florida_la_gaceta_sample","Library digitisation/display permission does not establish a research-use grant; one mixed-language issue","https://ufdc.ufl.edu/UF00028296/01193"
-"3dlnews2","Repository MIT licence covers software; no article-text research-use grant verified","https://github.com/wm-newslab/3DLNews2"
+"commonswire","No outlet states for geographic coverage","https://huggingface.co/datasets/obadakr/commonswire/tree/v0.3.0"

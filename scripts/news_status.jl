@@ -15,12 +15,13 @@ function news_status()
         manifest=TOML.parsefile(manifest_path)
         verified=filter(f->inspect_file(joinpath(repo,"data/raw"),f)["status"]=="verified",manifest["files"])
         years=manifest["year_labels"]
-        push!(rows,(collection["id"],first(years),last(years),length(years),collection["files"],collection["bytes"],length(verified),sum((f["bytes"] for f in verified);init=0),get(collection,"enabled",true)))
+        basis = collection["id"] == "3dlnews2" ? "query" : "release_period"
+        push!(rows,(collection["id"],basis,first(years),last(years),length(years),collection["files"],collection["bytes"],length(verified),sum((f["bytes"] for f in verified);init=0)))
     end
     path=joinpath(repo,"data/coverage/acquisition.csv")
     mkpath(dirname(path))
     open(path,"w") do io
-        println(io,"corpus,first_archive_year,last_archive_year,available_years,expected_files,expected_bytes,verified_files,verified_bytes,download_enabled")
+        println(io,"corpus,year_basis,first_year_label,last_year_label,year_labels,expected_files,expected_bytes,verified_files,verified_bytes")
         for row in rows;println(io,join(row,','));end
     end
 end

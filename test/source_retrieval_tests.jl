@@ -33,8 +33,11 @@ using .SourceRetrieval
         end
     end
     collections = source_collections(normpath(joinpath(@__DIR__, "..")), "all")
-    @test Set(collection["id"] for collection in collections) == Set(["noaa", "commonswire", "media_storms"])
-    @test sum(length(collection["files"]) for collection in collections) == 250
+    @test Set(collection["id"] for collection in collections) == Set(["noaa", "3dlnews2", "media_storms"])
+    @test sum(length(collection["files"]) for collection in collections) == 69
+    files = only(filter(c -> c["id"] == "noaa", collections))["files"]
+    @test Set((f["year"],f["table"]) for f in files if haskey(f,"year")) ==
+          Set(Iterators.product(2005:2025, ("details","locations","fatalities")))
     @test_throws ErrorException source_collections(normpath(joinpath(@__DIR__, "..")), "american_stories")
     @test_throws ErrorException source_collections(normpath(joinpath(@__DIR__, "..")), "newswire")
     @test_throws ErrorException source_collections(normpath(joinpath(@__DIR__, "..")), "unknown")

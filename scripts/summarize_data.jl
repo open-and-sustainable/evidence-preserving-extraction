@@ -83,10 +83,10 @@ function merge_place!(places,id,metadata)
     end
     place
 end
-function main(args; output_directory=nothing, write_readme=true)
+function main(args; output_directory=nothing, allow_partial=false)
     length(args) in (1,2)||error("Usage: julia --project=. scripts/summarize_data.jl DATA_ROOT")
-    length(args)==2&&write_readme&&error("Partial decoded inputs are restricted to isolated format checks; published coverage requires every annual file")
-    root=abspath(args[1]); repo=dirname(@__DIR__); output=isnothing(output_directory) ? joinpath(repo,"data/coverage") : abspath(output_directory)
+    length(args)==2 && !allow_partial && error("Partial decoded inputs are restricted to isolated format checks")
+    root=abspath(args[1]); repo=dirname(@__DIR__); output=isnothing(output_directory) ? joinpath(repo,"data/local/historical-coverage") : abspath(output_directory)
     startswith(output,repo*"/")||error("Coverage output must stay inside the repository")
     registry=TOML.parsefile(joinpath(repo,"data/sources.toml"))
     entries=Dict(e["id"]=>e for e in registry["collections"])
@@ -215,43 +215,6 @@ function main(args; output_directory=nothing, write_readme=true)
         totals["records_without_date"]=american_undated+wire_undated
         TOML.print(io,totals;sorted=true)
     end
-    if write_readme
-        number(value)=replace(string(value),r"\B(?=(\d{3})+(?!\d))"=>",")
-        display(value)=isnothing(value) ? "—" : value isa Integer ? number(value) : string(value)
-        open(joinpath(repo,"data/README.md"),"w") do io
-            println(io,"# Data inputs and coverage\n")
-            println(io,"Raw inputs are stored in `data/raw/`. Local caches and logs are in `data/local/`. Both directories are ignored by Git. Published files contain source references, checksums and aggregate counts.\n")
-            println(io,"## Research-use permissions\n")
-            println(io,"| Input | Basis for research use | Source |\n|---|---|---|")
-            println(io,"| NOAA Storm Events | US federal public-domain data | [NCEI](https://www.ncei.noaa.gov/access/storm-events-database/) |")
-            println(io,"| American Stories | CC BY 4.0 dataset licence | [Dataset terms](https://huggingface.co/datasets/dell-research-harvard/AmericanStories#licensing-information) |")
-            println(io,"| Newswire | CC BY 4.0 dataset licence | [Dataset terms](https://huggingface.co/datasets/dell-research-harvard/newswire#licensing-information) |\n")
-            println(io,"American Stories uses public-domain newspaper scans from Chronicling America; Newswire describes its source wire articles as public domain. Credit the corpus authors under their linked CC BY 4.0 terms. [Excluded inputs](excluded.csv) have no verified research-use basis for the acquired copy or lack the required article structure.\n")
-            println(io,"## Measured local news coverage\n")
-            println(io,"Counts below use every record in every annual file listed in the full-period manifests: ",entries["american_stories"]["period"]," for American Stories and ",entries["newswire"]["period"]," for Newswire. Dates in the tables come from the records themselves.\n")
-            println(io,"| Corpus | Article/text records | Newspaper IDs | Publication dates | Observed days | State-days | City-days |\n|---|---:|---:|---|---:|---:|---:|")
-            for row in summary_rows
-                name=row[1]=="american_stories" ? "American Stories" : "Newswire"
-                println(io,"| ",name," | ",display(row[3])," | ",display(row[6])," | ",row[7],"–",row[8]," | ",display(row[9])," | ",display(row[13])," | ",display(row[14])," |")
-            end
-            println(io,"\n**Totals:** ",number(totals["text_records"])," article/text records, including ",number(totals["nonempty_text_records"])," with nonempty text; ",number(totals["distinct_exact_texts"])," distinct exact texts; ",number(totals["newspaper_ids"])," newspaper identifiers; ",number(totals["observed_publication_days"])," distinct publication dates. Known paired coverage contains ",number(totals["paired_source_days"])," newspaper-days, ",number(totals["paired_state_days"])," state-days and ",number(totals["paired_city_days"])," city-days.\n")
-            println(io,"American Stories counts associated article units supplied by the corpus; Newswire counts wire-story records. Distinct exact texts use SHA-256 of the unchanged text. Differently transcribed or rewritten copies remain distinct, so their total does not establish the number of independent stories.\n")
-            println(io,"A **source-day** is one newspaper identifier and publication date with retained text. A **state-day** or **city-day** is one publication place and date with retained text, counted once across newspapers. Places come from bibliographic metadata. Newswire supplies separate outlet and date lists, so its joint place/day counts remain blank.\n")
-            println(io,"## Paired state coverage\n")
-            println(io,"| State | Year | Article records | Newspaper IDs | Observed publication days |\n|---|---:|---:|---:|---:|")
-            for state in sort(unique(row[2] for row in state_rows))
-                rows=filter(row->row[2]==state,state_rows)
-                state_sources=Set(id for ((id,date),count) in paired if places[id]["state"]==state)
-                println(io,"| ",isempty(state) ? "Unresolved" : state," | ",minimum(row[3] for row in rows),"–",maximum(row[3] for row in rows)," | ",number(sum(row[4] for row in rows))," | ",number(length(state_sources))," | ",number(sum(row[8] for row in rows))," |")
-            end
-            println(io,"\nAmerican Stories has ",number(missing_state)," records with unresolved state, ",number(missing_city)," with unresolved city and ",number(american_undated)," without a parseable date. Newswire has ",number(wire_undated)," records without a parseable date. These remain in text totals. Conflicting publication states remain unresolved.\n")
-            println(io,"## Tables and retrieval\n")
-            println(io,"- [Per-corpus totals](coverage/corpora.csv) and [combined totals](coverage/totals.toml)\n- [Newspaper/source inventory](coverage/sources.csv)\n- [State/year coverage](coverage/states.csv)\n- [City/year coverage](coverage/cities.csv)\n- [Active source registry](sources.toml) and [acquisition manifests](manifests)\n")
-            println(io,"The NOAA copy contains ",entries["noaa"]["files"]," files: 231 annual CSV archives for 1950–2026 and three format documents; the latest year is partial. Its event-type coverage changes over time.\n")
-            println(io,"Run from the repository root. All outputs stay inside this directory tree.\n\n```bash\nmkdir -p data/raw data/local/tmp data/local/julia-depot\nexport TMPDIR=\"\$PWD/data/local/tmp\"\nexport JULIA_DEPOT_PATH=\"\$PWD/data/local/julia-depot\"\njulia scripts/download_news.jl 4 > data/local/news-download.log 2>&1\njulia --project=. scripts/summarize_data.jl data/raw > data/local/coverage.log 2>&1\n```\n\nDownloads resume from verified annual files and partial transfers. Progress is recorded in `data/local/news-download.toml`.")
-        end
-    end
-    println("Coverage tables written to data/coverage/.")
 end
 
 abspath(PROGRAM_FILE)==(@__FILE__)&&main(ARGS)
