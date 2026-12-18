@@ -26,10 +26,19 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: '3.12'
+      - name: Install ScienceLogo Documenter
+        run: pip install --disable-pip-version-check --quiet sciencelogo-documenter==0.2.1
       - name: Build the workflow site and PDF
+        shell: bash
         run: |
-          pip install --disable-pip-version-check --quiet sciencelogo-documenter==0.2.1
-          sciencelogo-documenter build docs/workflow.rkt --out _build
+          if ! sciencelogo-documenter build docs/workflow.rkt --out _build > build.log 2>&1; then
+            tail -n 12 build.log | while IFS= read -r line; do
+              echo "::error title=ScienceLogo Documenter::${line//'%'/'%25'}"
+            done
+            exit 1
+          fi
+      - name: Check generated files
+        run: |
           test -s _build/site/index.html
           test -s _build/site/booklet.pdf
       - uses: actions/upload-pages-artifact@v5
