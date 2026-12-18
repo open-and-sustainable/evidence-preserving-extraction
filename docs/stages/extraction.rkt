@@ -1,7 +1,24 @@
 #lang sciencelogo
-stage Extraction
-  about "Start with a single pass through each article. Ask what was damaged, then add the reported amount, place, time, cause and event details. Test fields separately and together. Vary their order on a subset.
+stage Extract by analysis from state [information = []]
+  about "Run the planned tasks on the same articles under each selected condition."
 
-For the same article, compare finding the damage from scratch with receiving the correct damage item. In the roof example, can the model identify the reported cause once it knows which roof to consider?
+  information.articles = study.sample.articles
+  information.order-subset = study.sample.order-subset
+  information.protocol = study.protocol
+  do prepare-tasks with [
+    articles at information.articles
+    order-subset at information.order-subset
+    protocol at information.protocol
+  ] into information.tasks
+  study.tasks = information.tasks
 
-Vary the wording of the attribution to test whether the model distinguishes a possible cause, a stated cause, a denial and a mere mention."
+  information.retry-rules = study.protocol.retry-rules
+  do extract-claims by model with [
+    tasks at information.tasks
+    retry-rules at information.retry-rules
+  ] into information.runs
+  study.runs = information.runs
+end stage with state [
+  information = [articles = unknown order-subset = unknown protocol = unknown
+                 tasks = unknown retry-rules = unknown runs = unknown]
+]

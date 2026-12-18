@@ -1,28 +1,37 @@
 #lang sciencelogo
 workflow "Reliability and cost of information extraction with large language models"
-about "A report mentions hail and roof damage. Does it say that hail damaged the roof?
-How certain is the source?
+about "Compare how accurately models recover reported damage and its causes, and measure the cost of each task."
 
-We use US news reports of direct weather damage to measure how well models
-preserve these distinctions and how much each additional task costs."
+performer researcher [kind = "human" role = "study design and interpretation"]
+performer analysis [kind = "software" role = "sampling and statistical analysis"]
+performer model [kind = "AI" role = "information extraction"]
 
-include "stages/questions.rkt"
+resource osf [doi = "10.17605/OSF.IO/VC4R3" registered = "2026-12-18"]
+resource news [collections = ["3DLNews2" "Media Storms/NELA"] article-count = 2747882]
+resource noaa [name = "NOAA Storm Events" first-year = 2005 last-year = 2025]
+resource study [kind = "study records"]
+
+include "activities.rkt"
+include "stages/registration.rkt"
 include "stages/pilot.rkt"
+include "stages/protocol.rkt"
 include "stages/sampling.rkt"
 include "stages/extraction.rkt"
 include "stages/comparison.rkt"
-include "stages/implications.rkt"
+include "stages/interpretation.rkt"
 
 phase Registration
-  about "What did we commit to testing in the [OSF preregistration](https://doi.org/10.17605/OSF.IO/VC4R3)?"
-  [Questions]
+  about "Record the plan and disclose prior work in the [OSF registration](https://doi.org/10.17605/OSF.IO/VC4R3)."
+  [Register]
 
 phase Analysis
-  about "How will we measure the reliability and cost of each additional extraction task?"
-  [Pilot Sampling Extraction Comparison]
+  about "Use a pilot to plan paired comparisons on an independent sample."
+  [Pilot Plan Sample Extract Compare]
 
 phase Interpretation
-  about "Where do errors arise, and which improvements justify their cost?"
-  [Implications]
+  about "Relate changes in reliability to their possible causes and costs."
+  [Interpret]
 
-must stages in order [Questions Pilot Sampling Extraction Comparison Implications]
+must stages in order [Register Pilot Plan Sample Extract Compare Interpret]
+must do score-claims
+must do compare-events

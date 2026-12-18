@@ -1,7 +1,36 @@
 #lang sciencelogo
-stage Comparison
-  about "Compare the same articles with the single-pass baseline and with the preceding task. Score each field and the complete record. Count missed damage, false positives and incorrect links. Check whether each claim preserves the source's degree of certainty.
+stage Compare by analysis from state [information = []]
+  about "Measure source fidelity, cost and external agreement separately."
 
-At each level, compare models and settings. Then compare methods such as staged extraction and combining models. Estimate changes in reliability and cost with 95% confidence intervals. Report time, tokens and memory separately.
+  information.tasks = study.tasks
+  information.runs = study.runs
+  information.rules = study.protocol.scoring
+  do score-claims with [
+    tasks at information.tasks
+    runs at information.runs
+    rules at information.rules
+  ] into information.scores
+  study.scores = information.scores
 
-Check agreement with NOAA Storm Events separately. An article can faithfully report a tentative cause even when the official record gives a definite one."
+  information.probabilities = study.sample.selection-probabilities
+  information.comparisons = study.protocol.comparisons
+  do estimate-changes with [
+    scores at information.scores
+    runs at information.runs
+    probabilities at information.probabilities
+    comparisons at information.comparisons
+  ] into information.changes
+  study.changes = information.changes
+
+  information.claims = study.runs.original-claims
+  information.events = noaa.events
+  do compare-events with [
+    claims at information.claims
+    events at information.events
+  ] into information.benchmark
+  study.benchmark = information.benchmark
+end stage with state [
+  information = [tasks = unknown runs = unknown rules = unknown scores = unknown
+                 probabilities = unknown comparisons = unknown changes = unknown
+                 claims = unknown events = unknown benchmark = unknown]
+]

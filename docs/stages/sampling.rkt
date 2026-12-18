@@ -1,5 +1,21 @@
 #lang sciencelogo
-stage Sampling
-  about "Draw articles at random without replacement within outlet states and publication years. Account for collection and article length. Exclude pilot articles and, where identifiable, articles examined earlier.
+stage Sample by analysis from state [information = []]
+  about "Draw the main sample and reserve a subset for field-order tests."
 
-Keep articles that report no damage so we can count false positives. Record selection probabilities to estimate performance across the full collection."
+  information.design = study.protocol.sampling
+  information.articles = news.articles
+  information.sizes = study.protocol.sample-sizes
+  information.pilot-ids = study.pilot.article-ids
+  information.prior-ids = study.exploration.identified-article-ids
+  do draw-sample with [
+    articles at information.articles
+    sizes at information.sizes
+    pilot-ids at information.pilot-ids
+    prior-ids at information.prior-ids
+    design at information.design
+  ] into information.sample
+  study.sample = information.sample
+end stage with state [
+  information = [design = unknown articles = unknown sizes = unknown pilot-ids = unknown
+                 prior-ids = unknown sample = unknown]
+]
