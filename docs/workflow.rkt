@@ -1,6 +1,7 @@
 #lang sciencelogo
 workflow "Reliability and cost of information extraction with large language models"
 about "Compare how accurately models recover reported damage and its causes, and measure the cost of each task."
+author [name = "Riccardo Boero" orcid = "0000-0002-7468-9096" contribution = "Designed the workflow and wrote its ScienceLogo representation."]
 
 performer researcher [kind = "human" role = "study design and interpretation"]
 performer analysis [kind = "software" role = "sampling and statistical analysis"]
