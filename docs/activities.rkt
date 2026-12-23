@@ -7,29 +7,38 @@ to register-plan :design :prior-work
           plan = :design disclosure = :prior-work]
 ]
 
-to estimate-feasibility :articles :pilot-size :scoring-rules
-  about "Use a fixed random pilot to estimate damage prevalence, variability and runtime."
-[
-  output [article-ids = unknown prevalence = unknown variability = unknown
-          seconds-per-article = unknown] u [
-    declared = [sampling = [text = "Rare types of damage may be absent from the pilot."]]
-  ]
-]
-
 to specify-protocol :registration :pilot :scoring-rules
-  about "Set sample sizes from pilot estimates, target precision and available computing time."
+  about "Fix the main sample size, settings, treatment order and scoring rules before sampling."
 [
+  do choose-conditions :pilot.settings :pilot.complete-article-coverage :pilot.failures as selection
+  do size-study :pilot.flag-rates :pilot.variability :pilot.seconds-per-article as sizes
+  do define-levels as levels
   output [registration = :registration.doi timestamp = unknown
-          sample-sizes = unknown scoring = :scoring-rules
-          sampling = [strata = ["outlet state" "publication year"]
-                      balance = ["collection" "word count"] topic-filter = false
-                      allocation = "minimum per stratum, then proportional"]
-          comparisons = ["single pass" "preceding task"]
-          model-settings = [family = unknown parameters = unknown quantization = unknown
-                            context-tokens = unknown decoding = unknown]
+          sample-sizes = sizes scoring = :scoring-rules sampling = :pilot.sampling
+          comparisons = [baselines = ["single pass" "preceding task"]
+                         paired-unit = "article" conditions = selection.conditions
+                         vary-with-level = ["family" "parameter count" "quantization"
+                                            "context window" "decoding" "extraction method"]]
+          levels = levels model-settings = selection.settings
           extraction-methods = ["single pass" "prompt variants" "staged extraction"
                                 "evidence checks" "repeated runs" "model ensembles"]
-          selected-conditions = unknown retry-rules = unknown]
+          selected-conditions = selection.conditions
+          exclusions = selection.excluded reasons = selection.reasons
+          order = unknown retry-rules = unknown]
+]
+
+to choose-conditions :candidates :coverage :failures
+  about "Choose feasible paired conditions using complete-article coverage and observed failures. Record exclusions."
+[
+  output [settings = [family = unknown parameters = unknown quantization = unknown
+                      bits-per-weight = unknown context-tokens = unknown decoding = unknown]
+          conditions = unknown excluded = unknown reasons = unknown]
+]
+
+to size-study :flag-rates :variability :seconds
+  about "Use pilot variability, desired precision and computing time to set the independent sample sizes."
+[
+  output [main = unknown paired-subsets = unknown order-subset = unknown]
 ]
 
 to draw-sample :articles :sizes :pilot-ids :prior-ids :design
@@ -40,10 +49,10 @@ to draw-sample :articles :sizes :pilot-ids :prior-ids :design
 ]
 
 to prepare-tasks :articles :order-subset :protocol
-  about "Pair original articles with controlled variants of the attribution wording."
+  about "Test individual fields and cumulative levels. Vary field order and attribution wording on the planned subsets."
 [
-  output [articles = :articles vary-order-for = :order-subset
-          fields = ["damage" "amount" "place" "time" "reported cause" "event details"]
+  output [articles = :articles levels = :protocol.levels
+          vary-order-for = :order-subset order = :protocol.order
           field-modes = ["individual" "cumulative"]
           damage-item = ["model identifies" "supplied"]
           attribution = ["mere mention" "possible" "probable" "definite" "denied"]
@@ -52,16 +61,22 @@ to prepare-tasks :articles :order-subset :protocol
 ]
 
 to extract-claims :tasks :retry-rules
-  about "Start each article in a fresh context and log outputs, costs and failures."
+  about "Start a fresh context per article and condition. Keep overflows and failures separate from empty responses."
 [
-  output [original-claims = unknown variant-claims = unknown failures = unknown seconds = unknown
-          input-tokens = unknown output-tokens = unknown peak-memory-bytes = unknown]
+  output [fresh-context = true truncate-article = false retry-rules = :retry-rules
+          original-claims = unknown variant-claims = unknown
+          status = ["claim" "empty" "abstention" "overflow" "failure"]
+          failures = unknown retries = unknown model-digest = unknown
+          actual-window = unknown gpu-placement = unknown
+          seconds = unknown load-seconds = unknown input-tokens = unknown
+          output-tokens = unknown reasoning-tokens = unknown peak-memory-bytes = unknown]
 ]
 
 to score-claims :tasks :runs :rules
-  about "Check each field, link and complete record against the article, including attribution certainty."
+  about "Check quotations against the article. Score accuracy and false positives only where an independent reference establishes the answer."
 [
-  output [field-scores = unknown record-scores = unknown omissions = unknown
+  output [quotation-matches = unknown unverifiable-links = unknown
+          reference-negatives = unknown field-scores = unknown record-scores = unknown omissions = unknown
           precision = unknown recall = unknown f1 = unknown false-positive-rate = unknown
           false-positives = unknown incorrect-links = unknown source-fidelity = unknown]
 ]
@@ -69,12 +84,13 @@ to score-claims :tasks :runs :rules
 to estimate-changes :scores :runs :probabilities :comparisons
   about "Weight paired comparisons by inverse selection probability and report 95% confidence intervals."
 [
-  output [field-change = unknown record-change = unknown attribution-change = unknown
+  output [contrasts = :comparisons
+          field-change = unknown record-change = unknown attribution-change = unknown
           cost-per-article = unknown cost-per-correct-record = unknown intervals = unknown]
 ]
 
 to compare-events :claims :events
-  about "Match original reports to NOAA events and retain unmatched reports."
+  about "Measure agreement with NOAA separately. Keep unmatched reports unresolved."
 [
   output [agreement = unknown unmatched = unknown]
 ]

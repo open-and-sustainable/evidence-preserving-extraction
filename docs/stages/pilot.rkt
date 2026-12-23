@@ -1,16 +1,26 @@
 #lang sciencelogo
-stage Pilot by researcher from state [information = []]
-  about "Estimate how many articles and how much computing time the study needs."
+stage Pilot by analysis from state [information = []]
+  about "Estimate flag rates, disagreement and costs across nine extraction levels. Reuse predictions to compare ensembles."
 
-  information.articles = news.articles
-  information.pilot-size = study.fixed-pilot-size
+  information.tasks = study.pilot-tasks
+  information.retry-rules = study.pilot-retry-rules
+  do extract-claims by model with [
+    tasks at information.tasks
+    retry-rules at information.retry-rules
+  ] into information.runs
+  study.pilot-runs = information.runs
+
+  information.sample = study.pilot-sample
+  information.settings = study.pilot-settings
   information.rules = study.scoring-rules
-  do estimate-feasibility by analysis with [
-    articles at information.articles
-    pilot-size at information.pilot-size
-    scoring-rules at information.rules
+  do summarize-pilot with [
+    sample at information.sample
+    settings at information.settings
+    runs at information.runs
+    rules at information.rules
   ] into information.pilot
   study.pilot = information.pilot
 end stage with state [
-  information = [articles = unknown pilot-size = unknown rules = unknown pilot = unknown]
+  information = [tasks = unknown retry-rules = unknown runs = unknown
+                 sample = unknown settings = unknown rules = unknown pilot = unknown]
 ]

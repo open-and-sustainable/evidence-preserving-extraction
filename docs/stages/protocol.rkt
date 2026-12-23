@@ -1,6 +1,6 @@
 #lang sciencelogo
 stage Plan by researcher from state [information = []]
-  about "Date the full protocol before drawing the main sample."
+  about "Use pilot estimates to choose the main sample sizes and feasible comparisons. Timestamp the protocol before sampling."
 
   information.registration = osf.registration
   information.pilot = study.pilot
