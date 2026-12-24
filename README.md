@@ -27,8 +27,14 @@ julia --project=. -e 'using Pkg; Pkg.instantiate()' > data/local/setup.log 2>&1
 julia scripts/retrieve_data.jl verify all data/raw data/local/source-check.toml > data/local/source-check.log 2>&1
 ```
 
-The separate `environments/jacquard/` environment pins Jacquard for source-evidence
-checks.
+The [results analysis](scripts/analysis.md) checks quotations with Jacquard,
+scores mentions and linked claims against independent references, and compares
+accuracy, coverage and cost on paired articles. NOAA agreement is reported
+separately. Prepare the pinned Jacquard environment before running the checks.
+
+```bash
+julia --project=environments/jacquard -e 'using Pkg; Pkg.instantiate()' > data/local/jacquard-setup.log 2>&1
+```
 
 Software unit checks use synthetic inputs and do not run models or acquire data:
 
