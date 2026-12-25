@@ -85,10 +85,56 @@ function precision_panels(groups, plan)
                 end
             end
         end
-        push!(results,(; checkpoint, level, variant, reason,
+        trends = [precision_trend(groups,settings,key,name;degree) for degree in (1,2) for name in outcomes
+            if name in ("flag","accuracy","false_positive_rate","evidence_error","abstention",
+                        "exact_record","exact_linked_cause","seconds","peak_mib") &&
+               length(unique(s["format"] for s in settings))>=3]
+        coverage = [(; condition=s["condition"], summarize_group(groups[key(s)])...)
+                    for s in settings if haskey(groups,key(s))]
+        push!(results,(; checkpoint, level, variant, reason, trends, coverage,
             complete_panel=common_panel(groups, settings, key, outcomes, draws, seed),
             interpretation=isnothing(reason) ? "controlled_precision" : "deployment_only",
             comparisons=summaries))
     end
     results
+end
+
+# Pool only a fixed set of checkpoints on a shared article panel. Within
+# each article, first give checkpoints equal weight inside each release,
+# then give releases equal weight. Resample the resulting article contrasts.
+function pool_precision(groups,precision,plan)
+    output = NamedTuple[]
+    panels = get(plan,"precision_panels",[])
+    for level in sort(unique([p.level for p in precision]))
+        for subset in ("endpoints","five_formats"), mode in ("deployment","controlled_precision")
+            selected = [p for (p,summary) in zip(panels,precision)
+                if p["level"]==level && get(p,"variant","original")=="original" &&
+                (mode=="deployment" || summary.interpretation==mode)]
+            formats = subset=="endpoints" ? ("Q4_K_M","Q8_0") : FORMATS
+            available = [Dict(s["format"]=>s for s in p["settings"] if s["window"]==16384) for p in selected]
+            keep = [i for i in eachindex(selected) if all(f->haskey(available[i],f),formats)]
+            isempty(keep) && continue
+            releases = [first(split(selected[i]["checkpoint"],':')) for i in keep]
+            count_in_release = counts(releases)
+            coefficients = [1/(count_in_release[r]*length(count_in_release)) for r in releases]
+            cells = [get(groups,("original",available[i][f]["condition"],level),Group())
+                     for i in keep, f in formats]
+            ids = sort!(collect(intersect(map(keys,cells)...)))
+            changes = NamedTuple[]
+            for name in DEFAULT_OUTCOMES
+                usable = [id for id in ids if all(c->!isnothing(outcome(c[id],name)),cells)]
+                w = [maximum(weight(c[id]) for c in cells) for id in usable]
+                pairs = subset=="endpoints" ? [(1,2)] : [(j,j-1) for j in 2:length(formats)]
+                for (a,b) in pairs
+                    delta = [sum(coefficients[i]*(outcome(cells[i,a][id],name)-
+                                 outcome(cells[i,b][id],name)) for i in eachindex(keep)) for id in usable]
+                    push!(changes,(; outcome=name,first=formats[a],second=formats[b],
+                        interval(delta,w,plan["draws"],plan["seed"])...))
+                end
+            end
+            push!(output,(; level, subset, mode, releases=length(count_in_release), scheduled=length(ids),
+                 checkpoints=[selected[i]["checkpoint"] for i in keep],changes))
+        end
+    end
+    output
 end

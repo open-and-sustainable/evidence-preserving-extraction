@@ -56,7 +56,11 @@ function add_ensembles!(rows, answers, refs, label, plan)
         panel = [r for r in rows if r["level"] == level && r["condition"] in members]
         p = minimum(r["probability"] for r in panel)
         a = [answers[k] for k in keys]
-        seconds = @elapsed combined = vote(a,level)
+        if length(a)==1
+            combined,seconds = only(a),0.0
+        else
+            seconds = @elapsed combined = vote(a,level)
+        end
         c = Row("aggregation_seconds"=>seconds)
         if all(r->haskey(r["cost"],"seconds"),panel)
             c["seconds"] = seconds + sum(r["cost"]["seconds"] for r in panel)

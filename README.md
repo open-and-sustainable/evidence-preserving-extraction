@@ -18,6 +18,8 @@ The repository contains metadata and retrieval code, not source datasets.
 `src/` provides local-model transport, Gemma/Qwen token counters and source
 retrieval functions. `scripts/` contains acquisition and verification commands.
 Serving recipes are in `config/models/`.
+The [pilot guide](scripts/analysis.md#pilot-preparation-and-execution)
+describes the separate sampling, extraction and analysis commands.
 
 ```bash
 mkdir -p data/raw data/local/tmp data/local/julia-depot

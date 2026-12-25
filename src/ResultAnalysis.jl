@@ -24,7 +24,9 @@ include("EvidenceScoring.jl")
 include("StormAgreement.jl")
 include("PairedAnalysis.jl")
 include("Ensembles.jl")
+include("PrecisionTrends.jl")
 include("PrecisionPanel.jl")
+include("CostMatching.jl")
 
 function costs(run)
     out = Row()
@@ -73,7 +75,7 @@ function reference(article, level)
     answer
 end
 
-function analyze_article(article, storms, plan, curves)
+function analyze_article(article, storms, plan, curves, cases)
     id, content = article["article_id"], article["content"]
     variant = get(article, "variant", "original")
     all(nonblank, (id, content, variant)) || error("Missing article ID, text or variant")
@@ -107,11 +109,12 @@ function analyze_article(article, storms, plan, curves)
         answers[key] = a
         metrics = score(a, refs[level], label, level)
         row = Row("article_id"=>id, "variant"=>variant, "condition"=>condition,
+                  "detailed"=>get(article,"detailed",true),
                   "level"=>level, "status"=>a.status, "metrics"=>metrics,
                   "probability"=>probability(get(run, "inclusion_probability", p)),
                   "cost"=>costs(run))
         for k in ("reason", "actual_window", "gpu_placement", "model_digest", "retries",
-                  "sample_interval_ms", "idle_bytes")
+                  "sample_interval_ms", "idle_bytes","position","runtime","thinking_observed","cached_tokens")
             haskey(run,k) && (row[k] = run[k])
         end
         if haskey(run,"complete_article")
@@ -135,30 +138,43 @@ function analyze_article(article, storms, plan, curves)
     for curve in curves
         observe!(curve, rows, answers, refs, label)
     end
+    if get(plan,"cost_matching",false) && variant=="original" && get(article,"detailed",true)
+        push!(cases,(; id,rows=copy(rows),answers,refs,label,
+            probability=minimum(r["probability"] for r in rows)))
+    end
     add_ensembles!(rows, answers, refs, label, plan)
     rows
 end
 
 function analyze(articles; storms=nothing, plan=Row())
     defaults = Row("adjacent_levels"=>true, "seed"=>1, "draws"=>2000)
-    allowed = ("adjacent_levels","seed","draws","contrasts","ensembles","family_panels","precision_panels")
+    allowed = ("adjacent_levels","seed","draws","contrasts","ensembles","family_panels","precision_panels","cost_matching")
     all(k -> k in allowed, keys(plan)) || error("Unknown analysis plan option")
     plan = merge(defaults, plan)
     seen = Set{Tuple{String,String}}()
     rows = Row[]
+    cases = NamedTuple[]
     curves = [FamilyCurve(spec, get(plan,"seed",1)) for spec in get(plan,"family_panels",[])]
     for article in articles
         key = (article["article_id"], get(article, "variant", "original"))
         key in seen && error("Duplicate article and variant $key")
         push!(seen, key)
-        append!(rows, analyze_article(article, storms, plan, curves))
+        append!(rows, analyze_article(article, storms, plan, curves,cases))
     end
     isempty(rows) && error("Empty sample")
+    pricing = get(plan,"cost_matching",false) ? cost_comparisons!(rows,cases,plan) : nothing
+    if !isnothing(pricing)
+        plan["contrasts"] = vcat(get(plan,"contrasts",Row[]),pricing.contrasts)
+    end
     groups = group_rows(rows)
+    precision_groups = group_rows(filter(r->get(r,"detailed",false),rows))
+    precision = precision_panels(precision_groups,plan)
     report = Row("schema_version"=>1, "plan"=>plan,
         "article_variants"=>length(seen), "conditions"=>summaries(groups),
         "comparisons"=>comparisons(groups, plan), "noaa"=>isnothing(storms) ? nothing : storm_summary(rows),
-        "precision"=>precision_panels(groups, plan),
+        "precision"=>precision,
+        "pooled_precision"=>pool_precision(precision_groups,precision,plan),
+        "cost_matches"=>isnothing(pricing) ? nothing : pricing.matches,
         "family_panels"=>[family_summary(curve,plan) for curve in curves])
     (; report, rows)
 end

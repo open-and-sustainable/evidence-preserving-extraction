@@ -13,6 +13,69 @@ julia --project=. scripts/analyze_results.jl runs/articles.jsonl analysis runs/p
 optional benchmark candidates. `summary.json` holds the effective plan, group
 summaries and paired estimates. Existing results are never replaced.
 
+## Pilot preparation and execution
+
+The three commands below are independent. Choose a run name and seed before
+sampling. The example seed is illustrative. Use the cleaned news collections
+and supply a local text file containing the known prior article IDs, one per
+line. Use an empty file only if there are no known IDs. An ID is the hex SHA-256
+of collection, state, city, outlet, publication date, URL, title and body joined
+by single NUL bytes in that order, using the cleaned strings.
+
+```bash
+julia --project=. scripts/pilot.jl prepare pilot 12345 data/local/prior-ids.txt > data/local/prepare.log 2>&1
+julia --project=. scripts/pilot.jl run pilot > data/local/pilot.log 2>&1
+julia --project=. scripts/analyze_results.jl runs/pilot/articles.jsonl pilot runs/pilot/analysis.json --noaa > data/local/analysis.log 2>&1
+```
+
+Preparation checks the state-year counts, excludes prior IDs and samples
+4,096 articles. Each populated state-year receives one place, then a share
+of the remainder proportional to its size, with cumulative rounding. The
+allocation reserves one article for later work in strata with at least two
+records. Within strata, systematic sampling follows collection and body
+word-count quartile, with randomized ties. A random draw per ordered block
+of 16 and then four yields nested samples of 256 and 64. The title and body
+form the article supplied to each model.
+
+Review the saved `prompts.json`, `tasks.jsonl`, `settings.json` and
+`analysis.json` in the run directory before extraction. Preparation freezes
+these files and the sample by digest. The [pilot inventory](../config/pilot.csv)
+defines 18 family representatives, 21 checkpoints and 104 distinct settings.
+The first two representatives screen the full sample at L0. All representatives
+run L0, L5 and L8 on 256 articles and the remaining levels on 64. The precision
+panel runs those three anchor levels on 64 articles. Shared calls run once,
+in the precision block. A seeded order and balanced cyclic rotations vary the
+position of each setting within checkpoint and level. Total volume is 44,928
+separate chats. No earlier decision gates a later task.
+
+Execution requires Linux, `nvidia-smi` and local Ollama servers with the
+pinned models already present. The runner looks on loopback ports 11876 and
+11434, in that order. To serve the project model cache in a separate terminal
+from the repository root, use the following environment.
+
+```bash
+HOME="$PWD/data/local/gpu-check/home" OLLAMA_MODELS="$PWD/data/local/gpu-check/models" \
+OLLAMA_HOST=127.0.0.1:11876 OLLAMA_KV_CACHE_TYPE=f16 OLLAMA_NUM_PARALLEL=1 \
+OLLAMA_MAX_LOADED_MODELS=1 OLLAMA_NO_CLOUD=1 OLLAMA_NOPRUNE=1 \
+ollama serve > data/local/ollama.log 2>&1
+```
+
+Keep both endpoints idle before starting the run and use the same runtime
+and FP16 cache on both. The runner checks the served digest, window, format
+and GPU residency. Each request uses temperature zero, batch size 128,
+an 8,192-token output allowance and a fresh message list. It disables
+truncation and context shifting. If the reported prompt token count leaves
+insufficient room, the output is marked as overflow and excluded. The
+runtime's default reasoning mode is retained. Generated tokens include
+reasoning. A separate reasoning count is recorded only if provided.
+
+Each completed call has a numbered directory under `calls/` with request,
+response, telemetry and result files. Treat all run files as local source
+data. Create an empty `STOP` file in the run directory to stop between calls.
+Remove it before repeating the run command to resume. The runner skips all
+recorded outcomes, including failures, and makes no automatic retries.
+After the final call it assembles `articles.jsonl` for analysis.
+
 ## Article and schedule
 
 This synthetic example is one input line.
@@ -138,13 +201,40 @@ Additional optional plan arrays cover the pilot comparisons.
   `decoding` and `gpu_placement`. The known Gemma 4 12B and 31B and Qwen3.5
   27B package differences always restrict comparisons to deployments.
 
+## Pilot analyses
+
+The pilot plan restricts precision and cost comparisons to the detailed
+subset. It compares 16K three-size ensembles with the closest triple of
+other distinct model families and the closest single model, separately for
+Q4 and Q8. Selection uses mean summed inference seconds on the same complete
+articles, before voting. A relative gap above 10% leaves the comparison
+unmatched. Reported ensemble costs also include measured voting time.
+
+For settings with at least three measured precisions, the analysis fits
+linear and quadratic terms in bits per weight centered on 16K Q4.
+Models include an article random intercept and interactions with categorical
+window size. Binary outcomes use a logit link and positive time and memory
+use a Gamma distribution with log link. Coefficients begin with the 16K
+intercept and slopes, followed by differences for each larger window.
+Predictions are conditional on a zero random intercept at observed settings.
+The likelihood uses inverse article selection weights and 15 adaptive
+Gauss–Hermite nodes. A second evaluation with 31 nodes checks stability.
+Constant binary cells, deficient rank and unstable fits retain paired
+estimates only. Unverified provenance limits interpretation to deployment
+differences. At 16K, pooled contrasts average checkpoints within releases
+and then average releases on a common article panel.
+
 ## External agreement
 
 Append `--noaa` to read only the verified annual Storm Events details files.
-For original L5–L8 claims with place, time and cause, supply a separate
-`noaa` object containing normalized `state_fips`, `cz_type`, `cz_fips`,
-`event_type` and an ISO `date`. These keys must describe the reported event.
-The analysis performs no geocoding. It requires the same jurisdiction,
+For original L5–L8 claims the analysis resolves an explicit area and state
+against the distinct county and zone names in the details files. It accepts
+state names or postal codes, full ISO or English dates with a year, and
+exact event-type names after case and whitespace normalization. Ambiguous
+locations, relative dates and unspecified hazards remain unresolved. No
+outlet location or publication date is substituted. A separately normalized
+`noaa` object may instead supply `state_fips`, `cz_type`, `cz_fips`,
+`event_type` and an ISO `date`. It requires the same jurisdiction,
 county or zone type and code, event type and a date within the event interval.
 It returns insufficient, unmatched, ambiguous or unique candidate status.
 Only a unique candidate with an explicitly comparable `event_total_usd` and

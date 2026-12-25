@@ -210,7 +210,7 @@ end
         q = D("state_fips"=>"06","cz_type"=>"C","cz_fips"=>"041","event_type"=>"hail",
               "date"=>"2005-02-01","damage_type"=>"property","event_total_usd"=>2500)
         item = merge(windows,D("place"=>"Marin","time"=>"Feb 1","noaa"=>q))
-        @test R.agreement(storms,item) == (;status="unique",candidates=["10"],amount_equal=true)
+        @test R.agreement(storms,item) == (;status="unique",candidates=["10"],amount_equal=true,normalized=q)
         @test R.agreement(storms,windows).status == "insufficient"
         q["damage_type"]="crops"
         @test isnothing(R.agreement(storms,item).amount_equal)
