@@ -33,36 +33,56 @@ function eligible_devices(data,task,profiles,devices,local_digests)
     count(d->d.free_mib >= mib + 2048,devices)
 end
 
-# Assign whole conditions in schedule order. Keep both sides of a barrier in
-# their original relative order, including on a resume from a sparse run.
+# A zero capacity means the ordinary endpoints need exclusive access.
+struct CallBatch
+    capacity::Int
+    indices::Vector{Int}
+end
+
+# Preserve the barriers in the frozen schedule. Only independent calls
+# between consecutive barriers may move between the two workers.
 function execution_blocks(data,profiles,devices,local_digests)
     length(devices)==2 && devices[1].free_mib>=devices[2].free_mib &&
         devices[1].uuid != devices[2].uuid && devices[1].index != devices[2].index ||
         error("Expected two GPUs ordered by decreasing available memory")
-    blocks = Tuple{Vector{Int},Vector{Int}}[]
-    left,right = Int[],Int[]
-    lanes = Dict{String,Int}()
+    blocks = Vector{CallBatch}[]
     for (i,t) in enumerate(data.tasks)
         eligible = eligible_devices(data,t,profiles,devices,local_digests)
-        if eligible==0
-            if !isempty(left)
-                push!(blocks,(left,right))
-                left,right = Int[],Int[]
-                empty!(lanes)
-            end
-            if isempty(blocks) || !isempty(last(blocks)[2])
-                push!(blocks,(Int[],Int[]))
-            end
-            push!(last(blocks)[1],i)
-        else
-            lane = get!(lanes,t["condition"]) do
-                (eligible==1 || length(left)<=length(right)) ? 1 : 2
-            end
-            push!(lane==1 ? left : right,i)
+        if isempty(blocks) || (first(last(blocks)).capacity==0) != (eligible==0)
+            push!(blocks,CallBatch[])
         end
+        block = last(blocks)
+        if isempty(block) || (eligible>0 && t["condition"] != data.tasks[i-1]["condition"])
+            push!(block,CallBatch(eligible,Int[]))
+        end
+        push!(last(block).indices,i)
     end
-    isempty(left) || push!(blocks,(left,right))
     blocks
+end
+
+function pending_batches(dir,data,block)
+    queue = CallBatch[]
+    for batch in block
+        pending = [i for i in batch.indices if isnothing(finished(dir,data,i))]
+        isempty(pending) || push!(queue,CallBatch(batch.capacity,reverse!(pending)))
+    end
+    queue
+end
+
+# The two @async workers share one Julia thread. Select and pop a single
+# call without any yielding I/O, so the peer can never claim the same ID.
+function take_call!(queue,active,lane)
+    fits(k) = k>0 && lane<=queue[k].capacity && !isempty(queue[k].indices)
+    k = active[lane]
+    if !fits(k)
+        peer = active[3-lane]
+        # Prefer an unoccupied model. If only the peer's batch fits, help
+        # finish it on this card, retaining separate chats and telemetry.
+        k = something(findfirst(j->j!=peer && fits(j),eachindex(queue)),peer)
+        fits(k) || return nothing
+        active[lane] = k
+    end
+    pop!(queue[k].indices)
 end
 
 struct PinnedGPU
@@ -91,10 +111,20 @@ end
 end_chat!(g::PinnedGPU) = (g.chats[g.lane] = nothing)
 
 function run_batch!(dir,data,transport,indices,stop)
+    cursor = 0
+    function next_call()
+        cursor += 1
+        cursor>length(indices) ? nothing : indices[cursor]
+    end
+    run_worker!(dir,data,transport,next_call,stop)
+end
+
+function run_worker!(dir,data,transport,next_call,stop)
     try
-        for i in indices
-            stop[] && return
+        while !stop[]
             isfile(destination(dir,"STOP")) && (stop[]=true; return)
+            i = next_call()
+            isnothing(i) && return
             isnothing(finished(dir,data,i)) || continue
             result = execute_call!(dir,data,transport,i)
             if transport isa Live && transport.gpu isa PinnedGPU && result["status"]=="failure"
@@ -118,11 +148,13 @@ function execute_blocks!(dir,data,serial,workers,blocks)
     check_schedule(data,serial)
     stop = Ref(false)
     for block in blocks
-        if isempty(block[2])
-            run_batch!(dir,data,serial,block[1],stop)
+        if first(block).capacity==0
+            run_batch!(dir,data,serial,only(block).indices,stop)
         else
+            queue = pending_batches(dir,data,block)
+            active = [0,0]
             @sync for lane in 1:2
-                @async run_batch!(dir,data,workers[lane],block[lane],stop)
+                @async run_worker!(dir,data,workers[lane],()->take_call!(queue,active,lane),stop)
             end
         end
         stop[] && return
@@ -197,7 +229,7 @@ function run_dual!(repo,dir,data,serial)
     end
     profiles = single_gpu_profiles(repo)
     potential = execution_blocks(data,profiles,devices,keys(serial.routes))
-    any(block->!isempty(block[2]),potential) || return execute!(dir,data,serial)
+    any(block->any(b->b.capacity==2,block),potential) || return execute!(dir,data,serial)
     children = Union{Base.Process,Base.ProcessChain}[]
     try
         chats = Union{Nothing,Row}[nothing,nothing]

@@ -87,8 +87,12 @@ at 16K on the 24 GB card. Assignment requires at least another 2,048 MiB
 free and the same model in both worker inventories. The measurements inform
 placement. The runner still verifies full residency for each call.
 
-Each worker processes whole model batches in their scheduled order. Both
-workers finish and unload before any ordered task, task marked
+Workers draw unfinished calls from a shared queue. Each keeps its current
+model loaded while it has work. A free worker takes the next eligible batch
+that its peer is not processing. If only the peer's model fits, the free
+worker loads a separate copy and takes different articles from that batch.
+Each task number is assigned once. Both workers finish and unload before
+any ordered task, task marked
 `exclusive: true`, or configuration without a suitable measurement.
 These tasks use the ordinary endpoints with both GPUs available. In
 particular the pilot's precision and context comparisons run serially.

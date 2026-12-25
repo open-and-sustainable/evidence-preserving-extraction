@@ -88,7 +88,19 @@ P.release!(fake::Fake) = nothing
             prompts=[P.prompt(0)],articles=[D("content"=>"Title\n\nSnow fell.")],
             fingerprint="test")
     blocks = P.execution_blocks(data,profiles,devices,available)
-    @test blocks == [([1,2,4],[3]),([5,6],Int[]),([7],[8])]
+    @test [[(b.capacity,b.indices) for b in block] for block in blocks] ==
+          [[(2,[1,2]),(2,[3]),(1,[4])],[(0,[5,6])],[(2,[7]),(2,[8])]]
+    # The smaller card cannot take the 14B batch, but can help with the
+    # remaining articles of the first model when it runs out of other work.
+    queue = [P.CallBatch(2,[2,1]),P.CallBatch(2,[3]),P.CallBatch(1,[4])]
+    active = [0,0]
+    @test [P.take_call!(queue,active,lane) for lane in (1,2,2,2,1,1)] ==
+          [1,3,2,nothing,4,nothing]
+    # A fast worker can move on to a third model while its peer is still busy.
+    queue = [P.CallBatch(2,[1]),P.CallBatch(2,[3,2]),P.CallBatch(2,[4])]
+    active = [0,0]
+    @test [P.take_call!(queue,active,lane) for lane in (1,2,1,1,2)] ==
+          [1,2,4,3,nothing]
     @test P.eligible_devices(data,job(3),profiles,devices,Set())==0
     @test P.eligible_devices(data,merge(job(3),D("exclusive"=>true)),profiles,devices,available)==0
     @test P.eligible_devices(data,job(3),profiles,[P.Device(0,"GPU-c",12000)],available)==0
@@ -110,7 +122,7 @@ P.release!(fake::Fake) = nothing
     @test length(R.cost_summary(rows)["by_execution"])==3
     mktempdir(tmp) do dir
         serial = Fake(0,2)
-        workers = [Fake(0,4),Fake(0,2)]
+        workers = [Fake(0,6),Fake(0,6)]
         # Simulate a sparse checkpoint from the second worker.
         P.execute_call!(dir,data,workers[2],3)
         write(joinpath(dir,"STOP"),"")
@@ -119,7 +131,7 @@ P.release!(fake::Fake) = nothing
         @test workers[1].count==serial.count==0
         rm(joinpath(dir,"STOP"))
         P.execute_blocks!(dir,data,serial,workers,blocks)
-        @test [w.count for w in workers]==[4,2]
+        @test sum(w.count for w in workers)==6
         @test serial.count==2
         @test [r["condition"] for r in P.readrow(joinpath(dir,"articles.jsonl"))["runs"]] ==
               [t["condition"] for t in tasks]
