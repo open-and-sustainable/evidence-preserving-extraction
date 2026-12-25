@@ -142,8 +142,10 @@ function start_worker(repo,dir,gpu,children)
     host = "127.0.0.1:$port"
     cache = mkpath(destination(work,"cache"))
     tmp = mkpath(destination(work,"tmp"))
+    # CUDA visibility alone leaves the other NVIDIA card available via Vulkan.
     cmd = addenv(`ollama serve`, "HOME"=>work, "TMPDIR"=>tmp, "XDG_CACHE_HOME"=>cache,
         "CUDA_CACHE_PATH"=>cache, "CUDA_VISIBLE_DEVICES"=>gpu.device.uuid,
+        "OLLAMA_VULKAN"=>"false", "GGML_VK_VISIBLE_DEVICES"=>"-1",
         "OLLAMA_HOST"=>host, "OLLAMA_MODELS"=>models, "OLLAMA_TMPDIR"=>tmp,
         "OLLAMA_NO_CLOUD"=>"1", "OLLAMA_NOPRUNE"=>"1", "OLLAMA_NOHISTORY"=>"true",
         "OLLAMA_KV_CACHE_TYPE"=>"f16", "OLLAMA_MAX_LOADED_MODELS"=>"1",
