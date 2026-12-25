@@ -70,9 +70,8 @@ function P.infer!(fake::Fake,s,dir,request,meta)
     @assert request["options"]["num_ctx"]==s["window"]
     @assert startswith(request["messages"][2]["content"],"Title\n\nSnow ")
     meta["seconds"] = 1.0
-    result = D("status"=>"empty")
+    result = meta["level"] < 2 ? D("status"=>"empty") : D("claims"=>[])
     meta["level"] >= 1 && (result["mentions"]=[])
-    meta["level"] >= 2 && (result["claims"]=[])
     response(JSON3.write(result))
 end
 P.release!(fake::Fake) = nothing
@@ -114,6 +113,9 @@ P.release!(fake::Fake) = nothing
         jobs = [first(t for t in data.tasks if t["level"]==level) for level in 0:8]
         data = merge(data,(;tasks=jobs))
         fake = Fake(0,4)
+        stale = merge(data,(;prompts=[D("version"=>1)]))
+        @test_throws ErrorException P.execute!(dir,stale,fake)
+        @test fake.count==0
         @test_throws InterruptException P.execute!(dir,data,fake)
         @test !isfile(joinpath(dir,"articles.jsonl"))
         @test !isnothing(P.finished(dir,data,4)) && isnothing(P.finished(dir,data,5))
@@ -165,7 +167,7 @@ end
     s=first(settings)
     for level in 0:8
         @test length(P.instructions(level))>0
-        @test length(P.schema(level)["required"])==min(level+1,3)
+        @test P.schema(level)["required"]==collect(P.response_keys(level))
     end
     @test !occursin("speaker",P.instructions(6))
     @test occursin("speaker",P.instructions(7))
@@ -184,5 +186,63 @@ end
                    D("details"=>D("quantization_level"=>"bad")))
         @test_throws ErrorException P.check_resident(merge(info,change),s)
     end
+end
+
+@testset "One quoted value per field, explicit unknowns and unchanged analysis records" begin
+    source = "A ranger said wind may have broken four branches in Ada County on Sunday."
+    pair(v) = D("value"=>v,"evidence"=>source)
+    values = ("broken four branches","four","Ada County","Sunday","wind",nothing,"A ranger","may have")
+    mention = D("kind"=>"hazard","value"=>"wind","evidence"=>source)
+    decode(raw,l) = P.decision!(D(),response(JSON3.write(raw)),first(settings),l)
+    for l in 1:8
+        schema = P.schema(l)
+        schema_item = schema["properties"]["mentions"]["items"]
+        @test Set(schema_item["required"])==Set(["kind","value","evidence"])
+        @test !schema_item["additionalProperties"]
+        raw = D("mentions"=>[mention])
+        if l==1
+            raw["status"]="claim"
+        else
+            keys = R.FIELDS[1:l]
+            claim = D(f=>(isnothing(v) ? nothing : pair(v)) for (f,v) in zip(keys,values))
+            raw["claims"]=[claim]
+            shape = schema["properties"]["claims"]["anyOf"][1]["items"]
+            @test Set(shape["required"]) == Set(keys)
+            @test Set(shape["properties"]["damage"]["required"]) == Set(["value","evidence"])
+            @test shape["properties"]["amount"]["anyOf"][2]["type"]=="null"
+        end
+        answer = decode(raw,l)
+        @test answer["status"]=="claim"
+        @test answer["mentions"]==[D("hazard"=>"wind","evidence"=>D("hazard"=>source))]
+        if l>=2
+            item = only(answer["claims"])
+            @test !haskey(item,"event")
+            @test item["amount"]=="four"
+            @test item["evidence"]["amount"]==source
+            @test all(c->c.status=="supported",R.verify_fields(source,answer,Dict()))
+            if l==8
+                @test (item["cause"],item["speaker"],item["certainty"])==("wind","A ranger","may have")
+                @test R.score(R.parse_answer(answer,l),R.parse_answer(answer,l),true,l)["attribution"].tp==1
+            end
+        end
+    end
+    base = D("damage"=>pair("broken four branches"),"amount"=>nothing)
+    claims(c) = D("mentions"=>[],"claims"=>[c])
+    @test !haskey(only(decode(claims(base),2)["claims"]),"amount")
+    @test decode(D("mentions"=>[mention],"claims"=>[]),2)["status"]=="empty"
+    @test decode(D("mentions"=>[],"claims"=>nothing),2)["status"]=="abstention"
+    @test decode(D("mentions"=>[]),2)["status"]=="invalid"
+    @test decode(merge(claims(base),D("status"=>"empty")),2)["status"]=="invalid"
+    for item in (D("damage"=>nothing),D("amount"=>"four"),D("amount"=>D("evidence"=>source)),
+                 D("amount"=>D("value"=>"four")),D("amount"=>pair(" ")),D("noaa"=>D()),
+                 D("amount"=>merge(pair("four"),D("other"=>1))),D("place"=>nothing))
+        @test decode(claims(merge(base,item)),2)["status"]=="invalid"
+    end
+    for bad in (D("evidence"=>source),merge(mention,D("place"=>"Ada County")),
+                merge(mention,D("kind"=>"cause")),merge(mention,D("value"=>nothing)))
+        @test decode(D("status"=>"empty","mentions"=>[bad]),1)["status"]=="invalid"
+    end
+    untrue = decode(claims(merge(base,D("amount"=>pair("ten")))),2)
+    @test only(c for c in R.verify_fields(source,untrue,Dict()) if c.field=="amount").status=="value_not_in_quote"
 end
 end

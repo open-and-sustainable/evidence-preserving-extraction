@@ -112,6 +112,55 @@ function infer!(live::Live,s,dir,request,meta)
     response
 end
 
+# Translate only complete value-passage pairs. Never infer a value from its
+# passage or carry an unlinked mention across to a damage record.
+exact_keys(x,names) = x isa AbstractDict && length(x)==length(names) && all(k->haskey(x,k),names)
+valid_pair(x) = all(k->ResultAnalysis.nonblank(x[k]),VALUE_KEYS)
+
+function decode_answer(result,level)
+    invalid = Row("status"=>"invalid","reason"=>"schema")
+    exact_keys(result,response_keys(level)) || return invalid
+    out = Row()
+    if level<2
+        result["status"] in ("claim","empty","abstention") || return invalid
+        out["status"] = result["status"]
+    end
+    if level>=1
+        result["mentions"] isa AbstractVector || return invalid
+        mentions = Row[]
+        for m in result["mentions"]
+            exact_keys(m,MENTION_KEYS) && valid_pair(m) && m["kind"] in ResultAnalysis.MENTIONS ||
+                return invalid
+            k = m["kind"]
+            push!(mentions,Row(k=>m["value"],"evidence"=>Row(k=>m["evidence"])))
+        end
+        out["mentions"] = mentions
+    end
+    if level>=2
+        items = result["claims"]
+        isnothing(items) && return merge(out,Row("status"=>"abstention","claims"=>Row[]))
+        items isa AbstractVector || return invalid
+        names = ResultAnalysis.FIELDS[1:level]
+        claims = Row[]
+        for item in items
+            exact_keys(item,names) && !isnothing(item["damage"]) || return invalid
+            evidence = Row()
+            claim = Row("evidence"=>evidence)
+            for name in names
+                field = item[name]
+                isnothing(field) && continue
+                exact_keys(field,VALUE_KEYS) && valid_pair(field) || return invalid
+                claim[name] = field["value"]
+                evidence[name] = field["evidence"]
+            end
+            push!(claims,claim)
+        end
+        out["claims"] = claims
+        out["status"] = isempty(claims) ? "empty" : "claim"
+    end
+    ResultAnalysis.parse_answer(out,level).status=="invalid" ? invalid : out
+end
+
 function decision!(meta, response, setting, level)
     tokens = get(response,"prompt_eval_count",nothing)
     generated = get(response,"eval_count",nothing)
@@ -141,19 +190,7 @@ function decision!(meta, response, setting, level)
         err isa InterruptException && rethrow()
         return Row("status"=>"invalid","reason"=>"malformed_json")
     end
-    expected = ("status","mentions","claims")[1:min(level+1,3)]
-    if Set(keys(result)) != Set(expected) || !(result["status"] in ("claim","empty","abstention"))
-        return Row("status"=>"invalid","reason"=>"schema")
-    end
-    for section in ("mentions","claims")
-        items = get(result,section,[])
-        items isa AbstractVector && all(c->c isa AbstractDict && !haskey(c,"noaa"),items) ||
-            return Row("status"=>"invalid","reason"=>"schema")
-    end
-    if ResultAnalysis.parse_answer(result,level).status=="invalid"
-        return Row("status"=>"invalid","reason"=>"schema")
-    end
-    result
+    decode_answer(result,level)
 end
 
 function classify(err)
@@ -182,6 +219,8 @@ function finished(dir,data,i)
 end
 
 function execute!(dir,data,transport)
+    all(p->get(p,"version",nothing)==PROMPT_VERSION,data.prompts) ||
+        error("Incompatible frozen prompts. Use the matching runner version for this schedule.")
     if transport isa Live
         all(s->haskey(transport.routes,s["model_digest"]),values(data.settings)) ||
             error("A pinned model is unavailable. Check both local inventories.")

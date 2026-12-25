@@ -76,6 +76,40 @@ Remove it before repeating the run command to resume. The runner skips all
 recorded outcomes, including failures, and makes no automatic retries.
 After the final call it assembles `articles.jsonl` for analysis.
 
+## Model response and analysis record
+
+The [level-specific prompts](../src/PilotPrompts.jl) use response format
+version 2. Each call saves the original response separately. The runner
+converts it to the analysis format below without filling gaps from the
+article or from other mentions. A schedule prepared with a different
+prompt version requires its corresponding runner.
+
+At L0 and L1 the model returns a detection decision in `status`. Starting
+at L1 each mention specifies a single `kind`, a `value` and its `evidence`.
+At L2–L8 the model returns `mentions` and `claims`. A nonempty claim list
+indicates reported damage, an empty list indicates no reported damage,
+and a null list records abstention.
+
+Every claim must include all fields requested at its level. Each field
+contains a verbatim value and supporting passage together. The model must
+use null for unknown details. The damage field always requires a value.
+For example, an L2 response with an unassessed amount could be
+
+```json
+{
+  "mentions": [{"kind":"hazard","value":"Wind","evidence":"Wind broke the gate."}],
+  "claims": [{
+    "damage":{"value":"broke the gate","evidence":"Wind broke the gate."},
+    "amount":null
+  }]
+}
+```
+
+The runner separates the value and quotation into the corresponding
+analysis fields and omits unknown details. Jacquard checks the original
+strings. A valid response structure alone establishes neither textual
+support nor completeness.
+
 ## Article and schedule
 
 This synthetic example is one input line.
