@@ -34,9 +34,13 @@ function api(store,path,relative;payload=nothing)
     haskey(value,"error") && error(string(value["error"]))
     value
 end
-function sample_gpu(store)
+function sample_gpu(store; device=nothing)
     raw=read(`nvidia-smi --query-gpu=index,memory.used,memory.free,utilization.gpu --format=csv,noheader,nounits`,String)
     devices=isempty(strip(raw)) ? Any[] : [Dict("index"=>parse(Int,f[1]),"used_mib"=>parse(Int,f[2]),"free_mib"=>parse(Int,f[3]),"utilization_percent"=>parse(Int,f[4])) for f in (strip.(split(line,',')) for line in split(strip(raw),'\n'))]
+    if !isnothing(device)
+        filter!(d->d["index"]==device,devices)
+        length(devices)==1 || error("Assigned GPU is unavailable")
+    end
     sample=Dict("at_utc"=>string(now(UTC)),"gpus"=>devices)
     open(io->println(io,JSON3.write(sample)),joinpath(store.directory,"gpu-telemetry.jsonl"),"a")
     sample

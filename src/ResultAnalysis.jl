@@ -113,7 +113,7 @@ function analyze_article(article, storms, plan, curves, cases)
                   "level"=>level, "status"=>a.status, "metrics"=>metrics,
                   "probability"=>probability(get(run, "inclusion_probability", p)),
                   "cost"=>costs(run))
-        for k in ("reason", "actual_window", "gpu_placement", "model_digest", "retries",
+        for k in ("reason", "actual_window", "gpu_placement", "model_digest", "retries", "execution",
                   "sample_interval_ms", "idle_bytes","position","runtime","thinking_observed","cached_tokens")
             haskey(run,k) && (row[k] = run[k])
         end

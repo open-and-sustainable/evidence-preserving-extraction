@@ -76,6 +76,56 @@ function P.infer!(fake::Fake,s,dir,request,meta)
 end
 P.release!(fake::Fake) = nothing
 
+@testset "Independent GPU batches and ordered barriers" begin
+    devices = [P.Device(1,"GPU-a",24047),P.Device(0,"GPU-b",15998)]
+    profiles = P.single_gpu_profiles(P.REPO)
+    available = Set(s["model_digest"] for s in settings)
+    reps = Dict(s["rank"]=>s for s in P.families(settings))
+    job(k,p=0) = D("condition"=>reps[k]["condition"],"position"=>p,"level"=>0,
+                   "article"=>1,"probability"=>1.0)
+    tasks = [job(3),job(3),job(14),job(8),job(1),job(3,1),job(4),job(5)]
+    data = (; tasks,settings=Dict(s["condition"]=>s for s in settings),
+            prompts=[P.prompt(0)],articles=[D("content"=>"Title\n\nSnow fell.")],
+            fingerprint="test")
+    blocks = P.execution_blocks(data,profiles,devices,available)
+    @test blocks == [([1,2,4],[3]),([5,6],Int[]),([7],[8])]
+    @test P.eligible_devices(data,job(3),profiles,devices,Set())==0
+    @test P.eligible_devices(data,merge(job(3),D("exclusive"=>true)),profiles,devices,available)==0
+    @test P.eligible_devices(data,job(3),profiles,[P.Device(0,"GPU-c",12000)],available)==0
+    @test_throws ErrorException P.execution_blocks(data,profiles,fill(first(devices),2),available)
+    chats = Union{Nothing,D}[nothing,nothing]
+    pins = [P.PinnedGPU(devices[k],k,chats) for k in 1:2]
+    snapshot(i) = D("gpus"=>[D("index"=>i,"used_mib"=>4500)])
+    a,b = D(),D()
+    P.begin_chat!(pins[1],a,snapshot(1),4000*2^20)
+    @test !a["overlap"]
+    P.begin_chat!(pins[2],b,snapshot(0),4000*2^20)
+    @test a["overlap"] && b["overlap"] && a["gpu_index"]!=b["gpu_index"]
+    foreach(P.end_chat!,pins)
+    @test all(isnothing,chats)
+    @test_throws ArgumentError P.begin_chat!(pins[1],D(),snapshot(0),4000*2^20)
+    @test_throws ArgumentError P.begin_chat!(pins[1],D(),snapshot(1),8000*2^20)
+    rows = [D("execution"=>e,"cost"=>D("seconds"=>n),"probability"=>1.0,"metrics"=>D())
+            for (n,e) in enumerate([a,b,D("mode"=>"serial")])]
+    @test length(R.cost_summary(rows)["by_execution"])==3
+    mktempdir(tmp) do dir
+        serial = Fake(0,2)
+        workers = [Fake(0,4),Fake(0,2)]
+        # Simulate a sparse checkpoint from the second worker.
+        P.execute_call!(dir,data,workers[2],3)
+        write(joinpath(dir,"STOP"),"")
+        P.execute_blocks!(dir,data,serial,workers,blocks)
+        @test !isfile(joinpath(dir,"articles.jsonl"))
+        @test workers[1].count==serial.count==0
+        rm(joinpath(dir,"STOP"))
+        P.execute_blocks!(dir,data,serial,workers,blocks)
+        @test [w.count for w in workers]==[4,2]
+        @test serial.count==2
+        @test [r["condition"] for r in P.readrow(joinpath(dir,"articles.jsonl"))["runs"]] ==
+              [t["condition"] for t in tasks]
+    end
+end
+
 @testset "Nested sampling, frozen inputs and restart without repeat calls" begin
     mktempdir(tmp) do repo
         excluded = synthetic_frame(repo)

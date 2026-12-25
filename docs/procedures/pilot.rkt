@@ -49,7 +49,7 @@ to schedule-pilot :sample :settings
   output [levels = levels cumulative = true gate-on-detection = false
           family = family precision = precision calls = family-calls + precision.calls
           single-pass = true temperature = 0 output-limit-tokens = 8192
-          batch-size = 128 cache = "FP16" active-models = 1]
+          batch-size = 128 cache = "FP16" models-per-gpu = 1]
 ]
 
 to combine-claims :runs :rules

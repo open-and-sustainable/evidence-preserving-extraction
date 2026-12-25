@@ -1,6 +1,6 @@
 module Pilot
 
-using CSV, Dates, Downloads, JSON3, Random, SHA, Statistics
+using CSV, Dates, Downloads, JSON3, Random, SHA, Sockets, Statistics
 include("NewsCleaning.jl")
 using .NewsCleaning.SourceRetrieval: destination, digest
 include("LocalModelDiagnostics.jl")
@@ -13,6 +13,7 @@ include("PilotSampling.jl")
 include("PilotSchedule.jl")
 include("PilotPrompts.jl")
 include("PilotRunner.jl")
+include("ExtractionScheduler.jl")
 
 readrow(path) = JSON3.read(read(path,String),Row)
 function writejson(path,x)
@@ -88,17 +89,34 @@ function export_runs(dir, data)
     end
 end
 
-function run_pilot(repo,name; endpoints=["http://127.0.0.1:11876","http://127.0.0.1:11434"])
+# Pilot and main draws use the same frozen task format and execution lock.
+function run_extraction(repo,name; endpoints=["http://127.0.0.1:11876","http://127.0.0.1:11434"],
+                        dual_gpu=true)
     dir = destination(destination(repo,"runs"),name)
     data = inputs(dir)
     isfile(destination(dir,"articles.jsonl")) && return
-    # The file lock releases when the process exits, including on interruption.
-    open(destination(dir,"run.lock"),"a") do io
-        ccall(:flock,Cint,(Cint,Cint),fd(io),6)==0 || error("Pilot already running")
-        sessions = [RunStore(repo,mkpath(destination(dir,"server-$i")),url) for (i,url) in enumerate(endpoints)]
-        transport = Live(sessions)
-        execute!(dir,data,transport)
+    # All runs share the same GPUs. Keep the per-run lock for older runners.
+    with_run_lock(destination(repo,"runs/gpu.lock")) do
+        with_run_lock(destination(dir,"run.lock")) do
+            isfile(destination(dir,"articles.jsonl")) && return
+            sessions = [RunStore(repo,mkpath(destination(dir,"server-$i")),url) for (i,url) in enumerate(endpoints)]
+            transport = Live(sessions)
+            if dual_gpu
+                run_dual!(repo,dir,data,transport)
+            else
+                execute!(dir,data,transport)
+            end
+        end
     end
 end
+
+function with_run_lock(f,path)
+    open(path,"a") do io
+        ccall(:flock,Cint,(Cint,Cint),fd(io),6)==0 || error("Extraction already running")
+        f()
+    end
+end
+
+run_pilot(repo,name; kwargs...) = run_extraction(repo,name; kwargs...)
 
 end

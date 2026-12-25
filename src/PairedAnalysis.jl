@@ -46,6 +46,24 @@ end
 
 function cost_summary(rows)
     out = Row()
+    # Preserve the overall measured cost and make differences in deployment visible.
+    if any(r->haskey(r,"execution"),rows)
+        groups = Dict{Tuple{String,Int,Bool},Vector{Row}}()
+        for r in rows
+            e = get(r,"execution",Row())
+            key = (get(e,"mode","unrecorded"),get(e,"gpu_index",-1),get(e,"overlap",false))
+            push!(get!(groups,key,Row[]),r)
+        end
+        out["by_execution"] = map(sort!(collect(keys(groups)))) do key
+            mode,device,overlap = key
+            subset = groups[key]
+            timed = filter(r->haskey(r["cost"],"seconds"),subset)
+            seconds = isempty(timed) ? nothing :
+                sum(weight(r)*r["cost"]["seconds"] for r in timed)/sum(weight,timed)
+            (; mode, gpu_index=device<0 ? nothing : device, overlap=mode=="pinned" ? overlap : nothing,
+               n=length(subset), timed=length(timed), mean_seconds=seconds)
+        end
+    end
     for k in (COSTS..., "peak_mib", "aggregation_seconds")
         available = [r for r in rows if haskey(r["cost"], k)]
         isempty(available) && continue

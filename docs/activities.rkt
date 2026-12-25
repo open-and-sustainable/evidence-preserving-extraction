@@ -68,6 +68,9 @@ to extract-claims :tasks :retry-rules
           status = ["claim" "empty" "abstention" "overflow" "failure"]
           failures = unknown retries = unknown model-digest = unknown
           actual-window = unknown gpu-placement = unknown
+          execution = [independent-batches = "One model per GPU when both fit separately."
+                       exclusive = ["Models requiring both GPUs" "Ordered comparisons" "Unverified settings"]
+                       gpu = unknown overlapping-calls = unknown]
           seconds = unknown load-seconds = unknown input-tokens = unknown
           output-tokens = unknown reasoning-tokens = unknown peak-memory-bytes = unknown]
 ]

@@ -69,6 +69,41 @@ insufficient room, the output is marked as overflow and excluded. The
 runtime's default reasoning mode is retained. Generated tokens include
 reasoning. A separate reasoning count is recorded only if provided.
 
+### Scheduling on two GPUs
+
+The pilot and main study share `run_extraction`. The command above takes
+any frozen run name. By default it starts two temporary local Ollama servers
+using the project model cache, each restricted to a different NVIDIA GPU
+by UUID. They use separate loopback ports, logs and temporary directories.
+Use `run NAME --serial` for the original one-model execution on the ordinary
+endpoints. Both modes use the same lock, task numbers and saved results.
+The runner falls back to serial execution if there are fewer or more than
+two GPUs, the project cache is absent, or no independent batches can pair.
+
+An independent task has position zero. The scheduler checks the exact
+model name, digest and window against [single-card measurements](../config/single_gpu.csv).
+The entries give observed GPU memory use in MiB after a one-token generation
+at 16K on the 24 GB card. Assignment requires at least another 2,048 MiB
+free and the same model in both worker inventories. The measurements inform
+placement. The runner still verifies full residency for each call.
+
+Each worker processes whole model batches in their scheduled order. Both
+workers finish and unload before any ordered task, task marked
+`exclusive: true`, or configuration without a suitable measurement.
+These tasks use the ordinary endpoints with both GPUs available. In
+particular the pilot's precision and context comparisons run serially.
+On resume, completed calls may be scattered across the schedule. The
+export restores the original order. A pinned worker failure pauses the run
+after saving the failure and allowing its peer to finish the current call.
+
+For pinned calls, telemetry covers only the assigned GPU. The execution
+record identifies the card and gives UTC start and end times and whether
+another chat overlapped. Condition summaries separate elapsed time by
+execution mode, GPU index and overlap. Earlier calls without metadata
+remain distinguishable. Summed inference time measures work across calls.
+Overlapping intervals count only once toward wall time. Hardware and shared
+host load can affect comparisons between models.
+
 Each completed call has a numbered directory under `calls/` with request,
 response, telemetry and result files. Treat all run files as local source
 data. Create an empty `STOP` file in the run directory to stop between calls.

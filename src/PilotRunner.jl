@@ -8,7 +8,7 @@ mutable struct Live{T,F}
     request::F
 end
 
-function Live(servers)
+function Live(servers; gpu=sample_gpu)
     routes = Dict{String,RunStore}()
     versions = String[]
     for server in servers
@@ -25,7 +25,7 @@ function Live(servers)
     end
     isempty(versions) && error("No local Ollama endpoint is available")
     allequal(versions) || error("Mismatched Ollama runtime versions")
-    Live(unique(collect(values(routes))),routes,nothing,first(versions),sample_gpu,api)
+    Live(unique(collect(values(routes))),routes,nothing,first(versions),gpu,api)
 end
 
 function check_resident(model,s)
@@ -50,6 +50,8 @@ function release!(live::Live)
             isempty(live.request(server,"/api/ps","release-state")["models"]) && break
             sleep(0.25)
         end
+        isempty(live.request(server,"/api/ps","released")["models"]) ||
+            error("Model still resident after release")
     end
     live.active = nothing
 end
@@ -77,7 +79,8 @@ function activate!(live::Live,s,dir)
     resident = only(models)
     check_resident(resident,s)
     meta = Row("actual_window"=>resident["context_length"], "model_digest"=>resident["digest"],
-               "gpu_placement"=>"full","runtime"=>live.version, "load_seconds"=>elapsed)
+               "gpu_placement"=>"full","resident_bytes"=>resident["size_vram"],
+               "runtime"=>live.version, "load_seconds"=>elapsed)
     same || (meta["idle_bytes"]=[d["used_mib"]*2^20 for d in idle["gpus"]])
     store,meta
 end
@@ -86,6 +89,8 @@ function infer!(live::Live,s,dir,request,meta)
     store,loaded = activate!(live,s,dir)
     merge!(meta,loaded)
     samples = [live.gpu(store)]
+    execution = get!(meta,"execution",Row("mode"=>"serial"))
+    begin_chat!(live.gpu,execution,first(samples),loaded["resident_bytes"])
     meta["sample_interval_ms"] = 250
     timer = Timer(0.25;interval=0.25)
     observer = @async try
@@ -97,10 +102,13 @@ function infer!(live::Live,s,dir,request,meta)
         err isa EOFError || rethrow()
     end
     start = time_ns()
+    execution["start_utc"] = string(now(UTC))
     response = try
         live.request(store,"/api/chat","chat";payload=request)
     finally
         meta["seconds"] = (time_ns()-start)/1e9
+        execution["end_utc"] = string(now(UTC))
+        end_chat!(live.gpu)
         close(timer)
         fetch(observer)
         push!(samples,live.gpu(store))
@@ -111,6 +119,9 @@ function infer!(live::Live,s,dir,request,meta)
     check_resident(only(models),s)
     response
 end
+
+begin_chat!(gpu,execution,sample,resident_bytes) = nothing
+end_chat!(gpu) = nothing
 
 # Translate only complete value-passage pairs. Never infer a value from its
 # passage or carry an unlinked mention across to a damage record.
@@ -218,47 +229,51 @@ function finished(dir,data,i)
     saved["run"]
 end
 
-function execute!(dir,data,transport)
+function check_schedule(data,transport)
     all(p->get(p,"version",nothing)==PROMPT_VERSION,data.prompts) ||
         error("Incompatible frozen prompts. Use the matching runner version for this schedule.")
     if transport isa Live
         all(s->haskey(transport.routes,s["model_digest"]),values(data.settings)) ||
             error("A pinned model is unavailable. Check both local inventories.")
     end
-    try
-        for (i,t) in enumerate(data.tasks)
-            isnothing(finished(dir,data,i)) || continue
-            isfile(destination(dir,"STOP")) && return
-            path = taskpath(dir,i)
-            s = data.settings[t["condition"]]
-            a = data.articles[t["article"]]
-            level = t["level"]
-            request = chat_request(s,a["content"],data.prompts[1+level])
-            mktempdir(mkpath(dirname(path))) do tmp
-                meta = Row("condition"=>s["condition"],"level"=>level,"position"=>t["position"],
-                    "inclusion_probability"=>t["probability"],"retries"=>0)
-                result = try
-                    response = infer!(transport,s,tmp,request,meta)
-                    decision!(meta,response,s,level)
-                catch err
-                    err isa InterruptException && rethrow()
-                    err isa Downloads.RequestError && rethrow()
-                    err isa ErrorException || rethrow()
-                    startswith(err.msg,"Another model") && rethrow()
-                    write(joinpath(tmp,"error.log"),sprint(showerror,err))
-                    failure = classify(err)
-                    if failure["status"]=="failure"
-                        release!(transport)
-                    end
-                    failure
-                end
-                run = merge(meta,result)
-                writejson(joinpath(tmp,"result.json"),(; index=i, fingerprint=data.fingerprint, run))
-                mv(tmp,path)
+end
+
+function execute_call!(dir,data,transport,i)
+    path = taskpath(dir,i)
+    t = data.tasks[i]
+    s = data.settings[t["condition"]]
+    a = data.articles[t["article"]]
+    level = t["level"]
+    request = chat_request(s,a["content"],data.prompts[1+level])
+    mktempdir(mkpath(dirname(path))) do tmp
+        meta = Row("condition"=>s["condition"],"level"=>level,"position"=>get(t,"position",nothing),
+            "inclusion_probability"=>t["probability"],"retries"=>0)
+        result = try
+            response = infer!(transport,s,tmp,request,meta)
+            decision!(meta,response,s,level)
+        catch err
+            err isa InterruptException && rethrow()
+            err isa Downloads.RequestError && rethrow()
+            err isa ErrorException || rethrow()
+            startswith(err.msg,"Another model") && rethrow()
+            write(joinpath(tmp,"error.log"),sprint(showerror,err))
+            failure = classify(err)
+            if failure["status"]=="failure"
+                release!(transport)
             end
+            failure
         end
-    finally
-        release!(transport)
+        run = merge(meta,result)
+        writejson(joinpath(tmp,"result.json"),(; index=i, fingerprint=data.fingerprint, run))
+        mv(tmp,path)
+        run
     end
+end
+
+function execute!(dir,data,transport)
+    check_schedule(data,transport)
+    stop = Ref(false)
+    run_batch!(dir,data,transport,eachindex(data.tasks),stop)
+    stop[] && return
     export_runs(dir,data)
 end
